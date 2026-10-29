@@ -1622,3 +1622,16 @@ MFA removed from user gowri (storage/auth.json backed up to storage/auth.json.ba
   - Clone, test login and 8503 server deleted afterwards.
 - **Protected 220:** unchanged (41 + 22). No code, detector, threshold or demo behaviour changed.
 - **Not pushed:** the GitHub CLI is still not installed on this PC.
+
+## 2026-10-29 — pushed to the new private repo GG20112004/RoadWatch-final (Claude)
+
+- Gowri created the empty private repo on github.com. I added it as `origin` and pushed `main` with plain git and the stored Git credential (no gh, no force, no token handled). Pushed commit: `0846d7a`.
+- **Before the push:** a fresh-clone table of 0846d7a showed all 19 Demo entries with video, trace and hash OK.
+- **Not public, checked before and after the push:** anonymous web page 404, anonymous API 404, anonymous git refused.
+- **Verified from a fresh GitHub clone:**
+  - 791 files are present: DEMO_VIDEOS (including EXPERIMENTAL_weapon_or_toy with 4 clips and both manifests), work/weapon/demo_traces (5), work/demo_rules/pack_traces, verification.json and RULES_DEMOS.json, 71 test files, scripts, bundled ffmpeg and artifacts/MODELS.md.
+  - storage/ holds only the 16 listed derived files. Absent: auth.json, databases, access logs, .env, keys, MFA QR, weights, storage_teammate_original, .venv, backups.
+  - The 19-entry table is all OK again.
+  - Secret scan: only the known dummy test URLs, plus PEM header strings inside the ffmpeg binary (no key data).
+- **Size:** pushed git data about 306 MB; checkout about 390 MB. GitHub warned (not rejected) about 2 files over 50 MB: ffmpeg 83.6 MB and the crowd clip 53.4 MB.
+- The temporary clone was deleted. This log entry is pushed as a follow-up commit.
