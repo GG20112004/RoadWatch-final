@@ -1,0 +1,1330 @@
+{
+  "schema_version": 1,
+  "classes": [
+    "fight"
+  ],
+  "status": "DRAFT - finalise after visual review of work/ucf_fight/review sheets",
+  "windows": [
+    {
+      "id": "ucf-Assault014-001620",
+      "path": "data/training/videos/ucf_windows/ucf-Assault014-001620.mp4",
+      "source_sha256": "d0dda3699ce7480e97fe91df6b05c6ea0e22c57d4f1866d3fe5a71c01742527c",
+      "source_group": "UCF-Assault014",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: The two men beat the man in the car.",
+      "origin": {
+        "video": "videos/Assault/Assault014_x264.mp4",
+        "video_sha256": "716b375995824fedb64491cad2874b7955450c51b21b847ffcf7949595d67b65",
+        "start_seconds": 16.2,
+        "end_seconds": 18.2
+      }
+    },
+    {
+      "id": "ucf-Assault014-001820",
+      "path": "data/training/videos/ucf_windows/ucf-Assault014-001820.mp4",
+      "source_sha256": "8bf45e7ef889ed8b316d3b3d003cedaa34e743453fc9ec001d6101be90f83246",
+      "source_group": "UCF-Assault014",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: The two men beat the man in the car.",
+      "origin": {
+        "video": "videos/Assault/Assault014_x264.mp4",
+        "video_sha256": "716b375995824fedb64491cad2874b7955450c51b21b847ffcf7949595d67b65",
+        "start_seconds": 18.2,
+        "end_seconds": 20.2
+      }
+    },
+    {
+      "id": "ucf-Assault014-002100",
+      "path": "data/training/videos/ucf_windows/ucf-Assault014-002100.mp4",
+      "source_sha256": "8afde9514980379ef23ac33178b830f38d5833d4dcd4c7c733a0fe7054001323",
+      "source_group": "UCF-Assault014",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: At the same time, another man who was beating someone also hurriedly left the car and ran away.",
+      "origin": {
+        "video": "videos/Assault/Assault014_x264.mp4",
+        "video_sha256": "716b375995824fedb64491cad2874b7955450c51b21b847ffcf7949595d67b65",
+        "start_seconds": 21.0,
+        "end_seconds": 23.0
+      }
+    },
+    {
+      "id": "ucf-Assault014-002330",
+      "path": "data/training/videos/ucf_windows/ucf-Assault014-002330.mp4",
+      "source_sha256": "3316345053610e3d2281874b8d65d062e20463315631b3a4b9189a33e4c5b7a7",
+      "source_group": "UCF-Assault014",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: At the same time, another man who was beating someone also hurriedly left the car and ran away.",
+      "origin": {
+        "video": "videos/Assault/Assault014_x264.mp4",
+        "video_sha256": "716b375995824fedb64491cad2874b7955450c51b21b847ffcf7949595d67b65",
+        "start_seconds": 23.3,
+        "end_seconds": 25.3
+      }
+    },
+    {
+      "id": "ucf-Assault014-002590",
+      "path": "data/training/videos/ucf_windows/ucf-Assault014-002590.mp4",
+      "source_sha256": "b59faab91d7797291954793722bfd624a689a5b937d352f8a29bfc21eeeb18b2",
+      "source_group": "UCF-Assault014",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: The man who hit the man hit the car a few more times, then turned around and ran away.",
+      "origin": {
+        "video": "videos/Assault/Assault014_x264.mp4",
+        "video_sha256": "716b375995824fedb64491cad2874b7955450c51b21b847ffcf7949595d67b65",
+        "start_seconds": 25.9,
+        "end_seconds": 27.9
+      }
+    },
+    {
+      "id": "ucf-Assault020-000220",
+      "path": "data/training/videos/ucf_windows/ucf-Assault020-000220.mp4",
+      "source_sha256": "173ae95b0b6d9c5b601d37a4987e24c4cb0731e60956c30602664fc4d828bc65",
+      "source_group": "UCF-Assault020",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: Four people were standing together on the road. Suddenly, a man in a white T-shirt suddenly pushed and hit another man in black, and then quickly fled.",
+      "origin": {
+        "video": "videos/Assault/Assault020_x264.mp4",
+        "video_sha256": "4e5dac8a883c9500912cc0de69af183eeb49e0b6f2aa24e7d865c57bed268a34",
+        "start_seconds": 2.2,
+        "end_seconds": 4.2
+      }
+    },
+    {
+      "id": "ucf-Assault020-000459",
+      "path": "data/training/videos/ucf_windows/ucf-Assault020-000459.mp4",
+      "source_sha256": "d1e4618785553fb87099a0761191a8643421364d5b9d4fc0431713cf43575890",
+      "source_group": "UCF-Assault020",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: Four people were standing together on the road. Suddenly, a man in a white T-shirt suddenly pushed and hit another man in black, and then quickly fled.",
+      "origin": {
+        "video": "videos/Assault/Assault020_x264.mp4",
+        "video_sha256": "4e5dac8a883c9500912cc0de69af183eeb49e0b6f2aa24e7d865c57bed268a34",
+        "start_seconds": 4.6,
+        "end_seconds": 6.6
+      }
+    },
+    {
+      "id": "ucf-Assault020-001170",
+      "path": "data/training/videos/ucf_windows/ucf-Assault020-001170.mp4",
+      "source_sha256": "32293be838d7d999b6624d3b2623d42b2fdc6aaed140f0c11b8e7365fca79e70",
+      "source_group": "UCF-Assault020",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: The beaten man covered his head and talked with a woman.",
+      "origin": {
+        "video": "videos/Assault/Assault020_x264.mp4",
+        "video_sha256": "4e5dac8a883c9500912cc0de69af183eeb49e0b6f2aa24e7d865c57bed268a34",
+        "start_seconds": 11.7,
+        "end_seconds": 13.7
+      }
+    },
+    {
+      "id": "ucf-Assault029-000190",
+      "path": "data/training/videos/ucf_windows/ucf-Assault029-000190.mp4",
+      "source_sha256": "07024861a7106811d1b29443591ad641ee8b052e7f9b15c9f60ec308e7f1ba34",
+      "source_group": "UCF-Assault029",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: Two men kicked objects on the ground on the roadside, seemingly kicking a person lying on the ground, and then left.",
+      "origin": {
+        "video": "videos/Assault/Assault029_x264.mp4",
+        "video_sha256": "ce2396e9b19753d01ba35d1f968fcc6760efd1cae0a2428eb2cbcb5ac359da4b",
+        "start_seconds": 1.9,
+        "end_seconds": 3.9
+      }
+    },
+    {
+      "id": "ucf-Assault029-000436",
+      "path": "data/training/videos/ucf_windows/ucf-Assault029-000436.mp4",
+      "source_sha256": "2076053e817ea0f0446fb77cfbba02b6746928a3ddf5ead535eccabc6df99d5d",
+      "source_group": "UCF-Assault029",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: Two men kicked objects on the ground on the roadside, seemingly kicking a person lying on the ground, and then left.",
+      "origin": {
+        "video": "videos/Assault/Assault029_x264.mp4",
+        "video_sha256": "ce2396e9b19753d01ba35d1f968fcc6760efd1cae0a2428eb2cbcb5ac359da4b",
+        "start_seconds": 4.36,
+        "end_seconds": 6.36
+      }
+    },
+    {
+      "id": "ucf-Assault029-000682",
+      "path": "data/training/videos/ucf_windows/ucf-Assault029-000682.mp4",
+      "source_sha256": "f6e38f58d8799b02475ead75045c1c986622227d7f62906a9f933607f1224b46",
+      "source_group": "UCF-Assault029",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: Two men kicked objects on the ground on the roadside, seemingly kicking a person lying on the ground, and then left.",
+      "origin": {
+        "video": "videos/Assault/Assault029_x264.mp4",
+        "video_sha256": "ce2396e9b19753d01ba35d1f968fcc6760efd1cae0a2428eb2cbcb5ac359da4b",
+        "start_seconds": 6.82,
+        "end_seconds": 8.82
+      }
+    },
+    {
+      "id": "ucf-Assault029-000927",
+      "path": "data/training/videos/ucf_windows/ucf-Assault029-000927.mp4",
+      "source_sha256": "4e4aa78a1d605b329a4449d6ccdc60101d0421dc171fe1cd8d11416acf439990",
+      "source_group": "UCF-Assault029",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: Two men kicked objects on the ground on the roadside, seemingly kicking a person lying on the ground, and then left.",
+      "origin": {
+        "video": "videos/Assault/Assault029_x264.mp4",
+        "video_sha256": "ce2396e9b19753d01ba35d1f968fcc6760efd1cae0a2428eb2cbcb5ac359da4b",
+        "start_seconds": 9.28,
+        "end_seconds": 11.28
+      }
+    },
+    {
+      "id": "ucf-Assault029-001174",
+      "path": "data/training/videos/ucf_windows/ucf-Assault029-001174.mp4",
+      "source_sha256": "1a624bb4defbe3ceb6736a29c99444a391a4ff9555e105ce9b0ba4ae67c6092c",
+      "source_group": "UCF-Assault029",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: Two men kicked objects on the ground on the roadside, seemingly kicking a person lying on the ground, and then left.",
+      "origin": {
+        "video": "videos/Assault/Assault029_x264.mp4",
+        "video_sha256": "ce2396e9b19753d01ba35d1f968fcc6760efd1cae0a2428eb2cbcb5ac359da4b",
+        "start_seconds": 11.74,
+        "end_seconds": 13.74
+      }
+    },
+    {
+      "id": "ucf-Assault029-001420",
+      "path": "data/training/videos/ucf_windows/ucf-Assault029-001420.mp4",
+      "source_sha256": "326ab76c9886076b0786b21c4cdf1e5e9e22a1e6195a97460e7afd61704d7142",
+      "source_group": "UCF-Assault029",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: Two men kicked objects on the ground on the roadside, seemingly kicking a person lying on the ground, and then left.",
+      "origin": {
+        "video": "videos/Assault/Assault029_x264.mp4",
+        "video_sha256": "ce2396e9b19753d01ba35d1f968fcc6760efd1cae0a2428eb2cbcb5ac359da4b",
+        "start_seconds": 14.2,
+        "end_seconds": 16.2
+      }
+    },
+    {
+      "id": "ucf-Assault048-000530",
+      "path": "data/training/videos/ucf_windows/ucf-Assault048-000530.mp4",
+      "source_sha256": "f6d0f62938940a99ebda9569cf02a3f761947f43d3035b82b2add039d5975d96",
+      "source_group": "UCF-Assault048",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: On the side of the traffic jam, a man with curly hair and a beard was beating another man, while several people nearby were trying to break up the fight.",
+      "origin": {
+        "video": "videos/Assault/Assault048_x264.mp4",
+        "video_sha256": "7174b097e7bb43e2a20c44e97643f983d6f49f86dd389350328ca7e32bcb787e",
+        "start_seconds": 5.3,
+        "end_seconds": 7.3
+      }
+    },
+    {
+      "id": "ucf-Assault048-000869",
+      "path": "data/training/videos/ucf_windows/ucf-Assault048-000869.mp4",
+      "source_sha256": "b46d547c2802ab6b8835a88d6044de2fa75c840877588dee6a3675a256476a27",
+      "source_group": "UCF-Assault048",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: On the side of the traffic jam, a man with curly hair and a beard was beating another man, while several people nearby were trying to break up the fight.",
+      "origin": {
+        "video": "videos/Assault/Assault048_x264.mp4",
+        "video_sha256": "7174b097e7bb43e2a20c44e97643f983d6f49f86dd389350328ca7e32bcb787e",
+        "start_seconds": 8.7,
+        "end_seconds": 10.7
+      }
+    },
+    {
+      "id": "ucf-Assault048-004300",
+      "path": "data/training/videos/ucf_windows/ucf-Assault048-004300.mp4",
+      "source_sha256": "e3a7738f1bbe2c68371384b9054b4a9d7830f8ff88a69865445bed2ebd579637",
+      "source_group": "UCF-Assault048",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: Many people came over to watch.",
+      "origin": {
+        "video": "videos/Assault/Assault048_x264.mp4",
+        "video_sha256": "7174b097e7bb43e2a20c44e97643f983d6f49f86dd389350328ca7e32bcb787e",
+        "start_seconds": 43.0,
+        "end_seconds": 45.0
+      }
+    },
+    {
+      "id": "ucf-Assault048-005100",
+      "path": "data/training/videos/ucf_windows/ucf-Assault048-005100.mp4",
+      "source_sha256": "ed484cebbb3c944497dfca3da4615e773bb1a595b008e3d59ffc6af91a99e6a7",
+      "source_group": "UCF-Assault048",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: Many people came over to watch.",
+      "origin": {
+        "video": "videos/Assault/Assault048_x264.mp4",
+        "video_sha256": "7174b097e7bb43e2a20c44e97643f983d6f49f86dd389350328ca7e32bcb787e",
+        "start_seconds": 51.0,
+        "end_seconds": 53.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos005-000100",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos005-000100.mp4",
+      "source_sha256": "72eaa9cd3ef351cd8f262bafcb2a8ef5c2cf015c567cfdc0d40fc0a0208e49d8",
+      "source_group": "UCF-Normal_Videos005",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: A black car drove past the corner, and a gray car followed closely behind it",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos005_x264.mp4",
+        "video_sha256": "ca1dd72551eeefb4c1fcbeb1d791a8b68cef817c97e78733d15d663a3775618b",
+        "start_seconds": 1.0,
+        "end_seconds": 3.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos005-000300",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos005-000300.mp4",
+      "source_sha256": "2df94069891e4dd2c8690fdbd78fb222b997a37e3f2c8c5321240f4af2e037a4",
+      "source_group": "UCF-Normal_Videos005",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: A black car drove past the corner, and a gray car followed closely behind it",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos005_x264.mp4",
+        "video_sha256": "ca1dd72551eeefb4c1fcbeb1d791a8b68cef817c97e78733d15d663a3775618b",
+        "start_seconds": 3.0,
+        "end_seconds": 5.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos005-000409",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos005-000409.mp4",
+      "source_sha256": "696903b8c06420140aed0968d3856aa0900d34307c90e1fb820d4af1d5c1f8bf",
+      "source_group": "UCF-Normal_Videos005",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: On the right side of the road, a short-haired woman wearing a green top and black shorts rides a blue bicycle and passes by the street corner. The woman is riding in the opposite direction to the direction of the vehicle.",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos005_x264.mp4",
+        "video_sha256": "ca1dd72551eeefb4c1fcbeb1d791a8b68cef817c97e78733d15d663a3775618b",
+        "start_seconds": 4.1,
+        "end_seconds": 6.1
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos005-000417",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos005-000417.mp4",
+      "source_sha256": "e4c0d229c6fadd809401a0942ce4283ed3dab6b228f60acc8d291f391ea47b64",
+      "source_group": "UCF-Normal_Videos005",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: In front of a store with a blue background and white sign on the right, a truck with a red front and black compartment drove out of the store in reverse, and then drove onto the road.",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos005_x264.mp4",
+        "video_sha256": "ca1dd72551eeefb4c1fcbeb1d791a8b68cef817c97e78733d15d663a3775618b",
+        "start_seconds": 4.17,
+        "end_seconds": 6.17
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos005-000653",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos005-000653.mp4",
+      "source_sha256": "9f7616ab3bde24a6be27278c1cd02b6dff90c163c7791e55aea0e7c42a1342f0",
+      "source_group": "UCF-Normal_Videos005",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: In front of a store with a blue background and white sign on the right, a truck with a red front and black compartment drove out of the store in reverse, and then drove onto the road.",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos005_x264.mp4",
+        "video_sha256": "ca1dd72551eeefb4c1fcbeb1d791a8b68cef817c97e78733d15d663a3775618b",
+        "start_seconds": 6.53,
+        "end_seconds": 8.53
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos005-000670",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos005-000670.mp4",
+      "source_sha256": "704b3e19cb7fb5212f13f92869d6e7e71ecd4a13ecc1b647b33d342420a4eec2",
+      "source_group": "UCF-Normal_Videos005",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: On the right side of the road, a short-haired woman wearing a green top and black shorts rides a blue bicycle and passes by the street corner. The woman is riding in the opposite direction to the direction of the vehicle.",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos005_x264.mp4",
+        "video_sha256": "ca1dd72551eeefb4c1fcbeb1d791a8b68cef817c97e78733d15d663a3775618b",
+        "start_seconds": 6.7,
+        "end_seconds": 8.7
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos016-000000",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos016-000000.mp4",
+      "source_sha256": "b1a8830f82d901ae9c5878b0b8182c225f128af24777a203358d99177f75676c",
+      "source_group": "UCF-Normal_Videos016",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: At a T-intersection, vehicles in different directions pass by. On one side of the intersection is a playground. There are three residential buildings next to the playground. On the other side of the intersection is a large shopping mall.",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos016_x264.mp4",
+        "video_sha256": "91b78795b29401bc23afcc9653fdcc2fc2c3ecc4f33e3685dfb5d8000267a69e",
+        "start_seconds": 0.0,
+        "end_seconds": 2.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos016-001350",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos016-001350.mp4",
+      "source_sha256": "d4ef8582a213f265cb0cf287589f31969c10e8f3d7e430ce353ca59cb2696128",
+      "source_group": "UCF-Normal_Videos016",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: The camera zooms in to the intersection. There are vehicles passing by on the road and pedestrians walking on the sidewalks on both sides of the road.",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos016_x264.mp4",
+        "video_sha256": "91b78795b29401bc23afcc9653fdcc2fc2c3ecc4f33e3685dfb5d8000267a69e",
+        "start_seconds": 13.5,
+        "end_seconds": 15.5
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos016-002830",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos016-002830.mp4",
+      "source_sha256": "00c20133f7dca485e9322af80c2e4e24a24a2466d835db8c87f5933e188739e8",
+      "source_group": "UCF-Normal_Videos016",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: A blue bus passed from right to left, followed by a black car",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos016_x264.mp4",
+        "video_sha256": "91b78795b29401bc23afcc9653fdcc2fc2c3ecc4f33e3685dfb5d8000267a69e",
+        "start_seconds": 28.3,
+        "end_seconds": 30.3
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos016-006067",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos016-006067.mp4",
+      "source_sha256": "b7c1c86307e01e44aa552f0e28d26e16173b26e567a6a8fa44c615ce270011a5",
+      "source_group": "UCF-Normal_Videos016",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: A silver car stopped on the side of the road, and a man in a white shirt got out of the car, and then the man walked away on the sidewalk.",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos016_x264.mp4",
+        "video_sha256": "91b78795b29401bc23afcc9653fdcc2fc2c3ecc4f33e3685dfb5d8000267a69e",
+        "start_seconds": 60.67,
+        "end_seconds": 62.67
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos016-009710",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos016-009710.mp4",
+      "source_sha256": "412366c491d3fb953645a7db00581c4ce3b75c3f4fd1e22790bd26a778ff306a",
+      "source_group": "UCF-Normal_Videos016",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: A blue electric car drives past from right to left, followed by a driving black car",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos016_x264.mp4",
+        "video_sha256": "91b78795b29401bc23afcc9653fdcc2fc2c3ecc4f33e3685dfb5d8000267a69e",
+        "start_seconds": 97.1,
+        "end_seconds": 99.1
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos016-011193",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos016-011193.mp4",
+      "source_sha256": "407593841ac022be05bf9418efb1eb3a1117b70d68a43155d08e95fd704dc73b",
+      "source_group": "UCF-Normal_Videos016",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: The camera moves up and the picture changes to an advertisement posted on the outer wall of the shopping mall",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos016_x264.mp4",
+        "video_sha256": "91b78795b29401bc23afcc9653fdcc2fc2c3ecc4f33e3685dfb5d8000267a69e",
+        "start_seconds": 111.93,
+        "end_seconds": 113.93
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos022-000000",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos022-000000.mp4",
+      "source_sha256": "e56ed5db1b73cc8fb9a0e47fd7d0ab13d06c103cce31542f805600ea06344da2",
+      "source_group": "UCF-Normal_Videos022",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: On a road, there are many cars parked on the roadside, and different vehicles pass by on both sides of the road.",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos022_x264.mp4",
+        "video_sha256": "044177eec5b8ec9fa362a67fcf9cebd94c04314fcbce807f0060bc607483fa3f",
+        "start_seconds": 0.0,
+        "end_seconds": 2.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos022-000400",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos022-000400.mp4",
+      "source_sha256": "206cbb42f16dd50341fdd0ae59be9853a1315020957ec1cb71b4e266ec8f68d5",
+      "source_group": "UCF-Normal_Videos022",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: On a road, there are many cars parked on the roadside, and different vehicles pass by on both sides of the road.",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos022_x264.mp4",
+        "video_sha256": "044177eec5b8ec9fa362a67fcf9cebd94c04314fcbce807f0060bc607483fa3f",
+        "start_seconds": 4.0,
+        "end_seconds": 6.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos022-000800",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos022-000800.mp4",
+      "source_sha256": "3a99f910a5bb41462f8e833d965a990e14b125d25a002fe1bf3af4c414b9b3ce",
+      "source_group": "UCF-Normal_Videos022",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: On a road, there are many cars parked on the roadside, and different vehicles pass by on both sides of the road.",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos022_x264.mp4",
+        "video_sha256": "044177eec5b8ec9fa362a67fcf9cebd94c04314fcbce807f0060bc607483fa3f",
+        "start_seconds": 8.0,
+        "end_seconds": 10.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos036-000000",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos036-000000.mp4",
+      "source_sha256": "f03aa7defedfacebd6fc74afda70a0f047fab30618df771500316baf66987318",
+      "source_group": "UCF-Normal_Videos036",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: On a road, there are two white cars parked on the right side of the road. A white pickup truck and a white car are parked in front of the house on the right side. They are parked on the left side of the road. There is a black car, and there are a white car and a black car parked in front of the house on the left.",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos036_x264.mp4",
+        "video_sha256": "1f9ef4556d3a3e46737a76d5225a4c2811d00784629c0a82788866ab8db02cb1",
+        "start_seconds": 0.0,
+        "end_seconds": 2.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos036-001103",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos036-001103.mp4",
+      "source_sha256": "1a6b59c81526d20d5ae25cfc0c19c1bb3d5d5a535f0b139cae2315128f12702a",
+      "source_group": "UCF-Normal_Videos036",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: A red car drove past from left to right on the road",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos036_x264.mp4",
+        "video_sha256": "1f9ef4556d3a3e46737a76d5225a4c2811d00784629c0a82788866ab8db02cb1",
+        "start_seconds": 11.03,
+        "end_seconds": 13.03
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos036-001310",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos036-001310.mp4",
+      "source_sha256": "e6db29d77d5b4a162387c48ad52b2f880bb9603608a252ab0e76b3da41cbf900",
+      "source_group": "UCF-Normal_Videos036",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: A black car drove past from left to right on the road",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos036_x264.mp4",
+        "video_sha256": "1f9ef4556d3a3e46737a76d5225a4c2811d00784629c0a82788866ab8db02cb1",
+        "start_seconds": 13.1,
+        "end_seconds": 15.1
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos036-001830",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos036-001830.mp4",
+      "source_sha256": "14badde5b73bed8c616a6e1317a1abccf022f3d1df60c208cd4a120b95b8b6ee",
+      "source_group": "UCF-Normal_Videos036",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: A man in a black coat walked to the right side of the road, took a few steps forward, turned around and stood there for a moment, and then the man walked back",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos036_x264.mp4",
+        "video_sha256": "1f9ef4556d3a3e46737a76d5225a4c2811d00784629c0a82788866ab8db02cb1",
+        "start_seconds": 18.3,
+        "end_seconds": 20.3
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos036-002490",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos036-002490.mp4",
+      "source_sha256": "930db975a4d1b2f7e92fd217d64eebaab0bbbbfcf7830dae971fde36d95dede9",
+      "source_group": "UCF-Normal_Videos036",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: A white car drove past from right to left on the road, and there was another white car driving behind it.",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos036_x264.mp4",
+        "video_sha256": "1f9ef4556d3a3e46737a76d5225a4c2811d00784629c0a82788866ab8db02cb1",
+        "start_seconds": 24.9,
+        "end_seconds": 26.9
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos036-002963",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos036-002963.mp4",
+      "source_sha256": "5a267eeec444c56487b5c2a91945aeac85f6ad08e811aea2766cd2ec072f5aed",
+      "source_group": "UCF-Normal_Videos036",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: A white car drove past from right to left on the road, and there was another white car driving behind it.",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos036_x264.mp4",
+        "video_sha256": "1f9ef4556d3a3e46737a76d5225a4c2811d00784629c0a82788866ab8db02cb1",
+        "start_seconds": 29.63,
+        "end_seconds": 31.63
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos074-000430",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos074-000430.mp4",
+      "source_sha256": "85f9be8024aa9bf05e026c58a281a0e1ce357590fcf1c850669b7973d1167ae1",
+      "source_group": "UCF-Normal_Videos074",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: On the side of a street, a red car and a blue truck were parked. A man got out of the truck, closed the door, and then walked to the goods next to it.",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos074_x264.mp4",
+        "video_sha256": "6b088c2adc518b2078cd0c988c952d0fc903435273a09ded4e41b119bf2a7eb1",
+        "start_seconds": 4.3,
+        "end_seconds": 6.3
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos074-001023",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos074-001023.mp4",
+      "source_sha256": "4635e8d3d187307e41cbff5f10fa870c6b7a300656cb5582d23ee11b29fedf2b",
+      "source_group": "UCF-Normal_Videos074",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: On the side of a street, a red car and a blue truck were parked. A man got out of the truck, closed the door, and then walked to the goods next to it.",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos074_x264.mp4",
+        "video_sha256": "6b088c2adc518b2078cd0c988c952d0fc903435273a09ded4e41b119bf2a7eb1",
+        "start_seconds": 10.23,
+        "end_seconds": 12.23
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos074-001320",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos074-001320.mp4",
+      "source_sha256": "ba23aae935d152eb15589af54a84fdcb3d7279a289c3e0dd049d4eb5b33839b6",
+      "source_group": "UCF-Normal_Videos074",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: On the side of a street, a fat woman wearing white short-sleeved black shorts and carrying a green bag walked over from a distance, and then disappeared",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos074_x264.mp4",
+        "video_sha256": "6b088c2adc518b2078cd0c988c952d0fc903435273a09ded4e41b119bf2a7eb1",
+        "start_seconds": 13.2,
+        "end_seconds": 15.2
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos074-003529",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos074-003529.mp4",
+      "source_sha256": "d073b7ad0502d1b971a45177ec17162ea93a870ce0813dfe44deba6f11ef3554",
+      "source_group": "UCF-Normal_Videos074",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: On the side of a street, a man wearing black clothes, a black hat and a black bag came over",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos074_x264.mp4",
+        "video_sha256": "6b088c2adc518b2078cd0c988c952d0fc903435273a09ded4e41b119bf2a7eb1",
+        "start_seconds": 35.3,
+        "end_seconds": 37.3
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos074-004120",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos074-004120.mp4",
+      "source_sha256": "129645a2681328fc9f45f0661e6c22a4e9ca0090c4b553b8d0b17e6580329316",
+      "source_group": "UCF-Normal_Videos074",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: On the side of a street, a long-haired man in black clothes came over, and a truck passed by on the road.",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos074_x264.mp4",
+        "video_sha256": "6b088c2adc518b2078cd0c988c952d0fc903435273a09ded4e41b119bf2a7eb1",
+        "start_seconds": 41.2,
+        "end_seconds": 43.2
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos074-004630",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos074-004630.mp4",
+      "source_sha256": "85d54bab38c68bb23a85d0f8ca053d1758f64bd2293f1f888c78d9640416e113",
+      "source_group": "UCF-Normal_Videos074",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: Beside a street, a young man wearing black clothes and carrying a black bag came over. A large yellow truck passed by on the road.",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos074_x264.mp4",
+        "video_sha256": "6b088c2adc518b2078cd0c988c952d0fc903435273a09ded4e41b119bf2a7eb1",
+        "start_seconds": 46.3,
+        "end_seconds": 48.3
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos125-000720",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos125-000720.mp4",
+      "source_sha256": "f63d8a0883ad31bfb4c3826273351296faadb747e7db87882e86913fb51f464d",
+      "source_group": "UCF-Normal_Videos125",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: A silver-white car and a black car were parked on the side of the road, and then two white trucks passed by on the road.",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos125_x264.mp4",
+        "video_sha256": "d24d1951b954374ba7c9e2b99081528b042db753e3180b8fab8926a7d5b99047",
+        "start_seconds": 7.2,
+        "end_seconds": 9.2
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos125-001420",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos125-001420.mp4",
+      "source_sha256": "2fbbea4605124e099fab4590e40fd59ad2f2987b7db041a10f4bbeec8f997ca5",
+      "source_group": "UCF-Normal_Videos125",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: There are cars and trucks passing by on the road.",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos125_x264.mp4",
+        "video_sha256": "d24d1951b954374ba7c9e2b99081528b042db753e3180b8fab8926a7d5b99047",
+        "start_seconds": 14.2,
+        "end_seconds": 16.2
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos125-002110",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos125-002110.mp4",
+      "source_sha256": "5e57e0757fef40a9a766973bb78ba8f7c0acce59a79ee23b4e0d59b82471998e",
+      "source_group": "UCF-Normal_Videos125",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: A woman wearing a red coat and blue jeans and a man wearing a black hat, black clothes and a red backpack walked over hand in hand. The man also held a camera in his left hand .",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos125_x264.mp4",
+        "video_sha256": "d24d1951b954374ba7c9e2b99081528b042db753e3180b8fab8926a7d5b99047",
+        "start_seconds": 21.1,
+        "end_seconds": 23.1
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos125-004617",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos125-004617.mp4",
+      "source_sha256": "1ea663a495a0b8a6269b925d37b89a617978aa290a1d2088468a51719150cdf2",
+      "source_group": "UCF-Normal_Videos125",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: A man wearing a black hat and a blue jacket and khaki pants came over. The man adjusted his collar with his hands, then adjusted his glasses and left the camera.",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos125_x264.mp4",
+        "video_sha256": "d24d1951b954374ba7c9e2b99081528b042db753e3180b8fab8926a7d5b99047",
+        "start_seconds": 46.17,
+        "end_seconds": 48.17
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos125-008420",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos125-008420.mp4",
+      "source_sha256": "b4cd17db735536b4aee302c3972d06368947e0978bd46ddedeb1ec7157c41b2c",
+      "source_group": "UCF-Normal_Videos125",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: A man wearing a black coat and black pants came from a distance, held his forehead with his hand, and then continued to move forward.",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos125_x264.mp4",
+        "video_sha256": "d24d1951b954374ba7c9e2b99081528b042db753e3180b8fab8926a7d5b99047",
+        "start_seconds": 84.2,
+        "end_seconds": 86.2
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos125-009120",
+      "path": "data/training/videos/ucf_windows/ucf-Normal_Videos125-009120.mp4",
+      "source_sha256": "adb71f1ef0b9d17bfaf4346a6217e50a82ea636c713ac072e360c251ae753827",
+      "source_group": "UCF-Normal_Videos125",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: A man wearing a military green jacket and blue jeans is taking photos of a man wearing a khaki hat, gray shirt, khaki pants and leaning on a pillar. At the same time, a man wearing a blue A man in a blue shirt and blue trousers passed by them.",
+      "origin": {
+        "video": "videos/Training_Normal/Normal_Videos125_x264.mp4",
+        "video_sha256": "d24d1951b954374ba7c9e2b99081528b042db753e3180b8fab8926a7d5b99047",
+        "start_seconds": 91.2,
+        "end_seconds": 93.2
+      }
+    },
+    {
+      "id": "ucf-RoadAccidents013-002653",
+      "path": "data/training/videos/ucf_windows/ucf-RoadAccidents013-002653.mp4",
+      "source_sha256": "20ac7af33fda81823cdb04eb0a5ee75f690a629891ef908399c26df3c017c347",
+      "source_group": "UCF-RoadAccidents013",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: Ten cars passed each other on the road",
+      "origin": {
+        "video": "videos/RoadAccidents/RoadAccidents013_x264.mp4",
+        "video_sha256": "0e6ccd7bac80120cfeac9a5ef3e726da29864fb8cfd218ea0ed42d696ce553ab",
+        "start_seconds": 26.53,
+        "end_seconds": 28.53
+      }
+    },
+    {
+      "id": "ucf-RoadAccidents013-003429",
+      "path": "data/training/videos/ucf_windows/ucf-RoadAccidents013-003429.mp4",
+      "source_sha256": "16937521ed653b458f521fbbe5844e18f9934897529ee4850ab99185673aa9e3",
+      "source_group": "UCF-RoadAccidents013",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: The blue car opened and closed the door and drove forward a few meters before stopping.",
+      "origin": {
+        "video": "videos/RoadAccidents/RoadAccidents013_x264.mp4",
+        "video_sha256": "0e6ccd7bac80120cfeac9a5ef3e726da29864fb8cfd218ea0ed42d696ce553ab",
+        "start_seconds": 34.3,
+        "end_seconds": 36.3
+      }
+    },
+    {
+      "id": "ucf-RoadAccidents013-003736",
+      "path": "data/training/videos/ucf_windows/ucf-RoadAccidents013-003736.mp4",
+      "source_sha256": "820a9b0aa5bfe4a6e2828b31e4af3a4f27642615b5152c47e5bbd4eb513fd8eb",
+      "source_group": "UCF-RoadAccidents013",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: The blue car opened and closed the door and drove forward a few meters before stopping.",
+      "origin": {
+        "video": "videos/RoadAccidents/RoadAccidents013_x264.mp4",
+        "video_sha256": "0e6ccd7bac80120cfeac9a5ef3e726da29864fb8cfd218ea0ed42d696ce553ab",
+        "start_seconds": 37.37,
+        "end_seconds": 39.37
+      }
+    },
+    {
+      "id": "ucf-RoadAccidents013-004043",
+      "path": "data/training/videos/ucf_windows/ucf-RoadAccidents013-004043.mp4",
+      "source_sha256": "3d2885f5264dbf4dbadc1144ede9e5ff61168f8e24e7885740730fb718399d7a",
+      "source_group": "UCF-RoadAccidents013",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: The blue car opened and closed the door and drove forward a few meters before stopping.",
+      "origin": {
+        "video": "videos/RoadAccidents/RoadAccidents013_x264.mp4",
+        "video_sha256": "0e6ccd7bac80120cfeac9a5ef3e726da29864fb8cfd218ea0ed42d696ce553ab",
+        "start_seconds": 40.43,
+        "end_seconds": 42.43
+      }
+    },
+    {
+      "id": "ucf-RoadAccidents013-004207",
+      "path": "data/training/videos/ucf_windows/ucf-RoadAccidents013-004207.mp4",
+      "source_sha256": "f60672e8e2c9a9778a5ac80ffc0e010868492cf74f61290c171f841f0157aaf0",
+      "source_group": "UCF-RoadAccidents013",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: Ten cars passed each other on the road",
+      "origin": {
+        "video": "videos/RoadAccidents/RoadAccidents013_x264.mp4",
+        "video_sha256": "0e6ccd7bac80120cfeac9a5ef3e726da29864fb8cfd218ea0ed42d696ce553ab",
+        "start_seconds": 42.07,
+        "end_seconds": 44.07
+      }
+    },
+    {
+      "id": "ucf-RoadAccidents013-005273",
+      "path": "data/training/videos/ucf_windows/ucf-RoadAccidents013-005273.mp4",
+      "source_sha256": "404f3f68f7ff20509665657456e6310f97fb47015145a672f6e2136155e336bb",
+      "source_group": "UCF-RoadAccidents013",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: A person is putting out a fire",
+      "origin": {
+        "video": "videos/RoadAccidents/RoadAccidents013_x264.mp4",
+        "video_sha256": "0e6ccd7bac80120cfeac9a5ef3e726da29864fb8cfd218ea0ed42d696ce553ab",
+        "start_seconds": 52.73,
+        "end_seconds": 54.73
+      }
+    },
+    {
+      "id": "ucf-RoadAccidents015-000663",
+      "path": "data/training/videos/ucf_windows/ucf-RoadAccidents015-000663.mp4",
+      "source_sha256": "42269ce60929843ceb036eeb949d7cdfd176ae05ee995cdd688d741b038b093e",
+      "source_group": "UCF-RoadAccidents015",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: A silver car drives away",
+      "origin": {
+        "video": "videos/RoadAccidents/RoadAccidents015_x264.mp4",
+        "video_sha256": "51fbd204346f491b48249e5ee7698dcd2b9c571935474a6b1e1bbfc2a605ce64",
+        "start_seconds": 6.63,
+        "end_seconds": 8.63
+      }
+    },
+    {
+      "id": "ucf-RoadAccidents015-001460",
+      "path": "data/training/videos/ucf_windows/ucf-RoadAccidents015-001460.mp4",
+      "source_sha256": "3c98539dec27718455e8ded75970fd2f311f83a8ce4255fa7d86af846a4a31d4",
+      "source_group": "UCF-RoadAccidents015",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: A man in blue is riding a bicycle",
+      "origin": {
+        "video": "videos/RoadAccidents/RoadAccidents015_x264.mp4",
+        "video_sha256": "51fbd204346f491b48249e5ee7698dcd2b9c571935474a6b1e1bbfc2a605ce64",
+        "start_seconds": 14.6,
+        "end_seconds": 16.6
+      }
+    },
+    {
+      "id": "ucf-RoadAccidents015-002377",
+      "path": "data/training/videos/ucf_windows/ucf-RoadAccidents015-002377.mp4",
+      "source_sha256": "64e4a80f2a2833218f5a4a434ce08617b85cc9794aa9620f310eca4079cf6efe",
+      "source_group": "UCF-RoadAccidents015",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: A motorcycle carrying two people collided with a white car",
+      "origin": {
+        "video": "videos/RoadAccidents/RoadAccidents015_x264.mp4",
+        "video_sha256": "51fbd204346f491b48249e5ee7698dcd2b9c571935474a6b1e1bbfc2a605ce64",
+        "start_seconds": 23.77,
+        "end_seconds": 25.77
+      }
+    },
+    {
+      "id": "ucf-RoadAccidents015-002510",
+      "path": "data/training/videos/ucf_windows/ucf-RoadAccidents015-002510.mp4",
+      "source_sha256": "8caffdb0e8d241ffa825596e067acccfcd99594a0cf347dca4266abdfe181873",
+      "source_group": "UCF-RoadAccidents015",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: A man got off the white vehicle parked on the roadside. The man in blue stopped his bicycle. A motorcycle carried two people to the scene of the accident and stopped to watch.",
+      "origin": {
+        "video": "videos/RoadAccidents/RoadAccidents015_x264.mp4",
+        "video_sha256": "51fbd204346f491b48249e5ee7698dcd2b9c571935474a6b1e1bbfc2a605ce64",
+        "start_seconds": 25.1,
+        "end_seconds": 27.1
+      }
+    },
+    {
+      "id": "ucf-RoadAccidents015-003140",
+      "path": "data/training/videos/ucf_windows/ucf-RoadAccidents015-003140.mp4",
+      "source_sha256": "bf0e44c83e1997605dc8c52cfa17b6127c8017d9119f692239e127f369fedd9e",
+      "source_group": "UCF-RoadAccidents015",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: A man got off the white vehicle parked on the roadside. The man in blue stopped his bicycle. A motorcycle carried two people to the scene of the accident and stopped to watch.",
+      "origin": {
+        "video": "videos/RoadAccidents/RoadAccidents015_x264.mp4",
+        "video_sha256": "51fbd204346f491b48249e5ee7698dcd2b9c571935474a6b1e1bbfc2a605ce64",
+        "start_seconds": 31.4,
+        "end_seconds": 33.4
+      }
+    },
+    {
+      "id": "ucf-RoadAccidents015-003770",
+      "path": "data/training/videos/ucf_windows/ucf-RoadAccidents015-003770.mp4",
+      "source_sha256": "2b97c1fbb04c9e9eb81a7d4e0843f543a0e70346be052736eac63a0b252f84e0",
+      "source_group": "UCF-RoadAccidents015",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: A man got off the white vehicle parked on the roadside. The man in blue stopped his bicycle. A motorcycle carried two people to the scene of the accident and stopped to watch.",
+      "origin": {
+        "video": "videos/RoadAccidents/RoadAccidents015_x264.mp4",
+        "video_sha256": "51fbd204346f491b48249e5ee7698dcd2b9c571935474a6b1e1bbfc2a605ce64",
+        "start_seconds": 37.7,
+        "end_seconds": 39.7
+      }
+    },
+    {
+      "id": "ucf-RoadAccidents019-000000",
+      "path": "data/training/videos/ucf_windows/ucf-RoadAccidents019-000000.mp4",
+      "source_sha256": "abf4e23524a40e7a323999a58bad9d086452abf8ef290dd856bad508e4fcfbc0",
+      "source_group": "UCF-RoadAccidents019",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: A man in black clothes got into a black car",
+      "origin": {
+        "video": "videos/RoadAccidents/RoadAccidents019_x264.mp4",
+        "video_sha256": "aaa008251475bd7adec241257ba3aa55f1262217a2879fbb8ea37e7a96719ecd",
+        "start_seconds": 0.0,
+        "end_seconds": 2.0
+      }
+    },
+    {
+      "id": "ucf-RoadAccidents019-000453",
+      "path": "data/training/videos/ucf_windows/ucf-RoadAccidents019-000453.mp4",
+      "source_sha256": "36653a7393f1525ec6fb65e781715fb846fc2d0770874ceca706823d96a992b5",
+      "source_group": "UCF-RoadAccidents019",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: A man in black clothes got into a black car",
+      "origin": {
+        "video": "videos/RoadAccidents/RoadAccidents019_x264.mp4",
+        "video_sha256": "aaa008251475bd7adec241257ba3aa55f1262217a2879fbb8ea37e7a96719ecd",
+        "start_seconds": 4.53,
+        "end_seconds": 6.53
+      }
+    },
+    {
+      "id": "ucf-RoadAccidents019-000907",
+      "path": "data/training/videos/ucf_windows/ucf-RoadAccidents019-000907.mp4",
+      "source_sha256": "d87fc90d6a4284803f1daf06eb192276ea3e8fb6e89bf5748340c05d00cae502",
+      "source_group": "UCF-RoadAccidents019",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Caption-derived (keyword rules on UCA sentence); not frame-reviewed",
+      "label_basis": "UCA caption: A man in black clothes got into a black car",
+      "origin": {
+        "video": "videos/RoadAccidents/RoadAccidents019_x264.mp4",
+        "video_sha256": "aaa008251475bd7adec241257ba3aa55f1262217a2879fbb8ea37e7a96719ecd",
+        "start_seconds": 9.07,
+        "end_seconds": 11.07
+      }
+    }
+  ],
+  "never_train_on_this": true
+}

@@ -1,0 +1,384 @@
+{
+  "schema_version": 1,
+  "client_date": "2026-10-22",
+  "purpose": "Demo replay only; all clips consumed in development, not independent evaluation",
+  "existing_verification_untouched": true,
+  "statuses": [
+    {
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured",
+      "demo_pair_passed": true,
+      "incident_alarm_seconds": [
+        12.5
+      ],
+      "normal_alarm_seconds": [],
+      "extra_checks": [
+        {
+          "id": "street-accident-normal",
+          "path": "data/road_demo/clips/accident/normal.mp4",
+          "alarm_seconds": [],
+          "purpose": "predeclared extra development control, not tuned on"
+        },
+        {
+          "id": "street-mugging-normal",
+          "path": "data/road_demo/clips/mugging/normal.mp4",
+          "alarm_seconds": [],
+          "purpose": "predeclared extra development control, not tuned on"
+        }
+      ],
+      "performance": "not measured",
+      "notes": "Pinned run20261020T090129666898Z at0.50; two consecutive high causal2s windows. Demo timings are not frozen-test scores."
+    },
+    {
+      "kind": "restricted_zone",
+      "status": "rule-based, demo-tuned, not measured",
+      "demo_pair_passed": true,
+      "incident_alarm_seconds": [
+        29.8,
+        32.6,
+        34.8,
+        37.4,
+        38.4,
+        40.8,
+        49.8
+      ],
+      "normal_alarm_seconds": [],
+      "extra_checks": [
+        {
+          "id": "street-mugging-normal",
+          "path": "data/road_demo/clips/mugging/normal.mp4",
+          "alarm_seconds": [],
+          "purpose": "predeclared extra development check; not tuned on"
+        },
+        {
+          "id": "extra-TUD-Crossing",
+          "path": "data/external/mot15_tud_pedestrians/raw/TUD-Crossing-raw.mp4",
+          "alarm_seconds": [
+            1.0,
+            1.2,
+            1.8,
+            3.0,
+            4.4
+          ],
+          "purpose": "predeclared extra development check; not tuned on"
+        }
+      ],
+      "performance": "not measured",
+      "notes": "Virtual demo boundary only; does not establish real restriction or permission. TUD pedestrian control enters the same virtual polygon and also alarms."
+    },
+    {
+      "kind": "stopped_vehicle",
+      "status": "rule-based, demo-tuned, not measured",
+      "demo_pair_passed": false,
+      "incident_alarm_seconds": [],
+      "normal_alarm_seconds": [],
+      "extra_checks": [
+        {
+          "id": "street-accident-normal",
+          "path": "data/road_demo/clips/accident/normal.mp4",
+          "alarm_seconds": [],
+          "purpose": "predeclared development control, not tuned on"
+        },
+        {
+          "id": "street-wrong_way-normal",
+          "path": "data/road_demo/clips/wrong_way/normal.mp4",
+          "alarm_seconds": [
+            8.0
+          ],
+          "purpose": "predeclared development control, not tuned on"
+        }
+      ],
+      "performance": "not measured",
+      "notes": "MISSED target in low-resolution highway footage. Other normal traffic control alarms at8s; not a qualifying pair. Do not demo as working."
+    },
+    {
+      "kind": "fall",
+      "status": "rule-based, demo-tuned, not measured",
+      "demo_pair_passed": true,
+      "incident_alarm_seconds": [
+        17.2
+      ],
+      "normal_alarm_seconds": [],
+      "extra_checks": [
+        {
+          "id": "street-fight-normal",
+          "path": "data/road_demo/clips/fight/normal.mp4",
+          "alarm_seconds": [],
+          "purpose": "predeclared development control, not tuned on"
+        },
+        {
+          "id": "extra-TUD-Crossing",
+          "path": "data/external/mot15_tud_pedestrians/raw/TUD-Crossing-raw.mp4",
+          "alarm_seconds": [],
+          "purpose": "predeclared development control, not tuned on"
+        }
+      ],
+      "performance": "not measured",
+      "notes": "Upright torso -> hip drop -> horizontal torso held0.6s; detector IDs/pose quality still limit transfer."
+    },
+    {
+      "kind": "crowd_risk",
+      "status": "rule-based, demo-tuned, not measured",
+      "demo_pair_passed": true,
+      "incident_alarm_seconds": [
+        4.2
+      ],
+      "normal_alarm_seconds": [],
+      "extra_checks": [
+        {
+          "id": "street-fight-normal",
+          "path": "data/road_demo/clips/fight/normal.mp4",
+          "alarm_seconds": [],
+          "purpose": "predeclared development control, not tuned on"
+        },
+        {
+          "id": "extra-MOT17-08",
+          "path": "data/external/mot17_street_pedestrians/raw/MOT17-08-DPM-raw.mp4",
+          "alarm_seconds": [],
+          "purpose": "predeclared development control, not tuned on"
+        }
+      ],
+      "performance": "not measured",
+      "notes": "Possible group surge: count/occupancy + 1.5x median motion held0.4s. NOT validated stampede prediction/probability."
+    },
+    {
+      "kind": "mugging",
+      "status": "rule-based, demo-tuned, not measured",
+      "demo_pair_passed": false,
+      "incident_alarm_seconds": [],
+      "normal_alarm_seconds": [],
+      "extra_checks": [
+        {
+          "id": "street-fight-normal",
+          "path": "data/road_demo/clips/fight/normal.mp4",
+          "alarm_seconds": [],
+          "purpose": "predeclared development control, not tuned on"
+        },
+        {
+          "id": "extra-TUD-Crossing",
+          "path": "data/external/mot15_tud_pedestrians/raw/TUD-Crossing-raw.mp4",
+          "alarm_seconds": [],
+          "purpose": "predeclared development control, not tuned on"
+        }
+      ],
+      "performance": "not measured",
+      "notes": "WEAK sequence heuristic misses the bag-snatch clip; short/fragmented person tracks, rider occlusion. No qualifying pair; do not claim a theft detector."
+    }
+  ],
+  "clips": [
+    {
+      "id": "fight-incident",
+      "kind": "fight",
+      "role": "incident",
+      "file": "OWN_MODEL_fight/incident.mp4",
+      "sha256": "76dcf5fe0df936cc4d5fd971cdaef04a89299872d02d8e4ada6dec66b8bc0fda",
+      "expected_alarm_seconds": [
+        12.5
+      ],
+      "status": "trained video model, demo replay; not remeasured",
+      "trace": "work/demo_rules/pack_traces/fight-incident.json",
+      "trace_sha256": "df4676eb3f10ec599e86e1a142f6ba4db4930f84b90106d804d63f0b9a9718ab",
+      "original_path": "data/road_demo/clips/fight/incident.mp4",
+      "model_settings": null,
+      "model": "gowri-fight-r2plus1d18:a0ab7579a54a9ec789d16c9513fdbf860495ca822c1a42903946b5fe9b20a240",
+      "threshold": 0.5
+    },
+    {
+      "id": "fight-normal",
+      "kind": "fight",
+      "role": "normal",
+      "file": "OWN_MODEL_fight/normal.mp4",
+      "sha256": "e0f3398e7d8ad8067d6071c67a834d246e7da87ee10ebc43d624369d1d621aa8",
+      "expected_alarm_seconds": [],
+      "status": "trained video model, demo replay; not remeasured",
+      "trace": "work/demo_rules/pack_traces/fight-normal.json",
+      "trace_sha256": "5e25e1084f9f795c5150fd731f15b0b21a9e56b95c3cd3dc4a650a5b82125bca",
+      "original_path": "data/road_demo/clips/fight/normal.mp4",
+      "model_settings": null,
+      "model": "gowri-fight-r2plus1d18:a0ab7579a54a9ec789d16c9513fdbf860495ca822c1a42903946b5fe9b20a240",
+      "threshold": 0.5
+    },
+    {
+      "id": "restricted_zone-incident",
+      "kind": "restricted_zone",
+      "role": "incident",
+      "file": "RULES_restricted_zone/incident.mp4",
+      "sha256": "e2ab80c9933ebe059e0b4ffff80f87c4e42b78788daa16da88f6d156eea23d4a",
+      "expected_alarm_seconds": [
+        29.8,
+        32.6,
+        34.8,
+        37.4,
+        38.4,
+        40.8,
+        49.8
+      ],
+      "status": "rule-based, demo-tuned, not measured",
+      "trace": "work/demo_rules/pack_traces/restricted_zone-incident.json",
+      "trace_sha256": "6f5bf452a0f81fa0bb4a02bfce18080fac132ab7d562bca383e7941dd585793b",
+      "original_path": "data/road_demo/clips/restricted_zone/incident.mp4",
+      "model_settings": {
+        "path": "data/road_demo/clips/restricted_zone/incident.mp4",
+        "sha256": "e2ab80c9933ebe059e0b4ffff80f87c4e42b78788daa16da88f6d156eea23d4a",
+        "models": {
+          "objects": "31e20dde3def09e2cf938c7be6fe23d9150bbbe503982af13345706515f2ef95",
+          "pose": "c6fa93dd1ee4a2c18c900a45c1d864a1c6f7aba75d84f91648a30b7fb641d212"
+        },
+        "pose": false,
+        "imgsz": 640,
+        "sample_fps": 5.0,
+        "max_seconds": null,
+        "adapter_version": 1
+      },
+      "model": null,
+      "threshold": null
+    },
+    {
+      "id": "restricted_zone-normal",
+      "kind": "restricted_zone",
+      "role": "normal",
+      "file": "RULES_restricted_zone/normal.mp4",
+      "sha256": "fbfc7f1d22ba01fd79ffa5b38f4bc357d658412771e92dafaf8d14c51b750b73",
+      "expected_alarm_seconds": [],
+      "status": "rule-based, demo-tuned, not measured",
+      "trace": "work/demo_rules/pack_traces/restricted_zone-normal.json",
+      "trace_sha256": "c0f812a83b6fe77dea91f6c7ee28a1023778cef93a913d052a7f391689d915d6",
+      "original_path": "data/road_demo/clips/restricted_zone/normal.mp4",
+      "model_settings": {
+        "path": "data/road_demo/clips/restricted_zone/normal.mp4",
+        "sha256": "fbfc7f1d22ba01fd79ffa5b38f4bc357d658412771e92dafaf8d14c51b750b73",
+        "models": {
+          "objects": "31e20dde3def09e2cf938c7be6fe23d9150bbbe503982af13345706515f2ef95",
+          "pose": "c6fa93dd1ee4a2c18c900a45c1d864a1c6f7aba75d84f91648a30b7fb641d212"
+        },
+        "pose": false,
+        "imgsz": 640,
+        "sample_fps": 5.0,
+        "max_seconds": null,
+        "adapter_version": 1
+      },
+      "model": null,
+      "threshold": null
+    },
+    {
+      "id": "fall-incident",
+      "kind": "fall",
+      "role": "incident",
+      "file": "RULES_fall/incident.mp4",
+      "sha256": "db2caf1e222ded17c1b80a69342125c01ffcfd96ead3f790dc8959af75399587",
+      "expected_alarm_seconds": [
+        17.2
+      ],
+      "status": "rule-based, demo-tuned, not measured",
+      "trace": "work/demo_rules/pack_traces/fall-incident.json",
+      "trace_sha256": "b34bd958eed07efa0cd9b02a599fd66b0b33ebdaa6502d4d5ef1aaf0bed41798",
+      "original_path": "data/road_demo/clips/fall/incident.mp4",
+      "model_settings": {
+        "path": "data/road_demo/clips/fall/incident.mp4",
+        "sha256": "db2caf1e222ded17c1b80a69342125c01ffcfd96ead3f790dc8959af75399587",
+        "models": {
+          "objects": "31e20dde3def09e2cf938c7be6fe23d9150bbbe503982af13345706515f2ef95",
+          "pose": "c6fa93dd1ee4a2c18c900a45c1d864a1c6f7aba75d84f91648a30b7fb641d212"
+        },
+        "pose": true,
+        "imgsz": 1280,
+        "sample_fps": 5.0,
+        "max_seconds": null,
+        "roi": null,
+        "adapter_version": 2
+      },
+      "model": null,
+      "threshold": null
+    },
+    {
+      "id": "fall-normal",
+      "kind": "fall",
+      "role": "normal",
+      "file": "RULES_fall/normal.mp4",
+      "sha256": "fb45cb7b714fb17d8a8da3b51d4275a9712f428699d178899a4189d6d2852681",
+      "expected_alarm_seconds": [],
+      "status": "rule-based, demo-tuned, not measured",
+      "trace": "work/demo_rules/pack_traces/fall-normal.json",
+      "trace_sha256": "fcf5fef77dd0f1060376fa66842c9815b4a237aad39ba5ff8d396a55030c1935",
+      "original_path": "data/road_demo/clips/fall/normal.mp4",
+      "model_settings": {
+        "path": "data/road_demo/clips/fall/normal.mp4",
+        "sha256": "fb45cb7b714fb17d8a8da3b51d4275a9712f428699d178899a4189d6d2852681",
+        "models": {
+          "objects": "31e20dde3def09e2cf938c7be6fe23d9150bbbe503982af13345706515f2ef95",
+          "pose": "c6fa93dd1ee4a2c18c900a45c1d864a1c6f7aba75d84f91648a30b7fb641d212"
+        },
+        "pose": true,
+        "imgsz": 1280,
+        "sample_fps": 5.0,
+        "max_seconds": null,
+        "roi": null,
+        "adapter_version": 2
+      },
+      "model": null,
+      "threshold": null
+    },
+    {
+      "id": "crowd_risk-incident",
+      "kind": "crowd_risk",
+      "role": "incident",
+      "file": "RULES_crowd_risk/incident.mp4",
+      "sha256": "eb325551bc3dc40ec80b8925765a79712d3e3ee5e5285ce89dbc608089f494c2",
+      "expected_alarm_seconds": [
+        4.2
+      ],
+      "status": "rule-based, demo-tuned, not measured",
+      "trace": "work/demo_rules/pack_traces/crowd_risk-incident.json",
+      "trace_sha256": "1d18578c37db7c0f250fd7c06229493ebc9e098eac933718252873bb4650430b",
+      "original_path": "data/road_demo/clips/crowd_risk/incident.mp4",
+      "model_settings": {
+        "path": "data/road_demo/clips/crowd_risk/incident.mp4",
+        "sha256": "eb325551bc3dc40ec80b8925765a79712d3e3ee5e5285ce89dbc608089f494c2",
+        "models": {
+          "objects": "31e20dde3def09e2cf938c7be6fe23d9150bbbe503982af13345706515f2ef95",
+          "pose": "c6fa93dd1ee4a2c18c900a45c1d864a1c6f7aba75d84f91648a30b7fb641d212"
+        },
+        "pose": false,
+        "imgsz": 640,
+        "sample_fps": 5.0,
+        "max_seconds": null,
+        "roi": null,
+        "adapter_version": 2
+      },
+      "model": null,
+      "threshold": null
+    },
+    {
+      "id": "crowd_risk-normal",
+      "kind": "crowd_risk",
+      "role": "normal",
+      "file": "RULES_crowd_risk/normal.mp4",
+      "sha256": "b62d9651a92151cdcbffd59e60409f007dabba923b6b0aa6f90ce898f35da5bd",
+      "expected_alarm_seconds": [],
+      "status": "rule-based, demo-tuned, not measured",
+      "trace": "work/demo_rules/pack_traces/crowd_risk-normal.json",
+      "trace_sha256": "c9c1122678dd48e8b2a5bf91771df445f7d71b1f357a975fd6a9f9cd3f6098d0",
+      "original_path": "data/road_demo/clips/crowd_risk/normal.mp4",
+      "model_settings": {
+        "path": "data/road_demo/clips/crowd_risk/normal.mp4",
+        "sha256": "b62d9651a92151cdcbffd59e60409f007dabba923b6b0aa6f90ce898f35da5bd",
+        "models": {
+          "objects": "31e20dde3def09e2cf938c7be6fe23d9150bbbe503982af13345706515f2ef95",
+          "pose": "c6fa93dd1ee4a2c18c900a45c1d864a1c6f7aba75d84f91648a30b7fb641d212"
+        },
+        "pose": false,
+        "imgsz": 640,
+        "sample_fps": 5.0,
+        "max_seconds": null,
+        "roi": null,
+        "adapter_version": 2
+      },
+      "model": null,
+      "threshold": null
+    }
+  ],
+  "rule_source_sha256": "8f11b9e37150df3ca48c873200efff24c3e82f2a8616d9a275632a19471eb4db",
+  "fight_source_sha256": "33156bb778693e7e3615912e87758c80f4af49e0224ddf69478c11a15558a70f",
+  "alarms_are_confirmed_incidents": false,
+  "emergency_services_connected": false
+}

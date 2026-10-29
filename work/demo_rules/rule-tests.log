@@ -1,0 +1,15 @@
+test_camera_motion_and_missing_tracks_reset_stationary_timer (test_rules_demo.DemoRulesTests.test_camera_motion_and_missing_tracks_reset_stationary_timer) ... ok
+test_crowd_requires_count_density_baseline_and_sustained_motion (test_rules_demo.DemoRulesTests.test_crowd_requires_count_density_baseline_and_sustained_motion) ... ok
+test_fall_requires_upright_then_horizontal_hold_and_reliable_pose (test_rules_demo.DemoRulesTests.test_fall_requires_upright_then_horizontal_hold_and_reliable_pose) ... ok
+test_mugging_needs_approach_encounter_then_flee_not_overlap_alone (test_rules_demo.DemoRulesTests.test_mugging_needs_approach_encounter_then_flee_not_overlap_alone) ... ok
+test_no_models_or_probability_claim_in_rule_results (test_rules_demo.DemoRulesTests.test_no_models_or_probability_claim_in_rule_results) ... ok
+test_opt_in_and_invalid_clock (test_rules_demo.DemoRulesTests.test_opt_in_and_invalid_clock) ... ok
+test_polygon_edges_and_zone_dwell_are_explicit (test_rules_demo.DemoRulesTests.test_polygon_edges_and_zone_dwell_are_explicit) ... ok
+test_stationary_needs_same_track_and_other_moving_vehicles (test_rules_demo.DemoRulesTests.test_stationary_needs_same_track_and_other_moving_vehicles) ... ok
+test_track_loss_does_not_preserve_zone_dwell (test_rules_demo.DemoRulesTests.test_track_loss_does_not_preserve_zone_dwell) ... ok
+test_pinned_threshold_warmup_two_high_samples_and_reset (test_rules_fight.FightDemoTests.test_pinned_threshold_warmup_two_high_samples_and_reset) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.028s
+
+OK

@@ -1,0 +1,25 @@
+{
+  "client_date": "2026-10-22",
+  "protected_files_checked": 220,
+  "protected_files_changed": [],
+  "full_suite_tests": 274,
+  "full_suite_passed": true,
+  "test_log": "work/dashboard-takeover/full-suite-20261022-canonical-temp.log",
+  "test_reuse_counts": {
+    "Street fight": 3,
+    "Traffic-camera accident": 6,
+    "Street accident": 4
+  },
+  "changed_sources": {
+    "dashboard/alert_panel.py": "added",
+    "dashboard/command_center.py": "updated",
+    "dashboard/demo_panel.py": "added",
+    "dashboard/styles.css": "updated",
+    "dashboard/summary_panel.py": "updated",
+    "shared/dashboard_evidence.py": "added",
+    "shared/demo_catalog.py": "added",
+    "shared/model_status.py": "updated",
+    "tests/test_dashboard_demo.py": "added"
+  },
+  "training_or_rescoring": false
+}

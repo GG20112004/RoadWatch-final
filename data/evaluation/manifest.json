@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "clips": [
+    {
+      "id": "accident-gallery-01",
+      "path": "data/evaluation/accident-gallery-01.mp4",
+      "source_group": "accidentbench/accidentbench.github.io:headon.mp4",
+      "source_sha256": "9efbd3788d988679e163c7c29416bc40056bfe78d86e76c2b7b624f1d82ec3e2",
+      "split": "development",
+      "labels": {
+        "accident": true,
+        "fight": null
+      },
+      "label_basis": "ACCIDENT authors label this whole public gallery video as Head-on; fight label unknown.",
+      "source_url": "https://media.githubusercontent.com/media/accidentbench/accidentbench.github.io/c628d7439568a560402d2d791228376d398a68e2/assets/videos/real-world/headon.mp4",
+      "training_overlap": "unknown",
+      "category": "Head-on"
+    },
+    {
+      "id": "accident-gallery-02",
+      "path": "data/evaluation/accident-gallery-02.mp4",
+      "source_group": "accidentbench/accidentbench.github.io:rearend (2).mp4",
+      "source_sha256": "8d7354f8d20a8ad656c0ce6321f97de37db6a39c07282c077299bb05034a0908",
+      "split": "development",
+      "labels": {
+        "accident": true,
+        "fight": null
+      },
+      "label_basis": "ACCIDENT authors label this whole public gallery video as Rear-end; fight label unknown.",
+      "source_url": "https://media.githubusercontent.com/media/accidentbench/accidentbench.github.io/c628d7439568a560402d2d791228376d398a68e2/assets/videos/real-world/rearend%20%282%29.mp4",
+      "training_overlap": "unknown",
+      "category": "Rear-end"
+    },
+    {
+      "id": "accident-gallery-03",
+      "path": "data/evaluation/accident-gallery-03.mp4",
+      "source_group": "accidentbench/accidentbench.github.io:sideswipe.mp4",
+      "source_sha256": "c90c44e6b9cd0565c4de6b902a72e44be1d53b735d02ff3bd35d4fc91c334f09",
+      "split": "development",
+      "labels": {
+        "accident": true,
+        "fight": null
+      },
+      "label_basis": "ACCIDENT authors label this whole public gallery video as Sideswipe; fight label unknown.",
+      "source_url": "https://media.githubusercontent.com/media/accidentbench/accidentbench.github.io/c628d7439568a560402d2d791228376d398a68e2/assets/videos/real-world/sideswipe.mp4",
+      "training_overlap": "unknown",
+      "category": "Sideswipe"
+    },
+    {
+      "id": "accident-gallery-04",
+      "path": "data/evaluation/accident-gallery-04.mp4",
+      "source_group": "accidentbench/accidentbench.github.io:single (3).mp4",
+      "source_sha256": "ce308189f4f3b6803e67e767a52247e80e1de415381f7e6f3ccb15f357689a41",
+      "split": "development",
+      "labels": {
+        "accident": true,
+        "fight": null
+      },
+      "label_basis": "ACCIDENT authors label this whole public gallery video as Single-vehicle; fight label unknown.",
+      "source_url": "https://media.githubusercontent.com/media/accidentbench/accidentbench.github.io/c628d7439568a560402d2d791228376d398a68e2/assets/videos/real-world/single%20%283%29.mp4",
+      "training_overlap": "unknown",
+      "category": "Single-vehicle"
+    },
+    {
+      "id": "accident-gallery-05",
+      "path": "data/evaluation/accident-gallery-05.mp4",
+      "source_group": "accidentbench/accidentbench.github.io:tbone (3).mp4",
+      "source_sha256": "5bd9ce9b734dcc9b0eda0fb2f0dc98684748a3149907dd79c0ce2a3323ee31dc",
+      "split": "development",
+      "labels": {
+        "accident": true,
+        "fight": null
+      },
+      "label_basis": "ACCIDENT authors label this whole public gallery video as T-bone; fight label unknown.",
+      "source_url": "https://media.githubusercontent.com/media/accidentbench/accidentbench.github.io/c628d7439568a560402d2d791228376d398a68e2/assets/videos/real-world/tbone%20%283%29.mp4",
+      "training_overlap": "unknown",
+      "category": "T-bone"
+    },
+    {
+      "id": "walking-review",
+      "path": "data/evaluation/walking-review.mp4",
+      "source_group": "user-downloaded-walking-video",
+      "source_sha256": "af374628d98e6df489e3612fb970648128f5acf31d66a2c56cb72a7d1cacccc2",
+      "split": "development",
+      "labels": {
+        "accident": false,
+        "fight": false
+      },
+      "label_basis": "Manual whole-clip review by Gowri (self-reported)",
+      "training_overlap": "unknown",
+      "source_url": "https://www.pexels.com/video/bustling-street-scene-with-diverse-shoppers-36214841/"
+    },
+    {
+      "id": "traffic-review-01",
+      "path": "data/evaluation/traffic-review-01.mp4",
+      "source_group": "roboflow-supervision:vehicles.mp4",
+      "source_sha256": "ac81100d9310bd4e9c02bc0b13b6492781d009742ced347766b2601be3c44ad4",
+      "category": "Vehicle traffic \u2014 review labels",
+      "source_url": "https://media.roboflow.com/supervision/video-examples/vehicles.mp4",
+      "split": "development",
+      "labels": {
+        "accident": false,
+        "fight": false
+      },
+      "label_basis": "Manual whole-clip review by Gowri (self-reported)",
+      "training_overlap": "unknown"
+    },
+    {
+      "id": "traffic-review-02",
+      "path": "data/evaluation/traffic-review-02.mp4",
+      "source_group": "roboflow-supervision:vehicles-2.mp4",
+      "source_sha256": "f1fb78b80c67f9185c91f7ce280e42e2c923810646172b7cf2fe90ea998e0062",
+      "category": "Vehicle traffic \u2014 review labels",
+      "source_url": "https://media.roboflow.com/supervision/video-examples/vehicles-2.mp4",
+      "split": "development",
+      "labels": {
+        "accident": false,
+        "fight": false
+      },
+      "label_basis": "Manual whole-clip review by Gowri (self-reported)",
+      "training_overlap": "unknown"
+    },
+    {
+      "id": "fight-demo-review",
+      "path": "data/evaluation/fight-demo-review.mp4",
+      "source_group": "NgMQuang-upstream-demo:430228c3507d3d5f3c63bfeaa3e10861e9663f37",
+      "source_sha256": "72afc8b28699d13604d85c79588cd28d570d25e5feb4df32bb817d4a949b6042",
+      "category": "Upstream fight model demo \u2014 review labels",
+      "source_url": "https://github.com/NgMQuang/Lightweight-YOLO-based-real-time-violence-detection-on-CPU/blob/430228c3507d3d5f3c63bfeaa3e10861e9663f37/ViolenceDetector/demo.mp4",
+      "split": "development",
+      "labels": {
+        "accident": null,
+        "fight": true
+      },
+      "label_basis": "Manual whole-clip review by Gowri (self-reported)",
+      "training_overlap": "unknown"
+    }
+  ]
+}

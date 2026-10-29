@@ -1,0 +1,17 @@
+test_guided_ui_is_inactive_and_does_not_make_a_pass_claim (test_live_zone_check.LiveZoneCheckTests.test_guided_ui_is_inactive_and_does_not_make_a_pass_claim) ... 2026-10-15 12:37:32.026 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_inactive_page_opens_no_device_and_guard_blocks_conflicting_starts (test_live_zone_check.LiveZoneCheckTests.test_inactive_page_opens_no_device_and_guard_blocks_conflicting_starts) ... ok
+test_isolated_evidence_review_and_self_report_do_not_claim_observed_audio (test_live_zone_check.LiveZoneCheckTests.test_isolated_evidence_review_and_self_report_do_not_claim_observed_audio) ... ok
+test_only_zone_tracks_are_routed_and_model_scores_do_not_trigger_test_alarm (test_live_zone_check.LiveZoneCheckTests.test_only_zone_tracks_are_routed_and_model_scores_do_not_trigger_test_alarm) ... ok
+test_default_ui_selects_downloaded_walking_clip_and_can_switch_to_webcam (test_video_zone_check.VideoZoneTests.test_default_ui_selects_downloaded_walking_clip_and_can_switch_to_webcam) ... 2026-10-15 12:37:35.197 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_failed_truncated_and_stopped_runs_cannot_claim_complete_video_check (test_video_zone_check.VideoZoneTests.test_failed_truncated_and_stopped_runs_cannot_claim_complete_video_check) ... ok
+test_high_accident_and_fight_scores_without_people_raise_no_zone_alert (test_video_zone_check.VideoZoneTests.test_high_accident_and_fight_scores_without_people_raise_no_zone_alert) ... ok
+test_replay_uses_source_frame_clock_and_retains_alert_after_eof (test_video_zone_check.VideoZoneTests.test_replay_uses_source_frame_clock_and_retains_alert_after_eof) ... ok
+test_source_allowlist_rejects_escape_and_changed_upload (test_video_zone_check.VideoZoneTests.test_source_allowlist_rejects_escape_and_changed_upload) ... ok
+test_upload_ignores_untrusted_name_and_checks_size_and_cached_digest (test_video_zone_check.VideoZoneTests.test_upload_ignores_untrusted_name_and_checks_size_and_cached_digest) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 3.491s
+
+OK

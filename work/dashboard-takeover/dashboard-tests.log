@@ -1,0 +1,32 @@
+test_add_and_remove_camera_without_opening_sources (test_dashboard.DashboardTests.test_add_and_remove_camera_without_opening_sources) ... 2026-10-21 21:50:19.886 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_evaluation_label_form_requires_whole_video_confirmation (test_dashboard.DashboardTests.test_evaluation_label_form_requires_whole_video_confirmation) ... 2026-10-21 21:50:21.927 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_evaluation_metrics_are_hidden_after_manifest_changes (test_dashboard.DashboardTests.test_evaluation_metrics_are_hidden_after_manifest_changes) ... 2026-10-21 21:50:22.541 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_ledger_buttons_record_and_fail_closed_when_chain_disconnects (test_dashboard.DashboardTests.test_ledger_buttons_record_and_fail_closed_when_chain_disconnects) ... 2026-10-21 21:50:22.980 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-10-21 21:50:24.246 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_ledger_initialization_requires_an_explicit_click (test_dashboard.DashboardTests.test_ledger_initialization_requires_an_explicit_click) ... 2026-10-21 21:50:24.647 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_live_candidate_has_live_labels_and_can_be_acknowledged (test_dashboard.DashboardTests.test_live_candidate_has_live_labels_and_can_be_acknowledged) ... 2026-10-21 21:50:25.331 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_location_form_survives_dashboard_restart (test_dashboard.DashboardTests.test_location_form_survives_dashboard_restart) ... 2026-10-21 21:50:26.117 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-10-21 21:50:26.858 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_police_form_requires_confirmation_for_manual_mugging_label (test_dashboard.DashboardTests.test_police_form_requires_confirmation_for_manual_mugging_label) ... 2026-10-21 21:50:27.251 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_review_flow_survives_app_restart (test_dashboard.DashboardTests.test_review_flow_survives_app_restart) ... 2026-10-21 21:50:28.666 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-10-21 21:50:29.695 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_scene_form_persists_zone_and_opt_in_fall_settings (test_dashboard.DashboardTests.test_scene_form_persists_zone_and_opt_in_fall_settings) ... 2026-10-21 21:50:30.393 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-10-21 21:50:31.147 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_simulated_request_forms_complete_the_local_workflow (test_dashboard.DashboardTests.test_simulated_request_forms_complete_the_local_workflow) ... 2026-10-21 21:50:31.526 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-10-21 21:50:33.418 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 13.904s
+
+OK

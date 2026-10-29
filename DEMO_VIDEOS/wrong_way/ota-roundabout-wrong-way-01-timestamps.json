@@ -1,0 +1,1701 @@
+{
+  "schema_version": 1,
+  "source_timestamps_ms": [
+    1729704636093,
+    1729704636193,
+    1729704636293,
+    1729704636393,
+    1729704636594,
+    1729704636694,
+    1729704636794,
+    1729704636995,
+    1729704637095,
+    1729704637195,
+    1729704637295,
+    1729704637395,
+    1729704637495,
+    1729704637696,
+    1729704637796,
+    1729704637896,
+    1729704637996,
+    1729704638097,
+    1729704638197,
+    1729704638297,
+    1729704638497,
+    1729704638598,
+    1729704638698,
+    1729704638798,
+    1729704638898,
+    1729704638998,
+    1729704639098,
+    1729704639199,
+    1729704639299,
+    1729704639499,
+    1729704639600,
+    1729704639700,
+    1729704639800,
+    1729704639900,
+    1729704640000,
+    1729704640201,
+    1729704640301,
+    1729704640401,
+    1729704640501,
+    1729704640602,
+    1729704640702,
+    1729704640902,
+    1729704641002,
+    1729704641102,
+    1729704641203,
+    1729704641303,
+    1729704641403,
+    1729704641503,
+    1729704641703,
+    1729704641803,
+    1729704641904,
+    1729704642004,
+    1729704642104,
+    1729704642204,
+    1729704642404,
+    1729704642505,
+    1729704642605,
+    1729704642705,
+    1729704642805,
+    1729704642905,
+    1729704643106,
+    1729704643206,
+    1729704643306,
+    1729704643406,
+    1729704643506,
+    1729704643607,
+    1729704643707,
+    1729704643907,
+    1729704644007,
+    1729704644107,
+    1729704644208,
+    1729704644308,
+    1729704644408,
+    1729704644608,
+    1729704644709,
+    1729704644809,
+    1729704644909,
+    1729704645009,
+    1729704645109,
+    1729704645309,
+    1729704645410,
+    1729704645510,
+    1729704645610,
+    1729704645710,
+    1729704645810,
+    1729704645910,
+    1729704646111,
+    1729704646211,
+    1729704646311,
+    1729704646411,
+    1729704646512,
+    1729704646712,
+    1729704646812,
+    1729704646912,
+    1729704647013,
+    1729704647113,
+    1729704647213,
+    1729704647313,
+    1729704647514,
+    1729704647614,
+    1729704647714,
+    1729704647814,
+    1729704647914,
+    1729704648115,
+    1729704648215,
+    1729704648315,
+    1729704648415,
+    1729704648515,
+    1729704648616,
+    1729704648716,
+    1729704648916,
+    1729704649016,
+    1729704649117,
+    1729704649217,
+    1729704649317,
+    1729704649518,
+    1729704649618,
+    1729704649718,
+    1729704649818,
+    1729704649918,
+    1729704650118,
+    1729704650219,
+    1729704650319,
+    1729704650419,
+    1729704650519,
+    1729704650619,
+    1729704650719,
+    1729704650920,
+    1729704651020,
+    1729704651120,
+    1729704651220,
+    1729704651420,
+    1729704651521,
+    1729704651621,
+    1729704651721,
+    1729704651821,
+    1729704651921,
+    1729704652121,
+    1729704652222,
+    1729704652322,
+    1729704652422,
+    1729704652522,
+    1729704652622,
+    1729704652722,
+    1729704652823,
+    1729704653023,
+    1729704653123,
+    1729704653223,
+    1729704653323,
+    1729704653424,
+    1729704653524,
+    1729704653724,
+    1729704653824,
+    1729704653924,
+    1729704654024,
+    1729704654125,
+    1729704654225,
+    1729704654325,
+    1729704654525,
+    1729704654625,
+    1729704654726,
+    1729704654826,
+    1729704654926,
+    1729704655126,
+    1729704655226,
+    1729704655327,
+    1729704655427,
+    1729704655527,
+    1729704655627,
+    1729704655727,
+    1729704655827,
+    1729704655928,
+    1729704656028,
+    1729704656128,
+    1729704656328,
+    1729704656428,
+    1729704656529,
+    1729704656629,
+    1729704656729,
+    1729704656929,
+    1729704657029,
+    1729704657129,
+    1729704657230,
+    1729704657330,
+    1729704657430,
+    1729704657530,
+    1729704657630,
+    1729704657730
+  ],
+  "relative_seconds": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.501,
+    0.601,
+    0.701,
+    0.902,
+    1.002,
+    1.102,
+    1.202,
+    1.302,
+    1.402,
+    1.603,
+    1.703,
+    1.803,
+    1.903,
+    2.004,
+    2.104,
+    2.204,
+    2.404,
+    2.505,
+    2.605,
+    2.705,
+    2.805,
+    2.905,
+    3.005,
+    3.106,
+    3.206,
+    3.406,
+    3.507,
+    3.607,
+    3.707,
+    3.807,
+    3.907,
+    4.108,
+    4.208,
+    4.308,
+    4.408,
+    4.509,
+    4.609,
+    4.809,
+    4.909,
+    5.009,
+    5.11,
+    5.21,
+    5.31,
+    5.41,
+    5.61,
+    5.71,
+    5.811,
+    5.911,
+    6.011,
+    6.111,
+    6.311,
+    6.412,
+    6.512,
+    6.612,
+    6.712,
+    6.812,
+    7.013,
+    7.113,
+    7.213,
+    7.313,
+    7.413,
+    7.514,
+    7.614,
+    7.814,
+    7.914,
+    8.014,
+    8.115,
+    8.215,
+    8.315,
+    8.515,
+    8.616,
+    8.716,
+    8.816,
+    8.916,
+    9.016,
+    9.216,
+    9.317,
+    9.417,
+    9.517,
+    9.617,
+    9.717,
+    9.817,
+    10.018,
+    10.118,
+    10.218,
+    10.318,
+    10.419,
+    10.619,
+    10.719,
+    10.819,
+    10.92,
+    11.02,
+    11.12,
+    11.22,
+    11.421,
+    11.521,
+    11.621,
+    11.721,
+    11.821,
+    12.022,
+    12.122,
+    12.222,
+    12.322,
+    12.422,
+    12.523,
+    12.623,
+    12.823,
+    12.923,
+    13.024,
+    13.124,
+    13.224,
+    13.425,
+    13.525,
+    13.625,
+    13.725,
+    13.825,
+    14.025,
+    14.126,
+    14.226,
+    14.326,
+    14.426,
+    14.526,
+    14.626,
+    14.827,
+    14.927,
+    15.027,
+    15.127,
+    15.327,
+    15.428,
+    15.528,
+    15.628,
+    15.728,
+    15.828,
+    16.028,
+    16.129,
+    16.229,
+    16.329,
+    16.429,
+    16.529,
+    16.629,
+    16.73,
+    16.93,
+    17.03,
+    17.13,
+    17.23,
+    17.331,
+    17.431,
+    17.631,
+    17.731,
+    17.831,
+    17.931,
+    18.032,
+    18.132,
+    18.232,
+    18.432,
+    18.532,
+    18.633,
+    18.733,
+    18.833,
+    19.033,
+    19.133,
+    19.234,
+    19.334,
+    19.434,
+    19.534,
+    19.634,
+    19.734,
+    19.835,
+    19.935,
+    20.035,
+    20.235,
+    20.335,
+    20.436,
+    20.536,
+    20.636,
+    20.836,
+    20.936,
+    21.036,
+    21.137,
+    21.237,
+    21.337,
+    21.437,
+    21.537,
+    21.637
+  ],
+  "source_frames": [
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704636093_046232.jpg",
+      "offset": 172302336,
+      "size": 28418,
+      "sha256": "e78357a6ac21e192d8fa5470216161b1251548c0e46526f3b3fffc5f151b47e2"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704636193_046233.jpg",
+      "offset": 172331520,
+      "size": 28331,
+      "sha256": "85662c08dc4e70353da12c56a9e1ae6b4de2b5ee4290b9bae02a3e3e037067b5"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704636293_046234.jpg",
+      "offset": 172360704,
+      "size": 28313,
+      "sha256": "150cc04e120c486085e2af69440ca16d97e9029ed7ec41acfd199a3766e0ca2a"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704636393_046235.jpg",
+      "offset": 172389888,
+      "size": 28293,
+      "sha256": "1127e198a72181316ff0d4f945f1ed50115709a464f28085aa5a0bf506f1ee15"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704636594_046236.jpg",
+      "offset": 172419072,
+      "size": 28249,
+      "sha256": "47f9a4fbfea63fb746431cd8c2feabf3b3a16397de99285629201cf5dc473afe"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704636694_046237.jpg",
+      "offset": 172448256,
+      "size": 28239,
+      "sha256": "088067663f3e364f6e79f1eddb79047842a076e6d0909d7689fe398a42a81155"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704636794_046238.jpg",
+      "offset": 172477440,
+      "size": 28176,
+      "sha256": "4a348cbe3c551a11ee4b21f4fdc12810628920032e45d7305b673248b95742d2"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704636995_046239.jpg",
+      "offset": 172506624,
+      "size": 28087,
+      "sha256": "ee87d0e703e7add6b7f3885417c84e55036592487917b0155facd6a3226f16c7"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704637095_046240.jpg",
+      "offset": 172535296,
+      "size": 28149,
+      "sha256": "e08444ce9a69fa9098491e1ae75e1ec5ef567ee824d847196a53313600dfcaec"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704637195_046241.jpg",
+      "offset": 172563968,
+      "size": 28175,
+      "sha256": "f4af234fb5cf063176b30ec673f8e831eaff59bcadd884425292e9a1ff136a25"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704637295_046242.jpg",
+      "offset": 172593152,
+      "size": 28140,
+      "sha256": "02e56d4c6ea08278361c47795cb60c0b1dee156345633556cbd08297cff66b64"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704637395_046243.jpg",
+      "offset": 172621824,
+      "size": 28100,
+      "sha256": "7000a412fed68bb92e2a3d89b05b4211c9c8c28e9ae4dda365c964c64a210235"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704637495_046244.jpg",
+      "offset": 172650496,
+      "size": 28131,
+      "sha256": "32cfc72fdc0512140bd18e7906e646add3fb2d9e94aa102096f07e89a0c88b1a"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704637696_046245.jpg",
+      "offset": 172679168,
+      "size": 27938,
+      "sha256": "26cee0b0f4d6b96f4c9c233279583a971cd2888f1b900b0f8c46e94868ff3dfd"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704637796_046246.jpg",
+      "offset": 172707840,
+      "size": 27904,
+      "sha256": "29168df6f8580c348963f55dbe216ab5be4a2c97783d2c406e089d1d0c59da0d"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704637896_046247.jpg",
+      "offset": 172736512,
+      "size": 27963,
+      "sha256": "ef6aef0f64d38f3499129ac32cd1e68fe5f495463ab484b774545b467be9f7a2"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704637996_046248.jpg",
+      "offset": 172765184,
+      "size": 27856,
+      "sha256": "49ae4be75229565ce5c827b6e72a570a8c1e6a149b37837b597e3a770601be39"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704638097_046249.jpg",
+      "offset": 172793856,
+      "size": 27878,
+      "sha256": "ebfeacf910501388543a323c0d5a1e7ad36c98ac4bb2465b67bdb5a2ad475a90"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704638197_046250.jpg",
+      "offset": 172822528,
+      "size": 27914,
+      "sha256": "7a833c9906144672e4b8c49820445970407f2366a0d5497c12153af923cd402e"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704638297_046251.jpg",
+      "offset": 172851200,
+      "size": 27856,
+      "sha256": "4c8e112d78307684b04df963929375a74feddc4a833888c8591348df944c4aeb"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704638497_046252.jpg",
+      "offset": 172879872,
+      "size": 27809,
+      "sha256": "e888327286f61c8a8323b85b260deddd99b658d8a6ae0b558b8f562282465324"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704638598_046253.jpg",
+      "offset": 172908544,
+      "size": 27728,
+      "sha256": "2adb0e9532f0a948d6b6e8ee434117dd8622ef28664ad29ea237a82fc4aca1b3"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704638698_046254.jpg",
+      "offset": 172937216,
+      "size": 27747,
+      "sha256": "a9e018777548cdc670c2f4d2a7c399d527b8a2093f862fe04ace386431433365"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704638798_046255.jpg",
+      "offset": 172965888,
+      "size": 27779,
+      "sha256": "393d1b3e320ff912630fd1e62b3a674824de0cd6f4eb547df47e299257fb1f8b"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704638898_046256.jpg",
+      "offset": 172994560,
+      "size": 27908,
+      "sha256": "8d6ce06f4385459c319e8a89a1ae7cfa44098a77216a991aabe6b55429ef6aa8"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704638998_046257.jpg",
+      "offset": 173023232,
+      "size": 27911,
+      "sha256": "dae1ed87e0c932633fa55d90ca74b37097ed62c3c3468bc6bc1dc642db49cded"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704639098_046258.jpg",
+      "offset": 173051904,
+      "size": 27931,
+      "sha256": "3464b5ba744d6ed44a72072e671d2cbc03a5c174a0c27784314753ad870c77a6"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704639199_046259.jpg",
+      "offset": 173080576,
+      "size": 28003,
+      "sha256": "e925167a7303c11a0dfbf35614192a93e30a24d5f05d4cca8322fd57875737fc"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704639299_046260.jpg",
+      "offset": 173109248,
+      "size": 28048,
+      "sha256": "fd173452d521d3d613a849998011813e3ba1cd66d096ce5fcbf378c9034f465f"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704639499_046261.jpg",
+      "offset": 173137920,
+      "size": 28114,
+      "sha256": "c6b59f89bc8d23a94481de52a1cf4399997298e8c4c81fc8b545a03463f55133"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704639600_046262.jpg",
+      "offset": 173166592,
+      "size": 28159,
+      "sha256": "2423c1f36569e8b3d00ce4604053052710b10b903746ee09489fbdca8428f49f"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704639700_046263.jpg",
+      "offset": 173195264,
+      "size": 28192,
+      "sha256": "e1666af8ff7322a0157da044eeac722d2901b5a4a446000b48c550bcef284338"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704639800_046264.jpg",
+      "offset": 173224448,
+      "size": 28276,
+      "sha256": "67ce8f47af67ba76e85adad63b5af281d41af518ef5057321dfb38958f6d6cc9"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704639900_046265.jpg",
+      "offset": 173253632,
+      "size": 28315,
+      "sha256": "c686d7913d479b14e45fb49abeae9303b9b90e3034de12666c6babcc8fad6752"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704640000_046266.jpg",
+      "offset": 173282816,
+      "size": 28313,
+      "sha256": "06fafae2aaa09f35cc31ba0f464c2e2d24872c5b77a7b34bfb7de209f7d06fb0"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704640201_046267.jpg",
+      "offset": 173312000,
+      "size": 28534,
+      "sha256": "04ae4536ddd590001c6ad4aa5515c9b6a315839a6c6c8f9717f881518c951eec"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704640301_046268.jpg",
+      "offset": 173341184,
+      "size": 28461,
+      "sha256": "dfe85b0c2739380fac28a973abee3dcd7b7d19466259fab825e46f7b490b74a5"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704640401_046269.jpg",
+      "offset": 173370368,
+      "size": 28562,
+      "sha256": "fce9d4cfa68d030386279505ab6a08d65b24dca52d9a790b76121f3463664d26"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704640501_046270.jpg",
+      "offset": 173399552,
+      "size": 28530,
+      "sha256": "a320f0c4277da460b10e08141ff15a8b0966b8379b0d8697d34acebb10a577f2"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704640602_046271.jpg",
+      "offset": 173428736,
+      "size": 28540,
+      "sha256": "db983f899ea49335210111e3a88bdda0df91b09bbee1f876299070ae3d948086"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704640702_046272.jpg",
+      "offset": 173457920,
+      "size": 28614,
+      "sha256": "fedddf112116b4544b7f27e97a2df9381ef171a32c5222d4d86063549f8c6ae1"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704640902_046273.jpg",
+      "offset": 173487104,
+      "size": 28657,
+      "sha256": "1e39a96656efcc9068956baa50d3e6293a269917c7746879457f8ad1195db414"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704641002_046274.jpg",
+      "offset": 173516288,
+      "size": 28699,
+      "sha256": "77e205dac1815929e59e4b7f44a0211c1dffa47964c61c3dc72e59d8df955406"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704641102_046275.jpg",
+      "offset": 173545984,
+      "size": 28648,
+      "sha256": "e5482197bc38bbb6b4e660d1c52b1e9c716d04a06dbcccd545b74f2c2ff2eb49"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704641203_046276.jpg",
+      "offset": 173575168,
+      "size": 28645,
+      "sha256": "856db25ec7ecbe93f8989b6cc0d94fa9d0dc4083ba15376134a72314f6c65af5"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704641303_046277.jpg",
+      "offset": 173604352,
+      "size": 28550,
+      "sha256": "fcf85711b2e708cdc75d146f6d63fdb659be73f0c921f3f083a4cd3b81eb4836"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704641403_046278.jpg",
+      "offset": 173633536,
+      "size": 28538,
+      "sha256": "e6b730da8792c753f23caaa15c27181981b00ca6e6834efb0afb283f6c188fe8"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704641503_046279.jpg",
+      "offset": 173662720,
+      "size": 28499,
+      "sha256": "4afe0e601defae7ba987a034308c506e3daeedda3685d1c900e831a183e4b827"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704641703_046280.jpg",
+      "offset": 173691904,
+      "size": 28346,
+      "sha256": "2c2c158062ec80de1d765f3e9468814012b23a940dcdb33e65a067c1b0fc6367"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704641803_046281.jpg",
+      "offset": 173721088,
+      "size": 28374,
+      "sha256": "44fc377cc6ee27b805f2af6e93e173dceb5d6aac7fc79c4ba8c4bdcd87a7c689"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704641904_046282.jpg",
+      "offset": 173750272,
+      "size": 28344,
+      "sha256": "350e3beddce44a9958a2958fde78c7d13faf1bc8358199ee24cff76b902ad6b9"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704642004_046283.jpg",
+      "offset": 173779456,
+      "size": 28305,
+      "sha256": "77ca7f2f51aad17045e73905393b67054708047e7c96aad66e7bbe25345d3940"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704642104_046284.jpg",
+      "offset": 173808640,
+      "size": 28312,
+      "sha256": "31ba4ce16d7cbe515a24155af8f395ddeba1bada9e3c22a7f2d1575e6259885c"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704642204_046285.jpg",
+      "offset": 173837824,
+      "size": 28318,
+      "sha256": "15c8e9729b4b0366a9aea56f39447cb246ee7107592bace4972fe446a9302b8f"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704642404_046286.jpg",
+      "offset": 173867008,
+      "size": 28241,
+      "sha256": "e56d5978bb4ec64ef2a8018eaf38ee21cb25b017b293e107ae349f634054dfe2"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704642505_046287.jpg",
+      "offset": 173896192,
+      "size": 28153,
+      "sha256": "26349ed58278eb3d94dca31edacfeaf3036b8475913b03f9f25894c6e693e6da"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704642605_046288.jpg",
+      "offset": 173924864,
+      "size": 28186,
+      "sha256": "18b4669045c3f2b3dcdc187486ac427910d50796df97431fc67bf7df788a3939"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704642705_046289.jpg",
+      "offset": 173954048,
+      "size": 28167,
+      "sha256": "3e0b4c8bc023660e40da908f01ff5afe0eb23c472106c488fbd81a254d901463"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704642805_046290.jpg",
+      "offset": 173983232,
+      "size": 28110,
+      "sha256": "d390e732af739bd026522d0058d23a9fb6e0bb131f1eb4afafb5ca0ba1807b4c"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704642905_046291.jpg",
+      "offset": 174011904,
+      "size": 28142,
+      "sha256": "a3b478d8ef9ce16b89d3f3aa15b3cf511951a55a7cf680611d2819b3f0f3dd70"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704643106_046292.jpg",
+      "offset": 174040576,
+      "size": 28037,
+      "sha256": "2a403ef5d54ff3e576b00d9e8bed561127766ea5c85234e545ac3c265d0f763e"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704643206_046293.jpg",
+      "offset": 174069248,
+      "size": 27983,
+      "sha256": "d211ec7682834e18fa3b96b917945cfe1bd2a31de40ca7d02f85b0d6de095609"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704643306_046294.jpg",
+      "offset": 174097920,
+      "size": 27954,
+      "sha256": "2d659cd44c50bed202195ac3129b769ece25527a6ebcfd82d61dcdad0701edf3"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704643406_046295.jpg",
+      "offset": 174126592,
+      "size": 27904,
+      "sha256": "188ca193e871c86f2218ebdbc37a004fae492c2711b21b9e3ad410ea1da92d2f"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704643506_046296.jpg",
+      "offset": 174155264,
+      "size": 27844,
+      "sha256": "a5610b233aa4538d5c4fa836f6902182c710f3c28d411b60e52d79e1c740019a"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704643607_046297.jpg",
+      "offset": 174183936,
+      "size": 27741,
+      "sha256": "530ac0aeed8ae34720898e0fce039307a3be6c48310410cad8c0c9ad2ea9cf03"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704643707_046298.jpg",
+      "offset": 174212608,
+      "size": 27711,
+      "sha256": "d98b8411dd061f9a102bdf62eed876b36146bc2bab13d2546c7ec2c147c613e8"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704643907_046299.jpg",
+      "offset": 174241280,
+      "size": 27651,
+      "sha256": "ec069ee50ce0833d7c1665bf94fca0b25e8fe25b18c879f6b36dd1032a57a25f"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704644007_046300.jpg",
+      "offset": 174269952,
+      "size": 27645,
+      "sha256": "517b474a5a75a12e51f0b2df5b993b1c135b31fa8a514f41ff807bcc150f7225"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704644107_046301.jpg",
+      "offset": 174298112,
+      "size": 27664,
+      "sha256": "fb00939ed457c5866177475826352394e78351356437ba69bbea4ed091bde2cc"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704644208_046302.jpg",
+      "offset": 174326784,
+      "size": 27709,
+      "sha256": "13eba3fc44543439e1863e8bed43744307b7432d70e6b81315a643c06471c40c"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704644308_046303.jpg",
+      "offset": 174355456,
+      "size": 27720,
+      "sha256": "98162c468bee83733d8979116ac64a62da285c28e102acf6d81209d7247bc8aa"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704644408_046304.jpg",
+      "offset": 174384128,
+      "size": 27715,
+      "sha256": "6557b1cdaf9ae5ca34c28882637cf81eff2e166cdf1f8be8278e63c570cc0e6f"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704644608_046305.jpg",
+      "offset": 174412800,
+      "size": 27790,
+      "sha256": "78f28b456a9088c24616eed5903946281802d489b157e2d1713dfc7ad2292990"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704644709_046306.jpg",
+      "offset": 174441472,
+      "size": 27780,
+      "sha256": "d8c91f7fa08895354ca2869293802674e1e6e3314aca5fea02ce3484f868d48d"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704644809_046307.jpg",
+      "offset": 174470144,
+      "size": 27799,
+      "sha256": "2592a72d4dc66bec7c994fed4d12da8b618fcf08a371a58bb08857d934ce7432"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704644909_046308.jpg",
+      "offset": 174498816,
+      "size": 27787,
+      "sha256": "100a576bfe2bd6e57ddb40322291a1b3fb7d846a59bcfa43728a3ca0530e6c1f"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704645009_046309.jpg",
+      "offset": 174527488,
+      "size": 27734,
+      "sha256": "9b4f1275066d6b47912a156294f6ca290f994a9ebf2db47fb1fbc2e986f34eeb"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704645109_046310.jpg",
+      "offset": 174556160,
+      "size": 27758,
+      "sha256": "5f827472f69e0d66e1b11d5144e89b8d648c0e8e5529c0f4b0f132d6acc1edc6"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704645309_046311.jpg",
+      "offset": 174584832,
+      "size": 27748,
+      "sha256": "78c74bda393143b45acafa0d8456d573ec900595e740674a9b9b06d8c27c4ae0"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704645410_046312.jpg",
+      "offset": 174613504,
+      "size": 27760,
+      "sha256": "90e51be793d747f1d8724e8fdab7926ce82efb778c850003880ecb627a12f1b8"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704645510_046313.jpg",
+      "offset": 174642176,
+      "size": 27763,
+      "sha256": "e98ad9339d5d3651cb1a433a1f25ee7e81b4318b84c312c15597ca3f2ea70931"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704645610_046314.jpg",
+      "offset": 174670848,
+      "size": 27754,
+      "sha256": "d33887e4fb27c712c12d33691127157a38094f692de2f6ac53e2eac278e84148"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704645710_046315.jpg",
+      "offset": 174699520,
+      "size": 27813,
+      "sha256": "972f5364108308d3fc9c265c0fa2de6aed67aad150e6361c16ef2b01246642b8"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704645810_046316.jpg",
+      "offset": 174728192,
+      "size": 27835,
+      "sha256": "3c138acdd8103ddeeac50eee0afc3089cb2dd247f0e6392a89afc91241be8da1"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704645910_046317.jpg",
+      "offset": 174756864,
+      "size": 27843,
+      "sha256": "a6160151c57036f81e25284986448b807dbfd8b1c8fdde488b39b752dbe37d98"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704646111_046318.jpg",
+      "offset": 174785536,
+      "size": 27698,
+      "sha256": "a1efd000f14003b942fed1150ea29838e176a5017e3f43610fc3a2a300deee4e"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704646211_046319.jpg",
+      "offset": 174814208,
+      "size": 27702,
+      "sha256": "a7352ba5dea049cdca8720ab8ef152d0655539fc0c4bd89fcc36ca40cd4a6090"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704646311_046320.jpg",
+      "offset": 174842880,
+      "size": 27722,
+      "sha256": "0fde2e7041d7f5c4247114d0a64155f263cc9bf173be2a10bd565eeb0747f63a"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704646411_046321.jpg",
+      "offset": 174871552,
+      "size": 27687,
+      "sha256": "8c045237d4b6535ead0da62e934991cd0acd0726d0e441151bfb390d02f1761f"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704646512_046322.jpg",
+      "offset": 174900224,
+      "size": 27672,
+      "sha256": "c4a543f25b646c203cd8eb5b14721f3d9a85e501b21b09d73816ad2c0304f7bc"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704646712_046323.jpg",
+      "offset": 174928896,
+      "size": 27631,
+      "sha256": "25f3aa1f1ee40066efa43b76530f5e4542eae7fbcb95e3a9eb9bbe3de2ffdf0b"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704646812_046324.jpg",
+      "offset": 174957056,
+      "size": 27546,
+      "sha256": "11580b0d1e0cf0564d2da2a12a99983689d70582dd5779541745af093164487d"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704646912_046325.jpg",
+      "offset": 174985216,
+      "size": 27510,
+      "sha256": "da58dd85e223a2f80e6191e0ec86a0b219fcc090aaf57bb53a7f05c2437882a5"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704647013_046326.jpg",
+      "offset": 175013376,
+      "size": 27497,
+      "sha256": "ff0f3b1b1e4b08fa0f20e5ef4d2712961fc029f576ab60296dd75a453668bef2"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704647113_046327.jpg",
+      "offset": 175041536,
+      "size": 27405,
+      "sha256": "2985fb3d653e402b1403607f71a80b9157a50539dd2d7f7530331e9d786853a7"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704647213_046328.jpg",
+      "offset": 175069696,
+      "size": 27293,
+      "sha256": "523492dfe9c32460142b195056882232ad5b4a7539aac5af8affea9bd8532cc4"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704647313_046329.jpg",
+      "offset": 175097856,
+      "size": 27172,
+      "sha256": "e05803bda727c35667464eb56703092a5e9887af2a47fc1f363eabc5f0f0773d"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704647514_046330.jpg",
+      "offset": 175126016,
+      "size": 27177,
+      "sha256": "201ba567bd2cea710a780da5c2de7098da4b7598bec02a5c6aeed0aae9e50a7e"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704647614_046331.jpg",
+      "offset": 175154176,
+      "size": 27208,
+      "sha256": "def3c989291e5687f7233033074315ca7c38cecaae815495c39b6942ce7fd94f"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704647714_046332.jpg",
+      "offset": 175182336,
+      "size": 27238,
+      "sha256": "e29cb28c10df0c2218280fa6461edc7fde9149bcfd272f23ff681e28a96f8609"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704647814_046333.jpg",
+      "offset": 175210496,
+      "size": 27265,
+      "sha256": "f2648ae5eefdf0288b2a9a297352486637d90fbddeb465ad0a7de8fa12e49805"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704647914_046334.jpg",
+      "offset": 175238656,
+      "size": 27327,
+      "sha256": "7f64d0d047e9d806bde494176f44b5bed6c62dd80f32a460aceb5102b5f9d0a0"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704648115_046335.jpg",
+      "offset": 175266816,
+      "size": 27329,
+      "sha256": "9c0aecb6a1998f157cba403a429d4724bdd343b1fab0e8d51892ce6ce06d5c45"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704648215_046336.jpg",
+      "offset": 175294976,
+      "size": 27433,
+      "sha256": "b9b2416cddc4aaca9317a1e006eeaeac79a7c48c87c3e1de054e66850412b222"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704648315_046337.jpg",
+      "offset": 175323136,
+      "size": 27319,
+      "sha256": "10992e2783a9b64d68f7557d959e9ed1855f28c1082ae88eed97e4b6bfd7bbe4"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704648415_046338.jpg",
+      "offset": 175351296,
+      "size": 27330,
+      "sha256": "2913942638f1cc1a6d8463a65148b194a59d2c06e2dd834118d5d5a3ace5c539"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704648515_046339.jpg",
+      "offset": 175379456,
+      "size": 27334,
+      "sha256": "faed54251c28c44e81c49ca0584d778f6c6485c9a7af16e3c0a1768182ab3981"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704648616_046340.jpg",
+      "offset": 175407616,
+      "size": 27369,
+      "sha256": "71ca646545c17a825883bbdfc07715ba86e34384cf095f3e767a08bde26fdd36"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704648716_046341.jpg",
+      "offset": 175435776,
+      "size": 27379,
+      "sha256": "f9ad11a12f137dbb6dfefed379917eb8226f9a39e3535d36921b7fd7310e0ac2"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704648916_046342.jpg",
+      "offset": 175463936,
+      "size": 27372,
+      "sha256": "4a9ba5202879bede1bff9985dfe5ba586fbce5e6998a422f8969fb9c3532a3a8"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704649016_046343.jpg",
+      "offset": 175492096,
+      "size": 27437,
+      "sha256": "06b0036a462fb4642fa4a6e2d4da237d7a59d6e9543b03bc4a46bdc1e89f71d5"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704649117_046344.jpg",
+      "offset": 175520256,
+      "size": 27579,
+      "sha256": "d8479f9f73788399222687a18fd24213f97534b73c76611edb7dbcaddbfef1ec"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704649217_046345.jpg",
+      "offset": 175548416,
+      "size": 27819,
+      "sha256": "e366b4b7158c10ea2cb2165f89360c765fffb4a3f500d163f5ff2ebf068cd9e2"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704649317_046346.jpg",
+      "offset": 175577088,
+      "size": 27956,
+      "sha256": "1956f7ee4e7a28626a6bc1407ebc9318c4ba301c80b793e8d66e3e2023a6b16f"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704649518_046347.jpg",
+      "offset": 175605760,
+      "size": 28266,
+      "sha256": "bcbedf9c03d71333bacd57ad80e3d2ac0a9d697c4e8d8c4cefe7372b40e7da48"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704649618_046348.jpg",
+      "offset": 175634944,
+      "size": 28399,
+      "sha256": "20646a08f9d3a41d51da5bc86e18d1433b5a8abcc8a5c3bf69a8006eaebc86c3"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704649718_046349.jpg",
+      "offset": 175664128,
+      "size": 28430,
+      "sha256": "6c06530c14f44e176f3e65eaeba20c97194447593574d3b5e92f6819ea3336d8"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704649818_046350.jpg",
+      "offset": 175693312,
+      "size": 28342,
+      "sha256": "52b9da927805bb2086f8f510374a3f36b944edffe7dae4b092b357817600267e"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704649918_046351.jpg",
+      "offset": 175722496,
+      "size": 28239,
+      "sha256": "d7e3fe928a2c19d9be349bd138ef4f9a9543a969cf56c82f27a6fe9a2e059a71"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704650118_046352.jpg",
+      "offset": 175751680,
+      "size": 28104,
+      "sha256": "0d440fd636b36991f65ace88c0bf5641feefb4416c28b98ddae22694ce2e359e"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704650219_046353.jpg",
+      "offset": 175780352,
+      "size": 28083,
+      "sha256": "7650b74e8539ef834c4337f3dbddf586a45289d04b168c2245ad024bf7aa9885"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704650319_046354.jpg",
+      "offset": 175809024,
+      "size": 27954,
+      "sha256": "edfd49bd1ff015c6b1df4c95e342420a702b192b9520780842628c3c68779d4d"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704650419_046355.jpg",
+      "offset": 175837696,
+      "size": 27876,
+      "sha256": "2c48fee561c428fb8841dc67e78b2b8ea242a3196d33cdc1a7e5a8de1cd1eb13"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704650519_046356.jpg",
+      "offset": 175866368,
+      "size": 27824,
+      "sha256": "7541385c6c23881e88fb5ed96d46d6a351bc1b3780d83ebc4346d518aff9818a"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704650619_046357.jpg",
+      "offset": 175895040,
+      "size": 27724,
+      "sha256": "d4b2ab94eb2726a8ee6eec89bc963dd7e0e8733e76542acea9d2be5050d7b6ba"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704650719_046358.jpg",
+      "offset": 175923712,
+      "size": 27795,
+      "sha256": "85ee5336cb7ea14ca21d5894308a6ba47e30826f6afa9d15db44b9047b2e27c2"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704650920_046359.jpg",
+      "offset": 175952384,
+      "size": 27694,
+      "sha256": "4991441f0da39cc64f5039764dd8f8ac9353f45137aaa13bafd54a229d4a699a"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704651020_046360.jpg",
+      "offset": 175981056,
+      "size": 27723,
+      "sha256": "84b98e7dfe4a08962c3756d20ae2c7560da4c54496138886d6e0e3d1b3a7113e"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704651120_046361.jpg",
+      "offset": 176009728,
+      "size": 27631,
+      "sha256": "1af2066349f01771dfe20dc299503f98558fdd913a65ad09277d47cdb806f3d4"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704651220_046362.jpg",
+      "offset": 176037888,
+      "size": 27617,
+      "sha256": "5d0c7fe924773d7515379a19a54184ae59c07692bf836a8196f6d7a5d8d86a7f"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704651420_046363.jpg",
+      "offset": 176066048,
+      "size": 27539,
+      "sha256": "61f45faec131b020d5a4c2f9ef7ca19b00a52c0b607c817e389ffe16170ae6e0"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704651521_046364.jpg",
+      "offset": 176094208,
+      "size": 27616,
+      "sha256": "c6914b37ae874a4874b3c90c86d964258c195bfbda7d440fc16d57285ab51561"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704651621_046365.jpg",
+      "offset": 176122368,
+      "size": 27661,
+      "sha256": "07c0d2190c347ebc9fd83fc3cd6d36df0c26085f8027948429bf61f073f959b3"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704651721_046366.jpg",
+      "offset": 176151040,
+      "size": 27592,
+      "sha256": "f30856e903a59bca0476e9307a936c1f43ca4d134838a31ee28d7dc3e7be3ae8"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704651821_046367.jpg",
+      "offset": 176179200,
+      "size": 27597,
+      "sha256": "1cfa64d31cf1324eb76f75e9de177b4ab525eefa6110f12ac9a1b01b6b950bba"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704651921_046368.jpg",
+      "offset": 176207360,
+      "size": 27598,
+      "sha256": "b736e3cc278baae457016719e6b6909ee770178ce74bfadfbe7f7455efad819d"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704652121_046369.jpg",
+      "offset": 176235520,
+      "size": 27510,
+      "sha256": "1f05ca8d77ebaae6abc5f7f243aa9fdba8abf927c11368764ab09b0c76901d48"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704652222_046370.jpg",
+      "offset": 176263680,
+      "size": 27486,
+      "sha256": "ecad9c9e1f5dda619bd4961b6d7c1014fcb6137cf9a6c9542ac6adb362088c74"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704652322_046371.jpg",
+      "offset": 176291840,
+      "size": 27424,
+      "sha256": "c77a18f8dcf2001f0e5f888b2a7a6493facb2c6966ed64b2212765fb2a5ed334"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704652422_046372.jpg",
+      "offset": 176320000,
+      "size": 27339,
+      "sha256": "ab4c4c77434c8ad91e2927c25e1e87e5e688847a1e809eefe9ecffe0136a1d17"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704652522_046373.jpg",
+      "offset": 176348160,
+      "size": 27331,
+      "sha256": "358b244f019fa342279e9ebf3879d2f5a33612bcd6dbdb6135d48d79fa02e35c"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704652622_046374.jpg",
+      "offset": 176376320,
+      "size": 27333,
+      "sha256": "b4ecd92f54fe12deab166540a3d9f75a7984dd91bdf06d2b68922acd9e70df99"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704652722_046375.jpg",
+      "offset": 176404480,
+      "size": 27371,
+      "sha256": "184ddd527f8ca9862d9341d6d5e0de07019830ff0f2f07f4cec0a86fd6a0c523"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704652823_046376.jpg",
+      "offset": 176432640,
+      "size": 27324,
+      "sha256": "63bf423d9754402233733cdcff9e7156c747ca2c4cb9c50032c0259e2a1066c4"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704653023_046377.jpg",
+      "offset": 176460800,
+      "size": 27318,
+      "sha256": "b01f86e62cd526d24aa8b5b40df6a8093e7eeaf63b35b6ed287384a02354e70c"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704653123_046378.jpg",
+      "offset": 176488960,
+      "size": 27266,
+      "sha256": "dec4a6c1562184ba114a52d8431cccf6ec5eaacb5b0561a5447dd1128dd21f9f"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704653223_046379.jpg",
+      "offset": 176517120,
+      "size": 27280,
+      "sha256": "f9becde1c32923e9a2a5b1e84a2408a7aae1bc4495d2ee6c259c563a2928d6a2"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704653323_046380.jpg",
+      "offset": 176545280,
+      "size": 27247,
+      "sha256": "1041ab0740201301b18da56e6b61c79efea2944cf4b7e605a204f52d0d887286"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704653424_046381.jpg",
+      "offset": 176573440,
+      "size": 27221,
+      "sha256": "7b7e85c0e73384e1c4956a38685d0fd7db29c887e25f427ec2e136b0f791ec23"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704653524_046382.jpg",
+      "offset": 176601600,
+      "size": 27195,
+      "sha256": "6e0bd241221ef5687fb678ac79dfa11d13d19021bc8a2d80d338f317d531eae5"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704653724_046383.jpg",
+      "offset": 176629760,
+      "size": 27223,
+      "sha256": "4e476a9d886cbf90cb45251c5b349b64523b9b4450bb6bc86547d0ef66040a70"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704653824_046384.jpg",
+      "offset": 176657920,
+      "size": 27311,
+      "sha256": "67cc31880fb475c08c0d6164f9479bb8e880c19167b2b64a9863246d23c9310a"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704653924_046385.jpg",
+      "offset": 176686080,
+      "size": 27338,
+      "sha256": "9682945e388784017859d82a658a09bfbdd93056525d1c9be4b096b7f8cc1b13"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704654024_046386.jpg",
+      "offset": 176714240,
+      "size": 27341,
+      "sha256": "6a439b543ce6ef7226506f515b7d5b4a75704600d1790c9d29591ac13ff878fe"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704654125_046387.jpg",
+      "offset": 176742400,
+      "size": 27352,
+      "sha256": "7336c0c29129a54998b0e4d156673b2de06762bbdc80d3c4dd2f33267a12b35e"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704654225_046388.jpg",
+      "offset": 176770560,
+      "size": 27308,
+      "sha256": "eb1c2251eeb7558d23626995ec7c295bbf57e6db46e8d6c3701a6eefa21905b6"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704654325_046389.jpg",
+      "offset": 176798720,
+      "size": 27364,
+      "sha256": "4787ebc3677e1fc2121e61eae811c192413217b056b53ad529ba7b8e0ba1b0ff"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704654525_046390.jpg",
+      "offset": 176826880,
+      "size": 27426,
+      "sha256": "10d496a6c00c068f0d02e5ba2362387eda21db37d6d26d5b777dbfc3c0752d6d"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704654625_046391.jpg",
+      "offset": 176855040,
+      "size": 27361,
+      "sha256": "f919a37b05011986b4a26d86f59a2466b2f1feffbfd6a8cace66a36277100045"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704654726_046392.jpg",
+      "offset": 176883200,
+      "size": 27275,
+      "sha256": "85528ca34b2c76ad71b3a3d523d7ac7e1b3e2171e5493919868fe9fb44307ae3"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704654826_046393.jpg",
+      "offset": 176911360,
+      "size": 27246,
+      "sha256": "733ffe020fa8e16b05379c9545052360fa6c9f2353ddffd36c91937578e82ff1"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704654926_046394.jpg",
+      "offset": 176939520,
+      "size": 27389,
+      "sha256": "218d302238b2a107ef9374d344617954b9a6d7c9190e1ffe99c7f3b42feb1873"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704655126_046395.jpg",
+      "offset": 176967680,
+      "size": 27295,
+      "sha256": "ca0d53afb185bfd49e5cf3da1c482b39b4d6f751528e9e004e33a05ac0bb8c60"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704655226_046396.jpg",
+      "offset": 176995840,
+      "size": 27243,
+      "sha256": "b9749a6a6b7ecc421ed98a832abb099a63732a84470323b1198d14c7f922cc8a"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704655327_046397.jpg",
+      "offset": 177024000,
+      "size": 27196,
+      "sha256": "c8220314b652e7322203a59dda28ea70fd15050bc9347bb7192e70d45ac0373a"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704655427_046398.jpg",
+      "offset": 177052160,
+      "size": 27148,
+      "sha256": "0f8d2b06ebbfbae957eb2da1f6fbcb7db5ebde31be37047adc9c9a36bca93d9a"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704655527_046399.jpg",
+      "offset": 177080320,
+      "size": 27154,
+      "sha256": "edfe98d58ffae722f9866bfc4a68c2e4d99577210ad6b8ff57e783e2effc1675"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704655627_046400.jpg",
+      "offset": 177108480,
+      "size": 27160,
+      "sha256": "9e9e10eb8150e18aa2760169d201425b2e29891496f64926c1f28a9aaff4765b"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704655727_046401.jpg",
+      "offset": 177136640,
+      "size": 27130,
+      "sha256": "e8d6111c26e5f9183ec9ce236e613dc2b9302c48267d7a3ae3dff8e84a392300"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704655827_046402.jpg",
+      "offset": 177164288,
+      "size": 27046,
+      "sha256": "5583babab233fd82c6becd1ba0a81822de930f096f4b10ed9e8b73a682c44112"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704655928_046403.jpg",
+      "offset": 177191936,
+      "size": 27017,
+      "sha256": "8483b57231f1d39e7f6b95b57d39638fbb52f1da267f7164b73e40650670123e"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704656028_046404.jpg",
+      "offset": 177219584,
+      "size": 27035,
+      "sha256": "60ba93d44b7451fa9068158179533759e1665cb169b4e03ec98336956db61c35"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704656128_046405.jpg",
+      "offset": 177247232,
+      "size": 26986,
+      "sha256": "92f4f4c71f9146b3e05de49b117c0b3f345f3c68597d5e3f872f6c90d7b60bf9"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704656328_046406.jpg",
+      "offset": 177274880,
+      "size": 26966,
+      "sha256": "d4ba1af6ccff158cab6bde7571555f238ebe188185c9e26f54fe559621966735"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704656428_046407.jpg",
+      "offset": 177302528,
+      "size": 26928,
+      "sha256": "8f15781ecfbfd945c08f1d385747cb7ba87722c80ee70c395a13dd4d398a943b"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704656529_046408.jpg",
+      "offset": 177330176,
+      "size": 26994,
+      "sha256": "cbad7a285a26a032769a6da23e9e5c22d214e6159248fc9892013c35f80f23f6"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704656629_046409.jpg",
+      "offset": 177357824,
+      "size": 26938,
+      "sha256": "77eabdc926daac67617650837dba2af975ebced28e6da446d76926ff305c50b6"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704656729_046410.jpg",
+      "offset": 177385472,
+      "size": 26935,
+      "sha256": "c9b73e7adfd0b81f7382cc7d05ce03efa2dd8135f2c0756e7d5ae9e0f168ed06"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704656929_046411.jpg",
+      "offset": 177413120,
+      "size": 26923,
+      "sha256": "ba6602c1d882129c9a760b284e942fee518adcee573f685f60a8fd23791aa651"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704657029_046412.jpg",
+      "offset": 177440768,
+      "size": 26959,
+      "sha256": "18b7708d670c87db1650be682bc1a246e107e306d9351b1912866888cd809587"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704657129_046413.jpg",
+      "offset": 177468416,
+      "size": 26944,
+      "sha256": "d72014b7f138faf59570aafc5bdf8eed4b158d45344df3a0d5c1b627f9e79ff7"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704657230_046414.jpg",
+      "offset": 177496064,
+      "size": 26929,
+      "sha256": "ebd0cc6de318e0e2735e2109fc55a469ac51de6faafa68149f91665fda0ea41c"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704657330_046415.jpg",
+      "offset": 177523712,
+      "size": 26882,
+      "sha256": "41c41745918094ff7f5aa2ceb52d0df181a0de8506f3d20cda242b170dfe761d"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704657430_046416.jpg",
+      "offset": 177551360,
+      "size": 26880,
+      "sha256": "db01bb58534aa671d19c76e7d4c8caee91c282bc515912332707c5280dbf872a"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704657530_046417.jpg",
+      "offset": 177579008,
+      "size": 26799,
+      "sha256": "002c636bcba5b7f2f755c9aa14b885cd42d80408b2dbc81d6e2db9e566b885ae"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704657630_046418.jpg",
+      "offset": 177606656,
+      "size": 26788,
+      "sha256": "b93fbb6450e202ca4c23bc9b1807baec262e57b22d1eed1dbc49ab6a5903ad5d"
+    },
+    {
+      "shard": "RangelineSMedicalDr/testdata/frames_shards/frames-000004.tar",
+      "name": "frame_1729704657730_046419.jpg",
+      "offset": 177634304,
+      "size": 26761,
+      "sha256": "b5da359f6edc41999468a4e3ec5422ce2f4894243369157937bb462fae762092"
+    }
+  ]
+}

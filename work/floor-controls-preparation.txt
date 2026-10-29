@@ -1,0 +1,39 @@
+Cached adl-31-cam0-rgb.zip: 85.7 MB
+Cached adl-31-data.csv: 0.0 MB
+Cached adl-32-cam0-rgb.zip: 63.5 MB
+Cached adl-32-data.csv: 0.0 MB
+Cached urfall-cam0-falls.csv: 0.2 MB
+Cached urfall-cam0-adls.csv: 0.7 MB
+{
+  "downloaded_bytes": 150120652,
+  "clips": [
+    {
+      "id": "urfd-adl-31",
+      "frame_count": 250,
+      "size_hw": [
+        480,
+        640
+      ],
+      "labels": {
+        "fall": false,
+        "fight": null
+      }
+    },
+    {
+      "id": "urfd-adl-32",
+      "frame_count": 200,
+      "size_hw": [
+        480,
+        640
+      ],
+      "labels": {
+        "fall": false,
+        "fight": null
+      }
+    }
+  ]
+}
+urfd-adl-31: H.264 research preview verified
+urfd-adl-32: H.264 research preview verified
+Additional fall/control inputs prepared; original four-sequence manifest preserved.
+Two normal floor controls ready; previous profiles preserved.

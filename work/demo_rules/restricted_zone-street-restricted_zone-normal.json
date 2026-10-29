@@ -1,0 +1,924 @@
+{
+  "id": "street-restricted_zone-normal",
+  "kind": "restricted_zone",
+  "path": "data/road_demo/clips/restricted_zone/normal.mp4",
+  "sha256": "fbfc7f1d22ba01fd79ffa5b38f4bc357d658412771e92dafaf8d14c51b750b73",
+  "status": "rule-based, demo-tuned, not measured",
+  "purpose": "initial tuning pair",
+  "model_settings": {
+    "path": "data/road_demo/clips/restricted_zone/normal.mp4",
+    "sha256": "fbfc7f1d22ba01fd79ffa5b38f4bc357d658412771e92dafaf8d14c51b750b73",
+    "models": {
+      "objects": "31e20dde3def09e2cf938c7be6fe23d9150bbbe503982af13345706515f2ef95",
+      "pose": "c6fa93dd1ee4a2c18c900a45c1d864a1c6f7aba75d84f91648a30b7fb641d212"
+    },
+    "pose": false,
+    "imgsz": 640,
+    "sample_fps": 5.0,
+    "max_seconds": null,
+    "adapter_version": 1
+  },
+  "alarm_seconds": [],
+  "samples": [
+    {
+      "seconds": 0.0,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 0.2,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 0.4,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 0.6,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 0.8,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 1.0,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 1.2,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 1.4,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 1.6,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 1.8,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 2.0,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 2.2,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 2.4,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 2.6,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 2.8,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 3.0,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 3.2,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 3.4,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 3.6,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 3.8,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 4.0,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 4.2,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 4.4,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 4.6,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 4.8,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 5.0,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 5.2,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 5.4,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 5.6,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 5.8,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 6.0,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 6.2,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 6.4,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 6.6,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 6.8,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 7.0,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 7.2,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 7.4,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 7.6,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 7.8,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 8.0,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 8.2,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 8.4,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 8.6,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 8.8,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 9.0,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 9.2,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 9.4,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 9.6,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 9.8,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 10.0,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 10.2,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 10.4,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 10.6,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 10.8,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 11.0,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 11.2,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 11.4,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 11.6,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 11.8,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 12.0,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 12.2,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 12.4,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 12.6,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 12.8,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 13.0,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 13.2,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 13.4,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 13.6,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 13.8,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 14.0,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 14.2,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 14.4,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 14.6,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 14.8,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 15.0,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 15.2,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 15.4,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 15.6,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 15.8,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 16.0,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 16.2,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 16.4,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 16.6,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 16.8,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 17.0,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 17.2,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 17.4,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 17.6,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 17.8,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 18.0,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 18.2,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 18.4,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 18.6,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 18.8,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 19.0,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 19.2,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 19.4,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 19.6,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    },
+    {
+      "seconds": 19.8,
+      "kind": "restricted_zone",
+      "index": 0.0,
+      "alarm": false,
+      "reason": "Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": []
+    }
+  ]
+}

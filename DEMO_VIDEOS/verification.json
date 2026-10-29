@@ -1,0 +1,126 @@
+{
+  "checked_at_utc": "2026-10-21T15:55:39.159085+00:00",
+  "model_versions": {
+    "accident": "accident.pt:2c75218e3acc597b93310a13af94b3472eb43e8bee852d81f3eefcbc9612f456",
+    "fight": "detector:46deb81202325dd2094fea7a0b3fdfc6e23eaa27d90ab347d837c8d162b5f096;classifier:933c7163415cc8cf5fe763009f90b2e8aa1d42b010cec469918441f1e949143b",
+    "objects": "yolov8n:31e20dde3def09e2cf938c7be6fe23d9150bbbe503982af13345706515f2ef95",
+    "pose": "yolov8n-pose:c6fa93dd1ee4a2c18c900a45c1d864a1c6f7aba75d84f91648a30b7fb641d212"
+  },
+  "note": "Full-file replay of each demo file through the unchanged road-video check. Development clips; not an accuracy test.",
+  "results": [
+    {
+      "file": "accident/accident_INCIDENT_t-bone.mp4",
+      "sha256": "5bd9ce9b734dcc9b0eda0fb2f0dc98684748a3149907dd79c0ce2a3323ee31dc",
+      "role": "incident",
+      "status": "Replay complete",
+      "duration_seconds": 5.96,
+      "alarms": [
+        {
+          "category": "Suspected accident",
+          "seconds": 1.28
+        }
+      ],
+      "possible_weapon_candidates_seconds": null,
+      "profile": {
+        "wrong_way_enabled": false,
+        "stalled_enabled": false,
+        "direction": "Down",
+        "lane": [
+          0.1,
+          0.1,
+          0.9,
+          0.95
+        ]
+      }
+    },
+    {
+      "file": "accident/accident_NORMAL_traffic.mp4",
+      "sha256": "ac81100d9310bd4e9c02bc0b13b6492781d009742ced347766b2601be3c44ad4",
+      "role": "normal",
+      "status": "Replay complete",
+      "duration_seconds": 21.52,
+      "alarms": [],
+      "possible_weapon_candidates_seconds": null,
+      "profile": {
+        "wrong_way_enabled": true,
+        "stalled_enabled": true,
+        "direction": "Down",
+        "lane": [
+          0.05,
+          0.3,
+          0.43,
+          0.95
+        ]
+      }
+    },
+    {
+      "file": "wrong_way/wrong_way_INCIDENT_roundabout.mp4",
+      "sha256": "175b6875d403e52893fd1cb0cdef0136fbc6778fcc1ab174535f2b4260b308c2",
+      "role": "incident",
+      "status": "Replay complete",
+      "duration_seconds": 18.8,
+      "alarms": [
+        {
+          "category": "wrong way candidate",
+          "seconds": 15.73
+        }
+      ],
+      "possible_weapon_candidates_seconds": null,
+      "profile": {
+        "wrong_way_enabled": true,
+        "stalled_enabled": false,
+        "direction": "Right",
+        "lane": [
+          0.38,
+          0.42,
+          0.6,
+          0.56
+        ]
+      }
+    },
+    {
+      "file": "wrong_way/wrong_way_NORMAL_traffic.mp4",
+      "sha256": "f1fb78b80c67f9185c91f7ce280e42e2c923810646172b7cf2fe90ea998e0062",
+      "role": "normal",
+      "status": "Replay complete",
+      "duration_seconds": 42.542500000000004,
+      "alarms": [],
+      "possible_weapon_candidates_seconds": null,
+      "profile": {
+        "wrong_way_enabled": true,
+        "stalled_enabled": true,
+        "direction": "Down",
+        "lane": [
+          0.1,
+          0.55,
+          0.43,
+          0.96
+        ]
+      }
+    },
+    {
+      "file": "EXPERIMENTAL_possible_weapon/EXPERIMENTAL_handgun_shop_robbery.avi",
+      "sha256": "eaa2fb25c437c3d5cb3538dafae0101f9f544b2ac35f7e729fc813dc329b47f8",
+      "role": "experimental",
+      "status": "Replay complete",
+      "duration_seconds": 7.633333333333334,
+      "alarms": [],
+      "possible_weapon_candidates_seconds": [
+        1.2,
+        4.2,
+        6.9
+      ],
+      "profile": {
+        "wrong_way_enabled": false,
+        "stalled_enabled": false,
+        "direction": "Down",
+        "lane": [
+          0.1,
+          0.1,
+          0.9,
+          0.95
+        ]
+      }
+    }
+  ]
+}

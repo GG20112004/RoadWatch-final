@@ -1,0 +1,107 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{font:14px system-ui,sans-serif;color:#16243a;margin:4px;background:transparent}
+button{border:1px solid #bac6d9;border-radius:8px;padding:9px 13px;margin:0 7px 8px 0;background:#fff;color:#16243a;cursor:pointer}
+button:focus-visible{outline:3px solid #14b8a6} small{display:block;color:#60718b} #status{margin:2px 0 7px}
+#status.alerting{color:#a31323;font-weight:700}
+#banner{display:none;background:#b3121f;color:#fff;border-radius:8px;padding:10px 13px;margin:0 0 8px;font-weight:700;font-size:15px}
+#banner.show{display:block} #banner small{color:#ffe3e5;font-weight:400}
+button[aria-pressed=true]{background:#16243a;color:#fff;border-color:#16243a}
+</style></head><body>
+<div id="banner" role="alert"></div>
+<span role="group" aria-label="Alarm sound"><button id="enable" aria-pressed="false">🔊 Sound on</button><button id="mute" aria-pressed="true">🔇 Sound off</button></span><button id="test">Test sound</button><button id="silence">Silence alarm</button>
+<label>Volume <input id="volume" aria-label="Alarm volume" type="range" min="0" max="0.7" step="0.02" value="0.3"></label>
+<div id="status" role="status" aria-live="polite">Sound off. Click Sound on to hear new candidates (browsers block audio until you click).</div>
+<small>Confirmed candidates show a red banner and, with Sound on, a continuous siren until Silence alarm or Sound off. Keep this page open. No emergency calls.</small>
+<script>
+let audio=null,enabled=false,seen=new Set(),initialized=false,renderCount=0,toneCount=0;
+let activeAlarm=null,latched=false,activation=0;
+const status=document.getElementById('status'),banner=document.getElementById('banner');
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+function height(){send('streamlit:setFrameHeight',{height:banner&&banner.classList.contains('show')?205:145})}
+function showBanner(alert){
+  // Visual alarm works even when sound is off or blocked by the browser.
+  if(!banner)return;
+  const when=new Date().toLocaleTimeString();
+  banner.innerHTML=`🚨 ALARM: ${esc(alert.category||'Candidate')} · ${esc(alert.camera||'source')} <small>at ${esc(when)} · needs review · click Silence alarm to clear</small>`;
+  banner.classList.add('show');height();
+}
+function hideBanner(){if(banner&&banner.classList.contains('show')){banner.classList.remove('show');height()}}
+function pressed(){for(const [id,on] of [['enable',enabled],['mute',!enabled]]){const b=document.getElementById(id);if(b&&b.setAttribute)b.setAttribute('aria-pressed',String(on))}}
+function send(type,data={}){window.parent.postMessage({isStreamlitMessage:true,type,...data},'*')}
+function publish(){pressed();send('streamlit:setComponentValue',{value:{enabled,latched,renderCount,toneCount,status:status.textContent},dataType:'json'})}
+function remember(alerts){for(const a of alerts)seen.add(a.id);while(seen.size>256)seen.delete(seen.values().next().value)}
+async function unlock(){
+  if(!audio){
+    audio=new (window.AudioContext||window.webkitAudioContext)();
+    audio.onstatechange=()=>{
+      if(latched&&audio.state!=='running'){
+        status.textContent='Alarm remains active, but browser audio is paused. Click Enable alarm sound to resume.';publish();
+      }
+    };
+  }
+  await audio.resume();if(audio.state!=='running')throw Error('blocked');
+}
+function stopAlarm(){
+  latched=false;
+  status.classList.remove('alerting');
+  if(!activeAlarm)return;
+  for(const osc of activeAlarm.oscillators){try{osc.stop()}catch(e){}osc.disconnect()}
+  for(const node of activeAlarm.nodes)node.disconnect();
+  activeAlarm=null;
+}
+function tones(){
+  if(!audio||audio.state!=='running')throw Error('blocked');
+  if(activeAlarm)return; // New events update the message; never stack sirens.
+  const master=audio.createGain();master.connect(audio.destination);
+  const now=audio.currentTime,volume=Number(document.getElementById('volume').value);
+  master.gain.setValueAtTime(volume,now);
+  // Audio-rate modulation runs continuously, without a browser timer to end
+  // playback or gaps when dashboard refreshes/background timers are delayed.
+  const carrier=audio.createOscillator(),pitch=audio.createOscillator(),pulse=audio.createOscillator();
+  const pitchDepth=audio.createGain(),envelope=audio.createGain(),pulseDepth=audio.createGain();
+  carrier.type='triangle';carrier.frequency.setValueAtTime(950,now);
+  pitch.type='triangle';pitch.frequency.setValueAtTime(1/.44,now);pitchDepth.gain.setValueAtTime(300,now);
+  pitch.connect(pitchDepth);pitchDepth.connect(carrier.frequency);
+  pulse.type='sine';pulse.frequency.setValueAtTime(2/.44,now);pulseDepth.gain.setValueAtTime(.35,now);
+  envelope.gain.setValueAtTime(.65,now);pulse.connect(pulseDepth);pulseDepth.connect(envelope.gain);
+  carrier.connect(envelope);envelope.connect(master);
+  const oscillators=[carrier,pitch,pulse];
+  for(const osc of oscillators)osc.start(now);
+  activeAlarm={master,oscillators,nodes:[master,pitchDepth,envelope,pulseDepth]};latched=true;
+  status.classList.add('alerting');toneCount++;
+}
+document.getElementById('volume').oninput=()=>{
+  if(activeAlarm&&audio)activeAlarm.master.gain.setTargetAtTime(Number(document.getElementById('volume').value),audio.currentTime,.03);
+};
+document.getElementById('enable').onclick=async()=>{
+  const attempt=++activation;
+  try{await unlock();if(attempt!==activation)return;enabled=true;if(latched)tones();status.textContent=latched?'Alarm sounding — click Silence alarm to stop.':'Sound enabled for new live candidates.';publish()}
+  catch(e){if(attempt!==activation)return;enabled=false;status.textContent='Browser blocked audio. Click Test sound or allow audio for this page.';publish()}
+};
+document.getElementById('test').onclick=async()=>{
+  const attempt=++activation;
+  try{await unlock();if(attempt!==activation)return;const wasLatched=latched,pending=latched&&!activeAlarm;tones();if(!wasLatched){status.textContent='Continuous siren test — click Silence alarm to stop. Automatic alerts '+(enabled?'enabled.':'remain off.')}else if(pending){status.textContent='Alarm sounding — click Silence alarm to stop.'}publish()}
+  catch(e){if(attempt!==activation)return;status.textContent='Browser blocked audio; check this page’s audio permissions.';publish()}
+};
+document.getElementById('silence').onclick=()=>{
+  activation++;stopAlarm();hideBanner();status.textContent=enabled?'Alarm silenced. Armed for new confirmed candidates.':'Alarm silenced. Automatic sound is off.';publish();
+};
+document.getElementById('mute').onclick=()=>{activation++;enabled=false;stopAlarm();if(audio)audio.suspend();status.textContent='Sound off. New candidates still show the red banner.';publish()};
+window.addEventListener('message',event=>{
+  if(event.source!==window.parent||event.data?.type!=='streamlit:render')return;
+  renderCount++;
+  const alerts=event.data.args.alerts||[];
+  const fresh=initialized?alerts.filter(a=>!seen.has(a.id)):[];
+  remember(alerts);initialized=true;
+  if(fresh.length)showBanner(fresh[fresh.length-1]);
+  if(fresh.length&&enabled){
+    const latest=fresh[fresh.length-1];
+    try{tones();status.textContent=`Live alert: ${latest.camera} · ${latest.category}. Siren stays on until silenced. Needs review.`}
+    catch(e){latched=true;enabled=false;status.classList.add('alerting');status.textContent='Alarm pending: browser audio is paused. Click Enable alarm sound to resume, or Silence alarm to dismiss.'}
+    publish();
+  }
+  height();
+});
+send('streamlit:componentReady',{apiVersion:1});
+send('streamlit:setFrameHeight',{height:145});
+</script></body></html>

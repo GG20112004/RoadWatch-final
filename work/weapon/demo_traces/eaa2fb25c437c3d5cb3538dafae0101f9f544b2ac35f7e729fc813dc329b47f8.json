@@ -1,0 +1,1010 @@
+{
+ "source_sha256": "eaa2fb25c437c3d5cb3538dafae0101f9f544b2ac35f7e729fc813dc329b47f8",
+ "model": "possible-weapon-yolov8n:07945f8642432db2ac23e7655e745b63932a7292737e8dcec88f0c16542426bb",
+ "threshold": 0.3,
+ "sample_rate_per_second": 10.0,
+ "fps": 30.0,
+ "decoded_frames": 229,
+ "samples": [
+  {
+   "seconds": 0.0,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 0.1,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 0.2,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 0.3,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 0.4,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 0.5,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 0.6,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 0.7,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 0.8,
+   "score": 0.4626,
+   "confirmed": false,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.628,
+      0.4901,
+      0.6618,
+      0.5521
+     ],
+     "score": 0.46263521909713745
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.7709,
+      0.9637,
+      0.7958,
+      1.0
+     ],
+     "score": 0.3045967221260071
+    }
+   ]
+  },
+  {
+   "seconds": 0.9,
+   "score": 0.4423,
+   "confirmed": true,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.621,
+      0.494,
+      0.6575,
+      0.5561
+     ],
+     "score": 0.44233840703964233
+    }
+   ]
+  },
+  {
+   "seconds": 1.0,
+   "score": 0.4598,
+   "confirmed": true,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.6143,
+      0.496,
+      0.6449,
+      0.5594
+     ],
+     "score": 0.45982056856155396
+    }
+   ]
+  },
+  {
+   "seconds": 1.1,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 1.2,
+   "score": 0.7116,
+   "confirmed": false,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5987,
+      0.5491,
+      0.6282,
+      0.5983
+     ],
+     "score": 0.7115970849990845
+    }
+   ]
+  },
+  {
+   "seconds": 1.3,
+   "score": 0.5993,
+   "confirmed": true,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5936,
+      0.5548,
+      0.6264,
+      0.6065
+     ],
+     "score": 0.599282443523407
+    }
+   ]
+  },
+  {
+   "seconds": 1.4,
+   "score": 0.4713,
+   "confirmed": true,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5943,
+      0.5463,
+      0.6266,
+      0.6005
+     ],
+     "score": 0.471298485994339
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.7736,
+      0.963,
+      0.795,
+      1.0
+     ],
+     "score": 0.3109201192855835
+    }
+   ]
+  },
+  {
+   "seconds": 1.5,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 1.6,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 1.7,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 1.8,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 1.9,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 2.0,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 2.1,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 2.2,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 2.3,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 2.4,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 2.5,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 2.6,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 2.7,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 2.8,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 2.9,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 3.0,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 3.1,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 3.2,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 3.3,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 3.4,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 3.5,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 3.6,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 3.7,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 3.8,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 3.9,
+   "score": 0.3212,
+   "confirmed": false,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.6385,
+      0.6163,
+      0.6576,
+      0.6861
+     ],
+     "score": 0.32120347023010254
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.6733,
+      0.9484,
+      0.7271,
+      0.9982
+     ],
+     "score": 0.315944105386734
+    }
+   ]
+  },
+  {
+   "seconds": 4.0,
+   "score": 0.3818,
+   "confirmed": true,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.6759,
+      0.9523,
+      0.7265,
+      1.0
+     ],
+     "score": 0.38183534145355225
+    }
+   ]
+  },
+  {
+   "seconds": 4.1,
+   "score": 0.3929,
+   "confirmed": true,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.6588,
+      0.9472,
+      0.6977,
+      0.9982
+     ],
+     "score": 0.3929336965084076
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.662,
+      0.9475,
+      0.7205,
+      0.9989
+     ],
+     "score": 0.31345075368881226
+    }
+   ]
+  },
+  {
+   "seconds": 4.2,
+   "score": 0.4756,
+   "confirmed": true,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.7074,
+      0.9095,
+      0.7507,
+      0.9766
+     ],
+     "score": 0.4755740165710449
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.6627,
+      0.9471,
+      0.7184,
+      1.0
+     ],
+     "score": 0.4649777114391327
+    }
+   ]
+  },
+  {
+   "seconds": 4.3,
+   "score": 0.4919,
+   "confirmed": true,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.6777,
+      0.8983,
+      0.7477,
+      0.9595
+     ],
+     "score": 0.4919399917125702
+    }
+   ]
+  },
+  {
+   "seconds": 4.4,
+   "score": 0.3167,
+   "confirmed": true,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.6806,
+      0.9026,
+      0.7462,
+      0.9478
+     ],
+     "score": 0.3166824281215668
+    }
+   ]
+  },
+  {
+   "seconds": 4.5,
+   "score": 0.47,
+   "confirmed": true,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.6778,
+      0.8991,
+      0.746,
+      0.9528
+     ],
+     "score": 0.47003883123397827
+    }
+   ]
+  },
+  {
+   "seconds": 4.6,
+   "score": 0.5283,
+   "confirmed": true,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.6783,
+      0.9009,
+      0.7462,
+      0.9496
+     ],
+     "score": 0.528337836265564
+    }
+   ]
+  },
+  {
+   "seconds": 4.7,
+   "score": 0.4615,
+   "confirmed": true,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.6771,
+      0.9009,
+      0.7455,
+      0.9544
+     ],
+     "score": 0.46154433488845825
+    }
+   ]
+  },
+  {
+   "seconds": 4.8,
+   "score": 0.5449,
+   "confirmed": true,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.6786,
+      0.9026,
+      0.7478,
+      0.9504
+     ],
+     "score": 0.5449267625808716
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.6929,
+      0.907,
+      0.7494,
+      0.9545
+     ],
+     "score": 0.3859734535217285
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.7388,
+      0.6614,
+      0.7793,
+      0.7135
+     ],
+     "score": 0.33258235454559326
+    }
+   ]
+  },
+  {
+   "seconds": 4.9,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 5.0,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 5.1,
+   "score": 0.4814,
+   "confirmed": false,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.6816,
+      0.9013,
+      0.7475,
+      0.9546
+     ],
+     "score": 0.48135024309158325
+    }
+   ]
+  },
+  {
+   "seconds": 5.2,
+   "score": 0.4231,
+   "confirmed": true,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.686,
+      0.9015,
+      0.7502,
+      0.9465
+     ],
+     "score": 0.42311787605285645
+    }
+   ]
+  },
+  {
+   "seconds": 5.3,
+   "score": 0.3801,
+   "confirmed": true,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.6806,
+      0.8985,
+      0.7484,
+      0.9496
+     ],
+     "score": 0.3801219165325165
+    }
+   ]
+  },
+  {
+   "seconds": 5.4,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 5.5,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 5.6,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 5.7,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 5.8,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 5.9,
+   "score": 0.3676,
+   "confirmed": false,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.7409,
+      0.6655,
+      0.7774,
+      0.7321
+     ],
+     "score": 0.36756664514541626
+    }
+   ]
+  },
+  {
+   "seconds": 6.0,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 6.1,
+   "score": 0.6827,
+   "confirmed": false,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5079,
+      0.5597,
+      0.5637,
+      0.6351
+     ],
+     "score": 0.6827449798583984
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.7372,
+      0.6607,
+      0.7701,
+      0.7305
+     ],
+     "score": 0.38771113753318787
+    }
+   ]
+  },
+  {
+   "seconds": 6.2,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 6.3,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  },
+  {
+   "seconds": 6.4,
+   "score": 0.3432,
+   "confirmed": false,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.4711,
+      0.5062,
+      0.5323,
+      0.5739
+     ],
+     "score": 0.3432384133338928
+    }
+   ]
+  },
+  {
+   "seconds": 6.5,
+   "score": 0.5668,
+   "confirmed": true,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.4621,
+      0.4801,
+      0.5163,
+      0.551
+     ],
+     "score": 0.5668194890022278
+    }
+   ]
+  },
+  {
+   "seconds": 6.6,
+   "score": 0.3852,
+   "confirmed": true,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.4564,
+      0.4682,
+      0.5135,
+      0.5402
+     ],
+     "score": 0.3852311074733734
+    }
+   ]
+  },
+  {
+   "seconds": 6.7,
+   "score": 0.7111,
+   "confirmed": true,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.4521,
+      0.4598,
+      0.5057,
+      0.5307
+     ],
+     "score": 0.7110785841941833
+    }
+   ]
+  },
+  {
+   "seconds": 6.8,
+   "score": 0.6068,
+   "confirmed": true,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.4478,
+      0.4619,
+      0.5018,
+      0.529
+     ],
+     "score": 0.6068024635314941
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5846,
+      0.706,
+      0.6279,
+      0.7707
+     ],
+     "score": 0.3224567174911499
+    }
+   ]
+  },
+  {
+   "seconds": 6.9,
+   "score": 0.7284,
+   "confirmed": true,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.4432,
+      0.4618,
+      0.4963,
+      0.539
+     ],
+     "score": 0.7284327745437622
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.4487,
+      0.8759,
+      0.5107,
+      0.9898
+     ],
+     "score": 0.34361356496810913
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.3996,
+      0.9128,
+      0.462,
+      1.0
+     ],
+     "score": 0.30881014466285706
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5837,
+      0.7064,
+      0.6325,
+      0.782
+     ],
+     "score": 0.3077336549758911
+    }
+   ]
+  },
+  {
+   "seconds": 7.0,
+   "score": 0.6409,
+   "confirmed": true,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.441,
+      0.4726,
+      0.4961,
+      0.5471
+     ],
+     "score": 0.6408683657646179
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.4017,
+      0.9142,
+      0.4622,
+      1.0
+     ],
+     "score": 0.5504558682441711
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.4491,
+      0.8771,
+      0.5105,
+      0.989
+     ],
+     "score": 0.3778074085712433
+    }
+   ]
+  },
+  {
+   "seconds": 7.1,
+   "score": 0.626,
+   "confirmed": true,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.4343,
+      0.4853,
+      0.4927,
+      0.5652
+     ],
+     "score": 0.6260454058647156
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.4013,
+      0.9157,
+      0.4603,
+      1.0
+     ],
+     "score": 0.4376370310783386
+    }
+   ]
+  },
+  {
+   "seconds": 7.2,
+   "score": 0.6005,
+   "confirmed": true,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.4329,
+      0.492,
+      0.4888,
+      0.5662
+     ],
+     "score": 0.600505530834198
+    }
+   ]
+  },
+  {
+   "seconds": 7.3,
+   "score": 0.6622,
+   "confirmed": true,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.4308,
+      0.4927,
+      0.485,
+      0.566
+     ],
+     "score": 0.6622467637062073
+    }
+   ]
+  },
+  {
+   "seconds": 7.4,
+   "score": 0.5887,
+   "confirmed": true,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.4284,
+      0.4968,
+      0.4875,
+      0.5738
+     ],
+     "score": 0.5886799693107605
+    }
+   ]
+  },
+  {
+   "seconds": 7.5,
+   "score": 0.3404,
+   "confirmed": true,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.4222,
+      0.5384,
+      0.4853,
+      0.6086
+     ],
+     "score": 0.34038764238357544
+    }
+   ]
+  },
+  {
+   "seconds": 7.6,
+   "score": 0.0,
+   "confirmed": false,
+   "boxes": []
+  }
+ ],
+ "candidates": [
+  {
+   "clock": 0.9,
+   "score": 0.4423
+  },
+  {
+   "clock": 1.3,
+   "score": 0.5993
+  },
+  {
+   "clock": 4.0,
+   "score": 0.3818
+  },
+  {
+   "clock": 5.2,
+   "score": 0.4231
+  },
+  {
+   "clock": 6.5,
+   "score": 0.5668
+  }
+ ],
+ "first_box_seconds": 0.8,
+ "first_confirmed_seconds": 0.9,
+ "rule": "confirmed = boxes in this and the previous sample (2 in a row); candidate at the 2nd sample"
+}

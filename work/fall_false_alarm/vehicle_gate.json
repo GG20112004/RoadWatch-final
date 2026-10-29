@@ -1,0 +1,155 @@
+{
+  "rule": "accident box must overlap a yolov8n vehicle (classes [1, 2, 3, 5, 7], conf >= 0.25); alarm = two consecutive samples >= 0.60 (unchanged)",
+  "tad_validation_windows": 247,
+  "tad_validation": {
+    "accident.pt as deployed": {
+      "tp": 1,
+      "fp": 1,
+      "tn": 86,
+      "fn": 159,
+      "precision": 0.5,
+      "recall": 0.006,
+      "f1": 0.012
+    },
+    "with vehicle gate": {
+      "tp": 1,
+      "fp": 1,
+      "tn": 86,
+      "fn": 159,
+      "precision": 0.5,
+      "recall": 0.006,
+      "f1": 0.012
+    }
+  },
+  "library_dev_clips": [
+    {
+      "clip": "street-accident-incident",
+      "reference_role": "incident",
+      "raw_alarm": true,
+      "gated_alarm": true,
+      "raw_peak": 0.635,
+      "gated_peak": 0.635
+    },
+    {
+      "clip": "street-accident-normal",
+      "reference_role": "normal",
+      "raw_alarm": false,
+      "gated_alarm": false,
+      "raw_peak": 0.0,
+      "gated_peak": 0.0
+    },
+    {
+      "clip": "street-fight-incident",
+      "reference_role": "incident",
+      "raw_alarm": false,
+      "gated_alarm": false,
+      "raw_peak": 0.415,
+      "gated_peak": 0.415
+    },
+    {
+      "clip": "street-fight-normal",
+      "reference_role": "normal",
+      "raw_alarm": false,
+      "gated_alarm": false,
+      "raw_peak": 0.186,
+      "gated_peak": 0.0
+    },
+    {
+      "clip": "street-fall-incident",
+      "reference_role": "incident",
+      "raw_alarm": true,
+      "gated_alarm": false,
+      "raw_peak": 0.768,
+      "gated_peak": 0.546
+    },
+    {
+      "clip": "street-fall-normal",
+      "reference_role": "normal",
+      "raw_alarm": true,
+      "gated_alarm": false,
+      "raw_peak": 0.77,
+      "gated_peak": 0.449
+    },
+    {
+      "clip": "street-wrong_way-incident",
+      "reference_role": "incident",
+      "raw_alarm": false,
+      "gated_alarm": false,
+      "raw_peak": 0.626,
+      "gated_peak": 0.626
+    },
+    {
+      "clip": "street-wrong_way-normal",
+      "reference_role": "normal",
+      "raw_alarm": false,
+      "gated_alarm": false,
+      "raw_peak": 0.0,
+      "gated_peak": 0.0
+    },
+    {
+      "clip": "street-stopped_vehicle-incident",
+      "reference_role": "incident",
+      "raw_alarm": false,
+      "gated_alarm": false,
+      "raw_peak": 0.242,
+      "gated_peak": 0.242
+    },
+    {
+      "clip": "street-stopped_vehicle-normal",
+      "reference_role": "normal",
+      "raw_alarm": false,
+      "gated_alarm": false,
+      "raw_peak": 0.177,
+      "gated_peak": 0.0
+    },
+    {
+      "clip": "street-crowd_risk-incident",
+      "reference_role": "incident",
+      "raw_alarm": false,
+      "gated_alarm": false,
+      "raw_peak": 0.156,
+      "gated_peak": 0.0
+    },
+    {
+      "clip": "street-crowd_risk-normal",
+      "reference_role": "normal",
+      "raw_alarm": false,
+      "gated_alarm": false,
+      "raw_peak": 0.159,
+      "gated_peak": 0.137
+    },
+    {
+      "clip": "street-restricted_zone-incident",
+      "reference_role": "incident",
+      "raw_alarm": false,
+      "gated_alarm": false,
+      "raw_peak": 0.0,
+      "gated_peak": 0.0
+    },
+    {
+      "clip": "street-restricted_zone-normal",
+      "reference_role": "normal",
+      "raw_alarm": false,
+      "gated_alarm": false,
+      "raw_peak": 0.0,
+      "gated_peak": 0.0
+    },
+    {
+      "clip": "street-mugging-incident",
+      "reference_role": "incident",
+      "raw_alarm": false,
+      "gated_alarm": false,
+      "raw_peak": 0.564,
+      "gated_peak": 0.312
+    },
+    {
+      "clip": "street-mugging-normal",
+      "reference_role": "normal",
+      "raw_alarm": false,
+      "gated_alarm": false,
+      "raw_peak": 0.363,
+      "gated_peak": 0.363
+    }
+  ],
+  "note": "Frozen accident test not used. accident.pt is the existing third-party model; its training data and TAD overlap are unknown, so TAD numbers are indicative only."
+}

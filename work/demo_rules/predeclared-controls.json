@@ -1,0 +1,274 @@
+{
+  "restricted_zone": [
+    {
+      "id": "street-mugging-normal",
+      "anomaly": "mugging",
+      "title": "Attempted roadside bag robbery",
+      "role": "normal",
+      "path": "data/road_demo/clips/mugging/normal.mp4",
+      "sha256": "0b41d067bfd665f8410392f219c8cb1c5b5629f21804a194eee5c46524a083ca",
+      "labels": {
+        "mugging": false
+      },
+      "reference_status": "target-specific normal comparison",
+      "label_basis": "Pre-event roadside pedestrians and motorcycles; no bag-grabbing observed in this excerpt.",
+      "limitation": "Manual-review example. There is no dedicated mugging classifier in the project. A fight alert cannot establish theft or motive.",
+      "duration_seconds": 22.0,
+      "fps": 30.0,
+      "frames": 660,
+      "size": [
+        320,
+        240
+      ],
+      "bytes": 217648,
+      "source_path": "data/road_demo/sources/Robbery032_x264.mp4",
+      "source_sha256": "a7ee61b7a16d99481c8b68cf6197071e2fb0d379df88ec04679682b2268549a4",
+      "source_group": "Robbery032_x264.mp4",
+      "source_url": "https://huggingface.co/datasets/mteb/ucf-crime/resolve/8d783bb55269300114f9773a3c068b48a4940e4a/videos/Robbery/Robbery032_x264.mp4",
+      "source_interval_seconds": [
+        0,
+        22
+      ],
+      "transcoding": "H.264 MP4, audio removed, width at most 960; full scene retained; 30 FPS",
+      "reviewer": "AI-assisted sampled-frame visual review and publisher annotations; not a human adjudicated benchmark",
+      "use": "Curated development demonstration; training overlap unknown; not held-out evaluation",
+      "detection_route": "Preview/reference only in this library; scene rules need camera-specific configuration",
+      "receipt": {
+        "url": "https://huggingface.co/datasets/mteb/ucf-crime/resolve/8d783bb55269300114f9773a3c068b48a4940e4a/videos/Robbery/Robbery032_x264.mp4",
+        "revision": "8d783bb55269300114f9773a3c068b48a4940e4a",
+        "sha256": "a7ee61b7a16d99481c8b68cf6197071e2fb0d379df88ec04679682b2268549a4",
+        "bytes": 26951081,
+        "source_dataset": "UCF-Crime; public mteb mirror",
+        "annotation_dataset": "UCA CVPR 2024",
+        "reuse": "Educational local research copy; original heterogeneous source-video rights not inferred from mirror license"
+      }
+    },
+    {
+      "id": "extra-TUD-Crossing",
+      "path": "data/external/mot15_tud_pedestrians/raw/TUD-Crossing-raw.mp4",
+      "max_seconds": 12
+    }
+  ],
+  "stopped_vehicle": [
+    {
+      "id": "street-accident-normal",
+      "anomaly": "accident",
+      "title": "Road accident",
+      "role": "normal",
+      "path": "data/road_demo/clips/accident/normal.mp4",
+      "sha256": "7ad23d654c03e3bf27a019f9e7c4f3c3012c073a2b619299bdb6a7e428e9bb28",
+      "labels": {
+        "accident": false
+      },
+      "reference_status": "target-specific normal comparison",
+      "label_basis": "Previously human-reviewed ordinary road traffic; no collision observed in this excerpt.",
+      "limitation": "",
+      "duration_seconds": 20.0,
+      "fps": 30.0,
+      "frames": 600,
+      "size": [
+        960,
+        540
+      ],
+      "bytes": 1571541,
+      "source_path": "data/evaluation/traffic-review-01.mp4",
+      "source_sha256": "ac81100d9310bd4e9c02bc0b13b6492781d009742ced347766b2601be3c44ad4",
+      "source_group": "roboflow-supervision:vehicles.mp4",
+      "source_url": "https://media.roboflow.com/supervision/video-examples/vehicles.mp4",
+      "source_interval_seconds": [
+        0,
+        20
+      ],
+      "transcoding": "H.264 MP4, audio removed, width at most 960; full scene retained; 30 FPS",
+      "reviewer": "AI-assisted sampled-frame visual review and publisher annotations; not a human adjudicated benchmark",
+      "use": "Curated development demonstration; training overlap unknown; not held-out evaluation",
+      "detection_route": "Actual anomaly video: accident and fight models",
+      "receipt": {}
+    },
+    {
+      "id": "street-wrong_way-normal",
+      "anomaly": "wrong_way",
+      "title": "Wrong-way road travel",
+      "role": "normal",
+      "path": "data/road_demo/clips/wrong_way/normal.mp4",
+      "sha256": "bb9dda7cf19395581ef099bb1bd8b3a99b3dcb48d13c3e3c9d670d5b3f609760",
+      "labels": {
+        "wrong_way": false
+      },
+      "reference_status": "target-specific normal comparison",
+      "label_basis": "Previously human-reviewed ordinary road traffic; no wrong-way vehicle observed.",
+      "limitation": "Viewing MP4 uses a regular frame clock. Original OTA capture timestamps are irregular; use the original timestamp sidecar for rule evaluation.",
+      "duration_seconds": 20.0,
+      "fps": 30.0,
+      "frames": 600,
+      "size": [
+        960,
+        540
+      ],
+      "bytes": 4486519,
+      "source_path": "data/evaluation/traffic-review-02.mp4",
+      "source_sha256": "f1fb78b80c67f9185c91f7ce280e42e2c923810646172b7cf2fe90ea998e0062",
+      "source_group": "roboflow-supervision:vehicles-2.mp4",
+      "source_url": "https://media.roboflow.com/supervision/video-examples/vehicles-2.mp4",
+      "source_interval_seconds": [
+        0,
+        20
+      ],
+      "transcoding": "H.264 MP4, audio removed, width at most 960; full scene retained; 30 FPS",
+      "reviewer": "AI-assisted sampled-frame visual review and publisher annotations; not a human adjudicated benchmark",
+      "use": "Curated development demonstration; training overlap unknown; not held-out evaluation",
+      "detection_route": "Preview/reference only in this library; scene rules need camera-specific configuration",
+      "receipt": {}
+    }
+  ],
+  "fall": [
+    {
+      "id": "street-fight-normal",
+      "anomaly": "fight",
+      "title": "Street fight",
+      "role": "normal",
+      "path": "data/road_demo/clips/fight/normal.mp4",
+      "sha256": "e0f3398e7d8ad8067d6071c67a834d246e7da87ee10ebc43d624369d1d621aa8",
+      "labels": {
+        "fight": false
+      },
+      "reference_status": "target-specific normal comparison",
+      "label_basis": "Pre-fight street excerpt: motorcycles and pedestrians; no fight observed.",
+      "limitation": "Night footage, small people and occlusion. Fight training overlap is unknown. Shares a source with the crowd proxy.",
+      "duration_seconds": 25.0,
+      "fps": 30.0,
+      "frames": 750,
+      "size": [
+        320,
+        240
+      ],
+      "bytes": 796292,
+      "source_path": "data/road_demo/sources/Fighting027_x264.mp4",
+      "source_sha256": "a4c9d3b0207c6028a55a4d651c1b6b3351a8b0c3d6fe6acf8ebf56342c103519",
+      "source_group": "Fighting027_x264.mp4",
+      "source_url": "https://huggingface.co/datasets/mteb/ucf-crime/resolve/8d783bb55269300114f9773a3c068b48a4940e4a/videos/Fighting/Fighting027_x264.mp4",
+      "source_interval_seconds": [
+        10,
+        35
+      ],
+      "transcoding": "H.264 MP4, audio removed, width at most 960; full scene retained; 30 FPS",
+      "reviewer": "AI-assisted sampled-frame visual review and publisher annotations; not a human adjudicated benchmark",
+      "use": "Curated development demonstration; training overlap unknown; not held-out evaluation",
+      "detection_route": "Actual anomaly video: accident and fight models",
+      "receipt": {
+        "url": "https://huggingface.co/datasets/mteb/ucf-crime/resolve/8d783bb55269300114f9773a3c068b48a4940e4a/videos/Fighting/Fighting027_x264.mp4",
+        "revision": "8d783bb55269300114f9773a3c068b48a4940e4a",
+        "sha256": "a4c9d3b0207c6028a55a4d651c1b6b3351a8b0c3d6fe6acf8ebf56342c103519",
+        "bytes": 33464183,
+        "source_dataset": "UCF-Crime; public mteb mirror",
+        "annotation_dataset": "UCA CVPR 2024",
+        "reuse": "Educational local research copy; original heterogeneous source-video rights not inferred from mirror license"
+      }
+    },
+    {
+      "id": "extra-TUD-Crossing",
+      "path": "data/external/mot15_tud_pedestrians/raw/TUD-Crossing-raw.mp4",
+      "max_seconds": 12
+    }
+  ],
+  "crowd_risk": [
+    {
+      "id": "street-fight-normal",
+      "anomaly": "fight",
+      "title": "Street fight",
+      "role": "normal",
+      "path": "data/road_demo/clips/fight/normal.mp4",
+      "sha256": "e0f3398e7d8ad8067d6071c67a834d246e7da87ee10ebc43d624369d1d621aa8",
+      "labels": {
+        "fight": false
+      },
+      "reference_status": "target-specific normal comparison",
+      "label_basis": "Pre-fight street excerpt: motorcycles and pedestrians; no fight observed.",
+      "limitation": "Night footage, small people and occlusion. Fight training overlap is unknown. Shares a source with the crowd proxy.",
+      "duration_seconds": 25.0,
+      "fps": 30.0,
+      "frames": 750,
+      "size": [
+        320,
+        240
+      ],
+      "bytes": 796292,
+      "source_path": "data/road_demo/sources/Fighting027_x264.mp4",
+      "source_sha256": "a4c9d3b0207c6028a55a4d651c1b6b3351a8b0c3d6fe6acf8ebf56342c103519",
+      "source_group": "Fighting027_x264.mp4",
+      "source_url": "https://huggingface.co/datasets/mteb/ucf-crime/resolve/8d783bb55269300114f9773a3c068b48a4940e4a/videos/Fighting/Fighting027_x264.mp4",
+      "source_interval_seconds": [
+        10,
+        35
+      ],
+      "transcoding": "H.264 MP4, audio removed, width at most 960; full scene retained; 30 FPS",
+      "reviewer": "AI-assisted sampled-frame visual review and publisher annotations; not a human adjudicated benchmark",
+      "use": "Curated development demonstration; training overlap unknown; not held-out evaluation",
+      "detection_route": "Actual anomaly video: accident and fight models",
+      "receipt": {
+        "url": "https://huggingface.co/datasets/mteb/ucf-crime/resolve/8d783bb55269300114f9773a3c068b48a4940e4a/videos/Fighting/Fighting027_x264.mp4",
+        "revision": "8d783bb55269300114f9773a3c068b48a4940e4a",
+        "sha256": "a4c9d3b0207c6028a55a4d651c1b6b3351a8b0c3d6fe6acf8ebf56342c103519",
+        "bytes": 33464183,
+        "source_dataset": "UCF-Crime; public mteb mirror",
+        "annotation_dataset": "UCA CVPR 2024",
+        "reuse": "Educational local research copy; original heterogeneous source-video rights not inferred from mirror license"
+      }
+    },
+    {
+      "id": "extra-MOT17-08",
+      "path": "data/external/mot17_street_pedestrians/raw/MOT17-08-DPM-raw.mp4",
+      "max_seconds": 12
+    }
+  ],
+  "mugging": [
+    {
+      "id": "street-fight-normal",
+      "anomaly": "fight",
+      "title": "Street fight",
+      "role": "normal",
+      "path": "data/road_demo/clips/fight/normal.mp4",
+      "sha256": "e0f3398e7d8ad8067d6071c67a834d246e7da87ee10ebc43d624369d1d621aa8",
+      "labels": {
+        "fight": false
+      },
+      "reference_status": "target-specific normal comparison",
+      "label_basis": "Pre-fight street excerpt: motorcycles and pedestrians; no fight observed.",
+      "limitation": "Night footage, small people and occlusion. Fight training overlap is unknown. Shares a source with the crowd proxy.",
+      "duration_seconds": 25.0,
+      "fps": 30.0,
+      "frames": 750,
+      "size": [
+        320,
+        240
+      ],
+      "bytes": 796292,
+      "source_path": "data/road_demo/sources/Fighting027_x264.mp4",
+      "source_sha256": "a4c9d3b0207c6028a55a4d651c1b6b3351a8b0c3d6fe6acf8ebf56342c103519",
+      "source_group": "Fighting027_x264.mp4",
+      "source_url": "https://huggingface.co/datasets/mteb/ucf-crime/resolve/8d783bb55269300114f9773a3c068b48a4940e4a/videos/Fighting/Fighting027_x264.mp4",
+      "source_interval_seconds": [
+        10,
+        35
+      ],
+      "transcoding": "H.264 MP4, audio removed, width at most 960; full scene retained; 30 FPS",
+      "reviewer": "AI-assisted sampled-frame visual review and publisher annotations; not a human adjudicated benchmark",
+      "use": "Curated development demonstration; training overlap unknown; not held-out evaluation",
+      "detection_route": "Actual anomaly video: accident and fight models",
+      "receipt": {
+        "url": "https://huggingface.co/datasets/mteb/ucf-crime/resolve/8d783bb55269300114f9773a3c068b48a4940e4a/videos/Fighting/Fighting027_x264.mp4",
+        "revision": "8d783bb55269300114f9773a3c068b48a4940e4a",
+        "sha256": "a4c9d3b0207c6028a55a4d651c1b6b3351a8b0c3d6fe6acf8ebf56342c103519",
+        "bytes": 33464183,
+        "source_dataset": "UCF-Crime; public mteb mirror",
+        "annotation_dataset": "UCA CVPR 2024",
+        "reuse": "Educational local research copy; original heterogeneous source-video rights not inferred from mirror license"
+      }
+    },
+    {
+      "id": "extra-TUD-Crossing",
+      "path": "data/external/mot15_tud_pedestrians/raw/TUD-Crossing-raw.mp4",
+      "max_seconds": 12
+    }
+  ]
+}

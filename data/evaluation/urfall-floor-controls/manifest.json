@@ -1,0 +1,2338 @@
+{
+  "dataset": "UR Fall Detection Dataset",
+  "source_page": "https://fenix.ur.edu.pl/~mkepski/ds/uf.html",
+  "license": "CC BY-NC-SA 4.0; non-commercial academic use",
+  "citation": "Kwolek and Kepski, Human fall detection on embedded platform using depth maps and wireless accelerometer, Computer Methods and Programs in Biomedicine 117(3), 2014, 489\u2013501.",
+  "prepared_at_utc": "2026-10-14T08:10:47.813848+00:00",
+  "plan": [
+    "adl-31",
+    "adl-32"
+  ],
+  "selection": "Two previously unused publisher ADL sequences with lying references, selected as floor-activity controls before new inference.",
+  "downloaded_bytes": 150120652,
+  "file_sha256": {
+    "data/evaluation/urfall-floor-controls/adl-31-cam0-rgb.zip": "a994f371e9ec2d36d9f05fc62d30043c76f2aa3130eb3225aea72ea9358cd647",
+    "data/evaluation/urfall-floor-controls/adl-31-data.csv": "9dc06195c14d3c8801ad3048b25c175fb456a246b8711238cb59ad1fe31ded1b",
+    "data/evaluation/urfall-floor-controls/adl-32-cam0-rgb.zip": "f213868e51998bc3b494183865f91f5d7354b6ed3c65a1926fca649f1a201e4b",
+    "data/evaluation/urfall-floor-controls/adl-32-data.csv": "78ca01b2d13bf3fec86eee381667d1bfd1d4bfa9499f3f49a88b89f6d4249dad",
+    "data/evaluation/urfall-floor-controls/urfall-cam0-falls.csv": "4ed29af7040098ba0150d1030eeadd97bbfde5c3a4fb9b07df786d673e22a65c",
+    "data/evaluation/urfall-floor-controls/urfall-cam0-adls.csv": "e19b2d8379538c16892241aa4cdc9e26a53b296473229c568331c23d7b3cdad1",
+    "data/evaluation/urfall-floor-controls/adl-31-review.mp4": "5d9577c608f9fef33e7131785dba8d4dbb8cca368cb997b5f07596a3d4be52ce",
+    "data/evaluation/urfall-floor-controls/adl-32-review.mp4": "e6a3934d2f3935419c7e0f89888798ec448242bbdf525efa633f158830429033"
+  },
+  "clips": [
+    {
+      "id": "urfd-adl-31",
+      "sequence": "adl-31",
+      "source_group": "URFD:adl-31",
+      "split": "additional-development-check",
+      "path": "data/evaluation/urfall-floor-controls/adl-31-cam0-rgb.zip",
+      "source_sha256": "a994f371e9ec2d36d9f05fc62d30043c76f2aa3130eb3225aea72ea9358cd647",
+      "frame_count": 250,
+      "size_hw": [
+        480,
+        640
+      ],
+      "source_times_seconds": [
+        0.0,
+        0.036,
+        0.067,
+        0.097,
+        0.135,
+        0.166,
+        0.196,
+        0.236,
+        0.266,
+        0.298,
+        0.336,
+        0.366,
+        0.397,
+        0.436,
+        0.465,
+        0.497,
+        0.537,
+        0.567,
+        0.597,
+        0.637,
+        0.667,
+        0.698,
+        0.737,
+        0.769,
+        0.797,
+        0.837,
+        0.867,
+        0.898,
+        0.937,
+        0.969,
+        0.996,
+        1.036,
+        1.068,
+        1.097,
+        1.136,
+        1.168,
+        1.207,
+        1.238,
+        1.268,
+        1.306,
+        1.337,
+        1.367,
+        1.406,
+        1.437,
+        1.467,
+        1.507,
+        1.537,
+        1.567,
+        1.608,
+        1.638,
+        1.667,
+        1.706,
+        1.739,
+        1.768,
+        1.806,
+        1.837,
+        1.866,
+        1.907,
+        1.936,
+        1.967,
+        2.007,
+        2.036,
+        2.067,
+        2.108,
+        2.137,
+        2.167,
+        2.208,
+        2.237,
+        2.267,
+        2.306,
+        2.336,
+        2.366,
+        2.406,
+        2.436,
+        2.467,
+        2.506,
+        2.536,
+        2.567,
+        2.606,
+        2.637,
+        2.667,
+        2.706,
+        2.736,
+        2.767,
+        2.806,
+        2.836,
+        2.866,
+        2.906,
+        2.936,
+        2.967,
+        3.007,
+        3.037,
+        3.067,
+        3.107,
+        3.138,
+        3.168,
+        3.206,
+        3.237,
+        3.267,
+        3.307,
+        3.336,
+        3.367,
+        3.406,
+        3.437,
+        3.467,
+        3.506,
+        3.536,
+        3.567,
+        3.607,
+        3.637,
+        3.667,
+        3.706,
+        3.736,
+        3.768,
+        3.807,
+        3.838,
+        3.866,
+        3.906,
+        3.938,
+        3.966,
+        4.007,
+        4.037,
+        4.066,
+        4.107,
+        4.138,
+        4.167,
+        4.206,
+        4.237,
+        4.266,
+        4.307,
+        4.338,
+        4.366,
+        4.407,
+        4.436,
+        4.466,
+        4.506,
+        4.536,
+        4.566,
+        4.607,
+        4.637,
+        4.667,
+        4.707,
+        4.736,
+        4.767,
+        4.808,
+        4.837,
+        4.868,
+        4.908,
+        4.936,
+        4.966,
+        5.006,
+        5.036,
+        5.066,
+        5.106,
+        5.136,
+        5.167,
+        5.206,
+        5.236,
+        5.266,
+        5.307,
+        5.337,
+        5.367,
+        5.406,
+        5.436,
+        5.466,
+        5.507,
+        5.536,
+        5.566,
+        5.606,
+        5.636,
+        5.667,
+        5.706,
+        5.736,
+        5.767,
+        5.806,
+        5.836,
+        5.867,
+        5.906,
+        5.936,
+        5.968,
+        6.007,
+        6.036,
+        6.067,
+        6.106,
+        6.136,
+        6.167,
+        6.206,
+        6.236,
+        6.267,
+        6.307,
+        6.336,
+        6.369,
+        6.406,
+        6.437,
+        6.468,
+        6.506,
+        6.538,
+        6.568,
+        6.606,
+        6.637,
+        6.666,
+        6.706,
+        6.736,
+        6.766,
+        6.806,
+        6.836,
+        6.867,
+        6.907,
+        6.936,
+        6.966,
+        7.009,
+        7.039,
+        7.068,
+        7.106,
+        7.136,
+        7.166,
+        7.208,
+        7.236,
+        7.266,
+        7.307,
+        7.336,
+        7.367,
+        7.406,
+        7.436,
+        7.466,
+        7.508,
+        7.536,
+        7.567,
+        7.606,
+        7.636,
+        7.668,
+        7.697,
+        7.727,
+        7.767,
+        7.797,
+        7.827,
+        7.867,
+        7.897,
+        7.927,
+        7.967,
+        7.999,
+        8.027,
+        8.067,
+        8.098,
+        8.127,
+        8.168,
+        8.197,
+        8.227,
+        8.267,
+        8.296
+      ],
+      "labels": {
+        "fall": false,
+        "fight": null
+      },
+      "label_basis": "Official fall-versus-ADL sequence category; fighting is not annotated.",
+      "depth_posture_reference": [
+        {
+          "frame_number": 1,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 2,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 3,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 4,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 5,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 6,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 7,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 8,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 9,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 10,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 11,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 12,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 13,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 14,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 15,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 16,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 17,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 18,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 19,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 20,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 21,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 22,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 23,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 24,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 25,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 26,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 27,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 28,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 29,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 30,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 31,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 32,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 33,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 34,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 35,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 36,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 37,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 38,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 39,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 40,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 41,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 42,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 43,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 44,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 45,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 46,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 47,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 48,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 49,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 50,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 51,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 52,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 53,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 54,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 55,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 56,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 57,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 58,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 59,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 60,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 61,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 62,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 63,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 64,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 65,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 66,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 67,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 68,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 69,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 70,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 71,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 72,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 73,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 74,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 75,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 76,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 77,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 78,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 79,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 80,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 81,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 82,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 83,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 84,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 85,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 86,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 87,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 88,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 89,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 90,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 91,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 92,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 93,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 94,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 95,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 96,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 97,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 98,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 99,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 100,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 101,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 102,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 103,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 104,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 105,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 106,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 107,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 108,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 109,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 110,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 111,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 112,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 113,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 114,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 115,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 116,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 117,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 118,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 119,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 120,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 121,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 122,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 123,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 124,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 125,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 126,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 127,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 128,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 129,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 130,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 131,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 132,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 133,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 134,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 135,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 136,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 137,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 138,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 139,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 140,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 141,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 142,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 143,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 144,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 145,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 146,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 147,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 148,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 149,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 150,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 151,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 152,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 153,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 154,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 155,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 156,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 157,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 158,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 159,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 160,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 161,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 162,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 163,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 164,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 165,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 166,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 167,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 168,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 169,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 170,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 171,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 172,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 173,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 174,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 175,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 176,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 177,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 178,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 179,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 180,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 181,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 182,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 183,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 184,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 185,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 186,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 187,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 188,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 189,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 190,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 191,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 192,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 193,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 194,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 195,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 196,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 197,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 198,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 199,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 200,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 201,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 202,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 203,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 204,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 205,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 206,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 207,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 208,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 209,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 210,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 211,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 212,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 213,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 214,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 215,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 216,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 217,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 218,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 219,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 220,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 221,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 222,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 223,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 224,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 225,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 226,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 227,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 228,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 229,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 230,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 231,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 232,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 233,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 234,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 235,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 236,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 237,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 238,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 239,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 240,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 241,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 242,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 243,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 244,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 245,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 246,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 247,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 248,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 249,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 250,
+          "depth_posture": 0
+        }
+      ],
+      "reference_scope": "Depth posture frame references provide context, not an exact verified RGB fall-onset annotation.",
+      "preview_path": "data/evaluation/urfall-floor-controls/adl-31-review.mp4",
+      "preview_sha256": "5d9577c608f9fef33e7131785dba8d4dbb8cca368cb997b5f07596a3d4be52ce",
+      "preview_mean_fps": 30.01446480231437,
+      "preview_max_clock_difference_seconds": 0.012373493975904815
+    },
+    {
+      "id": "urfd-adl-32",
+      "sequence": "adl-32",
+      "source_group": "URFD:adl-32",
+      "split": "additional-development-check",
+      "path": "data/evaluation/urfall-floor-controls/adl-32-cam0-rgb.zip",
+      "source_sha256": "f213868e51998bc3b494183865f91f5d7354b6ed3c65a1926fca649f1a201e4b",
+      "frame_count": 200,
+      "size_hw": [
+        480,
+        640
+      ],
+      "source_times_seconds": [
+        0.0,
+        0.033,
+        0.066,
+        0.1,
+        0.133,
+        0.166,
+        0.2,
+        0.233,
+        0.266,
+        0.3,
+        0.333,
+        0.367,
+        0.4,
+        0.433,
+        0.467,
+        0.5,
+        0.533,
+        0.567,
+        0.6,
+        0.634,
+        0.667,
+        0.7,
+        0.734,
+        0.767,
+        0.8,
+        0.834,
+        0.867,
+        0.9,
+        0.934,
+        0.967,
+        1.001,
+        1.034,
+        1.067,
+        1.101,
+        1.134,
+        1.167,
+        1.201,
+        1.234,
+        1.268,
+        1.301,
+        1.334,
+        1.368,
+        1.401,
+        1.434,
+        1.468,
+        1.501,
+        1.535,
+        1.568,
+        1.601,
+        1.635,
+        1.668,
+        1.701,
+        1.735,
+        1.768,
+        1.801,
+        1.835,
+        1.868,
+        1.902,
+        1.935,
+        1.968,
+        2.002,
+        2.035,
+        2.068,
+        2.102,
+        2.135,
+        2.169,
+        2.202,
+        2.235,
+        2.269,
+        2.302,
+        2.335,
+        2.369,
+        2.402,
+        2.435,
+        2.469,
+        2.502,
+        2.536,
+        2.569,
+        2.602,
+        2.636,
+        2.669,
+        2.702,
+        2.736,
+        2.769,
+        2.803,
+        2.836,
+        2.869,
+        2.903,
+        2.936,
+        2.969,
+        3.003,
+        3.036,
+        3.069,
+        3.103,
+        3.136,
+        3.17,
+        3.203,
+        3.236,
+        3.27,
+        3.303,
+        3.336,
+        3.37,
+        3.403,
+        3.437,
+        3.47,
+        3.503,
+        3.537,
+        3.57,
+        3.603,
+        3.637,
+        3.671,
+        3.705,
+        3.739,
+        3.773,
+        3.807,
+        3.841,
+        3.875,
+        3.909,
+        3.943,
+        3.977,
+        4.011,
+        4.045,
+        4.079,
+        4.113,
+        4.147,
+        4.181,
+        4.215,
+        4.249,
+        4.283,
+        4.317,
+        4.351,
+        4.385,
+        4.419,
+        4.453,
+        4.487,
+        4.521,
+        4.555,
+        4.589,
+        4.623,
+        4.657,
+        4.691,
+        4.725,
+        4.759,
+        4.793,
+        4.827,
+        4.861,
+        4.895,
+        4.929,
+        4.963,
+        4.997,
+        5.031,
+        5.065,
+        5.099,
+        5.133,
+        5.167,
+        5.201,
+        5.235,
+        5.269,
+        5.303,
+        5.337,
+        5.371,
+        5.405,
+        5.439,
+        5.473,
+        5.507,
+        5.541,
+        5.575,
+        5.609,
+        5.643,
+        5.677,
+        5.711,
+        5.745,
+        5.779,
+        5.813,
+        5.847,
+        5.881,
+        5.915,
+        5.949,
+        5.983,
+        6.017,
+        6.051,
+        6.085,
+        6.119,
+        6.153,
+        6.187,
+        6.221,
+        6.255,
+        6.289,
+        6.323,
+        6.357,
+        6.391,
+        6.425,
+        6.459,
+        6.493,
+        6.527,
+        6.561,
+        6.595,
+        6.629,
+        6.663,
+        6.697
+      ],
+      "labels": {
+        "fall": false,
+        "fight": null
+      },
+      "label_basis": "Official fall-versus-ADL sequence category; fighting is not annotated.",
+      "depth_posture_reference": [
+        {
+          "frame_number": 1,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 2,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 3,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 4,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 5,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 6,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 7,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 8,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 9,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 10,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 11,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 12,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 13,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 14,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 15,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 16,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 17,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 18,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 19,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 20,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 21,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 22,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 23,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 24,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 25,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 26,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 27,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 28,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 29,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 30,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 31,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 32,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 33,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 34,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 35,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 36,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 37,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 38,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 39,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 40,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 41,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 42,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 43,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 44,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 45,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 46,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 47,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 48,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 49,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 50,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 51,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 52,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 53,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 54,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 55,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 56,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 57,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 58,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 59,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 60,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 61,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 62,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 63,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 64,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 65,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 66,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 67,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 68,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 69,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 70,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 71,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 72,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 73,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 74,
+          "depth_posture": -1
+        },
+        {
+          "frame_number": 75,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 76,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 77,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 78,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 79,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 80,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 81,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 82,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 83,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 84,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 85,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 86,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 87,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 88,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 89,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 90,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 91,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 92,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 93,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 94,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 95,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 96,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 97,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 98,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 99,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 100,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 101,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 102,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 103,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 104,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 105,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 106,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 107,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 108,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 109,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 110,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 111,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 112,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 113,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 114,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 115,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 116,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 117,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 118,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 119,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 120,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 121,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 122,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 123,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 124,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 125,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 126,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 127,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 128,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 129,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 130,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 131,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 132,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 133,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 134,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 135,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 136,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 137,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 138,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 139,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 140,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 141,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 142,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 143,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 144,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 145,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 146,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 147,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 148,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 149,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 150,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 151,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 152,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 153,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 154,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 155,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 156,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 157,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 158,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 159,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 160,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 161,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 162,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 163,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 164,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 165,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 166,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 167,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 168,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 169,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 170,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 171,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 172,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 173,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 174,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 175,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 176,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 177,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 178,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 179,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 180,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 181,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 182,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 183,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 184,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 185,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 186,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 187,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 188,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 189,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 190,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 191,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 192,
+          "depth_posture": 1
+        },
+        {
+          "frame_number": 193,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 194,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 195,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 196,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 197,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 198,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 199,
+          "depth_posture": 0
+        },
+        {
+          "frame_number": 200,
+          "depth_posture": 0
+        }
+      ],
+      "reference_scope": "Depth posture frame references provide context, not an exact verified RGB fall-onset annotation.",
+      "preview_path": "data/evaluation/urfall-floor-controls/adl-32-review.mp4",
+      "preview_sha256": "e6a3934d2f3935419c7e0f89888798ec448242bbdf525efa633f158830429033",
+      "preview_mean_fps": 29.714797670598774,
+      "preview_max_clock_difference_seconds": 0.03155276381909555
+    }
+  ],
+  "limitations": [
+    "Staged indoor research sequences do not validate road/street generalization.",
+    "Checkpoint training overlap and subject independence are unknown.",
+    "Both sampling policies are development diagnostics; no accuracy target is claimed."
+  ],
+  "frozen_plan_sha256": "de6afda9043c1df49054314fdf2b1a3305fbaacf47b539f9a71d5668266cd9c7",
+  "evaluation_scope": "Additional original sequences at frozen rule settings; same staged dataset/rooms, not an independent-subject or road/street benchmark.",
+  "preview_purpose": "Derived offline research viewing copies. Inference uses original ZIP pixels and exact published timestamps; source pixels never enter evidence.",
+  "preview_ffmpeg_sha256": "2ce797a0f88d7f067180338fb227f7b1928ea727bd9a4d7a1d022f7c52af71a3"
+}

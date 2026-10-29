@@ -1,0 +1,32 @@
+OBSERVATIONS incident.mp4 225 pose False imgsz 1280
+REVISION2 stopped_vehicle street-stopped_vehicle-incident []
+OBSERVATIONS normal.mp4 125 pose False imgsz 1280
+REVISION2 stopped_vehicle street-stopped_vehicle-normal []
+OBSERVATIONS normal.mp4 100 pose False imgsz 1280
+REVISION2 stopped_vehicle street-accident-normal []
+OBSERVATIONS normal.mp4 100 pose False imgsz 1280
+REVISION2 stopped_vehicle street-wrong_way-normal [8.0]
+OBSERVATIONS incident.mp4 155 pose True imgsz 1280
+REVISION2 fall street-fall-incident [17.2]
+OBSERVATIONS normal.mp4 155 pose True imgsz 1280
+REVISION2 fall street-fall-normal []
+OBSERVATIONS normal.mp4 125 pose True imgsz 1280
+REVISION2 fall street-fight-normal []
+OBSERVATIONS TUD-Crossing-raw.mp4 41 pose True imgsz 1280
+REVISION2 fall extra-TUD-Crossing []
+OBSERVATIONS incident.mp4 80 pose False imgsz 640
+REVISION2 crowd_risk street-crowd_risk-incident [4.2]
+OBSERVATIONS normal.mp4 115 pose False imgsz 640
+REVISION2 crowd_risk street-crowd_risk-normal []
+OBSERVATIONS normal.mp4 125 pose False imgsz 640
+REVISION2 crowd_risk street-fight-normal []
+OBSERVATIONS MOT17-08-DPM-raw.mp4 60 pose False imgsz 640
+REVISION2 crowd_risk extra-MOT17-08 []
+OBSERVATIONS incident.mp4 110 pose False imgsz 1280
+REVISION2 mugging street-mugging-incident []
+OBSERVATIONS normal.mp4 110 pose False imgsz 1280
+REVISION2 mugging street-mugging-normal []
+OBSERVATIONS normal.mp4 125 pose False imgsz 1280
+REVISION2 mugging street-fight-normal []
+OBSERVATIONS TUD-Crossing-raw.mp4 41 pose False imgsz 1280
+REVISION2 mugging extra-TUD-Crossing []

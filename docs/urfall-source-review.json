@@ -1,0 +1,37 @@
+{
+  "reviewer": "Codex assistant",
+  "reviewed_at_utc": "2026-10-13T18:14:34.608212+00:00",
+  "method": "Visual inspection of six predetermined, approximately evenly spaced original RGB frames per sequence; not a full continuous-video review.",
+  "label_basis": "Formal fall labels are the official publisher fall-versus-ADL sequence categories, not generated model predictions or this sparse visual inspection.",
+  "timing_scope": "No exact RGB onset/offset annotation added. Published depth-posture transitions remain contextual references.",
+  "clips": [
+    {
+      "id": "urfd-fall-01",
+      "source_sha256": "e5ff96108d322d7fe5ba6871a4c50d9c26c59e74abea03d2b69b6be56521736f",
+      "research_contact_sheet": "work/fall-01-research-review.jpg",
+      "contact_sheet_sha256": "604f98bc35e106afb16d8e82fea2884b0903b5c559fb17efea6b05414e38cc58",
+      "observation": "Selected frames show walking, a lowering/forward-fall transition and the person on the floor."
+    },
+    {
+      "id": "urfd-fall-02",
+      "source_sha256": "8918e078c85f821ae897b8041ae789bdec7ba2f264a3e83b4fb22cf9443180e7",
+      "research_contact_sheet": "work/fall-02-research-review.jpg",
+      "contact_sheet_sha256": "77066825085f7aa464314f070059d1d1d4b4442f5d26c5c04259561607fe9457",
+      "observation": "Selected frames show a seated person, a transition off the chair and the person on the floor."
+    },
+    {
+      "id": "urfd-adl-01",
+      "source_sha256": "a3d51bbc71cfd06899f541f46277699d72503465f02397f91b705cf36aa2c627",
+      "research_contact_sheet": "work/adl-01-research-review.jpg",
+      "contact_sheet_sha256": "fe0c1350a5608c74f3babec345ca5122fe76052822a4ebec0b01ccc86b7c5022",
+      "observation": "Selected frames show entering/walking and a crouch. No floor fall is visible in the inspected frames."
+    },
+    {
+      "id": "urfd-adl-02",
+      "source_sha256": "e66e837f4d685a02243798eaac7d4bd75fb1c2bf4a57cb18df8c1e4b8366550e",
+      "research_contact_sheet": "work/adl-02-research-review.jpg",
+      "contact_sheet_sha256": "6b0d836aa9db3c3df0320370c207584f3ce66da5791b9455a524a06beede40b4",
+      "observation": "Selected frames show entering/walking and bending/crouching. No floor fall is visible in the inspected frames."
+    }
+  ]
+}

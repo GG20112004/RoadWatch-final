@@ -1,0 +1,6 @@
+path: C:/Users/Shree Gowri/Documents/Codex/2026-10-01/hospital-surveillance-prototype-solo-project-target/outputs/road-surveillance/data/training/weapon_yolo
+train: images/train
+val: images/val
+names:
+  0: handgun
+  1: knife

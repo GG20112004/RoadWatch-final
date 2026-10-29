@@ -1,0 +1,207 @@
+{
+  "path": "data/external/mot15_tud_pedestrians/raw/TUD-Campus-raw.mp4",
+  "sha256": "95590324a7fcd27c6a5babf7e69f763be5709f788ac1a32c986a4431aee14eae",
+  "model_settings": {
+    "path": "data/external/mot15_tud_pedestrians/raw/TUD-Campus-raw.mp4",
+    "sha256": "95590324a7fcd27c6a5babf7e69f763be5709f788ac1a32c986a4431aee14eae",
+    "models": {
+      "objects": "31e20dde3def09e2cf938c7be6fe23d9150bbbe503982af13345706515f2ef95",
+      "pose": "c6fa93dd1ee4a2c18c900a45c1d864a1c6f7aba75d84f91648a30b7fb641d212"
+    },
+    "pose": false,
+    "imgsz": 640,
+    "sample_fps": 5.0,
+    "max_seconds": null,
+    "roi": null,
+    "adapter_version": 2
+  },
+  "size": [
+    640,
+    480
+  ],
+  "duration_seconds": 2.84,
+  "alarm_seconds": [],
+  "samples": [
+    {
+      "seconds": 0.0,
+      "kind": "crowd_risk",
+      "index": null,
+      "alarm": false,
+      "reason": "Count + image occupancy + sudden median person motion; possible crowd surge only, not stampede detection or probability.",
+      "status": "rule-based, demo-tuned, not measured",
+      "people": 6,
+      "occupancy": 0.344784601722534,
+      "median_speed": null,
+      "speed_ratio": null
+    },
+    {
+      "seconds": 0.2,
+      "kind": "crowd_risk",
+      "index": null,
+      "alarm": false,
+      "reason": "Count + image occupancy + sudden median person motion; possible crowd surge only, not stampede detection or probability.",
+      "status": "rule-based, demo-tuned, not measured",
+      "people": 4,
+      "occupancy": 0.29478727663234405,
+      "median_speed": 0.1973792110541031,
+      "speed_ratio": null
+    },
+    {
+      "seconds": 0.4,
+      "kind": "crowd_risk",
+      "index": null,
+      "alarm": false,
+      "reason": "Count + image occupancy + sudden median person motion; possible crowd surge only, not stampede detection or probability.",
+      "status": "rule-based, demo-tuned, not measured",
+      "people": 4,
+      "occupancy": 0.31406648060548603,
+      "median_speed": 0.2138245533593503,
+      "speed_ratio": null
+    },
+    {
+      "seconds": 0.6,
+      "kind": "crowd_risk",
+      "index": null,
+      "alarm": false,
+      "reason": "Count + image occupancy + sudden median person motion; possible crowd surge only, not stampede detection or probability.",
+      "status": "rule-based, demo-tuned, not measured",
+      "people": 4,
+      "occupancy": 0.2970355786095915,
+      "median_speed": null,
+      "speed_ratio": null
+    },
+    {
+      "seconds": 0.8,
+      "kind": "crowd_risk",
+      "index": null,
+      "alarm": false,
+      "reason": "Count + image occupancy + sudden median person motion; possible crowd surge only, not stampede detection or probability.",
+      "status": "rule-based, demo-tuned, not measured",
+      "people": 5,
+      "occupancy": 0.3416422313030001,
+      "median_speed": 0.1208428776574107,
+      "speed_ratio": null
+    },
+    {
+      "seconds": 1.0,
+      "kind": "crowd_risk",
+      "index": null,
+      "alarm": false,
+      "reason": "Count + image occupancy + sudden median person motion; possible crowd surge only, not stampede detection or probability.",
+      "status": "rule-based, demo-tuned, not measured",
+      "people": 5,
+      "occupancy": 0.2880610770920171,
+      "median_speed": 0.21811014136571957,
+      "speed_ratio": null
+    },
+    {
+      "seconds": 1.2,
+      "kind": "crowd_risk",
+      "index": 33.494976775408446,
+      "alarm": false,
+      "reason": "Count + image occupancy + sudden median person motion; possible crowd surge only, not stampede detection or probability.",
+      "status": "rule-based, demo-tuned, not measured",
+      "people": 4,
+      "occupancy": 0.2688007821345304,
+      "median_speed": 0.09916818135308439,
+      "speed_ratio": 0.5024246516311267
+    },
+    {
+      "seconds": 1.4,
+      "kind": "crowd_risk",
+      "index": null,
+      "alarm": false,
+      "reason": "Count + image occupancy + sudden median person motion; possible crowd surge only, not stampede detection or probability.",
+      "status": "rule-based, demo-tuned, not measured",
+      "people": 3,
+      "occupancy": 0.2955533091779228,
+      "median_speed": null,
+      "speed_ratio": null
+    },
+    {
+      "seconds": 1.6,
+      "kind": "crowd_risk",
+      "index": 87.53800018836559,
+      "alarm": false,
+      "reason": "Count + image occupancy + sudden median person motion; possible crowd surge only, not stampede detection or probability.",
+      "status": "rule-based, demo-tuned, not measured",
+      "people": 4,
+      "occupancy": 0.3240559725378169,
+      "median_speed": 0.2699696640501114,
+      "speed_ratio": 1.3130700028254838
+    },
+    {
+      "seconds": 1.8,
+      "kind": "crowd_risk",
+      "index": 60.35664455988402,
+      "alarm": false,
+      "reason": "Count + image occupancy + sudden median person motion; possible crowd surge only, not stampede detection or probability.",
+      "status": "rule-based, demo-tuned, not measured",
+      "people": 4,
+      "occupancy": 0.30429257134802823,
+      "median_speed": 0.17869720327654248,
+      "speed_ratio": 0.9053496683982603
+    },
+    {
+      "seconds": 2.0,
+      "kind": "crowd_risk",
+      "index": 40.15138753486782,
+      "alarm": false,
+      "reason": "Count + image occupancy + sudden median person motion; possible crowd surge only, not stampede detection or probability.",
+      "status": "rule-based, demo-tuned, not measured",
+      "people": 4,
+      "occupancy": 0.2845440536643622,
+      "median_speed": 0.12382801275570794,
+      "speed_ratio": 0.6022708130230173
+    },
+    {
+      "seconds": 2.2,
+      "kind": "crowd_risk",
+      "index": 75.0,
+      "alarm": false,
+      "reason": "Count + image occupancy + sudden median person motion; possible crowd surge only, not stampede detection or probability.",
+      "status": "rule-based, demo-tuned, not measured",
+      "people": 3,
+      "occupancy": 0.20361275120384503,
+      "median_speed": 0.28210777821925864,
+      "speed_ratio": 1.4292679391748648
+    },
+    {
+      "seconds": 2.4,
+      "kind": "crowd_risk",
+      "index": 39.45931407023926,
+      "alarm": false,
+      "reason": "Count + image occupancy + sudden median person motion; possible crowd surge only, not stampede detection or probability.",
+      "status": "rule-based, demo-tuned, not measured",
+      "people": 5,
+      "occupancy": 0.2661147941442841,
+      "median_speed": 0.11682672419879843,
+      "speed_ratio": 0.5918897110535889
+    },
+    {
+      "seconds": 2.6,
+      "kind": "crowd_risk",
+      "index": 73.67149090865314,
+      "alarm": false,
+      "reason": "Count + image occupancy + sudden median person motion; possible crowd surge only, not stampede detection or probability.",
+      "status": "rule-based, demo-tuned, not measured",
+      "people": 4,
+      "occupancy": 0.12018558369357457,
+      "median_speed": 0.2272049579369226,
+      "speed_ratio": 1.1050723636297972
+    },
+    {
+      "seconds": 2.8,
+      "kind": "crowd_risk",
+      "index": 57.05730403717367,
+      "alarm": false,
+      "reason": "Count + image occupancy + sudden median person motion; possible crowd surge only, not stampede detection or probability.",
+      "status": "rule-based, demo-tuned, not measured",
+      "people": 4,
+      "occupancy": 0.15617922048976385,
+      "median_speed": 0.17596633655526558,
+      "speed_ratio": 0.855859560557605
+    }
+  ],
+  "purpose": "Crowded-scene development probe, not stampede-labelled or accuracy evaluation"
+}

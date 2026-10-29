@@ -1,0 +1,742 @@
+{
+  "schema_version": 1,
+  "clips": [
+    {
+      "id": "walking-review",
+      "path": "data/evaluation/walking-review.mp4",
+      "source_group": "user-downloaded-walking-video",
+      "source_sha256": "af374628d98e6df489e3612fb970648128f5acf31d66a2c56cb72a7d1cacccc2",
+      "source_url": "https://www.pexels.com/video/bustling-street-scene-with-diverse-shoppers-36214841/",
+      "training_overlap": "unknown",
+      "split": "development",
+      "config": {
+        "stalled_enabled": false,
+        "wrong_way_enabled": false,
+        "crowd_enabled": true,
+        "fixed_camera": true,
+        "lane": [
+          0.1,
+          0.55,
+          0.43,
+          0.96
+        ],
+        "crowd_zone": [
+          0.25,
+          0.25,
+          0.98,
+          0.98
+        ],
+        "direction": "Down",
+        "stalled_seconds": 10.0,
+        "stationary_tolerance": 0.012,
+        "wrong_way_distance": 0.06,
+        "crowd_count": 8,
+        "crowd_alert_index": 70.0
+      },
+      "config_reviewed": true,
+      "labels": {
+        "stalled": null,
+        "wrong_way": false,
+        "crowd": false
+      },
+      "label_basis": "Manual whole-video review by Gowri (self-reported): normal",
+      "configuration_basis": "Areas, direction and settings reviewed by Gowri: normal",
+      "reviewed_at_utc": "2026-10-12T19:56:55.104341+00:00"
+    },
+    {
+      "id": "traffic-review-01",
+      "path": "data/evaluation/traffic-review-01.mp4",
+      "source_group": "roboflow-supervision:vehicles.mp4",
+      "source_sha256": "ac81100d9310bd4e9c02bc0b13b6492781d009742ced347766b2601be3c44ad4",
+      "source_url": "https://media.roboflow.com/supervision/video-examples/vehicles.mp4",
+      "training_overlap": "unknown",
+      "split": "development",
+      "config": {
+        "stalled_enabled": true,
+        "wrong_way_enabled": true,
+        "crowd_enabled": false,
+        "fixed_camera": true,
+        "lane": [
+          0.05,
+          0.3,
+          0.43,
+          0.95
+        ],
+        "crowd_zone": [
+          0.25,
+          0.25,
+          0.98,
+          0.98
+        ],
+        "direction": "Down",
+        "stalled_seconds": 10.0,
+        "stationary_tolerance": 0.012,
+        "wrong_way_distance": 0.06,
+        "crowd_count": 8,
+        "crowd_alert_index": 70.0
+      },
+      "config_reviewed": true,
+      "labels": {
+        "stalled": false,
+        "wrong_way": false,
+        "crowd": false
+      },
+      "label_basis": "Manual whole-video review by Gowri (self-reported): normal",
+      "configuration_basis": "Areas, direction and settings reviewed by Gowri: normal",
+      "reviewed_at_utc": "2026-10-12T20:02:29.130188+00:00"
+    },
+    {
+      "id": "traffic-review-02",
+      "path": "data/evaluation/traffic-review-02.mp4",
+      "source_group": "roboflow-supervision:vehicles-2.mp4",
+      "source_sha256": "f1fb78b80c67f9185c91f7ce280e42e2c923810646172b7cf2fe90ea998e0062",
+      "source_url": "https://media.roboflow.com/supervision/video-examples/vehicles-2.mp4",
+      "training_overlap": "unknown",
+      "split": "development",
+      "config": {
+        "stalled_enabled": true,
+        "wrong_way_enabled": true,
+        "crowd_enabled": false,
+        "fixed_camera": true,
+        "lane": [
+          0.1,
+          0.55,
+          0.43,
+          0.96
+        ],
+        "crowd_zone": [
+          0.25,
+          0.25,
+          0.98,
+          0.98
+        ],
+        "direction": "Down",
+        "stalled_seconds": 10.0,
+        "stationary_tolerance": 0.012,
+        "wrong_way_distance": 0.06,
+        "crowd_count": 8,
+        "crowd_alert_index": 70.0
+      },
+      "config_reviewed": true,
+      "labels": {
+        "stalled": false,
+        "wrong_way": false,
+        "crowd": false
+      },
+      "label_basis": "Manual whole-video review by Gowri (self-reported): Normal traffic",
+      "configuration_basis": "Areas, direction and settings reviewed by Gowri: Normal traffic",
+      "reviewed_at_utc": "2026-10-12T20:04:03.527650+00:00"
+    },
+    {
+      "id": "ota-wrong-way-01",
+      "path": "data/evaluation/ota-wrong-way-01.mp4",
+      "source_sha256": "2aa58132c7ee6acfca4d13652e3faa0e4f102850264a3a78e56a086f3287e597",
+      "source_clock_path": "data/evaluation/ota-positive-sources/ota-wrong-way-01-timestamps.json",
+      "source_clock_sha256": "b34807dcbadb7e3d56704d24c9a100f4218419aad120d3940d36a649f591e500",
+      "source_group": "OTA-RangelineS116thSt-20258",
+      "split": "development",
+      "source_url": "https://huggingface.co/datasets/starwit/overhead-traffic-anomalies",
+      "training_overlap": "Unknown for pretrained YOLO; no RoadWatch training performed.",
+      "publisher_annotation": {
+        "object_id": "27d69b1185d7310bbe77b42facb4cfa9",
+        "start_timestamp": "1750323692580",
+        "end_timestamp": "1750323708707",
+        "label": "23"
+      },
+      "original_split": "OTA testdata (consumed here for development; not a reserved test)",
+      "publisher_behaviour": "Wrong side of the road",
+      "config": {
+        "stalled_enabled": false,
+        "wrong_way_enabled": true,
+        "crowd_enabled": false,
+        "fixed_camera": true,
+        "lane": [
+          0.12,
+          0.3,
+          0.96,
+          0.45
+        ],
+        "crowd_zone": [
+          0.1,
+          0.1,
+          0.9,
+          0.95
+        ],
+        "direction": "Right",
+        "stalled_seconds": 10.0,
+        "stationary_tolerance": 0.012,
+        "wrong_way_distance": 0.06,
+        "crowd_count": 8,
+        "crowd_alert_index": 70.0
+      },
+      "config_reviewed": false,
+      "labels": {
+        "stalled": null,
+        "wrong_way": null,
+        "crowd": null
+      },
+      "label_basis": "",
+      "configuration_basis": "Corrected draft lower-arc direction from source trajectory and Indiana counterclockwise circulation. Wrong-side lane occupancy is not assessed by this rectangle. Review pending.",
+      "review_history": [
+        {
+          "archived_at_utc": "2026-10-13T06:34:13.240182+00:00",
+          "reason": "Source category 23 means wrong side of the road. The previous Left setting covered the lower roundabout arc, where counterclockwise circulation projects Right. Its 16.527s candidate cannot verify the annotated wrong-side event.",
+          "review": {
+            "id": "ota-wrong-way-01",
+            "path": "data/evaluation/ota-wrong-way-01.mp4",
+            "source_sha256": "2aa58132c7ee6acfca4d13652e3faa0e4f102850264a3a78e56a086f3287e597",
+            "source_clock_path": "data/evaluation/ota-positive-sources/ota-wrong-way-01-timestamps.json",
+            "source_clock_sha256": "b34807dcbadb7e3d56704d24c9a100f4218419aad120d3940d36a649f591e500",
+            "source_group": "OTA-RangelineS116thSt-20258",
+            "split": "development",
+            "source_url": "https://huggingface.co/datasets/starwit/overhead-traffic-anomalies",
+            "training_overlap": "Unknown for pretrained YOLO; no RoadWatch training performed.",
+            "publisher_annotation": {
+              "object_id": "27d69b1185d7310bbe77b42facb4cfa9",
+              "start_timestamp": "1750323692580",
+              "end_timestamp": "1750323708707",
+              "label": "23"
+            },
+            "original_split": "OTA testdata (consumed here for development; not a reserved test)",
+            "publisher_behaviour": "Wrong-way driving",
+            "config": {
+              "stalled_enabled": false,
+              "wrong_way_enabled": true,
+              "crowd_enabled": false,
+              "fixed_camera": true,
+              "lane": [
+                0.12,
+                0.3,
+                0.96,
+                0.45
+              ],
+              "crowd_zone": [
+                0.1,
+                0.1,
+                0.9,
+                0.95
+              ],
+              "direction": "Left",
+              "stalled_seconds": 10.0,
+              "stationary_tolerance": 0.012,
+              "wrong_way_distance": 0.06,
+              "crowd_count": 8,
+              "crowd_alert_index": 70.0
+            },
+            "config_reviewed": true,
+            "labels": {
+              "stalled": false,
+              "wrong_way": true,
+              "crowd": null
+            },
+            "label_basis": "Manual whole-video review by Gowri (self-reported): wrong direction",
+            "configuration_basis": "Areas, direction and settings reviewed by Gowri: wrong direction",
+            "reviewed_at_utc": "2026-10-12T20:58:47.762956+00:00"
+          }
+        }
+      ],
+      "review_invalidation_reason": "Source category 23 means wrong side of the road. The previous Left setting covered the lower roundabout arc, where counterclockwise circulation projects Right. Its 16.527s candidate cannot verify the annotated wrong-side event."
+    },
+    {
+      "id": "ota-stationary-01",
+      "path": "data/evaluation/ota-stationary-01.mp4",
+      "source_sha256": "30e0dfe57d9f2aebea673a8f551ca4fdd6dad5ce31385505f7aac76afde7eb94",
+      "source_clock_path": "data/evaluation/ota-positive-sources/ota-stationary-01-timestamps.json",
+      "source_clock_sha256": "bc65e38365359ae0912003847ecb58c646408609a827d738432dcd288c6f6078",
+      "source_group": "OTA-RangelineSMedicalDr-20020",
+      "split": "development",
+      "source_url": "https://huggingface.co/datasets/starwit/overhead-traffic-anomalies",
+      "training_overlap": "Unknown for pretrained YOLO; no RoadWatch training performed.",
+      "publisher_annotation": {
+        "object_id": "2c709415f4d239a4a323c7464ee44590",
+        "start_timestamp": "1729783866623",
+        "end_timestamp": "1729784232478",
+        "label": "25"
+      },
+      "original_split": "OTA testdata (consumed here for development; not a reserved test)",
+      "publisher_behaviour": "Broken-down vehicle",
+      "config": {
+        "stalled_enabled": true,
+        "wrong_way_enabled": false,
+        "crowd_enabled": false,
+        "fixed_camera": true,
+        "lane": [
+          0.74,
+          0.38,
+          0.92,
+          0.52
+        ],
+        "crowd_zone": [
+          0.1,
+          0.1,
+          0.9,
+          0.95
+        ],
+        "direction": "Left",
+        "stalled_seconds": 10.0,
+        "stationary_tolerance": 0.012,
+        "wrong_way_distance": 0.06,
+        "crowd_count": 8,
+        "crowd_alert_index": 70.0
+      },
+      "config_reviewed": true,
+      "labels": {
+        "stalled": null,
+        "wrong_way": null,
+        "crowd": null
+      },
+      "label_basis": "",
+      "configuration_basis": "AI-assisted whole-excerpt visual and publisher-track review: right-hand road approach; excludes upper background parking. Existing 10s wait and 0.012 diagonal tolerance unchanged.",
+      "configuration_history": [
+        {
+          "config": {
+            "stalled_enabled": true,
+            "wrong_way_enabled": false,
+            "crowd_enabled": false,
+            "fixed_camera": true,
+            "lane": [
+              0.74,
+              0.27,
+              0.89,
+              0.45
+            ],
+            "crowd_zone": [
+              0.1,
+              0.1,
+              0.9,
+              0.95
+            ],
+            "direction": "Left",
+            "stalled_seconds": 10.0,
+            "stationary_tolerance": 0.012,
+            "wrong_way_distance": 0.06,
+            "crowd_count": 8,
+            "crowd_alert_index": 70.0
+          },
+          "config_reviewed": false,
+          "configuration_basis": "Draft area from source-frame inspection; stationary vehicle source box checked against publisher track. Whole-video moving-lane/direction review pending; reference labels remain unknown.",
+          "archived_at_utc": "2026-10-13T07:49:06.398249+00:00",
+          "reason": "Draft rectangle included background parked vehicles; zero of five warnings associated with source target."
+        }
+      ],
+      "review_method": "AI-assisted source trajectory and whole-excerpt visual area review; narrow stationary-behaviour label remains unknown",
+      "reviewed_at_utc": "2026-10-13T07:49:06.398249+00:00",
+      "display_name": "Broken-down vehicle - moving example",
+      "stalled_reference_note": "The publisher labels a broken-down vehicle that is being moved along the road. A 10-second continuous stationary timer cannot establish all mechanical breakdowns. This excerpt remains unknown for the narrow stationary reference label; a quiet result is not counted as a correct negative."
+    },
+    {
+      "id": "ota-roundabout-wrong-way-01",
+      "path": "data/evaluation/ota-roundabout-wrong-way-01.mp4",
+      "source_sha256": "175b6875d403e52893fd1cb0cdef0136fbc6778fcc1ab174535f2b4260b308c2",
+      "source_clock_path": "data/evaluation/ota-positive-sources/ota-roundabout-wrong-way-01-timestamps.json",
+      "source_clock_sha256": "a65dec52b3a82e500ea297e62b51408b0b4531d7442ed3bda0682654686c791f",
+      "source_group": "OTA-RangelineSMedicalDr-20019",
+      "split": "development",
+      "source_url": "https://huggingface.co/datasets/starwit/overhead-traffic-anomalies",
+      "training_overlap": "Unknown for pretrained YOLO; no RoadWatch training performed.",
+      "publisher_annotation": {
+        "object_id": "b95176df8634329cafd54753b5124714",
+        "start_timestamp": "1729704637996",
+        "end_timestamp": "1729704655827",
+        "label": "22"
+      },
+      "original_split": "OTA testdata (consumed here for development; not a reserved test)",
+      "publisher_behaviour": "Short wrong-direction travel in a roundabout",
+      "config": {
+        "stalled_enabled": false,
+        "wrong_way_enabled": true,
+        "crowd_enabled": false,
+        "fixed_camera": true,
+        "lane": [
+          0.38,
+          0.42,
+          0.6,
+          0.56
+        ],
+        "crowd_zone": [
+          0.1,
+          0.1,
+          0.9,
+          0.95
+        ],
+        "direction": "Right",
+        "stalled_seconds": 10.0,
+        "stationary_tolerance": 0.012,
+        "wrong_way_distance": 0.06,
+        "crowd_count": 8,
+        "crowd_alert_index": 70.0
+      },
+      "config_reviewed": true,
+      "labels": {
+        "stalled": null,
+        "wrong_way": true,
+        "crowd": null
+      },
+      "label_basis": "Source-assisted review by Codex: publisher category 22, object b95176df8634329cafd54753b5124714. Its dark car approaches from the foreground and travels leftward across the lower circulating lane, around 13-17s; reference is source/scene based, not inferred from RoadWatch warning presence. Inspected development footage, not blind evaluation.",
+      "configuration_basis": "Codex source-assisted review: central lower circulating lane [.38,.42,.60,.56] excludes approach/exit traffic. Expected Right follows Indiana counterclockwise circulation. Numeric source trajectory plus scene layout support the opposing movement. No distance or confirmation thresholds changed.",
+      "reviewed_at_utc": "2026-10-13T06:45:30.363743+00:00",
+      "review_method": "AI-assisted publisher annotation, source trajectory and visual scene review"
+    },
+    {
+      "id": "umn-lawn-normal",
+      "path": "data/evaluation/umn-lawn-normal.mp4",
+      "source_sha256": "b4d370d0d955e02fddfd3a80e913c3a5d7ba6af707aaaf9151d3896058f2c478",
+      "source_group": "UMN-Crowd-Activity-All-9ca315dc099a98ada2fb5b34138f354768ff3fed440f7c18bf81c7759668def7",
+      "source_url": "https://mha.cs.umn.edu/Movies/Crowd-Activity-All.avi",
+      "parent_source_sha256": "9ca315dc099a98ada2fb5b34138f354768ff3fed440f7c18bf81c7759668def7",
+      "source_window_seconds": [
+        0.0,
+        12.0
+      ],
+      "source_crop_pixels": [
+        0,
+        24,
+        320,
+        240
+      ],
+      "split": "development",
+      "training_overlap": "Unknown for pretrained object detector; no RoadWatch training on these inputs.",
+      "publisher_behaviour": "Normal walking in crowd demonstration",
+      "display_name": "Crowd lawn \u2014 normal walking",
+      "config": {
+        "stalled_enabled": false,
+        "wrong_way_enabled": false,
+        "crowd_enabled": true,
+        "fixed_camera": true,
+        "lane": [
+          0.1,
+          0.1,
+          0.9,
+          0.95
+        ],
+        "crowd_zone": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "direction": "Down",
+        "stalled_seconds": 10.0,
+        "stationary_tolerance": 0.012,
+        "wrong_way_distance": 0.06,
+        "crowd_count": 8,
+        "crowd_alert_index": 70.0
+      },
+      "config_reviewed": true,
+      "labels": {
+        "stalled": null,
+        "wrong_way": null,
+        "crowd": false
+      },
+      "label_basis": "AI-assisted source/visual review by Codex: ordinary walking throughout this selected interval, before group escape.",
+      "configuration_basis": "Fixed camera; whole visible area. Uniform top-24-pixel crop removes publisher warning text from both normal and escape inputs.",
+      "review_method": "AI-assisted source-demonstration and visual interval review; no detector output used for labels",
+      "reviewed_at_utc": "2026-10-13T07:09:34.846288+00:00",
+      "crowd_onset_bounds": null,
+      "label_limitations": "Compiled annotated research demonstration. Coarse onset bounds from visual review; staged escape is not crowd-crush ground truth."
+    },
+    {
+      "id": "umn-lawn-escape",
+      "path": "data/evaluation/umn-lawn-escape.mp4",
+      "source_sha256": "2ec0ca1c137e012447d436750a54bbf2aa372db9bba34fa3fb4c768ba72a2ada",
+      "source_group": "UMN-Crowd-Activity-All-9ca315dc099a98ada2fb5b34138f354768ff3fed440f7c18bf81c7759668def7",
+      "source_url": "https://mha.cs.umn.edu/Movies/Crowd-Activity-All.avi",
+      "parent_source_sha256": "9ca315dc099a98ada2fb5b34138f354768ff3fed440f7c18bf81c7759668def7",
+      "source_window_seconds": [
+        12.0,
+        20.5
+      ],
+      "source_crop_pixels": [
+        0,
+        24,
+        320,
+        240
+      ],
+      "split": "development",
+      "training_overlap": "Unknown for pretrained object detector; no RoadWatch training on these inputs.",
+      "publisher_behaviour": "Staged group escape",
+      "display_name": "Crowd lawn \u2014 escape",
+      "config": {
+        "stalled_enabled": false,
+        "wrong_way_enabled": false,
+        "crowd_enabled": true,
+        "fixed_camera": true,
+        "lane": [
+          0.1,
+          0.1,
+          0.9,
+          0.95
+        ],
+        "crowd_zone": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "direction": "Down",
+        "stalled_seconds": 10.0,
+        "stationary_tolerance": 0.012,
+        "wrong_way_distance": 0.06,
+        "crowd_count": 8,
+        "crowd_alert_index": 70.0
+      },
+      "config_reviewed": true,
+      "labels": {
+        "stalled": null,
+        "wrong_way": null,
+        "crowd": true
+      },
+      "label_basis": "AI-assisted source/visual review by Codex of the University of Minnesota demonstration. Staged group running/escape occurs in this interval; not a confirmed stampede.",
+      "configuration_basis": "Fixed camera; whole visible area. Uniform top-24-pixel crop removes publisher warning text from both normal and escape inputs.",
+      "review_method": "AI-assisted source-demonstration and visual interval review; no detector output used for labels",
+      "reviewed_at_utc": "2026-10-13T07:09:35.242535+00:00",
+      "crowd_onset_bounds": {
+        "earliest": 4.0,
+        "latest": 5.0,
+        "end": 8.5
+      },
+      "label_limitations": "Compiled annotated research demonstration. Coarse onset bounds from visual review; staged escape is not crowd-crush ground truth."
+    },
+    {
+      "id": "umn-hall-normal",
+      "path": "data/evaluation/umn-hall-normal.mp4",
+      "source_sha256": "302d19d761115682b3a5a5d0dba30d31d2d976356b9b33d5624ffad01e16a2a2",
+      "source_group": "UMN-Crowd-Activity-All-9ca315dc099a98ada2fb5b34138f354768ff3fed440f7c18bf81c7759668def7",
+      "source_url": "https://mha.cs.umn.edu/Movies/Crowd-Activity-All.avi",
+      "parent_source_sha256": "9ca315dc099a98ada2fb5b34138f354768ff3fed440f7c18bf81c7759668def7",
+      "source_window_seconds": [
+        52.0,
+        57.5
+      ],
+      "source_crop_pixels": [
+        0,
+        24,
+        320,
+        240
+      ],
+      "split": "development",
+      "training_overlap": "Unknown for pretrained object detector; no RoadWatch training on these inputs.",
+      "publisher_behaviour": "Normal walking in crowd demonstration",
+      "display_name": "Crowd hall \u2014 normal walking",
+      "config": {
+        "stalled_enabled": false,
+        "wrong_way_enabled": false,
+        "crowd_enabled": true,
+        "fixed_camera": true,
+        "lane": [
+          0.1,
+          0.1,
+          0.9,
+          0.95
+        ],
+        "crowd_zone": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "direction": "Down",
+        "stalled_seconds": 10.0,
+        "stationary_tolerance": 0.012,
+        "wrong_way_distance": 0.06,
+        "crowd_count": 8,
+        "crowd_alert_index": 70.0
+      },
+      "config_reviewed": true,
+      "labels": {
+        "stalled": null,
+        "wrong_way": null,
+        "crowd": false
+      },
+      "label_basis": "AI-assisted source/visual review by Codex: ordinary walking throughout this selected interval, before group escape.",
+      "configuration_basis": "Fixed camera; whole visible area. Uniform top-24-pixel crop removes publisher warning text from both normal and escape inputs.",
+      "review_method": "AI-assisted source-demonstration and visual interval review; no detector output used for labels",
+      "reviewed_at_utc": "2026-10-13T07:09:35.639735+00:00",
+      "crowd_onset_bounds": null,
+      "label_limitations": "Compiled annotated research demonstration. Coarse onset bounds from visual review; staged escape is not crowd-crush ground truth."
+    },
+    {
+      "id": "umn-hall-escape",
+      "path": "data/evaluation/umn-hall-escape.mp4",
+      "source_sha256": "5c1e704f1afa3c842f3c481b98f68f593cffa12fd2d2064232d5646cb936f05b",
+      "source_group": "UMN-Crowd-Activity-All-9ca315dc099a98ada2fb5b34138f354768ff3fed440f7c18bf81c7759668def7",
+      "source_url": "https://mha.cs.umn.edu/Movies/Crowd-Activity-All.avi",
+      "parent_source_sha256": "9ca315dc099a98ada2fb5b34138f354768ff3fed440f7c18bf81c7759668def7",
+      "source_window_seconds": [
+        57.5,
+        66.5
+      ],
+      "source_crop_pixels": [
+        0,
+        24,
+        320,
+        240
+      ],
+      "split": "development",
+      "training_overlap": "Unknown for pretrained object detector; no RoadWatch training on these inputs.",
+      "publisher_behaviour": "Staged group escape",
+      "display_name": "Crowd hall \u2014 escape",
+      "config": {
+        "stalled_enabled": false,
+        "wrong_way_enabled": false,
+        "crowd_enabled": true,
+        "fixed_camera": true,
+        "lane": [
+          0.1,
+          0.1,
+          0.9,
+          0.95
+        ],
+        "crowd_zone": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "direction": "Down",
+        "stalled_seconds": 10.0,
+        "stationary_tolerance": 0.012,
+        "wrong_way_distance": 0.06,
+        "crowd_count": 8,
+        "crowd_alert_index": 70.0
+      },
+      "config_reviewed": true,
+      "labels": {
+        "stalled": null,
+        "wrong_way": null,
+        "crowd": true
+      },
+      "label_basis": "AI-assisted source/visual review by Codex of the University of Minnesota demonstration. Staged group running/escape occurs in this interval; not a confirmed stampede.",
+      "configuration_basis": "Fixed camera; whole visible area. Uniform top-24-pixel crop removes publisher warning text from both normal and escape inputs.",
+      "review_method": "AI-assisted source-demonstration and visual interval review; no detector output used for labels",
+      "reviewed_at_utc": "2026-10-13T07:09:36.093680+00:00",
+      "crowd_onset_bounds": {
+        "earliest": 1.0,
+        "latest": 2.5,
+        "end": 9.0
+      },
+      "label_limitations": "Compiled annotated research demonstration. Coarse onset bounds from visual review; staged escape is not crowd-crush ground truth."
+    },
+    {
+      "id": "umn-plaza-normal",
+      "path": "data/evaluation/umn-plaza-normal.mp4",
+      "source_sha256": "399f1a9671394b26cbebb1d1c1f3ed84c2be518b984bf863313ac1706097306a",
+      "source_group": "UMN-Crowd-Activity-All-9ca315dc099a98ada2fb5b34138f354768ff3fed440f7c18bf81c7759668def7",
+      "source_url": "https://mha.cs.umn.edu/Movies/Crowd-Activity-All.avi",
+      "parent_source_sha256": "9ca315dc099a98ada2fb5b34138f354768ff3fed440f7c18bf81c7759668def7",
+      "source_window_seconds": [
+        214.0,
+        223.0
+      ],
+      "source_crop_pixels": [
+        0,
+        24,
+        320,
+        240
+      ],
+      "split": "development",
+      "training_overlap": "Unknown for pretrained object detector; no RoadWatch training on these inputs.",
+      "publisher_behaviour": "Normal walking in crowd demonstration",
+      "display_name": "Crowd plaza \u2014 normal walking",
+      "config": {
+        "stalled_enabled": false,
+        "wrong_way_enabled": false,
+        "crowd_enabled": true,
+        "fixed_camera": true,
+        "lane": [
+          0.1,
+          0.1,
+          0.9,
+          0.95
+        ],
+        "crowd_zone": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "direction": "Down",
+        "stalled_seconds": 10.0,
+        "stationary_tolerance": 0.012,
+        "wrong_way_distance": 0.06,
+        "crowd_count": 8,
+        "crowd_alert_index": 70.0
+      },
+      "config_reviewed": true,
+      "labels": {
+        "stalled": null,
+        "wrong_way": null,
+        "crowd": false
+      },
+      "label_basis": "AI-assisted source/visual review by Codex: ordinary walking throughout this selected interval, before group escape.",
+      "configuration_basis": "Fixed camera; whole visible area. Uniform top-24-pixel crop removes publisher warning text from both normal and escape inputs.",
+      "review_method": "AI-assisted source-demonstration and visual interval review; no detector output used for labels",
+      "reviewed_at_utc": "2026-10-13T07:09:36.994203+00:00",
+      "crowd_onset_bounds": null,
+      "label_limitations": "Compiled annotated research demonstration. Coarse onset bounds from visual review; staged escape is not crowd-crush ground truth."
+    },
+    {
+      "id": "umn-plaza-escape",
+      "path": "data/evaluation/umn-plaza-escape.mp4",
+      "source_sha256": "556104e2eb289b6b4c9d547e0be4d7f5f2169b1725e5cf4abff96a251626b54d",
+      "source_group": "UMN-Crowd-Activity-All-9ca315dc099a98ada2fb5b34138f354768ff3fed440f7c18bf81c7759668def7",
+      "source_url": "https://mha.cs.umn.edu/Movies/Crowd-Activity-All.avi",
+      "parent_source_sha256": "9ca315dc099a98ada2fb5b34138f354768ff3fed440f7c18bf81c7759668def7",
+      "source_window_seconds": [
+        223.0,
+        231.5
+      ],
+      "source_crop_pixels": [
+        0,
+        24,
+        320,
+        240
+      ],
+      "split": "development",
+      "training_overlap": "Unknown for pretrained object detector; no RoadWatch training on these inputs.",
+      "publisher_behaviour": "Staged group escape",
+      "display_name": "Crowd plaza \u2014 escape",
+      "config": {
+        "stalled_enabled": false,
+        "wrong_way_enabled": false,
+        "crowd_enabled": true,
+        "fixed_camera": true,
+        "lane": [
+          0.1,
+          0.1,
+          0.9,
+          0.95
+        ],
+        "crowd_zone": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "direction": "Down",
+        "stalled_seconds": 10.0,
+        "stationary_tolerance": 0.012,
+        "wrong_way_distance": 0.06,
+        "crowd_count": 8,
+        "crowd_alert_index": 70.0
+      },
+      "config_reviewed": true,
+      "labels": {
+        "stalled": null,
+        "wrong_way": null,
+        "crowd": true
+      },
+      "label_basis": "AI-assisted source/visual review by Codex of the University of Minnesota demonstration. Staged group running/escape occurs in this interval; not a confirmed stampede.",
+      "configuration_basis": "Fixed camera; whole visible area. Uniform top-24-pixel crop removes publisher warning text from both normal and escape inputs.",
+      "review_method": "AI-assisted source-demonstration and visual interval review; no detector output used for labels",
+      "reviewed_at_utc": "2026-10-13T07:09:37.914953+00:00",
+      "crowd_onset_bounds": {
+        "earliest": 4.0,
+        "latest": 5.0,
+        "end": 8.5
+      },
+      "label_limitations": "Compiled annotated research demonstration. Coarse onset bounds from visual review; staged escape is not crowd-crush ground truth."
+    }
+  ],
+  "label_scope": "Stationary-in-lane, opposing lane travel and crowd behaviour requiring review; not mechanical breakdown or calibrated stampede probability."
+}

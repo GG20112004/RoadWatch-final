@@ -1,0 +1,71 @@
+{
+  "note": "Demo mode entries 'Possible weapon or toy (experimental) · staged, fixed camera, own footage (A/B/C)'. Separate from manifest.json (family walk outdoors), which is unchanged. Copies are byte-identical to the originals (no filter, crop, resize or timestamp). Traces are the unchanged EXPERIMENTAL possible-weapon detector's actual output (work/weapon/demo_trace.py); no boxes, times or labels were added by hand.",
+  "entries": [
+    {
+      "id": "A",
+      "file": "EXPERIMENTAL_weapon_or_toy/staged_fixed_camera_lane_A.mp4",
+      "sha256": "b093b6a3b46539df7ce4308cab21c7b1a9cb23a7c2313cf07490b11e8230a0ed",
+      "original_file": "WhatsApp Video 2026-10-29 at 4.25.52 PM.mp4",
+      "original_sha256": "b093b6a3b46539df7ce4308cab21c7b1a9cb23a7c2313cf07490b11e8230a0ed",
+      "duration_seconds": 34.47,
+      "resolution": "1024x576, 29.97 fps (WhatsApp compression)",
+      "source": {
+        "description": "Staged by the project team, own footage, filmed from a fixed first-floor balcony. A family member carries a toy gun.",
+        "license": "Own work, used with consent"
+      },
+      "recorded": {
+        "at": "2026-10-29",
+        "model": "possible-weapon-yolov8n:07945f8642432db2ac23e7655e745b63932a7292737e8dcec88f0c16542426bb",
+        "threshold": 0.3,
+        "trace": "work/weapon/demo_traces/b093b6a3b46539df7ce4308cab21c7b1a9cb23a7c2313cf07490b11e8230a0ed.json",
+        "command": "python work/weapon/demo_trace.py DEMO_VIDEOS/EXPERIMENTAL_weapon_or_toy/staged_fixed_camera_lane_A.mp4"
+      },
+      "visual_review": "Human review of the recorded boxes (29 Oct 2026), not a system judgement: boxes at about 5.9, 6.4, 11.0 and 24.8 s sit on the object the walking family member holds. The 19.4 s candidate and the highest-scoring box (0.65 at 20.2 s) sit on the hand of a passing adult, not on the held object. The held object is unboxed in most samples.",
+      "siren": false
+    },
+    {
+      "id": "B",
+      "file": "EXPERIMENTAL_weapon_or_toy/staged_fixed_camera_lane_B.mp4",
+      "sha256": "cfe26088f620a44f437f9712ec66b96f26532788ccfde55a2cf00e71dc54591b",
+      "original_file": "WhatsApp Video 2026-10-29 at 4.25.53 PM (2).mp4",
+      "original_sha256": "cfe26088f620a44f437f9712ec66b96f26532788ccfde55a2cf00e71dc54591b",
+      "duration_seconds": 10.83,
+      "resolution": "1024x576, 29.91 fps (WhatsApp compression)",
+      "source": {
+        "description": "Staged by the project team, own footage, filmed from a fixed first-floor balcony. A family member carries a toy gun.",
+        "license": "Own work, used with consent"
+      },
+      "recorded": {
+        "at": "2026-10-29",
+        "model": "possible-weapon-yolov8n:07945f8642432db2ac23e7655e745b63932a7292737e8dcec88f0c16542426bb",
+        "threshold": 0.3,
+        "trace": "work/weapon/demo_traces/cfe26088f620a44f437f9712ec66b96f26532788ccfde55a2cf00e71dc54591b.json",
+        "command": "python work/weapon/demo_trace.py DEMO_VIDEOS/EXPERIMENTAL_weapon_or_toy/staged_fixed_camera_lane_B.mp4"
+      },
+      "visual_review": "Human review of the recorded boxes (29 Oct 2026), not a system judgement: 8 of the 9 boxes (0.0-1.7 s, all 3 candidates) sit on a fixed spot on a wall at the far end of the lane. One unconfirmed box (2.8 s) sits on the object the family member holds; it is unboxed in every other sample.",
+      "siren": false
+    },
+    {
+      "id": "C",
+      "file": "EXPERIMENTAL_weapon_or_toy/staged_fixed_camera_lane_C.mp4",
+      "sha256": "27d50eaf457f034ffb46a6f0573a3541efbeb7e4594912d9dcfea39c3a07699f",
+      "original_file": "WhatsApp Video 2026-10-29 at 4.25.53 PM.mp4",
+      "original_sha256": "27d50eaf457f034ffb46a6f0573a3541efbeb7e4594912d9dcfea39c3a07699f",
+      "duration_seconds": 18.93,
+      "resolution": "1024x576, 29.95 fps (WhatsApp compression)",
+      "source": {
+        "description": "Staged by the project team, own footage, filmed from a fixed first-floor balcony. A family member carries a toy gun.",
+        "license": "Own work, used with consent"
+      },
+      "recorded": {
+        "at": "2026-10-29",
+        "model": "possible-weapon-yolov8n:07945f8642432db2ac23e7655e745b63932a7292737e8dcec88f0c16542426bb",
+        "threshold": 0.3,
+        "trace": "work/weapon/demo_traces/27d50eaf457f034ffb46a6f0573a3541efbeb7e4594912d9dcfea39c3a07699f.json",
+        "command": "python work/weapon/demo_trace.py DEMO_VIDEOS/EXPERIMENTAL_weapon_or_toy/staged_fixed_camera_lane_C.mp4"
+      },
+      "visual_review": "Human review of the recorded boxes (29 Oct 2026), not a system judgement: almost all boxes (142 of 150, 0.2-18.8 s, including the candidates) sit on a fixed spot on a wall at the far end of the lane, not on the person. The object the family member holds is boxed only at about 6.2 s and 13.9-15.5 s.",
+      "siren": false
+    }
+  ]
+}

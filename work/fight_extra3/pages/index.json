@@ -1,0 +1,2351 @@
+[
+ {
+  "page": 0,
+  "row": 0,
+  "id": "scvd_public_v3__n021_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Normal/n021_converted.avi",
+  "sha256": "c445a9a926f1ad6eb5b50e7e316f3666220d4eccec660e74fc932e107afd83d1",
+  "dataset": "scvd_public_v3",
+  "category": "Normal",
+  "duration": 4.0,
+  "violent_captions": []
+ },
+ {
+  "page": 0,
+  "row": 1,
+  "id": "scvd_public_v3__n022_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Normal/n022_converted.avi",
+  "sha256": "50182e83f72c126919e1cfb1376147783623df65f59f1ee11d42b24f29cb92d0",
+  "dataset": "scvd_public_v3",
+  "category": "Normal",
+  "duration": 4.433333333333334,
+  "violent_captions": []
+ },
+ {
+  "page": 0,
+  "row": 2,
+  "id": "scvd_public_v3__n142_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Normal/n142_converted.avi",
+  "sha256": "41b26550a8377657fccbae4b04df6ecfb011e9c48f5eb0812c6733642b1fa1a8",
+  "dataset": "scvd_public_v3",
+  "category": "Normal",
+  "duration": 4.9,
+  "violent_captions": []
+ },
+ {
+  "page": 0,
+  "row": 3,
+  "id": "scvd_public_v3__n186_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Normal/n186_converted.avi",
+  "sha256": "01c0cb8620bc477ba97120c0901942eb3a312dc39479bd0e2546c334737d6e3d",
+  "dataset": "scvd_public_v3",
+  "category": "Normal",
+  "duration": 1.0666666666666667,
+  "violent_captions": []
+ },
+ {
+  "page": 0,
+  "row": 4,
+  "id": "scvd_public_v3__n190_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Normal/n190_converted.avi",
+  "sha256": "b716269e28878ccc90eaa4885b0831e7e86a51b01fd0e0f6a9552da3a6e17e90",
+  "dataset": "scvd_public_v3",
+  "category": "Normal",
+  "duration": 4.166666666666667,
+  "violent_captions": []
+ },
+ {
+  "page": 0,
+  "row": 5,
+  "id": "scvd_public_v3__n191_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Normal/n191_converted.avi",
+  "sha256": "f65e5511aa63388da2186078c5b00028396c3e0f818eca960ebeb5bce81736fc",
+  "dataset": "scvd_public_v3",
+  "category": "Normal",
+  "duration": 4.2,
+  "violent_captions": []
+ },
+ {
+  "page": 1,
+  "row": 0,
+  "id": "scvd_public_v3__n192_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Normal/n192_converted.avi",
+  "sha256": "9e4eea38f2fd310761c8af48058a0b703babed0746c1ec9b1da56f5cd5be36f3",
+  "dataset": "scvd_public_v3",
+  "category": "Normal",
+  "duration": 4.2,
+  "violent_captions": []
+ },
+ {
+  "page": 1,
+  "row": 1,
+  "id": "scvd_public_v3__t_n016_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Test/Normal/t_n016_converted.avi",
+  "sha256": "e8f2a5fa2ae2b3bb297241c21871ee189790680a15ffc921dcd7b383ca928dd6",
+  "dataset": "scvd_public_v3",
+  "category": "Normal",
+  "duration": 2.533333333333333,
+  "violent_captions": []
+ },
+ {
+  "page": 1,
+  "row": 2,
+  "id": "scvd_public_v3__t_n038_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Test/Normal/t_n038_converted.avi",
+  "sha256": "75427d7eb35494498afe608ce9f87eeb7960d67973acd17a430efb7c92b9fb06",
+  "dataset": "scvd_public_v3",
+  "category": "Normal",
+  "duration": 4.266666666666667,
+  "violent_captions": []
+ },
+ {
+  "page": 1,
+  "row": 3,
+  "id": "scvd_public_v3__t_v003_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Test/Violence/t_v003_converted.avi",
+  "sha256": "9d0da526cfa2120edf5c6538bf10234472fffd850a778c497385a3eae7f011fc",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.566666666666666,
+  "violent_captions": []
+ },
+ {
+  "page": 1,
+  "row": 4,
+  "id": "scvd_public_v3__t_v005_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Test/Violence/t_v005_converted.avi",
+  "sha256": "7d608251f4b21241b21545440d944dca0ac28cd4f09ef6da0e137ad834eb3b97",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 8.666666666666666,
+  "violent_captions": []
+ },
+ {
+  "page": 1,
+  "row": 5,
+  "id": "scvd_public_v3__t_v006_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Test/Violence/t_v006_converted.avi",
+  "sha256": "24eb1c80fa7264cc3d512c862796076a460d5b278055204a4f549d1a27dfe407",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.733333333333333,
+  "violent_captions": []
+ },
+ {
+  "page": 2,
+  "row": 0,
+  "id": "scvd_public_v3__t_v007_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Test/Violence/t_v007_converted.avi",
+  "sha256": "6a6b4d18d20fbb90888a2e60cb801b02027e95707aa5a12f5b34864aff7715ba",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.9,
+  "violent_captions": []
+ },
+ {
+  "page": 2,
+  "row": 1,
+  "id": "scvd_public_v3__t_v010_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Test/Violence/t_v010_converted.avi",
+  "sha256": "1d187b7c55cadf2abd2c1b8f37c8882bf8ff81b5e6ff1e1e78569401ca85e3bd",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.2,
+  "violent_captions": []
+ },
+ {
+  "page": 2,
+  "row": 2,
+  "id": "scvd_public_v3__t_v012_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Test/Violence/t_v012_converted.avi",
+  "sha256": "698377f6f8cbff30e4b3369764ed765918ea82ec6a97ec46c17d432f39e42c41",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.966666666666667,
+  "violent_captions": []
+ },
+ {
+  "page": 2,
+  "row": 3,
+  "id": "scvd_public_v3__v001_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v001_converted.avi",
+  "sha256": "ae9704479dc7adb8b0273468b0495c7d4b11f3fb4697c0d8e2f81dedb6437c6d",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 6.433333333333334,
+  "violent_captions": []
+ },
+ {
+  "page": 2,
+  "row": 4,
+  "id": "scvd_public_v3__v002_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v002_converted.avi",
+  "sha256": "0306a435766ba2df16e47ac70adac0137eaf78180c0f44a91143754922a4d91a",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 5.7,
+  "violent_captions": []
+ },
+ {
+  "page": 2,
+  "row": 5,
+  "id": "scvd_public_v3__v003_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v003_converted.avi",
+  "sha256": "6a6647689578e8e898d4a43840370aedf15fe636746dc43b11609b14449fa2ac",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 2.966666666666667,
+  "violent_captions": []
+ },
+ {
+  "page": 3,
+  "row": 0,
+  "id": "scvd_public_v3__v004_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v004_converted.avi",
+  "sha256": "2e15089af4a4ab526ad74de67e4391c5cc8f19fba82a4874b0560fd75c28459d",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 3.8666666666666667,
+  "violent_captions": []
+ },
+ {
+  "page": 3,
+  "row": 1,
+  "id": "scvd_public_v3__v006_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v006_converted.avi",
+  "sha256": "892eb11398ed80580f4047df23e5bb81bc31a497e69866fffcaecd592e9acee7",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 5.833333333333333,
+  "violent_captions": []
+ },
+ {
+  "page": 3,
+  "row": 2,
+  "id": "scvd_public_v3__v007_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v007_converted.avi",
+  "sha256": "dbb243f86bb45d04683942aceba78e5fb9f136b73cdfb760b207bb029d896809",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 7.433333333333334,
+  "violent_captions": []
+ },
+ {
+  "page": 3,
+  "row": 3,
+  "id": "scvd_public_v3__v008_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v008_converted.avi",
+  "sha256": "3fcd3d76b8f12ae12089d4ee303eed5b61e7289299a7b1454f43948f3f198eac",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 7.0,
+  "violent_captions": []
+ },
+ {
+  "page": 3,
+  "row": 4,
+  "id": "scvd_public_v3__v009_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v009_converted.avi",
+  "sha256": "4f848e1e68ffaf97fb18f3dbd539633807df0138fbd38b7725399dda45d019f7",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 7.733333333333333,
+  "violent_captions": []
+ },
+ {
+  "page": 3,
+  "row": 5,
+  "id": "scvd_public_v3__v010_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v010_converted.avi",
+  "sha256": "e0b445dd7a3b58739f1081009c9204a93f006115d262e8f49a00978e766f64e6",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.533333333333333,
+  "violent_captions": []
+ },
+ {
+  "page": 4,
+  "row": 0,
+  "id": "scvd_public_v3__v011_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v011_converted.avi",
+  "sha256": "0e18c25245ccacb01dc80fffa896c7ad15bd4a79138395b742a59c2e60252008",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 8.733333333333333,
+  "violent_captions": []
+ },
+ {
+  "page": 4,
+  "row": 1,
+  "id": "scvd_public_v3__v012_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v012_converted.avi",
+  "sha256": "af4bd60b4cf4cf8db8bdfdc3b138a297ca6be26a19b64e0f6864f83d628e87f7",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 7.133333333333334,
+  "violent_captions": []
+ },
+ {
+  "page": 4,
+  "row": 2,
+  "id": "scvd_public_v3__v013_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v013_converted.avi",
+  "sha256": "9db04214da88a0e3154485a26cab688314ac0532552021055183fe9746583753",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 7.966666666666667,
+  "violent_captions": []
+ },
+ {
+  "page": 4,
+  "row": 3,
+  "id": "scvd_public_v3__v014_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v014_converted.avi",
+  "sha256": "6220720b5035fe01b619520d1619e7d9292a657cded584fb884ec4b86fa1d0d7",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 7.966666666666667,
+  "violent_captions": []
+ },
+ {
+  "page": 4,
+  "row": 4,
+  "id": "scvd_public_v3__v015_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v015_converted.avi",
+  "sha256": "c2f36ac600fe6bf70147ad8227b6e064c6e1ced96df0da9b7244387685f054cc",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 7.666666666666667,
+  "violent_captions": []
+ },
+ {
+  "page": 4,
+  "row": 5,
+  "id": "scvd_public_v3__v016_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v016_converted.avi",
+  "sha256": "ff5d11e4f5e744bfa0e1d843c2b2bfd4b4eae001c4b044d1d9743d36c1391552",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 7.766666666666667,
+  "violent_captions": []
+ },
+ {
+  "page": 5,
+  "row": 0,
+  "id": "scvd_public_v3__v020_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v020_converted.avi",
+  "sha256": "0bd0717283d8c642ca3390d5cbfa23b7edb4346e09c0972d367b14e896ffc7ad",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 9.5,
+  "violent_captions": []
+ },
+ {
+  "page": 5,
+  "row": 1,
+  "id": "scvd_public_v3__v021_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v021_converted.avi",
+  "sha256": "694d7034fafa96685b00b2cc51a78b9b9877c996700216ce684b1e968d7a7a18",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.0,
+  "violent_captions": []
+ },
+ {
+  "page": 5,
+  "row": 2,
+  "id": "scvd_public_v3__v022_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v022_converted.avi",
+  "sha256": "eaccd9ec420a5ab15cc0c145113fdf8c27315109e509770702d741a857270313",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.933333333333334,
+  "violent_captions": []
+ },
+ {
+  "page": 5,
+  "row": 3,
+  "id": "scvd_public_v3__v023_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v023_converted.avi",
+  "sha256": "4bc664349d72493736d8c8069c85d0228c8c28d77822f7a47a6005b0ad9dd134",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.066666666666666,
+  "violent_captions": []
+ },
+ {
+  "page": 5,
+  "row": 4,
+  "id": "scvd_public_v3__v024_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v024_converted.avi",
+  "sha256": "5d284122be6d7daa85188aa60bb2ebc6be409c5c33ea6daa98e8a52a836605e6",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.7,
+  "violent_captions": []
+ },
+ {
+  "page": 5,
+  "row": 5,
+  "id": "scvd_public_v3__v025_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v025_converted.avi",
+  "sha256": "b0bf2baa8f5bc10706fbb927f6207e98086870fb8ce628bef536f0d0f9654d8a",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.366666666666667,
+  "violent_captions": []
+ },
+ {
+  "page": 6,
+  "row": 0,
+  "id": "scvd_public_v3__v029_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v029_converted.avi",
+  "sha256": "94c7f6b5e9517c0d295612ee3ffed16d51da187ef0a8c30201184ec213beede4",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.966666666666667,
+  "violent_captions": []
+ },
+ {
+  "page": 6,
+  "row": 1,
+  "id": "scvd_public_v3__v030_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v030_converted.avi",
+  "sha256": "2dfa3dbfbca6e30f901cb9a4a14066c7195d907d06312fcc795f06b45a6a46d8",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 7.966666666666667,
+  "violent_captions": []
+ },
+ {
+  "page": 6,
+  "row": 2,
+  "id": "scvd_public_v3__v031_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v031_converted.avi",
+  "sha256": "23f292d5f4f3285c88d314e57afacad32649510344b4e1c723d85a99c6ec88d3",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 9.066666666666666,
+  "violent_captions": []
+ },
+ {
+  "page": 6,
+  "row": 3,
+  "id": "scvd_public_v3__v032_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v032_converted.avi",
+  "sha256": "5006513dddbcf7c3831b48d3b9634fb97de17a1cc2f65d6a658b27a870800506",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 6.433333333333334,
+  "violent_captions": []
+ },
+ {
+  "page": 6,
+  "row": 4,
+  "id": "scvd_public_v3__v033_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v033_converted.avi",
+  "sha256": "76314c5516a1ba85a4a5be4b24e3b7c5c1ead14a8807ca4e0314e793f624e3cc",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.266666666666667,
+  "violent_captions": []
+ },
+ {
+  "page": 6,
+  "row": 5,
+  "id": "scvd_public_v3__v034_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v034_converted.avi",
+  "sha256": "2a9c8a0c25a4ee53b5fc34c129c379e659bd55f65a18b5dfb01ce62bf6efeb86",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 7.6,
+  "violent_captions": []
+ },
+ {
+  "page": 7,
+  "row": 0,
+  "id": "scvd_public_v3__v036_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v036_converted.avi",
+  "sha256": "482818e692a6673807227ee3afccadaf604bac2f1f99cf07d35e8ae02cdf59d0",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.9,
+  "violent_captions": []
+ },
+ {
+  "page": 7,
+  "row": 1,
+  "id": "scvd_public_v3__v037_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v037_converted.avi",
+  "sha256": "e61cfb249350bdd22e5147766c338a7a8ae9737328b775909bbc3bc1087465e1",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.866666666666667,
+  "violent_captions": []
+ },
+ {
+  "page": 7,
+  "row": 2,
+  "id": "scvd_public_v3__v038_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v038_converted.avi",
+  "sha256": "57d112d815f4d1052a2e45401b0c9e53183b4e0d02f4f81f7e619637c2f78d3c",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.7,
+  "violent_captions": []
+ },
+ {
+  "page": 7,
+  "row": 3,
+  "id": "scvd_public_v3__v039_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v039_converted.avi",
+  "sha256": "5cea6cf6a4507790ac2038ad09f2ab023b69474d72fc9b224f7b72166138e5d7",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.966666666666667,
+  "violent_captions": []
+ },
+ {
+  "page": 7,
+  "row": 4,
+  "id": "scvd_public_v3__v040_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v040_converted.avi",
+  "sha256": "799ccf86ff25936e1fdacf15a95b139a9575554dd7a0db6932b812ab9dfd8349",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 5.0,
+  "violent_captions": []
+ },
+ {
+  "page": 7,
+  "row": 5,
+  "id": "scvd_public_v3__v041_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v041_converted.avi",
+  "sha256": "4979f48ad944f2cc3193e0a648085758c6b0fcfa3ba94239a5c554036b8139e8",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.8,
+  "violent_captions": []
+ },
+ {
+  "page": 8,
+  "row": 0,
+  "id": "scvd_public_v3__v042_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v042_converted.avi",
+  "sha256": "479cba8612bebc48d1827bcac026e19fe82630430db4194c5d9e86cc581675d4",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 9.933333333333334,
+  "violent_captions": []
+ },
+ {
+  "page": 8,
+  "row": 1,
+  "id": "scvd_public_v3__v044_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v044_converted.avi",
+  "sha256": "dbe7b8cc666e5f74ffbe8812155be058b8f878adf701fc16d5bef45f8e1eeaf8",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.833333333333334,
+  "violent_captions": []
+ },
+ {
+  "page": 8,
+  "row": 2,
+  "id": "scvd_public_v3__v046_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v046_converted.avi",
+  "sha256": "4fee4123006c6ef5a6c23c5701c9982217d4a86713e0a61e51a8cbb8872cf5ef",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.6,
+  "violent_captions": []
+ },
+ {
+  "page": 8,
+  "row": 3,
+  "id": "scvd_public_v3__v047_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v047_converted.avi",
+  "sha256": "adb08169c4bd1b66ef0fc791953b7bb659b28afd45f42469554e99a4b7a5b887",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.766666666666667,
+  "violent_captions": []
+ },
+ {
+  "page": 8,
+  "row": 4,
+  "id": "scvd_public_v3__v049_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v049_converted.avi",
+  "sha256": "b72e397214ace386c28b2938f19728a57f379461ced2e33846f3ee3d3730922e",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 7.933333333333334,
+  "violent_captions": []
+ },
+ {
+  "page": 8,
+  "row": 5,
+  "id": "scvd_public_v3__v052_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v052_converted.avi",
+  "sha256": "1a7f35aec17b8582ea48c0097c9a7730d55cdabcd1e698f2c3a6920fe3702b9b",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 9.0,
+  "violent_captions": []
+ },
+ {
+  "page": 9,
+  "row": 0,
+  "id": "scvd_public_v3__v053_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v053_converted.avi",
+  "sha256": "7e54cba374ba3f8d0e5e7b845d259210699f24f69998eb1c9529437fac9d50f5",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.166666666666666,
+  "violent_captions": []
+ },
+ {
+  "page": 9,
+  "row": 1,
+  "id": "scvd_public_v3__v054_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v054_converted.avi",
+  "sha256": "fc7d3451f8ab64087c9bcae01dab7252d84f29742c2a4197bab3e59e0513dc40",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.933333333333334,
+  "violent_captions": []
+ },
+ {
+  "page": 9,
+  "row": 2,
+  "id": "scvd_public_v3__v055_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v055_converted.avi",
+  "sha256": "466d23d4f5b3c57127c9eb5b942a8b179a583123026af6c642f766263a74e151",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.833333333333334,
+  "violent_captions": []
+ },
+ {
+  "page": 9,
+  "row": 3,
+  "id": "scvd_public_v3__v056_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v056_converted.avi",
+  "sha256": "eaace603e98648b12267f144fd7eccdae8643fbfcaa0520f3724bd8ef936cebe",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.733333333333333,
+  "violent_captions": []
+ },
+ {
+  "page": 9,
+  "row": 4,
+  "id": "scvd_public_v3__v058_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v058_converted.avi",
+  "sha256": "fb0915c6bd37cc9390afc98cce714eaa69610af8386e1538d0ed39c10b4e2b59",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.966666666666667,
+  "violent_captions": []
+ },
+ {
+  "page": 9,
+  "row": 5,
+  "id": "scvd_public_v3__v061_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v061_converted.avi",
+  "sha256": "e4be9e41b2101f72b4db232852cf4dbdd23c98e9c888c6049ea08307372ce843",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 9.5,
+  "violent_captions": []
+ },
+ {
+  "page": 10,
+  "row": 0,
+  "id": "scvd_public_v3__v062_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v062_converted.avi",
+  "sha256": "b67282b0d33889bb37c3e116b0a45ca08ffc9bcf7aa0246211c76739bdfcc1a8",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 8.933333333333334,
+  "violent_captions": []
+ },
+ {
+  "page": 10,
+  "row": 1,
+  "id": "scvd_public_v3__v063_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v063_converted.avi",
+  "sha256": "9df9815bf59e56bd132b9a977f704e7da33972e6eeb3e81f707f7eba3381d842",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 7.933333333333334,
+  "violent_captions": []
+ },
+ {
+  "page": 10,
+  "row": 2,
+  "id": "scvd_public_v3__v065_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v065_converted.avi",
+  "sha256": "836af9ba0568bb4ac7c0db7a05db60e21cc05b02e29f81e6ac3aff6c9a5d6162",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.533333333333333,
+  "violent_captions": []
+ },
+ {
+  "page": 10,
+  "row": 3,
+  "id": "scvd_public_v3__v066_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v066_converted.avi",
+  "sha256": "167bd8ee474fe6a7f61657fc577a292216c8f203aa54cc5c5bbd470df78442d9",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 9.566666666666666,
+  "violent_captions": []
+ },
+ {
+  "page": 10,
+  "row": 4,
+  "id": "scvd_public_v3__v068_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v068_converted.avi",
+  "sha256": "09a4524566e232e8fb6be5da8790960ff4d7e377764e1460da3b7c2cdf7c9785",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.9,
+  "violent_captions": []
+ },
+ {
+  "page": 10,
+  "row": 5,
+  "id": "scvd_public_v3__v070_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v070_converted.avi",
+  "sha256": "33f1174d14557108d1b5a045ac4bc9ef7f35cbbbe5bd0d0ee67e210b4c674479",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 7.266666666666667,
+  "violent_captions": []
+ },
+ {
+  "page": 11,
+  "row": 0,
+  "id": "scvd_public_v3__v072_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v072_converted.avi",
+  "sha256": "649e7e2006ed65d82cec776b2861fb7d42b1ac03bf7aa4a11170f7b313cf3a4a",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 8.433333333333334,
+  "violent_captions": []
+ },
+ {
+  "page": 11,
+  "row": 1,
+  "id": "scvd_public_v3__v073_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v073_converted.avi",
+  "sha256": "013ed7a16a130b3e4ab0c9e9839543411bc6b9cde8e37a38133094702d43092f",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.9,
+  "violent_captions": []
+ },
+ {
+  "page": 11,
+  "row": 2,
+  "id": "scvd_public_v3__v074_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v074_converted.avi",
+  "sha256": "65f81f85994547dd6b4b0e559186c6234f841a7013f9cec586842b9a8fd4ea7a",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 7.9,
+  "violent_captions": []
+ },
+ {
+  "page": 11,
+  "row": 3,
+  "id": "scvd_public_v3__v076_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v076_converted.avi",
+  "sha256": "40494d54b4a57c71dcf8087af04031df3b5bdc24ecb844e87bf0cdf2b7ad6159",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 7.966666666666667,
+  "violent_captions": []
+ },
+ {
+  "page": 11,
+  "row": 4,
+  "id": "scvd_public_v3__v081_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v081_converted.avi",
+  "sha256": "da86ad21b2e62b1e07ccfe41394e0080217cfe3b45d55d928ef5e5e225d27ff0",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.7,
+  "violent_captions": []
+ },
+ {
+  "page": 11,
+  "row": 5,
+  "id": "scvd_public_v3__v082_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v082_converted.avi",
+  "sha256": "44b10217ab9a9d74f4f8e710caadfea2718f1c8a5d4af4d6f4d211bc360749ac",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.933333333333334,
+  "violent_captions": []
+ },
+ {
+  "page": 12,
+  "row": 0,
+  "id": "scvd_public_v3__v083_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v083_converted.avi",
+  "sha256": "772d2d7625534e3da02a51f0ce3afc175c9a27648fd9c7f6693ef6d2a5171f2e",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.0,
+  "violent_captions": []
+ },
+ {
+  "page": 12,
+  "row": 1,
+  "id": "scvd_public_v3__v084_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v084_converted.avi",
+  "sha256": "96449c1db3b490df8a7d2c597b477271820bea61bf0bdd54639b5f4ac0b787e8",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.533333333333333,
+  "violent_captions": []
+ },
+ {
+  "page": 12,
+  "row": 2,
+  "id": "scvd_public_v3__v085_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v085_converted.avi",
+  "sha256": "0867c2835f00e078c2ec2dd15942f5a7bc9f363a05303b532590495c024041d1",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.8,
+  "violent_captions": []
+ },
+ {
+  "page": 12,
+  "row": 3,
+  "id": "scvd_public_v3__v086_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v086_converted.avi",
+  "sha256": "3c0ed752642942df8fbb2b8bb074c7da56097b15bfc9186143615971234f46a7",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 8.566666666666666,
+  "violent_captions": []
+ },
+ {
+  "page": 12,
+  "row": 4,
+  "id": "scvd_public_v3__v087_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v087_converted.avi",
+  "sha256": "02f06ab06d59e9eba6fa3f9e82d5f6349021fba3c573318410d829c8ff4c090d",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.666666666666666,
+  "violent_captions": []
+ },
+ {
+  "page": 12,
+  "row": 5,
+  "id": "scvd_public_v3__v088_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v088_converted.avi",
+  "sha256": "7849e2429e080c7ba4721d1b28010de3ff432f04eb0a80bb2b3acd5b177b203c",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 7.833333333333333,
+  "violent_captions": []
+ },
+ {
+  "page": 13,
+  "row": 0,
+  "id": "scvd_public_v3__v089_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v089_converted.avi",
+  "sha256": "281851b4bc9db27132f2d40eed9182ea65156705074e65cb8c86751ae1f70b56",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.7,
+  "violent_captions": []
+ },
+ {
+  "page": 13,
+  "row": 1,
+  "id": "scvd_public_v3__v090_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v090_converted.avi",
+  "sha256": "7f24e78645ae700f46102f7a5bebd01cd9199bf95facd24be45dc66a3830c08b",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.733333333333333,
+  "violent_captions": []
+ },
+ {
+  "page": 13,
+  "row": 2,
+  "id": "scvd_public_v3__v091_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v091_converted.avi",
+  "sha256": "a8b3e162f7a734e84d4648b389b4c9f2b6d30479c07f4f4fd1342929203dbbad",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.766666666666667,
+  "violent_captions": []
+ },
+ {
+  "page": 13,
+  "row": 3,
+  "id": "scvd_public_v3__v092_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v092_converted.avi",
+  "sha256": "8a298065f48306fb34eb7db562469f92581706a7a40bd409db755903e5b322b8",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.9,
+  "violent_captions": []
+ },
+ {
+  "page": 13,
+  "row": 4,
+  "id": "scvd_public_v3__v094_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v094_converted.avi",
+  "sha256": "b445c2800efee6d905e074dca0892b6f369fcc08f5aabf733e69f426099cf81c",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 8.8,
+  "violent_captions": []
+ },
+ {
+  "page": 13,
+  "row": 5,
+  "id": "scvd_public_v3__v095_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v095_converted.avi",
+  "sha256": "96947c3f183d106e29ebf0222f86d8fc9357e1380e6b3b0263326b4dfdbffe1a",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.166666666666666,
+  "violent_captions": []
+ },
+ {
+  "page": 14,
+  "row": 0,
+  "id": "scvd_public_v3__v096_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v096_converted.avi",
+  "sha256": "1bc8e51236d669f80d7c2a6544efa0bb13efbe32b95e52b419c2c61b6f5dd791",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.9,
+  "violent_captions": []
+ },
+ {
+  "page": 14,
+  "row": 1,
+  "id": "scvd_public_v3__v098_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v098_converted.avi",
+  "sha256": "88e45145361a2500784f3f8a8748246fc59a53ab63819908f6f35cabcbfe90f0",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 8.066666666666666,
+  "violent_captions": []
+ },
+ {
+  "page": 14,
+  "row": 2,
+  "id": "scvd_public_v3__v099_converted",
+  "path": "data/external/scvd_public_v3/screening/SCVD/SCVD_converted/Train/Violence/v099_converted.avi",
+  "sha256": "b6c210d688f428e5dbd88558ba09e1b69ed2dbcfd863401d7bc2973464d0ef00",
+  "dataset": "scvd_public_v3",
+  "category": "Violence",
+  "duration": 10.333333333333334,
+  "violent_captions": []
+ },
+ {
+  "page": 14,
+  "row": 3,
+  "id": "ucf_crime_extra3__Robbery001_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery001_x264.mp4",
+  "sha256": "79863df9313468698dfed1280834ac95d68d1b8463aad9fb6eb4655e80c436e0",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 32.9,
+  "violent_captions": []
+ },
+ {
+  "page": 14,
+  "row": 4,
+  "id": "ucf_crime_extra3__Robbery002_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery002_x264.mp4",
+  "sha256": "9bdcfd7361726a9e5d3ebc5c5a433a0ede8d97f8dc8abc6d2318292f00bcaf79",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 106.76666666666667,
+  "violent_captions": []
+ },
+ {
+  "page": 14,
+  "row": 5,
+  "id": "ucf_crime_extra3__Robbery006_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery006_x264.mp4",
+  "sha256": "e15f8d01acb9672fad9c0040c29b7dab5ccceaa8be378d4860dff24aa3eb32ad",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 113.3,
+  "violent_captions": [
+   [
+    1,
+    16
+   ],
+   [
+    20,
+    23
+   ],
+   [
+    31,
+    35
+   ],
+   [
+    35,
+    59
+   ],
+   [
+    67,
+    82
+   ]
+  ]
+ },
+ {
+  "page": 15,
+  "row": 0,
+  "id": "ucf_crime_extra3__Robbery007_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery007_x264.mp4",
+  "sha256": "bae20730b5a0d0a2cc2cf5174b4799faf0f6d7c2a94994165df96d33a6ab6baf",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 68.8,
+  "violent_captions": [
+   [
+    8,
+    12
+   ]
+  ]
+ },
+ {
+  "page": 15,
+  "row": 1,
+  "id": "ucf_crime_extra3__Robbery008_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery008_x264.mp4",
+  "sha256": "e2702d9cf1231b64105ae8df12aa84e226005a59eb6cb59f6226ca819da0f55c",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 75.23333333333333,
+  "violent_captions": [
+   [
+    19,
+    21
+   ],
+   [
+    22,
+    24
+   ]
+  ]
+ },
+ {
+  "page": 15,
+  "row": 2,
+  "id": "ucf_crime_extra3__Robbery009_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery009_x264.mp4",
+  "sha256": "7e9905130cfd62fa0027d6d3b79ea4f8d035354ae4e7eb371647f7d745be4f20",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 106.76666666666667,
+  "violent_captions": []
+ },
+ {
+  "page": 15,
+  "row": 3,
+  "id": "ucf_crime_extra3__Robbery010_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery010_x264.mp4",
+  "sha256": "2cb86e2100c209ce8022e8b15c7979403924e148679f7f27b42446e4ee7a0176",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 102.03333333333333,
+  "violent_captions": []
+ },
+ {
+  "page": 15,
+  "row": 4,
+  "id": "ucf_crime_extra3__Robbery011_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery011_x264.mp4",
+  "sha256": "d0d596764a9cf89df4489f5a3397ea7532af287ba6bab0b816cbab00740f76d5",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 54.233333333333334,
+  "violent_captions": [
+   [
+    21,
+    22
+   ],
+   [
+    41,
+    48
+   ],
+   [
+    49,
+    50
+   ]
+  ]
+ },
+ {
+  "page": 15,
+  "row": 5,
+  "id": "ucf_crime_extra3__Robbery012_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery012_x264.mp4",
+  "sha256": "d63cf4cbef2338a6581dc47a50d71436fa758a223c325144fa529c5a5b38475d",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 24.966666666666665,
+  "violent_captions": []
+ },
+ {
+  "page": 16,
+  "row": 0,
+  "id": "ucf_crime_extra3__Robbery013_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery013_x264.mp4",
+  "sha256": "a0eeeb52407dea718d402af0ac886e37a603ea176b8a5e27f99fb1dbca05e74f",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 121.3,
+  "violent_captions": []
+ },
+ {
+  "page": 16,
+  "row": 1,
+  "id": "ucf_crime_extra3__Robbery014_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery014_x264.mp4",
+  "sha256": "fe191114ca29ca04838340dd50b791cf792a08d021af4daaa257d0a0cd337409",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 509.26666666666665,
+  "violent_captions": []
+ },
+ {
+  "page": 16,
+  "row": 2,
+  "id": "ucf_crime_extra3__Robbery016_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery016_x264.mp4",
+  "sha256": "cb490e9e59038b1a72171aafcb9b2f4af5bc75b9bb42f7f2f5577db3dd4b0045",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 55.1,
+  "violent_captions": []
+ },
+ {
+  "page": 16,
+  "row": 3,
+  "id": "ucf_crime_extra3__Robbery017_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery017_x264.mp4",
+  "sha256": "dca8dfb034a4aa478c74493df9f25563ba022d951a6189ac61aa2dc3178c14f4",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 145.26666666666668,
+  "violent_captions": []
+ },
+ {
+  "page": 16,
+  "row": 4,
+  "id": "ucf_crime_extra3__Robbery018_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery018_x264.mp4",
+  "sha256": "d70d70d1b613aa47d7c97b3c6a98ca0c00ffc1f42a18b84dbff92354c8afb534",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 95.96666666666667,
+  "violent_captions": []
+ },
+ {
+  "page": 16,
+  "row": 5,
+  "id": "ucf_crime_extra3__Robbery019_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery019_x264.mp4",
+  "sha256": "ca6dca1d6885e8ea52c6b67d6e159fac207f962a55850bb5f97a5b4d97fd2031",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 192.03333333333333,
+  "violent_captions": [
+   [
+    13,
+    19
+   ],
+   [
+    27,
+    47
+   ],
+   [
+    47,
+    62
+   ],
+   [
+    63,
+    88
+   ],
+   [
+    136,
+    150
+   ]
+  ]
+ },
+ {
+  "page": 17,
+  "row": 0,
+  "id": "ucf_crime_extra3__Robbery020_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery020_x264.mp4",
+  "sha256": "f998381d30171f7cb345436eaa909f080ea3abffaf5da9707a783635e1297599",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 146.76666666666668,
+  "violent_captions": [
+   [
+    54,
+    55
+   ],
+   [
+    117,
+    120
+   ]
+  ]
+ },
+ {
+  "page": 17,
+  "row": 1,
+  "id": "ucf_crime_extra3__Robbery021_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery021_x264.mp4",
+  "sha256": "4206d7bb8c5c4000894f2a29e9e4245e3781b15d780178e02bd6fb75cd94ef98",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 274.1,
+  "violent_captions": []
+ },
+ {
+  "page": 17,
+  "row": 2,
+  "id": "ucf_crime_extra3__Robbery023_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery023_x264.mp4",
+  "sha256": "7756ab30a454fa371a1df6704a344590c8a77524f8892ea33943efb255f5dd0d",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 37.03333333333333,
+  "violent_captions": []
+ },
+ {
+  "page": 17,
+  "row": 3,
+  "id": "ucf_crime_extra3__Robbery025_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery025_x264.mp4",
+  "sha256": "5afc509e7c38e64a9843ae49abf3e1f8a9aeff65624c02cab12e381ef7ecc594",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 48.86666666666667,
+  "violent_captions": [
+   [
+    10,
+    22
+   ],
+   [
+    23,
+    31
+   ]
+  ]
+ },
+ {
+  "page": 17,
+  "row": 4,
+  "id": "ucf_crime_extra3__Robbery026_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery026_x264.mp4",
+  "sha256": "0bb39f824bd0ffca3f5537f513696f82af18ccfe6e11deb99ec458755b83be20",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 437.1666666666667,
+  "violent_captions": [
+   [
+    135,
+    167
+   ],
+   [
+    194,
+    199
+   ]
+  ]
+ },
+ {
+  "page": 17,
+  "row": 5,
+  "id": "ucf_crime_extra3__Robbery027_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery027_x264.mp4",
+  "sha256": "9ca57ede27bdb21c7d6e578f0ac6317343b069144f0d23d3c396dbef8517dd4d",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 180.0,
+  "violent_captions": [
+   [
+    132,
+    136
+   ],
+   [
+    142,
+    153
+   ]
+  ]
+ },
+ {
+  "page": 18,
+  "row": 0,
+  "id": "ucf_crime_extra3__Robbery028_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery028_x264.mp4",
+  "sha256": "e7136ace6d73a48a870705d7911d0980032e5c90c0f142df2a61633c8fffd648",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 78.06666666666666,
+  "violent_captions": []
+ },
+ {
+  "page": 18,
+  "row": 1,
+  "id": "ucf_crime_extra3__Robbery030_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery030_x264.mp4",
+  "sha256": "50c3b2e81735d602609afcaca07211707abec068d5050b0ccc4c71227ca97850",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 99.2,
+  "violent_captions": []
+ },
+ {
+  "page": 18,
+  "row": 2,
+  "id": "ucf_crime_extra3__Robbery031_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery031_x264.mp4",
+  "sha256": "dc25eb4e137f9cb6467c1cc4a8c3d984e7925aad1e886285b8b81241d7a70ae1",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 36.9,
+  "violent_captions": []
+ },
+ {
+  "page": 18,
+  "row": 3,
+  "id": "ucf_crime_extra3__Robbery033_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery033_x264.mp4",
+  "sha256": "d0844baebbfcdbddbf2328fc9142305a3d7a62c42720fc19222b2ef7bd6ee650",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 31.666666666666668,
+  "violent_captions": []
+ },
+ {
+  "page": 18,
+  "row": 4,
+  "id": "ucf_crime_extra3__Robbery034_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery034_x264.mp4",
+  "sha256": "be8b0ba6280a4600e35f9a1419acfd3368ab21ee5297276e2b31037f40e0b6ec",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 211.06666666666666,
+  "violent_captions": [
+   [
+    51,
+    54
+   ],
+   [
+    181,
+    187
+   ]
+  ]
+ },
+ {
+  "page": 18,
+  "row": 5,
+  "id": "ucf_crime_extra3__Robbery035_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery035_x264.mp4",
+  "sha256": "537a8078d1d2cf49c855f1810960d7c173b9f68182e965174f7228940e6d26ae",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 155.36666666666667,
+  "violent_captions": [
+   [
+    102,
+    119
+   ]
+  ]
+ },
+ {
+  "page": 19,
+  "row": 0,
+  "id": "ucf_crime_extra3__Robbery036_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery036_x264.mp4",
+  "sha256": "61a2382cfc4e0995922ab1ed963594d9cd6193748b3e5190358b689d223f35c2",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 205.7,
+  "violent_captions": [
+   [
+    126,
+    133
+   ]
+  ]
+ },
+ {
+  "page": 19,
+  "row": 1,
+  "id": "ucf_crime_extra3__Robbery037_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery037_x264.mp4",
+  "sha256": "db24144413f8af2aae678c735d2104321187c90996ed6546291474c988969996",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 290.9,
+  "violent_captions": [
+   [
+    21,
+    30
+   ],
+   [
+    170,
+    183
+   ],
+   [
+    184,
+    194
+   ]
+  ]
+ },
+ {
+  "page": 19,
+  "row": 2,
+  "id": "ucf_crime_extra3__Robbery039_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery039_x264.mp4",
+  "sha256": "75704711f66d5e15a12f0b3807473f972741943b9c0091934782a56cedb9999c",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 17.5,
+  "violent_captions": []
+ },
+ {
+  "page": 19,
+  "row": 3,
+  "id": "ucf_crime_extra3__Robbery040_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery040_x264.mp4",
+  "sha256": "0713f8ea7f1bfdfcd8cb0bf24c0af89d9b85b74731312b53071abd2220f89ef2",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 34.8,
+  "violent_captions": []
+ },
+ {
+  "page": 19,
+  "row": 4,
+  "id": "ucf_crime_extra3__Robbery041_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery041_x264.mp4",
+  "sha256": "4699bc41da72f75cded12e61328afa78c4c9468f18ee14cff1cc1b315fdc4c3e",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 45.56666666666667,
+  "violent_captions": []
+ },
+ {
+  "page": 19,
+  "row": 5,
+  "id": "ucf_crime_extra3__Robbery042_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery042_x264.mp4",
+  "sha256": "1bfc85c1d98ce3db6f3d7133025852ec463b59292d03aa26a40f09f862786c3d",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 72.4,
+  "violent_captions": []
+ },
+ {
+  "page": 20,
+  "row": 0,
+  "id": "ucf_crime_extra3__Robbery043_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery043_x264.mp4",
+  "sha256": "1ff825b8f5c9e348e3af11c705f44afa8acd9e690d3671c584b0cac085f1e7a4",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 34.6,
+  "violent_captions": []
+ },
+ {
+  "page": 20,
+  "row": 1,
+  "id": "ucf_crime_extra3__Robbery044_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery044_x264.mp4",
+  "sha256": "8f7bf131980c3282bbbc50e0607857572cf6bfb3cb692ee4fee82f140e022476",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 15.6,
+  "violent_captions": []
+ },
+ {
+  "page": 20,
+  "row": 2,
+  "id": "ucf_crime_extra3__Robbery045_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery045_x264.mp4",
+  "sha256": "8ad6a6673461dda53927f7d557adfb55f8bf259ddcd8ba9ce77e1cfbcfd2d3de",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 111.03333333333333,
+  "violent_captions": []
+ },
+ {
+  "page": 20,
+  "row": 3,
+  "id": "ucf_crime_extra3__Robbery046_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery046_x264.mp4",
+  "sha256": "45852a3477ec568661e52bda86c49bb49fda515491c773e5f21ab9252dca6956",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 28.4,
+  "violent_captions": []
+ },
+ {
+  "page": 20,
+  "row": 4,
+  "id": "ucf_crime_extra3__Robbery047_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery047_x264.mp4",
+  "sha256": "a638334f5feee61ed357ec9816714d8e1e0128b19e4a176aaddc9087fe13ce74",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 50.9,
+  "violent_captions": []
+ },
+ {
+  "page": 20,
+  "row": 5,
+  "id": "ucf_crime_extra3__Robbery048_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery048_x264.mp4",
+  "sha256": "c0aa0cdf3232ffa968b83cd55d06cf5a2765d55f219663a260258792b22c68dd",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 46.96666666666667,
+  "violent_captions": [
+   [
+    20,
+    28
+   ]
+  ]
+ },
+ {
+  "page": 21,
+  "row": 0,
+  "id": "ucf_crime_extra3__Robbery049_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery049_x264.mp4",
+  "sha256": "a57503bdecd30d1a63db18e7cf0ce2490a1e61df022adc66a221e09cea399ade",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 66.0,
+  "violent_captions": [
+   [
+    17,
+    33
+   ]
+  ]
+ },
+ {
+  "page": 21,
+  "row": 1,
+  "id": "ucf_crime_extra3__Robbery051_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery051_x264.mp4",
+  "sha256": "c3c00300ca5befb5590c7e45c4197e20759e47a945385858c8d6f39208dea255",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 53.13333333333333,
+  "violent_captions": []
+ },
+ {
+  "page": 21,
+  "row": 2,
+  "id": "ucf_crime_extra3__Robbery052_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery052_x264.mp4",
+  "sha256": "3668d5d95ced747c20df45fc63e6463afa1118846cc60a441c5b39a284af9d09",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 120.03333333333333,
+  "violent_captions": []
+ },
+ {
+  "page": 21,
+  "row": 3,
+  "id": "ucf_crime_extra3__Robbery053_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery053_x264.mp4",
+  "sha256": "8e6cb38a24fbad64bfaca5887f0bfc6c33972f315c927d70cee8a24e4c5cd2e1",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 61.166666666666664,
+  "violent_captions": []
+ },
+ {
+  "page": 21,
+  "row": 4,
+  "id": "ucf_crime_extra3__Robbery054_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery054_x264.mp4",
+  "sha256": "3dd2f4b88a1f34e45515cae275cc65edd6cd4af5c0959edf6ca1cbf6ca5e41fa",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 65.9,
+  "violent_captions": []
+ },
+ {
+  "page": 21,
+  "row": 5,
+  "id": "ucf_crime_extra3__Robbery056_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery056_x264.mp4",
+  "sha256": "519b1d2de846293dcae0ed1b7fef9c01c66440f0b7d272a55ebcb5e20fa4e0af",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 92.03333333333333,
+  "violent_captions": []
+ },
+ {
+  "page": 22,
+  "row": 0,
+  "id": "ucf_crime_extra3__Robbery057_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery057_x264.mp4",
+  "sha256": "7c6458e05f38b8177e78384c276b775d2a828d4c7410b0de5a428f9c5a8e8e74",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 71.5,
+  "violent_captions": []
+ },
+ {
+  "page": 22,
+  "row": 1,
+  "id": "ucf_crime_extra3__Robbery058_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery058_x264.mp4",
+  "sha256": "4cfd1babe7ed08e4bf7c89ec74260ea3cb2827cbaadd45e14729558865e521a8",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 58.63333333333333,
+  "violent_captions": []
+ },
+ {
+  "page": 22,
+  "row": 2,
+  "id": "ucf_crime_extra3__Robbery060_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery060_x264.mp4",
+  "sha256": "69a8372be57946d300eff46debe63b7224506f4c0972418dc0742b441483669c",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 70.2,
+  "violent_captions": []
+ },
+ {
+  "page": 22,
+  "row": 3,
+  "id": "ucf_crime_extra3__Robbery064_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery064_x264.mp4",
+  "sha256": "04f49ca8a1907b61ae72b98116fe38b61dd9e10507916799f0fd5be2c005d94f",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 47.2,
+  "violent_captions": []
+ },
+ {
+  "page": 22,
+  "row": 4,
+  "id": "ucf_crime_extra3__Robbery067_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery067_x264.mp4",
+  "sha256": "390c4c4419e0440f5ac2fab62a908225371e9639f17b49b62dadb59a4c11c61d",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 133.03333333333333,
+  "violent_captions": [
+   [
+    17,
+    26
+   ],
+   [
+    26,
+    30
+   ]
+  ]
+ },
+ {
+  "page": 22,
+  "row": 5,
+  "id": "ucf_crime_extra3__Robbery068_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery068_x264.mp4",
+  "sha256": "4ed3088b59b666ba6c639e0a121202cf2c889b93a5538de88757ec47391e3e6c",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 13.166666666666666,
+  "violent_captions": [
+   [
+    10,
+    12
+   ],
+   [
+    12,
+    13
+   ]
+  ]
+ },
+ {
+  "page": 23,
+  "row": 0,
+  "id": "ucf_crime_extra3__Robbery069_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery069_x264.mp4",
+  "sha256": "af41a60d51ba90f89ee156bd644d6610a417ae5d6c44ee2dd542ec32a593844a",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 22.966666666666665,
+  "violent_captions": []
+ },
+ {
+  "page": 23,
+  "row": 1,
+  "id": "ucf_crime_extra3__Robbery071_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery071_x264.mp4",
+  "sha256": "e277dc3a0d438adcd7659be61c90c7e2fea1843855530be343715b6a206d501a",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 52.06666666666667,
+  "violent_captions": []
+ },
+ {
+  "page": 23,
+  "row": 2,
+  "id": "ucf_crime_extra3__Robbery073_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery073_x264.mp4",
+  "sha256": "6f4a3c7ada37839e4eafb2a4e160604b98a58ee6aec7c5ca10ea5e430a5584a3",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 250.16666666666666,
+  "violent_captions": [
+   [
+    160,
+    193
+   ]
+  ]
+ },
+ {
+  "page": 23,
+  "row": 3,
+  "id": "ucf_crime_extra3__Robbery074_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery074_x264.mp4",
+  "sha256": "3e97219c5cfc05914b6226227e22f51c706154ecde83e7db48f2963baa7a6441",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 26.133333333333333,
+  "violent_captions": []
+ },
+ {
+  "page": 23,
+  "row": 4,
+  "id": "ucf_crime_extra3__Robbery077_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery077_x264.mp4",
+  "sha256": "fabe363a9f7f104975635cd8cddbab3d0d611bb49017f51397ec35d164ee9de1",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 38.0,
+  "violent_captions": [
+   [
+    25,
+    28
+   ]
+  ]
+ },
+ {
+  "page": 23,
+  "row": 5,
+  "id": "ucf_crime_extra3__Robbery080_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery080_x264.mp4",
+  "sha256": "a3d1e4d316b2170665dcf0dd5a99670468ab3a5887555e2319a8086117699be9",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 82.63333333333334,
+  "violent_captions": [
+   [
+    18,
+    29
+   ],
+   [
+    29,
+    39
+   ],
+   [
+    38,
+    50
+   ],
+   [
+    73,
+    82
+   ]
+  ]
+ },
+ {
+  "page": 24,
+  "row": 0,
+  "id": "ucf_crime_extra3__Robbery086_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery086_x264.mp4",
+  "sha256": "58bf08f140b0af5b8daa627d97dcf75eff63512be057d607623f657fa7deec61",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 240.13333333333333,
+  "violent_captions": []
+ },
+ {
+  "page": 24,
+  "row": 1,
+  "id": "ucf_crime_extra3__Robbery089_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery089_x264.mp4",
+  "sha256": "ba7d0afdc4a1c5ee6cf8101eee45a27bf2f314a336c0ef302d0c1830166ede63",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 9.066666666666666,
+  "violent_captions": [
+   [
+    2,
+    5
+   ]
+  ]
+ },
+ {
+  "page": 24,
+  "row": 2,
+  "id": "ucf_crime_extra3__Robbery090_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery090_x264.mp4",
+  "sha256": "5c7dd43429c5e556de67489920a799af8fdb614a089ab52c04b1c3b044703963",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 223.86666666666667,
+  "violent_captions": [
+   [
+    25,
+    30
+   ]
+  ]
+ },
+ {
+  "page": 24,
+  "row": 3,
+  "id": "ucf_crime_extra3__Robbery091_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery091_x264.mp4",
+  "sha256": "a3a21d0eb8f88c180d1b3f1cea818216babc7ee4947f859a81a7eecdbb6a743c",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 63.46666666666667,
+  "violent_captions": []
+ },
+ {
+  "page": 24,
+  "row": 4,
+  "id": "ucf_crime_extra3__Robbery093_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery093_x264.mp4",
+  "sha256": "bb9d21002729dc4b0bb04819e68509afa1186b5216cf35f91441d9966b3f26a6",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 39.0,
+  "violent_captions": []
+ },
+ {
+  "page": 24,
+  "row": 5,
+  "id": "ucf_crime_extra3__Robbery094_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery094_x264.mp4",
+  "sha256": "3e03643ae940de4561e66f63331d151ad4fb0d0fa7a7ce871bfc23002ee54a5c",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 124.53333333333333,
+  "violent_captions": [
+   [
+    7,
+    11
+   ],
+   [
+    22,
+    29
+   ],
+   [
+    29,
+    32
+   ]
+  ]
+ },
+ {
+  "page": 25,
+  "row": 0,
+  "id": "ucf_crime_extra3__Robbery096_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery096_x264.mp4",
+  "sha256": "4cdc8bbc21ddba1d69fb5220c1d9ddd42ffc5acd51ea0738a2667db546456d15",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 134.4,
+  "violent_captions": []
+ },
+ {
+  "page": 25,
+  "row": 1,
+  "id": "ucf_crime_extra3__Robbery097_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery097_x264.mp4",
+  "sha256": "be562152484749bb8809760ca69f5a3bb4117fcf0b7d4e85058ac57be5db7a02",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 117.86666666666666,
+  "violent_captions": []
+ },
+ {
+  "page": 25,
+  "row": 2,
+  "id": "ucf_crime_extra3__Robbery098_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery098_x264.mp4",
+  "sha256": "bae3d4b50a6f20903c7aaef3cdc960904018cf78db3cc6dd8f87a22588be392d",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 403.53333333333336,
+  "violent_captions": [
+   [
+    208,
+    210
+   ]
+  ]
+ },
+ {
+  "page": 25,
+  "row": 3,
+  "id": "ucf_crime_extra3__Robbery100_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery100_x264.mp4",
+  "sha256": "0400d709ae9d0a9073880173a855a9630eeb7ffd6266d0195192e55aaf66dc1e",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 149.63333333333333,
+  "violent_captions": [
+   [
+    52,
+    60
+   ]
+  ]
+ },
+ {
+  "page": 25,
+  "row": 4,
+  "id": "ucf_crime_extra3__Robbery103_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery103_x264.mp4",
+  "sha256": "275f52e1b91b45cd2fbd9859f8f1e589af2d23dba93696efc4be924069b19298",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 72.96666666666667,
+  "violent_captions": [
+   [
+    53,
+    63
+   ],
+   [
+    65,
+    72
+   ]
+  ]
+ },
+ {
+  "page": 25,
+  "row": 5,
+  "id": "ucf_crime_extra3__Robbery104_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery104_x264.mp4",
+  "sha256": "ed82a0ae6ff89496c536b8f1d845cfcef4b1588396a1ca9f11cb370d63b08137",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 58.266666666666666,
+  "violent_captions": [
+   [
+    22,
+    31
+   ]
+  ]
+ },
+ {
+  "page": 26,
+  "row": 0,
+  "id": "ucf_crime_extra3__Robbery105_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery105_x264.mp4",
+  "sha256": "851d29e0b0786686aa188061c87536a5be055c6dce24a69bdb6773779980e89d",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 61.9,
+  "violent_captions": [
+   [
+    36,
+    40
+   ],
+   [
+    44,
+    55
+   ]
+  ]
+ },
+ {
+  "page": 26,
+  "row": 1,
+  "id": "ucf_crime_extra3__Robbery110_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery110_x264.mp4",
+  "sha256": "3e3a64479df43a5ccf354ccd438f3b9ed57d740dc30e14cd34569dbdae38ef2f",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 84.96666666666667,
+  "violent_captions": []
+ },
+ {
+  "page": 26,
+  "row": 2,
+  "id": "ucf_crime_extra3__Robbery111_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery111_x264.mp4",
+  "sha256": "1466f9e34e6ea661bf0626baaceaa8b8bc98379f91d08bf7fc12eaf0e442be8d",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 190.26666666666668,
+  "violent_captions": []
+ },
+ {
+  "page": 26,
+  "row": 3,
+  "id": "ucf_crime_extra3__Robbery112_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery112_x264.mp4",
+  "sha256": "652ed14dde09050d8afb4e3e1d6ade8fc3fe41a4f75fc8d2430b45d2f4d51b0d",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 45.733333333333334,
+  "violent_captions": []
+ },
+ {
+  "page": 26,
+  "row": 4,
+  "id": "ucf_crime_extra3__Robbery113_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery113_x264.mp4",
+  "sha256": "33881e450b9fe7e47fa5eb8963fd86bf022967c977a662b47b7caa4e2ac65b8f",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 27.166666666666668,
+  "violent_captions": [
+   [
+    8,
+    18
+   ]
+  ]
+ },
+ {
+  "page": 26,
+  "row": 5,
+  "id": "ucf_crime_extra3__Robbery116_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery116_x264.mp4",
+  "sha256": "cbdef25ddc37ae41132350b7e4413e9d5b42ce3270b969a05566c8fd35c0171c",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 14.966666666666667,
+  "violent_captions": [
+   [
+    12,
+    14
+   ]
+  ]
+ },
+ {
+  "page": 27,
+  "row": 0,
+  "id": "ucf_crime_extra3__Robbery118_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery118_x264.mp4",
+  "sha256": "ac54ba6ccfee26b9d8405d453166f5fa470e42c282144c20617454d81629c5e7",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 65.13333333333334,
+  "violent_captions": [
+   [
+    30,
+    38
+   ]
+  ]
+ },
+ {
+  "page": 27,
+  "row": 1,
+  "id": "ucf_crime_extra3__Robbery125_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery125_x264.mp4",
+  "sha256": "93dfe45cca1e05560d0fcebee9082a2ddcff13bfcdd2ff89b2fe048e1bed6ddc",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 236.13333333333333,
+  "violent_captions": []
+ },
+ {
+  "page": 27,
+  "row": 2,
+  "id": "ucf_crime_extra3__Robbery126_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery126_x264.mp4",
+  "sha256": "35a989c65f34b9f22e88c95cbc4207bec11458e0aeaa0de38ae5cbd989ddc44f",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 52.0,
+  "violent_captions": [
+   [
+    20,
+    24
+   ],
+   [
+    25,
+    33
+   ],
+   [
+    35,
+    39
+   ]
+  ]
+ },
+ {
+  "page": 27,
+  "row": 3,
+  "id": "ucf_crime_extra3__Robbery127_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery127_x264.mp4",
+  "sha256": "c0904e8f7f1cce80f01625a76c3ba9914d62f046c363ea55b251afadde04a223",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 42.0,
+  "violent_captions": [
+   [
+    7,
+    14
+   ],
+   [
+    16,
+    23
+   ],
+   [
+    23,
+    26
+   ]
+  ]
+ },
+ {
+  "page": 27,
+  "row": 4,
+  "id": "ucf_crime_extra3__Robbery128_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery128_x264.mp4",
+  "sha256": "992d6a57c0e9a8538b3eb5f36b14e0183979434af8b52b164abbc9d33e156c46",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 220.03333333333333,
+  "violent_captions": [
+   [
+    11,
+    22
+   ],
+   [
+    22,
+    26
+   ],
+   [
+    27,
+    36
+   ],
+   [
+    160,
+    173
+   ]
+  ]
+ },
+ {
+  "page": 27,
+  "row": 5,
+  "id": "ucf_crime_extra3__Robbery130_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery130_x264.mp4",
+  "sha256": "f6c0e06b683ecff9bb6d7c5acd3d42c44e001762fbca83187520b269c7c4adef",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 61.233333333333334,
+  "violent_captions": [
+   [
+    8,
+    18
+   ],
+   [
+    57,
+    59
+   ]
+  ]
+ },
+ {
+  "page": 28,
+  "row": 0,
+  "id": "ucf_crime_extra3__Robbery131_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery131_x264.mp4",
+  "sha256": "2de4ac18e3f559fa80d718b769b26272264985659008a20a69e9a0d3dbb30e79",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 50.56666666666667,
+  "violent_captions": [
+   [
+    1,
+    5
+   ],
+   [
+    30,
+    47
+   ]
+  ]
+ },
+ {
+  "page": 28,
+  "row": 1,
+  "id": "ucf_crime_extra3__Robbery132_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery132_x264.mp4",
+  "sha256": "43069910e443dc17ead4e147532f952ee9d3f2cae2d005524d80bba74f70f034",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 22.066666666666666,
+  "violent_captions": []
+ },
+ {
+  "page": 28,
+  "row": 2,
+  "id": "ucf_crime_extra3__Robbery133_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery133_x264.mp4",
+  "sha256": "efa4dcd8a47facaa3b348e0e98ba93aea8a6da1f1549ad909f4e527a16b07d89",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 59.666666666666664,
+  "violent_captions": []
+ },
+ {
+  "page": 28,
+  "row": 3,
+  "id": "ucf_crime_extra3__Robbery134_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery134_x264.mp4",
+  "sha256": "b071f1b4e1c521e51d604861219d450e890c88ed0d0fc915a996604648813a44",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 21.0,
+  "violent_captions": []
+ },
+ {
+  "page": 28,
+  "row": 4,
+  "id": "ucf_crime_extra3__Robbery135_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery135_x264.mp4",
+  "sha256": "61d7e406b122d4794d323a61acb44e4020b91aee275b301f6bcdae1247813958",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 109.66666666666667,
+  "violent_captions": [
+   [
+    17,
+    25
+   ],
+   [
+    28,
+    47
+   ]
+  ]
+ },
+ {
+  "page": 28,
+  "row": 5,
+  "id": "ucf_crime_extra3__Robbery136_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery136_x264.mp4",
+  "sha256": "1da3c2820995ad88450b574c281695f84980e61c27038ab593491fd6d23f02ad",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 37.0,
+  "violent_captions": [
+   [
+    10,
+    20
+   ],
+   [
+    21,
+    28
+   ],
+   [
+    32,
+    36
+   ]
+  ]
+ },
+ {
+  "page": 29,
+  "row": 0,
+  "id": "ucf_crime_extra3__Robbery142_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery142_x264.mp4",
+  "sha256": "f216ebb2ec62c95ed74ba3c7a2bef6e6cacf1576417c0aa9ddf07e4e952ffc42",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 83.43333333333334,
+  "violent_captions": []
+ },
+ {
+  "page": 29,
+  "row": 1,
+  "id": "ucf_crime_extra3__Robbery144_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery144_x264.mp4",
+  "sha256": "d6e268a399d526473b9b29f5b0f1798adb19b42134ed40f3eb26d7526d8223f3",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 26.833333333333332,
+  "violent_captions": []
+ },
+ {
+  "page": 29,
+  "row": 2,
+  "id": "ucf_crime_extra3__Robbery145_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery145_x264.mp4",
+  "sha256": "4413ef557550ac4612fc6a7ac6b3d594347ac258a269887a3e894bded869763b",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 44.733333333333334,
+  "violent_captions": []
+ },
+ {
+  "page": 29,
+  "row": 3,
+  "id": "ucf_crime_extra3__Robbery146_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery146_x264.mp4",
+  "sha256": "d8d79174373dfd66b0f3557f267b11d5385b666cfdd1c08c347290bd3fb267b2",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 54.6,
+  "violent_captions": [
+   [
+    2,
+    9
+   ]
+  ]
+ },
+ {
+  "page": 29,
+  "row": 4,
+  "id": "ucf_crime_extra3__Robbery149_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery149_x264.mp4",
+  "sha256": "7c2102fa3aa58bf91658be579235befc59f6d15e31e17aad19815d59dd9c89e2",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 41.86666666666667,
+  "violent_captions": [
+   [
+    2,
+    7
+   ],
+   [
+    8,
+    21
+   ],
+   [
+    22,
+    26
+   ]
+  ]
+ },
+ {
+  "page": 29,
+  "row": 5,
+  "id": "ucf_crime_extra3__Robbery150_x264",
+  "path": "data/external/ucf_crime_extra3/screening/videos/Robbery/Robbery150_x264.mp4",
+  "sha256": "d7893457cb4e11d0817bee40fae19eb0bf040f449e9e7be7db35108edf3fc2a1",
+  "dataset": "ucf_crime_extra3",
+  "category": "Robbery",
+  "duration": 123.53333333333333,
+  "violent_captions": [
+   [
+    110,
+    119
+   ]
+  ]
+ }
+]

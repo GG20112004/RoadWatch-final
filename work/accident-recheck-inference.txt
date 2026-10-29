@@ -1,0 +1,59 @@
+The `max_size` parameter is deprecated and will be removed in v4.26. Please specify in `size['longest_edge'] instead`.
+Paired accident check: accident-gallery-01
+{"id": "accident-gallery-01", "existing": {"prediction": false, "maximum_score": 0.0, "valid_samples": 106, "first_confirmation_seconds": null, "meaning": "Source-relative threshold confirmation time; not verified incident onset or detection latency."}, "candidate": {"prediction": true, "maximum_score": 0.9673164486885071, "valid_samples": 106, "first_confirmation_seconds": 3.132306477093207, "meaning": "Source-relative threshold confirmation time; not verified incident onset or detection latency."}}
+Paired accident check: accident-gallery-02
+{"id": "accident-gallery-02", "existing": {"prediction": false, "maximum_score": 0.37255579233169556, "valid_samples": 98, "first_confirmation_seconds": null, "meaning": "Source-relative threshold confirmation time; not verified incident onset or detection latency."}, "candidate": {"prediction": false, "maximum_score": 0.7956345081329346, "valid_samples": 98, "first_confirmation_seconds": null, "meaning": "Source-relative threshold confirmation time; not verified incident onset or detection latency."}}
+Paired accident check: accident-gallery-03
+{"id": "accident-gallery-03", "existing": {"prediction": false, "maximum_score": 0.0, "valid_samples": 27, "first_confirmation_seconds": null, "meaning": "Source-relative threshold confirmation time; not verified incident onset or detection latency."}, "candidate": {"prediction": true, "maximum_score": 0.9732704162597656, "valid_samples": 27, "first_confirmation_seconds": 0.29976470588235293, "meaning": "Source-relative threshold confirmation time; not verified incident onset or detection latency."}}
+Paired accident check: accident-gallery-04
+{"id": "accident-gallery-04", "existing": {"prediction": false, "maximum_score": 0.0, "valid_samples": 42, "first_confirmation_seconds": null, "meaning": "Source-relative threshold confirmation time; not verified incident onset or detection latency."}, "candidate": {"prediction": true, "maximum_score": 0.8924505114555359, "valid_samples": 42, "first_confirmation_seconds": 2.204073688271605, "meaning": "Source-relative threshold confirmation time; not verified incident onset or detection latency."}}
+Paired accident check: accident-gallery-05
+{"id": "accident-gallery-05", "existing": {"prediction": true, "maximum_score": 0.6350560188293457, "valid_samples": 19, "first_confirmation_seconds": 1.28, "meaning": "Source-relative threshold confirmation time; not verified incident onset or detection latency."}, "candidate": {"prediction": true, "maximum_score": 0.9922365546226501, "valid_samples": 19, "first_confirmation_seconds": 0.64, "meaning": "Source-relative threshold confirmation time; not verified incident onset or detection latency."}}
+Paired accident check: walking-review
+{"id": "walking-review", "existing": {"prediction": false, "maximum_score": 0.21915821731090546, "valid_samples": 55, "first_confirmation_seconds": null, "meaning": "Source-relative threshold confirmation time; not verified incident onset or detection latency."}, "candidate": {"prediction": false, "maximum_score": 0.0, "valid_samples": 55, "first_confirmation_seconds": null, "meaning": "Source-relative threshold confirmation time; not verified incident onset or detection latency."}}
+Paired accident check: traffic-review-01
+{"id": "traffic-review-01", "existing": {"prediction": false, "maximum_score": 0.0, "valid_samples": 68, "first_confirmation_seconds": null, "meaning": "Source-relative threshold confirmation time; not verified incident onset or detection latency."}, "candidate": {"prediction": true, "maximum_score": 0.8766021132469177, "valid_samples": 68, "first_confirmation_seconds": 10.56, "meaning": "Source-relative threshold confirmation time; not verified incident onset or detection latency."}}
+Paired accident check: traffic-review-02
+{"id": "traffic-review-02", "existing": {"prediction": false, "maximum_score": 0.0, "valid_samples": 142, "first_confirmation_seconds": null, "meaning": "Source-relative threshold confirmation time; not verified incident onset or detection latency."}, "candidate": {"prediction": false, "maximum_score": 0.3139505386352539, "valid_samples": 142, "first_confirmation_seconds": null, "meaning": "Source-relative threshold confirmation time; not verified incident onset or detection latency."}}
+{
+  "metrics": {
+    "existing": {
+      "tp": 1,
+      "fp": 0,
+      "tn": 3,
+      "fn": 4,
+      "total_clips": 8,
+      "evaluated_clips": 8,
+      "excluded_clips": 0,
+      "original_source_groups": 8,
+      "positive_clips": 5,
+      "negative_clips": 3,
+      "precision": 1.0,
+      "recall": 0.2,
+      "specificity": 1.0,
+      "f1": 0.3333333333333333,
+      "accuracy": 0.5,
+      "accuracy_status": "Preliminary clip-level measurement"
+    },
+    "candidate": {
+      "tp": 4,
+      "fp": 1,
+      "tn": 2,
+      "fn": 1,
+      "total_clips": 8,
+      "evaluated_clips": 8,
+      "excluded_clips": 0,
+      "original_source_groups": 8,
+      "positive_clips": 5,
+      "negative_clips": 3,
+      "precision": 0.8,
+      "recall": 0.8,
+      "specificity": 0.6666666666666666,
+      "f1": 0.8,
+      "accuracy": 0.75,
+      "accuracy_status": "Preliminary clip-level measurement"
+    }
+  },
+  "decision": "Retain the current live detector; alternative remains offline pending independent controls and live load checks.",
+  "report": "C:\\Users\\Shree Gowri\\Documents\\Codex\\2026-10-01\\hospital-surveillance-prototype-solo-project-target\\outputs\\road-surveillance\\storage\\evaluation\\accident-recheck\\latest.json"
+}

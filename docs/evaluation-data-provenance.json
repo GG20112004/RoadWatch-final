@@ -1,0 +1,99 @@
+{
+  "retrieved_at_utc": "2026-10-03T08:26:49.136280+00:00",
+  "clips": [
+    {
+      "id": "accident-gallery-01",
+      "path": "data/evaluation/accident-gallery-01.mp4",
+      "source_group": "accidentbench/accidentbench.github.io:headon.mp4",
+      "source_sha256": "9efbd3788d988679e163c7c29416bc40056bfe78d86e76c2b7b624f1d82ec3e2",
+      "split": "development",
+      "labels": {
+        "accident": true,
+        "fight": null
+      },
+      "label_basis": "ACCIDENT authors label this whole public gallery video as Head-on; fight label unknown.",
+      "source_url": "https://media.githubusercontent.com/media/accidentbench/accidentbench.github.io/c628d7439568a560402d2d791228376d398a68e2/assets/videos/real-world/headon.mp4",
+      "training_overlap": "unknown",
+      "category": "Head-on",
+      "bytes": 1717082,
+      "repository_commit": "c628d7439568a560402d2d791228376d398a68e2",
+      "pointer_url": "https://raw.githubusercontent.com/accidentbench/accidentbench.github.io/c628d7439568a560402d2d791228376d398a68e2/assets/videos/real-world/headon.mp4"
+    },
+    {
+      "id": "accident-gallery-02",
+      "path": "data/evaluation/accident-gallery-02.mp4",
+      "source_group": "accidentbench/accidentbench.github.io:rearend (2).mp4",
+      "source_sha256": "8d7354f8d20a8ad656c0ce6321f97de37db6a39c07282c077299bb05034a0908",
+      "split": "development",
+      "labels": {
+        "accident": true,
+        "fight": null
+      },
+      "label_basis": "ACCIDENT authors label this whole public gallery video as Rear-end; fight label unknown.",
+      "source_url": "https://media.githubusercontent.com/media/accidentbench/accidentbench.github.io/c628d7439568a560402d2d791228376d398a68e2/assets/videos/real-world/rearend%20%282%29.mp4",
+      "training_overlap": "unknown",
+      "category": "Rear-end",
+      "bytes": 4302956,
+      "repository_commit": "c628d7439568a560402d2d791228376d398a68e2",
+      "pointer_url": "https://raw.githubusercontent.com/accidentbench/accidentbench.github.io/c628d7439568a560402d2d791228376d398a68e2/assets/videos/real-world/rearend%20%282%29.mp4"
+    },
+    {
+      "id": "accident-gallery-03",
+      "path": "data/evaluation/accident-gallery-03.mp4",
+      "source_group": "accidentbench/accidentbench.github.io:sideswipe.mp4",
+      "source_sha256": "c90c44e6b9cd0565c4de6b902a72e44be1d53b735d02ff3bd35d4fc91c334f09",
+      "split": "development",
+      "labels": {
+        "accident": true,
+        "fight": null
+      },
+      "label_basis": "ACCIDENT authors label this whole public gallery video as Sideswipe; fight label unknown.",
+      "source_url": "https://media.githubusercontent.com/media/accidentbench/accidentbench.github.io/c628d7439568a560402d2d791228376d398a68e2/assets/videos/real-world/sideswipe.mp4",
+      "training_overlap": "unknown",
+      "category": "Sideswipe",
+      "bytes": 2069477,
+      "repository_commit": "c628d7439568a560402d2d791228376d398a68e2",
+      "pointer_url": "https://raw.githubusercontent.com/accidentbench/accidentbench.github.io/c628d7439568a560402d2d791228376d398a68e2/assets/videos/real-world/sideswipe.mp4"
+    },
+    {
+      "id": "accident-gallery-04",
+      "path": "data/evaluation/accident-gallery-04.mp4",
+      "source_group": "accidentbench/accidentbench.github.io:single (3).mp4",
+      "source_sha256": "ce308189f4f3b6803e67e767a52247e80e1de415381f7e6f3ccb15f357689a41",
+      "split": "development",
+      "labels": {
+        "accident": true,
+        "fight": null
+      },
+      "label_basis": "ACCIDENT authors label this whole public gallery video as Single-vehicle; fight label unknown.",
+      "source_url": "https://media.githubusercontent.com/media/accidentbench/accidentbench.github.io/c628d7439568a560402d2d791228376d398a68e2/assets/videos/real-world/single%20%283%29.mp4",
+      "training_overlap": "unknown",
+      "category": "Single-vehicle",
+      "bytes": 758427,
+      "repository_commit": "c628d7439568a560402d2d791228376d398a68e2",
+      "pointer_url": "https://raw.githubusercontent.com/accidentbench/accidentbench.github.io/c628d7439568a560402d2d791228376d398a68e2/assets/videos/real-world/single%20%283%29.mp4"
+    },
+    {
+      "id": "accident-gallery-05",
+      "path": "data/evaluation/accident-gallery-05.mp4",
+      "source_group": "accidentbench/accidentbench.github.io:tbone (3).mp4",
+      "source_sha256": "5bd9ce9b734dcc9b0eda0fb2f0dc98684748a3149907dd79c0ce2a3323ee31dc",
+      "split": "development",
+      "labels": {
+        "accident": true,
+        "fight": null
+      },
+      "label_basis": "ACCIDENT authors label this whole public gallery video as T-bone; fight label unknown.",
+      "source_url": "https://media.githubusercontent.com/media/accidentbench/accidentbench.github.io/c628d7439568a560402d2d791228376d398a68e2/assets/videos/real-world/tbone%20%283%29.mp4",
+      "training_overlap": "unknown",
+      "category": "T-bone",
+      "bytes": 904997,
+      "repository_commit": "c628d7439568a560402d2d791228376d398a68e2",
+      "pointer_url": "https://raw.githubusercontent.com/accidentbench/accidentbench.github.io/c628d7439568a560402d2d791228376d398a68e2/assets/videos/real-world/tbone%20%283%29.mp4"
+    }
+  ],
+  "project_page": "https://accidentbench.github.io/",
+  "dataset_license_listing": "CC BY-NC-SA 4.0 (publisher dataset listing on Kaggle; gallery has no separate license file)",
+  "dataset_listing": "https://www.kaggle.com/datasets/picekl/accident",
+  "scope": "Five curated public gallery examples, not the full benchmark or an independent held-out set. Local educational evaluation; video files are ignored by Git."
+}

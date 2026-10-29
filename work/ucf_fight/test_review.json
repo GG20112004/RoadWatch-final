@@ -1,0 +1,410 @@
+{
+  "reviewer": "Claude (AI) visual review of 4 frames per 2 s window, 19 Oct 2026",
+  "method": "work/ucf_fight/review/sheet_*.jpg; caption shown alongside; strict: exclude when violence not visible",
+  "draft_sha256": "493a748f4786ad88d46770cc0898423ba6f828f748a7ac94a0a237ef182314b5",
+  "summary": {
+    "True->exclude": 14,
+    "True->confirmed_fight": 2,
+    "False->confirmed_no_fight": 48,
+    "False->exclude": 2
+  },
+  "conclusion": "Caption-timestamp fight windows are mostly not visibly fights (2 of 16 confirmed). Draft is NOT usable as a frozen fight test. Negatives largely valid (48 of 50).",
+  "windows": [
+    {
+      "id": "ucf-Assault014-001620",
+      "caption_label": true,
+      "verdict": "exclude",
+      "note": "only parked car with open door visible; assault happens out of view"
+    },
+    {
+      "id": "ucf-Assault014-001820",
+      "caption_label": true,
+      "verdict": "exclude",
+      "note": "only parked car visible; no people fighting in frame"
+    },
+    {
+      "id": "ucf-Assault014-002100",
+      "caption_label": true,
+      "verdict": "exclude",
+      "note": "people near car door, struggle not discernible"
+    },
+    {
+      "id": "ucf-Assault014-002330",
+      "caption_label": true,
+      "verdict": "exclude",
+      "note": "man running away from car; not a fight"
+    },
+    {
+      "id": "ucf-Assault014-002590",
+      "caption_label": true,
+      "verdict": "exclude",
+      "note": "only parked car visible"
+    },
+    {
+      "id": "ucf-Assault020-000220",
+      "caption_label": true,
+      "verdict": "exclude",
+      "note": "figures too small; push not discernible; person running"
+    },
+    {
+      "id": "ucf-Assault020-000459",
+      "caption_label": true,
+      "verdict": "exclude",
+      "note": "figures too small; no fight discernible"
+    },
+    {
+      "id": "ucf-Assault020-001170",
+      "caption_label": true,
+      "verdict": "exclude",
+      "note": "man gesturing near woman; caption says aftermath; ambiguous"
+    },
+    {
+      "id": "ucf-Assault029-000190",
+      "caption_label": true,
+      "verdict": "exclude",
+      "note": "distant tiny figures; kicking not discernible"
+    },
+    {
+      "id": "ucf-Assault029-000436",
+      "caption_label": true,
+      "verdict": "exclude",
+      "note": "distant tiny figures; kicking not discernible"
+    },
+    {
+      "id": "ucf-Assault029-000682",
+      "caption_label": true,
+      "verdict": "exclude",
+      "note": "camera cut mid-clip (zoom change); ambiguous"
+    },
+    {
+      "id": "ucf-Assault029-000927",
+      "caption_label": true,
+      "verdict": "confirmed_fight",
+      "note": "two men visibly kicking at a person on the ground"
+    },
+    {
+      "id": "ucf-Assault029-001174",
+      "caption_label": true,
+      "verdict": "confirmed_fight",
+      "note": "kicking motion at person on ground visible"
+    },
+    {
+      "id": "ucf-Assault029-001420",
+      "caption_label": true,
+      "verdict": "exclude",
+      "note": "men walking away / bending; ambiguous"
+    },
+    {
+      "id": "ucf-Assault048-000530",
+      "caption_label": true,
+      "verdict": "exclude",
+      "note": "dense crowd; one raised arm in last frame; not clearly a fight"
+    },
+    {
+      "id": "ucf-Assault048-000869",
+      "caption_label": true,
+      "verdict": "exclude",
+      "note": "dense crowd; no fight discernible"
+    },
+    {
+      "id": "ucf-Assault048-004300",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Assault048-005100",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos005-000100",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos005-000300",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos005-000409",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos005-000417",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos005-000653",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos005-000670",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos016-000000",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos016-001350",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos016-002830",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos016-006067",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos016-009710",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos016-011193",
+      "caption_label": false,
+      "verdict": "exclude",
+      "note": "close-up of advertisement after camera move; not a street scene"
+    },
+    {
+      "id": "ucf-Normal_Videos022-000000",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos022-000400",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos022-000800",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos036-000000",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos036-001103",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos036-001310",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos036-001830",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos036-002490",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos036-002963",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos074-000430",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos074-001023",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos074-001320",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos074-003529",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos074-004120",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos074-004630",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos125-000720",
+      "caption_label": false,
+      "verdict": "exclude",
+      "note": "title card / sample-footage splash in clip"
+    },
+    {
+      "id": "ucf-Normal_Videos125-001420",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos125-002110",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos125-004617",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos125-008420",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-Normal_Videos125-009120",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-RoadAccidents013-002653",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-RoadAccidents013-003429",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-RoadAccidents013-003736",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-RoadAccidents013-004043",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-RoadAccidents013-004207",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-RoadAccidents013-005273",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-RoadAccidents015-000663",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-RoadAccidents015-001460",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-RoadAccidents015-002377",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-RoadAccidents015-002510",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-RoadAccidents015-003140",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-RoadAccidents015-003770",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-RoadAccidents019-000000",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-RoadAccidents019-000453",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    },
+    {
+      "id": "ucf-RoadAccidents019-000907",
+      "caption_label": false,
+      "verdict": "confirmed_no_fight",
+      "note": "calm street scene, no violence visible"
+    }
+  ]
+}

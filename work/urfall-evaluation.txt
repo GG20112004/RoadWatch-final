@@ -1,0 +1,43 @@
+Verified cached four-sequence URFD preparation.
+Fixed final checkpoint; full-frame poses; no training or threshold changes.
+Replaying urfd-fall-01 | current-3.2fps
+{"id": "urfd-fall-01", "policy": "current-3.2fps", "maximum_reliable_pose_run": 12, "scored_person_windows": 0, "maximum_class_scores": {"normal": null, "fighting": null, "fall": null}, "fall_prediction": null, "candidate_counts": {"fall": 0, "fight": 0}}
+Replaying urfd-fall-02 | current-3.2fps
+{"id": "urfd-fall-02", "policy": "current-3.2fps", "maximum_reliable_pose_run": 8, "scored_person_windows": 0, "maximum_class_scores": {"normal": null, "fighting": null, "fall": null}, "fall_prediction": null, "candidate_counts": {"fall": 0, "fight": 0}}
+Replaying urfd-adl-01 | current-3.2fps
+{"id": "urfd-adl-01", "policy": "current-3.2fps", "maximum_reliable_pose_run": 15, "scored_person_windows": 0, "maximum_class_scores": {"normal": null, "fighting": null, "fall": null}, "fall_prediction": null, "candidate_counts": {"fall": 0, "fight": 0}}
+Replaying urfd-adl-02 | current-3.2fps
+{"id": "urfd-adl-02", "policy": "current-3.2fps", "maximum_reliable_pose_run": 12, "scored_person_windows": 0, "maximum_class_scores": {"normal": null, "fighting": null, "fall": null}, "fall_prediction": null, "candidate_counts": {"fall": 0, "fight": 0}}
+Replaying urfd-fall-01 | script-default-stride3
+{"id": "urfd-fall-01", "policy": "script-default-stride3", "maximum_reliable_pose_run": 30, "scored_person_windows": 8, "maximum_class_scores": {"normal": 0.365436315536499, "fighting": 0.4511066973209381, "fall": 0.206927090883255}, "fall_prediction": false, "candidate_counts": {"fall": 0, "fight": 0}}
+Replaying urfd-fall-02 | script-default-stride3
+{"id": "urfd-fall-02", "policy": "script-default-stride3", "maximum_reliable_pose_run": 24, "scored_person_windows": 0, "maximum_class_scores": {"normal": null, "fighting": null, "fall": null}, "fall_prediction": null, "candidate_counts": {"fall": 0, "fight": 0}}
+Replaying urfd-adl-01 | script-default-stride3
+{"id": "urfd-adl-01", "policy": "script-default-stride3", "maximum_reliable_pose_run": 30, "scored_person_windows": 11, "maximum_class_scores": {"normal": 0.39889010787010193, "fighting": 0.392825186252594, "fall": 0.843726396560669}, "fall_prediction": true, "candidate_counts": {"fall": 1, "fight": 0}}
+Replaying urfd-adl-02 | script-default-stride3
+{"id": "urfd-adl-02", "policy": "script-default-stride3", "maximum_reliable_pose_run": 30, "scored_person_windows": 8, "maximum_class_scores": {"normal": 0.36445263028144836, "fighting": 0.4562140703201294, "fall": 0.18278978765010834}, "fall_prediction": false, "candidate_counts": {"fall": 0, "fight": 0}}
+{
+  "summary_by_policy": {
+    "current-3.2fps": {
+      "publisher_fall_sequences": 2,
+      "publisher_adl_sequences": 2,
+      "fall_sequences_with_candidate": 0,
+      "fall_sequences_without_candidate": 2,
+      "adl_sequences_with_fall_candidate": 0,
+      "adl_sequences_with_usable_quiet_decision": 0,
+      "sequences_without_usable_decision": 4,
+      "scored_person_windows": 0
+    },
+    "script-default-stride3": {
+      "publisher_fall_sequences": 2,
+      "publisher_adl_sequences": 2,
+      "fall_sequences_with_candidate": 0,
+      "fall_sequences_without_candidate": 2,
+      "adl_sequences_with_fall_candidate": 1,
+      "adl_sequences_with_usable_quiet_decision": 1,
+      "sequences_without_usable_decision": 1,
+      "scored_person_windows": 27
+    }
+  },
+  "report": "C:\\Users\\Shree Gowri\\Documents\\Codex\\2026-10-01\\hospital-surveillance-prototype-solo-project-target\\outputs\\road-surveillance\\storage\\teammate_evaluation\\urfall.json"
+}

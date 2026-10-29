@@ -1,0 +1,3402 @@
+[
+ {
+  "page": 0,
+  "id": "ucf_crime_extra2__Normal_Videos045_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos045_x264.mp4",
+  "sha256": "88283ebe64b0d91244fca930223fe665e8bc1c2cd43c081cc5120870e21b7911",
+  "times": [
+   0.0,
+   7.4,
+   14.7,
+   22.1,
+   29.5,
+   36.8,
+   44.2,
+   51.6
+  ],
+  "duration": 51.6
+ },
+ {
+  "page": 0,
+  "id": "ucf_crime_extra2__Normal_Videos131_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos131_x264.mp4",
+  "sha256": "cf36ad3e1888673bd75a7d0c584fccd886a3a09e408c8ee179a6bffb133fddb4",
+  "times": [
+   0.0,
+   9.0,
+   18.0,
+   27.0,
+   36.1,
+   45.1,
+   54.1,
+   63.1
+  ],
+  "duration": 63.13333333333333
+ },
+ {
+  "page": 0,
+  "id": "ucf_crime_extra2__Normal_Videos132_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos132_x264.mp4",
+  "sha256": "003031649c515bbc8cb77e7052a3421f197fe185a16dbf904613d658dd2e9234",
+  "times": [
+   0.0,
+   12.5,
+   25.0,
+   37.5,
+   50.0,
+   62.5,
+   75.0,
+   87.5
+  ],
+  "duration": 87.56666666666666
+ },
+ {
+  "page": 0,
+  "id": "ucf_crime_extra2__Normal_Videos170_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos170_x264.mp4",
+  "sha256": "f82a0131fa2a6db7d853601bc789bc50e2e981398a36ce810f431524c0aa1ca3",
+  "times": [
+   0.0,
+   5.2,
+   10.3,
+   15.5,
+   20.7,
+   25.8,
+   31.0,
+   36.2
+  ],
+  "duration": 36.2
+ },
+ {
+  "page": 0,
+  "id": "ucf_crime_extra2__Normal_Videos183_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos183_x264.mp4",
+  "sha256": "718fe656aad12ef2913252c9fb526dde0c985c0eea70fb5da2b0f9d7688c481a",
+  "times": [
+   0.0,
+   8.0,
+   16.0,
+   24.0,
+   32.0,
+   40.0,
+   48.0,
+   56.0
+  ],
+  "duration": 56.0
+ },
+ {
+  "page": 0,
+  "id": "ucf_crime_extra2__Normal_Videos184_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos184_x264.mp4",
+  "sha256": "b3c160585b2210ab0571ec42f68aef605037f030e352ac0ae764f50aeeda3c31",
+  "times": [
+   0.0,
+   9.2,
+   18.3,
+   27.5,
+   36.7,
+   45.9,
+   55.0,
+   64.2
+  ],
+  "duration": 64.23333333333333
+ },
+ {
+  "page": 1,
+  "id": "ucf_crime_extra2__Normal_Videos187_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos187_x264.mp4",
+  "sha256": "980c6aea0df0d95f53f708bc81224dacb9b5f14981c909d06ad7d5fc60620a1e",
+  "times": [
+   0.0,
+   42.8,
+   85.7,
+   128.5,
+   171.4,
+   214.2,
+   257.1,
+   299.9
+  ],
+  "duration": 299.96666666666664
+ },
+ {
+  "page": 1,
+  "id": "ucf_crime_extra2__Normal_Videos188_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos188_x264.mp4",
+  "sha256": "9dea903a115afd7a51ab2f6014e101211dc52e4c6c53a3b17ebd13ee173ce18e",
+  "times": [
+   0.0,
+   42.8,
+   85.6,
+   128.4,
+   171.2,
+   214.0,
+   256.8,
+   299.6
+  ],
+  "duration": 299.6333333333333
+ },
+ {
+  "page": 1,
+  "id": "ucf_crime_extra2__Normal_Videos200_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos200_x264.mp4",
+  "sha256": "9935821ed1e52527d426e29e33e168f7ddf9a04007dd7c678b9f38f7d227248e",
+  "times": [
+   0.0,
+   17.6,
+   35.3,
+   52.9,
+   70.6,
+   88.2,
+   105.9,
+   123.5
+  ],
+  "duration": 123.53333333333333
+ },
+ {
+  "page": 1,
+  "id": "ucf_crime_extra2__Normal_Videos214_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos214_x264.mp4",
+  "sha256": "20c5744815349760032cee4a96d4453a657b213cf1541e4019f50289d603460c",
+  "times": [
+   0.0,
+   53.6,
+   107.2,
+   160.8,
+   214.4,
+   268.0,
+   321.7,
+   375.3
+  ],
+  "duration": 375.3
+ },
+ {
+  "page": 1,
+  "id": "ucf_crime_extra2__Normal_Videos216_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos216_x264.mp4",
+  "sha256": "78d378cccac36d3d687c9626e2ac36bb32e885bd63eb6d13e9671a4372e3cd62",
+  "times": [
+   0.0,
+   16.3,
+   32.6,
+   48.8,
+   65.1,
+   81.4,
+   97.7,
+   114.0
+  ],
+  "duration": 114.0
+ },
+ {
+  "page": 1,
+  "id": "ucf_crime_extra2__Normal_Videos257_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos257_x264.mp4",
+  "sha256": "41fd88a6dce471b526cab885fa1fdbdfcf273e97594b85e7dfd6fd38e4de7226",
+  "times": [
+   0.0,
+   6.7,
+   13.4,
+   20.1,
+   26.8,
+   33.5,
+   40.1,
+   46.8
+  ],
+  "duration": 46.86666666666667
+ },
+ {
+  "page": 2,
+  "id": "ucf_crime_extra2__Normal_Videos264_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos264_x264.mp4",
+  "sha256": "634b2b163e8157b8e08fe3a2e037302200eeeca542ce31b5592069ef4eb58e62",
+  "times": [
+   0.0,
+   18.6,
+   37.1,
+   55.7,
+   74.3,
+   92.8,
+   111.4,
+   130.0
+  ],
+  "duration": 130.0
+ },
+ {
+  "page": 2,
+  "id": "ucf_crime_extra2__Normal_Videos279_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos279_x264.mp4",
+  "sha256": "a5c23b815afdcc3ba1f44ac6f5d825bb33d09a9bbf5f4873a5fd3220643d12c2",
+  "times": [
+   0.0,
+   20.3,
+   40.6,
+   60.8,
+   81.1,
+   101.4,
+   121.7,
+   141.9
+  ],
+  "duration": 141.96666666666667
+ },
+ {
+  "page": 2,
+  "id": "ucf_crime_extra2__Normal_Videos284_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos284_x264.mp4",
+  "sha256": "ac7b0779265a2bf3a5e786d61f6da0220dcdd0e623ce2fbcfa98b93773964921",
+  "times": [
+   0.0,
+   10.3,
+   20.5,
+   30.8,
+   41.0,
+   51.3,
+   61.5,
+   71.8
+  ],
+  "duration": 71.83333333333333
+ },
+ {
+  "page": 2,
+  "id": "ucf_crime_extra2__Normal_Videos285_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos285_x264.mp4",
+  "sha256": "47c43341597f22c63f0f440f189fab0d17dc05efe15ecbfdb57427a2aae77a0f",
+  "times": [
+   0.0,
+   9.1,
+   18.3,
+   27.4,
+   36.6,
+   45.7,
+   54.8,
+   64.0
+  ],
+  "duration": 64.0
+ },
+ {
+  "page": 2,
+  "id": "ucf_crime_extra2__Normal_Videos301_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos301_x264.mp4",
+  "sha256": "df591ad2f1257f5684d660c6d3bed58d984cb3d07f34df224d14f10480de09b1",
+  "times": [
+   0.0,
+   8.6,
+   17.2,
+   25.8,
+   34.4,
+   43.0,
+   51.5,
+   60.1
+  ],
+  "duration": 60.166666666666664
+ },
+ {
+  "page": 2,
+  "id": "ucf_crime_extra2__Normal_Videos302_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos302_x264.mp4",
+  "sha256": "03e0bb9f47a5b63dda836aa988760cbc8062b7ca998e1ebadbac401e7bc7c3d5",
+  "times": [
+   0.0,
+   8.6,
+   17.2,
+   25.8,
+   34.3,
+   42.9,
+   51.5,
+   60.1
+  ],
+  "duration": 60.13333333333333
+ },
+ {
+  "page": 3,
+  "id": "ucf_crime_extra2__Normal_Videos311_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos311_x264.mp4",
+  "sha256": "ce3ba0b56d44fdd32411eac55eb4360278d48f504e682e05169f87f821cfc6f6",
+  "times": [
+   0.0,
+   12.1,
+   24.2,
+   36.4,
+   48.5,
+   60.6,
+   72.7,
+   84.9
+  ],
+  "duration": 84.9
+ },
+ {
+  "page": 3,
+  "id": "ucf_crime_extra2__Normal_Videos324_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos324_x264.mp4",
+  "sha256": "6c3fb51d468e86d73c51bf80dd334e990e9abfdbbf12e023e03dacf380afcfff",
+  "times": [
+   0.0,
+   12.6,
+   25.1,
+   37.7,
+   50.2,
+   62.8,
+   75.4,
+   87.9
+  ],
+  "duration": 87.96666666666667
+ },
+ {
+  "page": 3,
+  "id": "ucf_crime_extra2__Normal_Videos338_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos338_x264.mp4",
+  "sha256": "d73fc854c95b7af080b73cb423e1aab079a05726b9c1cc04ec73f53360379e5f",
+  "times": [
+   0.0,
+   4.5,
+   9.1,
+   13.6,
+   18.2,
+   22.7,
+   27.2,
+   31.8
+  ],
+  "duration": 31.8
+ },
+ {
+  "page": 3,
+  "id": "ucf_crime_extra2__Normal_Videos339_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos339_x264.mp4",
+  "sha256": "bcd000c2a0b8145239b8abce921079244c4347b32f06148524269a45ae432feb",
+  "times": [
+   0.0,
+   42.9,
+   85.7,
+   128.6,
+   171.4,
+   214.3,
+   257.1,
+   300.0
+  ],
+  "duration": 300.0
+ },
+ {
+  "page": 3,
+  "id": "ucf_crime_extra2__Normal_Videos348_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos348_x264.mp4",
+  "sha256": "90626e47e30c2c1a68fe253c00c69a1792445eb84b50e39fdfe765051396910f",
+  "times": [
+   0.0,
+   6.7,
+   13.4,
+   20.1,
+   26.8,
+   33.5,
+   40.1,
+   46.8
+  ],
+  "duration": 46.86666666666667
+ },
+ {
+  "page": 3,
+  "id": "ucf_crime_extra2__Normal_Videos351_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos351_x264.mp4",
+  "sha256": "dc9ff43e26446b4d4a682db870f6185aee4ecd52313670f60d90ed5c90ed1528",
+  "times": [
+   0.0,
+   28.1,
+   56.2,
+   84.4,
+   112.5,
+   140.6,
+   168.7,
+   196.9
+  ],
+  "duration": 196.9
+ },
+ {
+  "page": 4,
+  "id": "ucf_crime_extra2__Normal_Videos355_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos355_x264.mp4",
+  "sha256": "9c1820d0df612d8b5b53886f873fff049ad613947a7e81acecd6ab5f09c6b209",
+  "times": [
+   0.0,
+   4.2,
+   8.4,
+   12.7,
+   16.9,
+   21.1,
+   25.3,
+   29.6
+  ],
+  "duration": 29.6
+ },
+ {
+  "page": 4,
+  "id": "ucf_crime_extra2__Normal_Videos373_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos373_x264.mp4",
+  "sha256": "1aef906720317f5aea49bc64e4e51be1cd7962479a2f0957e7e9426ce7b55592",
+  "times": [
+   0.0,
+   2.3,
+   4.7,
+   7.0,
+   9.4,
+   11.7,
+   14.0,
+   16.4
+  ],
+  "duration": 16.4
+ },
+ {
+  "page": 4,
+  "id": "ucf_crime_extra2__Normal_Videos377_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos377_x264.mp4",
+  "sha256": "be8bbb226c3a239d2e1b5d6f70bfdca3806777709810c122e2ea60f8ec4c11e7",
+  "times": [
+   0.0,
+   65.8,
+   131.6,
+   197.4,
+   263.2,
+   329.0,
+   394.9,
+   460.7
+  ],
+  "duration": 460.7
+ },
+ {
+  "page": 4,
+  "id": "ucf_crime_extra2__Normal_Videos380_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos380_x264.mp4",
+  "sha256": "7de1101967d8cf534d34b303478e04f500e9205240963f686c9420501d1ac94c",
+  "times": [
+   0.0,
+   15.3,
+   30.6,
+   45.8,
+   61.1,
+   76.4,
+   91.7,
+   106.9
+  ],
+  "duration": 106.96666666666667
+ },
+ {
+  "page": 4,
+  "id": "ucf_crime_extra2__Normal_Videos386_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos386_x264.mp4",
+  "sha256": "2c0c50b8bc2e509c07e6a95d3b214e68c82c998e5243db0c85dc4ec0939ba5fb",
+  "times": [
+   0.0,
+   21.9,
+   43.8,
+   65.7,
+   87.6,
+   109.5,
+   131.4,
+   153.3
+  ],
+  "duration": 153.3
+ },
+ {
+  "page": 4,
+  "id": "ucf_crime_extra2__Normal_Videos421_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos421_x264.mp4",
+  "sha256": "ea7e842398954b2d1e40f557c5eff44116e9b2b39f2783d91f6fcc01a28d9915",
+  "times": [
+   0.0,
+   12.3,
+   24.5,
+   36.8,
+   49.0,
+   61.3,
+   73.5,
+   85.8
+  ],
+  "duration": 85.83333333333333
+ },
+ {
+  "page": 5,
+  "id": "ucf_crime_extra2__Normal_Videos434_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos434_x264.mp4",
+  "sha256": "7824c31f74af37efb7911b332194b435a87f00a33b1fac1ed2fc2253cd027e31",
+  "times": [
+   0.0,
+   8.9,
+   17.7,
+   26.6,
+   35.4,
+   44.3,
+   53.1,
+   62.0
+  ],
+  "duration": 62.03333333333333
+ },
+ {
+  "page": 5,
+  "id": "ucf_crime_extra2__Normal_Videos444_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos444_x264.mp4",
+  "sha256": "1b00b813289b01d64dec68b113668167cad8250dbaee06c83567bcaa4257f81f",
+  "times": [
+   0.0,
+   4.1,
+   8.1,
+   12.2,
+   16.2,
+   20.3,
+   24.4,
+   28.4
+  ],
+  "duration": 28.466666666666665
+ },
+ {
+  "page": 5,
+  "id": "ucf_crime_extra2__Normal_Videos447_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos447_x264.mp4",
+  "sha256": "d7be0c73665231b889da0d405a7103be38968b4e5cdf55faf0fb91457d867de3",
+  "times": [
+   0.0,
+   64.1,
+   128.2,
+   192.3,
+   256.3,
+   320.4,
+   384.5,
+   448.6
+  ],
+  "duration": 448.6333333333333
+ },
+ {
+  "page": 5,
+  "id": "ucf_crime_extra2__Normal_Videos448_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos448_x264.mp4",
+  "sha256": "d1aca3dc8e97152cc717d4e3844fb77a5c5e3734bd2a3576f6fa8a5feffd3c39",
+  "times": [
+   0.0,
+   82.7,
+   165.4,
+   248.1,
+   330.9,
+   413.6,
+   496.3,
+   579.0
+  ],
+  "duration": 579.0333333333333
+ },
+ {
+  "page": 5,
+  "id": "ucf_crime_extra2__Normal_Videos463_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos463_x264.mp4",
+  "sha256": "3c461b0c558eaae289703aeee2b8f71e93e34b96bfd932be699ad6d6d079cca7",
+  "times": [
+   0.0,
+   49.4,
+   98.8,
+   148.3,
+   197.7,
+   247.1,
+   296.5,
+   345.9
+  ],
+  "duration": 345.96666666666664
+ },
+ {
+  "page": 5,
+  "id": "ucf_crime_extra2__Normal_Videos464_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos464_x264.mp4",
+  "sha256": "55f2828a72498cb655eb21a012b8263b3279e1ce110b78cd6ba4c0f7acd87ed4",
+  "times": [
+   0.0,
+   24.4,
+   48.8,
+   73.3,
+   97.7,
+   122.1,
+   146.5,
+   170.9
+  ],
+  "duration": 170.96666666666667
+ },
+ {
+  "page": 6,
+  "id": "ucf_crime_extra2__Normal_Videos467_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos467_x264.mp4",
+  "sha256": "8e122b6f528121b58bdb141b1ef08f03178b03b53e9cebe97898760ed0102e81",
+  "times": [
+   0.0,
+   26.0,
+   52.0,
+   78.0,
+   104.0,
+   130.0,
+   155.9,
+   181.9
+  ],
+  "duration": 181.96666666666667
+ },
+ {
+  "page": 6,
+  "id": "ucf_crime_extra2__Normal_Videos469_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos469_x264.mp4",
+  "sha256": "6dff018ee638947b584fa53f699208818ea03e9b8b5bfd75b8781ae53221873e",
+  "times": [
+   0.0,
+   31.9,
+   63.8,
+   95.7,
+   127.6,
+   159.5,
+   191.3,
+   223.2
+  ],
+  "duration": 223.26666666666668
+ },
+ {
+  "page": 6,
+  "id": "ucf_crime_extra2__Normal_Videos474_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos474_x264.mp4",
+  "sha256": "610b66fba2cf5f79675b3df0626ebacbf365314bedfab30e50c80cdb51eabfb8",
+  "times": [
+   0.0,
+   27.1,
+   54.2,
+   81.3,
+   108.4,
+   135.5,
+   162.6,
+   189.7
+  ],
+  "duration": 189.7
+ },
+ {
+  "page": 6,
+  "id": "ucf_crime_extra2__Normal_Videos475_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos475_x264.mp4",
+  "sha256": "7ba18409da6d117233f8c1b8edafa3a338739319f98d709af5c757b2079dadb3",
+  "times": [
+   0.0,
+   83.3,
+   166.6,
+   249.8,
+   333.1,
+   416.4,
+   499.7,
+   582.9
+  ],
+  "duration": 582.9666666666667
+ },
+ {
+  "page": 6,
+  "id": "ucf_crime_extra2__Normal_Videos477_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos477_x264.mp4",
+  "sha256": "1350f1a2c78709dba034a9c17292b982d61cfc3a5ab4da046fd0750c419bcabd",
+  "times": [
+   0.0,
+   9.6,
+   19.2,
+   28.8,
+   38.4,
+   48.0,
+   57.6,
+   67.2
+  ],
+  "duration": 67.2
+ },
+ {
+  "page": 6,
+  "id": "ucf_crime_extra2__Normal_Videos481_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos481_x264.mp4",
+  "sha256": "9660645f04953e27a3c5c5f0bef261b79d648dc17df2ad83c523667b0a25213c",
+  "times": [
+   0.0,
+   42.9,
+   85.7,
+   128.6,
+   171.4,
+   214.3,
+   257.1,
+   300.0
+  ],
+  "duration": 300.0
+ },
+ {
+  "page": 7,
+  "id": "ucf_crime_extra2__Normal_Videos482_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos482_x264.mp4",
+  "sha256": "d1867c1a0ce747139545e5385d57a552e14dc920a6366d92f5a949c3114b245d",
+  "times": [
+   0.0,
+   20.7,
+   41.3,
+   62.0,
+   82.6,
+   103.3,
+   123.9,
+   144.6
+  ],
+  "duration": 144.63333333333333
+ },
+ {
+  "page": 7,
+  "id": "ucf_crime_extra2__Normal_Videos483_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos483_x264.mp4",
+  "sha256": "26df0a2e358aeb2b95aa046869282846f102073fee235ab8acbf862b50dc4e40",
+  "times": [
+   0.0,
+   20.3,
+   40.6,
+   60.8,
+   81.1,
+   101.4,
+   121.7,
+   142.0
+  ],
+  "duration": 142.0
+ },
+ {
+  "page": 7,
+  "id": "ucf_crime_extra2__Normal_Videos485_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos485_x264.mp4",
+  "sha256": "5d817d9030df771ea0a8c436c0f4c7fe91c1c0c1032b4c5e5c97e82050461f9b",
+  "times": [
+   0.0,
+   5.4,
+   10.8,
+   16.3,
+   21.7,
+   27.1,
+   32.5,
+   38.0
+  ],
+  "duration": 38.0
+ },
+ {
+  "page": 7,
+  "id": "ucf_crime_extra2__Normal_Videos486_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos486_x264.mp4",
+  "sha256": "2b7cc83f768a298976abda8214d6b2fd96b65865d714c3fc6aef696db7a2a904",
+  "times": [
+   0.0,
+   12.9,
+   25.8,
+   38.6,
+   51.5,
+   64.4,
+   77.3,
+   90.2
+  ],
+  "duration": 90.2
+ },
+ {
+  "page": 7,
+  "id": "ucf_crime_extra2__Normal_Videos487_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos487_x264.mp4",
+  "sha256": "a3d1fdf85a73d79c067223d6dcb7d7da53cf2eb2e4ec6b4a11bfcc51c4d34b68",
+  "times": [
+   0.0,
+   1.8,
+   3.5,
+   5.3,
+   7.0,
+   8.8,
+   10.5,
+   12.3
+  ],
+  "duration": 12.3
+ },
+ {
+  "page": 7,
+  "id": "ucf_crime_extra2__Normal_Videos488_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos488_x264.mp4",
+  "sha256": "b32b3347f8205c9db783378319b0d564d4af2dace7f7e32a69e8146ce66bd424",
+  "times": [
+   0.0,
+   5.5,
+   11.0,
+   16.6,
+   22.1,
+   27.6,
+   33.1,
+   38.6
+  ],
+  "duration": 38.666666666666664
+ },
+ {
+  "page": 8,
+  "id": "ucf_crime_extra2__Normal_Videos489_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos489_x264.mp4",
+  "sha256": "62d7810c4b5daed40bd3918e4e04558a06aeb15b6054e37c7f823f6fe25a3243",
+  "times": [
+   0.0,
+   19.6,
+   39.2,
+   58.8,
+   78.4,
+   98.0,
+   117.6,
+   137.2
+  ],
+  "duration": 137.2
+ },
+ {
+  "page": 8,
+  "id": "ucf_crime_extra2__Normal_Videos490_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos490_x264.mp4",
+  "sha256": "70fadbe3b81187cdcb901502614dd87fd6e0b91f1d7269be1b3df5e4432dad95",
+  "times": [
+   0.0,
+   39.0,
+   78.1,
+   117.1,
+   156.2,
+   195.2,
+   234.3,
+   273.3
+  ],
+  "duration": 273.3666666666667
+ },
+ {
+  "page": 8,
+  "id": "ucf_crime_extra2__Normal_Videos491_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos491_x264.mp4",
+  "sha256": "567def7eb9573f6f13f3d5969bce1d8b6b2f615282fe675b8fa61e17668bc4aa",
+  "times": [
+   0.0,
+   57.3,
+   114.7,
+   172.0,
+   229.4,
+   286.7,
+   344.0,
+   401.4
+  ],
+  "duration": 401.4
+ },
+ {
+  "page": 8,
+  "id": "ucf_crime_extra2__Normal_Videos499_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos499_x264.mp4",
+  "sha256": "2d0b9a152f0f258b1ef11ecbb9e8616bb0fb13945238c41444dce5c73e49b23a",
+  "times": [
+   0.0,
+   11.1,
+   22.1,
+   33.2,
+   44.2,
+   55.3,
+   66.3,
+   77.4
+  ],
+  "duration": 77.43333333333334
+ },
+ {
+  "page": 8,
+  "id": "ucf_crime_extra2__Normal_Videos514_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos514_x264.mp4",
+  "sha256": "7a5ca2dbeb351f2ccb2a585d38369c831e3877378ec0e59683185995a0de70b2",
+  "times": [
+   0.0,
+   21.9,
+   43.8,
+   65.7,
+   87.6,
+   109.5,
+   131.4,
+   153.3
+  ],
+  "duration": 153.3
+ },
+ {
+  "page": 8,
+  "id": "ucf_crime_extra2__Normal_Videos515_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos515_x264.mp4",
+  "sha256": "ab7aa4a03808ee988c2d5bba44714f02969fdeb58fb2f1070b7df2277bd8de38",
+  "times": [
+   0.0,
+   41.7,
+   83.5,
+   125.2,
+   167.0,
+   208.7,
+   250.5,
+   292.2
+  ],
+  "duration": 292.23333333333335
+ },
+ {
+  "page": 9,
+  "id": "ucf_crime_extra2__Normal_Videos516_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos516_x264.mp4",
+  "sha256": "4909274b0a1ba2b4c88c57e4399818505c24ca471e84419bbe84f1f5d1b0b2dc",
+  "times": [
+   0.0,
+   22.6,
+   45.3,
+   67.9,
+   90.6,
+   113.2,
+   135.8,
+   158.5
+  ],
+  "duration": 158.5
+ },
+ {
+  "page": 9,
+  "id": "ucf_crime_extra2__Normal_Videos517_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos517_x264.mp4",
+  "sha256": "3e1cfa1098ca6cad738b7ee1f21a858b2f1449b512499f8b88773b1781dc6b7d",
+  "times": [
+   0.0,
+   21.9,
+   43.8,
+   65.7,
+   87.6,
+   109.5,
+   131.3,
+   153.2
+  ],
+  "duration": 153.26666666666668
+ },
+ {
+  "page": 9,
+  "id": "ucf_crime_extra2__Normal_Videos518_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos518_x264.mp4",
+  "sha256": "4f9065bd80267d798c01a0003efafd94190b775dce3f1f498947f4d5bd048fae",
+  "times": [
+   0.0,
+   10.4,
+   20.8,
+   31.2,
+   41.6,
+   52.0,
+   62.4,
+   72.8
+  ],
+  "duration": 72.8
+ },
+ {
+  "page": 9,
+  "id": "ucf_crime_extra2__Normal_Videos519_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos519_x264.mp4",
+  "sha256": "a8f72769d0e7318397b3819aabbd6ce73644425724966bd8303351e6507fd06d",
+  "times": [
+   0.0,
+   8.3,
+   16.6,
+   24.9,
+   33.2,
+   41.5,
+   49.8,
+   58.1
+  ],
+  "duration": 58.166666666666664
+ },
+ {
+  "page": 9,
+  "id": "ucf_crime_extra2__Normal_Videos524_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos524_x264.mp4",
+  "sha256": "ca1bc8032c8503151cb2703d481996b60c85e39a549f4fec054b2119ab540924",
+  "times": [
+   0.0,
+   47.8,
+   95.6,
+   143.4,
+   191.2,
+   239.0,
+   286.9,
+   334.7
+  ],
+  "duration": 334.7
+ },
+ {
+  "page": 9,
+  "id": "ucf_crime_extra2__Normal_Videos528_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos528_x264.mp4",
+  "sha256": "764f75d3ddbe1ddee080aab24b5ea3d22ffcacb5e0078ed50b02f371d67689ba",
+  "times": [
+   0.0,
+   5.7,
+   11.5,
+   17.2,
+   23.0,
+   28.7,
+   34.5,
+   40.2
+  ],
+  "duration": 40.266666666666666
+ },
+ {
+  "page": 10,
+  "id": "ucf_crime_extra2__Normal_Videos535_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos535_x264.mp4",
+  "sha256": "ec7cd1036d28b4e0431303d96f45f1ab8afa126dbf795342e9bd0283462c0995",
+  "times": [
+   0.0,
+   17.3,
+   34.7,
+   52.0,
+   69.4,
+   86.7,
+   104.1,
+   121.4
+  ],
+  "duration": 121.46666666666667
+ },
+ {
+  "page": 10,
+  "id": "ucf_crime_extra2__Normal_Videos536_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos536_x264.mp4",
+  "sha256": "0ab62f88396298d40558ceaca9cb0b46554de07f402497fa1fb384217e24a2fd",
+  "times": [
+   0.0,
+   66.4,
+   132.7,
+   199.1,
+   265.4,
+   331.8,
+   398.2,
+   464.5
+  ],
+  "duration": 464.56666666666666
+ },
+ {
+  "page": 10,
+  "id": "ucf_crime_extra2__Normal_Videos537_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos537_x264.mp4",
+  "sha256": "e127a7e96355f89d866efbca1670ecb946f5f3174a6693fd5bcde04fc75575db",
+  "times": [
+   0.0,
+   19.4,
+   38.8,
+   58.3,
+   77.7,
+   97.1,
+   116.5,
+   135.9
+  ],
+  "duration": 135.96666666666667
+ },
+ {
+  "page": 10,
+  "id": "ucf_crime_extra2__Normal_Videos539_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos539_x264.mp4",
+  "sha256": "29bd77e58a928276280f4f119a082ee3dc27d5365640cc8f177ffc7f2eb48888",
+  "times": [
+   0.0,
+   4.9,
+   9.8,
+   14.7,
+   19.5,
+   24.4,
+   29.3,
+   34.2
+  ],
+  "duration": 34.233333333333334
+ },
+ {
+  "page": 10,
+  "id": "ucf_crime_extra2__Normal_Videos542_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos542_x264.mp4",
+  "sha256": "fa7de769b09d3b13beec1c316f94ed230be969846ff893eaef2d7782bff8f4f4",
+  "times": [
+   0.0,
+   30.2,
+   60.3,
+   90.5,
+   120.7,
+   150.9,
+   181.0,
+   211.2
+  ],
+  "duration": 211.23333333333332
+ },
+ {
+  "page": 10,
+  "id": "ucf_crime_extra2__Normal_Videos545_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos545_x264.mp4",
+  "sha256": "a020187a8ce55e32898dea682ca81c54e903e407e3692385802126ebb1cca335",
+  "times": [
+   0.0,
+   41.5,
+   83.0,
+   124.4,
+   165.9,
+   207.4,
+   248.9,
+   290.4
+  ],
+  "duration": 290.4
+ },
+ {
+  "page": 11,
+  "id": "ucf_crime_extra2__Normal_Videos546_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos546_x264.mp4",
+  "sha256": "37d20598f63e72153c9a5b3a784834cde40f414708d2104dbca484d5f717e5c8",
+  "times": [
+   0.0,
+   16.0,
+   32.0,
+   48.0,
+   64.0,
+   80.0,
+   95.9,
+   111.9
+  ],
+  "duration": 111.96666666666667
+ },
+ {
+  "page": 11,
+  "id": "ucf_crime_extra2__Normal_Videos549_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos549_x264.mp4",
+  "sha256": "f14ced33855e1bcc11a154ecce69ce0982a4c3ff8e2f415f4b5cb2cdcc483aac",
+  "times": [
+   0.0,
+   44.1,
+   88.2,
+   132.3,
+   176.4,
+   220.5,
+   264.7,
+   308.8
+  ],
+  "duration": 308.8
+ },
+ {
+  "page": 11,
+  "id": "ucf_crime_extra2__Normal_Videos553_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos553_x264.mp4",
+  "sha256": "6ab57e38ac54cfb72683e31ec4b6160267e9cf28c6b65ced69f23637770fe8e4",
+  "times": [
+   0.0,
+   57.7,
+   115.5,
+   173.2,
+   231.0,
+   288.7,
+   346.4,
+   404.2
+  ],
+  "duration": 404.2
+ },
+ {
+  "page": 11,
+  "id": "ucf_crime_extra2__Normal_Videos554_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos554_x264.mp4",
+  "sha256": "1936c5f6c07a76f09fc37f8bafddf940256a0fa8a7b786957ec2bbbe9a9fc303",
+  "times": [
+   0.0,
+   15.2,
+   30.5,
+   45.7,
+   60.9,
+   76.2,
+   91.4,
+   106.6
+  ],
+  "duration": 106.66666666666667
+ },
+ {
+  "page": 11,
+  "id": "ucf_crime_extra2__Normal_Videos557_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos557_x264.mp4",
+  "sha256": "b6e3d2cc0cbb340a88504c1519e6cfdcc676d85792dc72e2cc6e0948cfd1af6d",
+  "times": [
+   0.0,
+   87.6,
+   175.2,
+   262.9,
+   350.5,
+   438.1,
+   525.7,
+   613.3
+  ],
+  "duration": 613.3666666666667
+ },
+ {
+  "page": 11,
+  "id": "ucf_crime_extra2__Normal_Videos568_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos568_x264.mp4",
+  "sha256": "c997ef23f5221fa0f4f735a7ae86b8b1f1156105f8bd5d463d51405a827be96e",
+  "times": [
+   0.0,
+   33.7,
+   67.4,
+   101.1,
+   134.8,
+   168.5,
+   202.2,
+   235.9
+  ],
+  "duration": 235.96666666666667
+ },
+ {
+  "page": 12,
+  "id": "ucf_crime_extra2__Normal_Videos577_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos577_x264.mp4",
+  "sha256": "8ae8104cc7702de972da0b4c38adb86c629e567604eea15bc094d94be85f66c9",
+  "times": [
+   0.0,
+   36.8,
+   73.6,
+   110.5,
+   147.3,
+   184.1,
+   220.9,
+   257.7
+  ],
+  "duration": 257.76666666666665
+ },
+ {
+  "page": 12,
+  "id": "ucf_crime_extra2__Normal_Videos578_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos578_x264.mp4",
+  "sha256": "5293489174c2eeb905ee2a1782fba5cb3aa2c6f92009a6bdbb33a017c1b5bd05",
+  "times": [
+   0.0,
+   21.1,
+   42.1,
+   63.2,
+   84.2,
+   105.3,
+   126.3,
+   147.4
+  ],
+  "duration": 147.43333333333334
+ },
+ {
+  "page": 12,
+  "id": "ucf_crime_extra2__Normal_Videos583_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos583_x264.mp4",
+  "sha256": "d36d2795cc6a93d2ddb33936460107d10905d3823687bdddf0838c26810c5b9a",
+  "times": [
+   0.0,
+   29.6,
+   59.3,
+   88.9,
+   118.5,
+   148.2,
+   177.8,
+   207.4
+  ],
+  "duration": 207.46666666666667
+ },
+ {
+  "page": 12,
+  "id": "ucf_crime_extra2__Normal_Videos588_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos588_x264.mp4",
+  "sha256": "48e3ff649de444d4686629b33ca9d4e57844e17adc66e0c61e1d0e8f986c394f",
+  "times": [
+   0.0,
+   36.1,
+   72.2,
+   108.4,
+   144.5,
+   180.6,
+   216.7,
+   252.9
+  ],
+  "duration": 252.9
+ },
+ {
+  "page": 12,
+  "id": "ucf_crime_extra2__Normal_Videos589_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos589_x264.mp4",
+  "sha256": "4eb5871a737ed18797e5fc08e61cc58cb8b978648667336e1be6e6c6009d34c6",
+  "times": [
+   0.0,
+   24.9,
+   49.9,
+   74.8,
+   99.8,
+   124.7,
+   149.7,
+   174.6
+  ],
+  "duration": 174.63333333333333
+ },
+ {
+  "page": 12,
+  "id": "ucf_crime_extra2__Normal_Videos590_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos590_x264.mp4",
+  "sha256": "9dea903a115afd7a51ab2f6014e101211dc52e4c6c53a3b17ebd13ee173ce18e",
+  "times": [
+   0.0,
+   42.8,
+   85.6,
+   128.4,
+   171.2,
+   214.0,
+   256.8,
+   299.6
+  ],
+  "duration": 299.6333333333333
+ },
+ {
+  "page": 13,
+  "id": "ucf_crime_extra2__Normal_Videos591_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos591_x264.mp4",
+  "sha256": "b36593584f11006e7bcde4570607f35c8f287a9380eadc968db10ea7afeb1e59",
+  "times": [
+   0.0,
+   43.0,
+   86.0,
+   129.0,
+   172.0,
+   215.0,
+   258.0,
+   301.0
+  ],
+  "duration": 301.0
+ },
+ {
+  "page": 13,
+  "id": "ucf_crime_extra2__Normal_Videos592_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos592_x264.mp4",
+  "sha256": "8e160f39416f3d8d7c111a5b95df2070def4244d4d15d29670ae12d513d93ada",
+  "times": [
+   0.0,
+   12.2,
+   24.5,
+   36.7,
+   49.0,
+   61.2,
+   73.4,
+   85.7
+  ],
+  "duration": 85.7
+ },
+ {
+  "page": 13,
+  "id": "ucf_crime_extra2__Normal_Videos594_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos594_x264.mp4",
+  "sha256": "73684bf2ee4e9c825c0a019e245a7bf94208ac8c9e2a3a20e995e3ceddbefa93",
+  "times": [
+   0.0,
+   8.6,
+   17.3,
+   25.9,
+   34.6,
+   43.2,
+   51.9,
+   60.5
+  ],
+  "duration": 60.56666666666667
+ },
+ {
+  "page": 13,
+  "id": "ucf_crime_extra2__Normal_Videos601_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos601_x264.mp4",
+  "sha256": "e5c48575b7c4da8be37f00f1e7e84d9849c31dc605d3ccea8a4ac4db32c69efa",
+  "times": [
+   0.0,
+   11.8,
+   23.5,
+   35.3,
+   47.1,
+   58.9,
+   70.6,
+   82.4
+  ],
+  "duration": 82.43333333333334
+ },
+ {
+  "page": 13,
+  "id": "ucf_crime_extra2__Normal_Videos602_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos602_x264.mp4",
+  "sha256": "633aede277f1a134586bec62891cbeeb889d089f174d3438639de69e083b2832",
+  "times": [
+   0.0,
+   54.8,
+   109.6,
+   164.3,
+   219.1,
+   273.9,
+   328.7,
+   383.5
+  ],
+  "duration": 383.5
+ },
+ {
+  "page": 13,
+  "id": "ucf_crime_extra2__Normal_Videos604_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos604_x264.mp4",
+  "sha256": "bd2e95b8b14e24e5d44c7c2f1b234540214123813785edb8f04d5e28e1c63643",
+  "times": [
+   0.0,
+   6.9,
+   13.7,
+   20.6,
+   27.4,
+   34.3,
+   41.1,
+   48.0
+  ],
+  "duration": 48.03333333333333
+ },
+ {
+  "page": 14,
+  "id": "ucf_crime_extra2__Normal_Videos608_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos608_x264.mp4",
+  "sha256": "41d0c397447037779df8b64139a11953ba9da25be625bb8818591f53e7e47587",
+  "times": [
+   0.0,
+   42.6,
+   85.2,
+   127.7,
+   170.3,
+   212.9,
+   255.5,
+   298.0
+  ],
+  "duration": 298.06666666666666
+ },
+ {
+  "page": 14,
+  "id": "ucf_crime_extra2__Normal_Videos609_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos609_x264.mp4",
+  "sha256": "4f3d84f87d43e80f9a9fcadb8ae061c11f6c7362ada26c88661fc22ee99752a9",
+  "times": [
+   0.0,
+   2.9,
+   5.7,
+   8.6,
+   11.4,
+   14.3,
+   17.2,
+   20.0
+  ],
+  "duration": 20.066666666666666
+ },
+ {
+  "page": 14,
+  "id": "ucf_crime_extra2__Normal_Videos610_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos610_x264.mp4",
+  "sha256": "a3349e080576bccb6646e8f3c23cc4cd48d7ae4e166854e4dbbda509ab4ade6f",
+  "times": [
+   0.0,
+   4.0,
+   8.0,
+   12.0,
+   16.0,
+   20.0,
+   24.0,
+   28.0
+  ],
+  "duration": 28.066666666666666
+ },
+ {
+  "page": 14,
+  "id": "ucf_crime_extra2__Normal_Videos614_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos614_x264.mp4",
+  "sha256": "e00d7d0c744806be91ecc04e28e8b7a709efdda00fb758c9e5ec9fe7ae28eee7",
+  "times": [
+   0.0,
+   11.7,
+   23.4,
+   35.1,
+   46.8,
+   58.5,
+   70.2,
+   81.9
+  ],
+  "duration": 81.96666666666667
+ },
+ {
+  "page": 14,
+  "id": "ucf_crime_extra2__Normal_Videos615_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos615_x264.mp4",
+  "sha256": "ab4830ed0c6d9813dd2a7d390d7b03ce3eafa86b6f3b2f8e2fd5867111ebc667",
+  "times": [
+   0.0,
+   21.8,
+   43.6,
+   65.3,
+   87.1,
+   108.9,
+   130.7,
+   152.5
+  ],
+  "duration": 152.5
+ },
+ {
+  "page": 14,
+  "id": "ucf_crime_extra2__Normal_Videos617_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos617_x264.mp4",
+  "sha256": "40c6e0cfecf86ac3475865dbb3a18632c688d8982b5eb76315b2e259ab4f96eb",
+  "times": [
+   0.0,
+   13.9,
+   27.8,
+   41.7,
+   55.6,
+   69.5,
+   83.4,
+   97.3
+  ],
+  "duration": 97.36666666666666
+ },
+ {
+  "page": 15,
+  "id": "ucf_crime_extra2__Normal_Videos618_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos618_x264.mp4",
+  "sha256": "07f6d40d508bd3c7aa9ca25dc11a7431c19526dba47eedc85dc70ec7a20e3312",
+  "times": [
+   0.0,
+   9.2,
+   18.4,
+   27.7,
+   36.9,
+   46.1,
+   55.3,
+   64.6
+  ],
+  "duration": 64.6
+ },
+ {
+  "page": 15,
+  "id": "ucf_crime_extra2__Normal_Videos623_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos623_x264.mp4",
+  "sha256": "557a963213e401d377c40ac3795b35ee1fb229efb221e894e57d3159b23db712",
+  "times": [
+   0.0,
+   53.5,
+   106.9,
+   160.4,
+   213.8,
+   267.3,
+   320.7,
+   374.2
+  ],
+  "duration": 374.23333333333335
+ },
+ {
+  "page": 15,
+  "id": "ucf_crime_extra2__Normal_Videos624_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos624_x264.mp4",
+  "sha256": "000a42050c985d6caf2a4928795bef39828258f2098b1a6c5f577c1f088e779b",
+  "times": [
+   0.0,
+   20.0,
+   40.0,
+   60.0,
+   80.0,
+   100.0,
+   120.0,
+   140.0
+  ],
+  "duration": 140.0
+ },
+ {
+  "page": 15,
+  "id": "ucf_crime_extra2__Normal_Videos629_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos629_x264.mp4",
+  "sha256": "311c3e7943beb5b1865fd2cd651a8c49bfa850754d68a479ad1467dca5b5ffc2",
+  "times": [
+   0.0,
+   21.4,
+   42.7,
+   64.1,
+   85.4,
+   106.8,
+   128.1,
+   149.5
+  ],
+  "duration": 149.53333333333333
+ },
+ {
+  "page": 15,
+  "id": "ucf_crime_extra2__Normal_Videos640_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos640_x264.mp4",
+  "sha256": "52397b3825bc3e5f7e9ab7922db76f86bd7af11dfe816a60054c305dc31deeea",
+  "times": [
+   0.0,
+   8.7,
+   17.4,
+   26.1,
+   34.8,
+   43.5,
+   52.3,
+   61.0
+  ],
+  "duration": 61.0
+ },
+ {
+  "page": 15,
+  "id": "ucf_crime_extra2__Normal_Videos644_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos644_x264.mp4",
+  "sha256": "48dad77b5ef1c2f42d5cfa669e4debb58405c0fa1e04ab3f3873b3344185bff1",
+  "times": [
+   0.0,
+   6.9,
+   13.7,
+   20.6,
+   27.5,
+   34.3,
+   41.2,
+   48.1
+  ],
+  "duration": 48.12
+ },
+ {
+  "page": 16,
+  "id": "ucf_crime_extra2__Normal_Videos645_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos645_x264.mp4",
+  "sha256": "9c5d83182cda6e94114d3fa072a99b045dd6300d6d601afad5216ebcfda7da36",
+  "times": [
+   0.0,
+   5.1,
+   10.2,
+   15.3,
+   20.4,
+   25.5,
+   30.6,
+   35.7
+  ],
+  "duration": 35.72
+ },
+ {
+  "page": 16,
+  "id": "ucf_crime_extra2__Normal_Videos667_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos667_x264.mp4",
+  "sha256": "11383326baf3407b72c26e251b9cce0a74a67a6553170075fff2d27e70e4a942",
+  "times": [
+   0.0,
+   6.7,
+   13.4,
+   20.1,
+   26.7,
+   33.4,
+   40.1,
+   46.8
+  ],
+  "duration": 46.833333333333336
+ },
+ {
+  "page": 16,
+  "id": "ucf_crime_extra2__Normal_Videos668_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos668_x264.mp4",
+  "sha256": "e125acd72829b750f6e5a7d9cb5e4c4e0fae6eee741b5dda9046774a42c619e5",
+  "times": [
+   0.0,
+   13.4,
+   26.7,
+   40.1,
+   53.4,
+   66.8,
+   80.1,
+   93.5
+  ],
+  "duration": 93.5
+ },
+ {
+  "page": 16,
+  "id": "ucf_crime_extra2__Normal_Videos673_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos673_x264.mp4",
+  "sha256": "adb719ef1a359dcb5557152847ac12671484494800706f3ea6a9c31474ed60dd",
+  "times": [
+   0.0,
+   12.6,
+   25.1,
+   37.7,
+   50.2,
+   62.8,
+   75.3,
+   87.9
+  ],
+  "duration": 87.9
+ },
+ {
+  "page": 16,
+  "id": "ucf_crime_extra2__Normal_Videos691_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos691_x264.mp4",
+  "sha256": "a2f0169bed3375a7cbc9ceb52cf0e7d90ba6e91b06de3048f399b8bf9300e782",
+  "times": [
+   0.0,
+   74.7,
+   149.5,
+   224.2,
+   299.0,
+   373.7,
+   448.4,
+   523.2
+  ],
+  "duration": 523.2
+ },
+ {
+  "page": 16,
+  "id": "ucf_crime_extra2__Normal_Videos692_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos692_x264.mp4",
+  "sha256": "cb924179d2a072f3d96a7547c01069f72ed14831ffa744e19af4fb4d4ed6b219",
+  "times": [
+   0.0,
+   8.6,
+   17.1,
+   25.7,
+   34.3,
+   42.8,
+   51.4,
+   60.0
+  ],
+  "duration": 60.0
+ },
+ {
+  "page": 17,
+  "id": "ucf_crime_extra2__Normal_Videos697_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos697_x264.mp4",
+  "sha256": "9d90cf83507f75a874e43b1acf1369644503b598d94dae74836777d651ad4b0d",
+  "times": [
+   0.0,
+   8.2,
+   16.5,
+   24.7,
+   32.9,
+   41.1,
+   49.4,
+   57.6
+  ],
+  "duration": 57.63333333333333
+ },
+ {
+  "page": 17,
+  "id": "ucf_crime_extra2__Normal_Videos698_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos698_x264.mp4",
+  "sha256": "f59c225f9ccafdf41097b16997aa4b3aa87d446b8c53faf6535550864dc4ead5",
+  "times": [
+   0.0,
+   4.0,
+   8.0,
+   12.0,
+   16.0,
+   20.0,
+   23.9,
+   27.9
+  ],
+  "duration": 27.966666666666665
+ },
+ {
+  "page": 17,
+  "id": "ucf_crime_extra2__Normal_Videos700_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos700_x264.mp4",
+  "sha256": "81232b89d40ff88a1df26bb658b0faa96c0f5af21ca24dc2025843d0aa3275ab",
+  "times": [
+   0.0,
+   31.9,
+   63.8,
+   95.6,
+   127.5,
+   159.4,
+   191.3,
+   223.2
+  ],
+  "duration": 223.2
+ },
+ {
+  "page": 17,
+  "id": "ucf_crime_extra2__Normal_Videos712_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos712_x264.mp4",
+  "sha256": "6d465e27b92a70c287440f6331a928f95b85f0e2943a84817ae73d113fd7e216",
+  "times": [
+   0.0,
+   17.0,
+   34.1,
+   51.1,
+   68.2,
+   85.2,
+   102.2,
+   119.3
+  ],
+  "duration": 119.3
+ },
+ {
+  "page": 17,
+  "id": "ucf_crime_extra2__Normal_Videos719_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos719_x264.mp4",
+  "sha256": "e277e743efad70e3f362471a7ce852877b3db92b76b9e0e3f2cfbdfdb7bd707a",
+  "times": [
+   0.0,
+   13.6,
+   27.2,
+   40.8,
+   54.5,
+   68.1,
+   81.7,
+   95.3
+  ],
+  "duration": 95.33333333333333
+ },
+ {
+  "page": 17,
+  "id": "ucf_crime_extra2__Normal_Videos721_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos721_x264.mp4",
+  "sha256": "50d605cc070bcaeb81432c1dd7fd7aeb51c890aa535749ea84b6cea40278833a",
+  "times": [
+   0.0,
+   8.7,
+   17.4,
+   26.1,
+   34.8,
+   43.5,
+   52.2,
+   60.9
+  ],
+  "duration": 60.96666666666667
+ },
+ {
+  "page": 18,
+  "id": "ucf_crime_extra2__Normal_Videos723_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos723_x264.mp4",
+  "sha256": "d0560a7b999a77a3a472b3d877e678cc0e4a1a647076e6a255739218b828fa74",
+  "times": [
+   0.0,
+   20.8,
+   41.7,
+   62.5,
+   83.4,
+   104.2,
+   125.1,
+   145.9
+  ],
+  "duration": 145.93333333333334
+ },
+ {
+  "page": 18,
+  "id": "ucf_crime_extra2__Normal_Videos727_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos727_x264.mp4",
+  "sha256": "c46dc1bb751b04cfb52cf6848b10bfef979ea317cfa0b3c0b1b12f1f9468e5a8",
+  "times": [
+   0.0,
+   5.4,
+   10.8,
+   16.2,
+   21.6,
+   27.0,
+   32.3,
+   37.7
+  ],
+  "duration": 37.766666666666666
+ },
+ {
+  "page": 18,
+  "id": "ucf_crime_extra2__Normal_Videos728_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos728_x264.mp4",
+  "sha256": "775380d6bd3e42eccd76d03549fadf022790614f259887168a407e7d8968714c",
+  "times": [
+   0.0,
+   10.7,
+   21.4,
+   32.1,
+   42.8,
+   53.5,
+   64.3,
+   75.0
+  ],
+  "duration": 75.0
+ },
+ {
+  "page": 18,
+  "id": "ucf_crime_extra2__Normal_Videos732_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos732_x264.mp4",
+  "sha256": "0e6e8616821495290dd5963d07c9f2030645781dcd887d7d7d9d611d207fe3b0",
+  "times": [
+   0.0,
+   7.3,
+   14.5,
+   21.8,
+   29.1,
+   36.3,
+   43.6,
+   50.9
+  ],
+  "duration": 50.9
+ },
+ {
+  "page": 18,
+  "id": "ucf_crime_extra2__Normal_Videos741_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos741_x264.mp4",
+  "sha256": "1f063d87b8f3e73ae763a077ba6f3e3a8a6fdb04687a44b5fcc883d2058e47f5",
+  "times": [
+   0.0,
+   26.7,
+   53.5,
+   80.2,
+   106.9,
+   133.7,
+   160.4,
+   187.1
+  ],
+  "duration": 187.16666666666666
+ },
+ {
+  "page": 18,
+  "id": "ucf_crime_extra2__Normal_Videos752_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos752_x264.mp4",
+  "sha256": "c55a3b01b12995dceb397c54f8ced0d1c0a461e1b27ffbe18ec38add4bdaaf2a",
+  "times": [
+   0.0,
+   4.9,
+   9.8,
+   14.7,
+   19.7,
+   24.6,
+   29.5,
+   34.4
+  ],
+  "duration": 34.43333333333333
+ },
+ {
+  "page": 19,
+  "id": "ucf_crime_extra2__Normal_Videos763_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos763_x264.mp4",
+  "sha256": "d5cc7794f541eca84a9c82fe1ee9b1b4e7f6eb165e6fe98d2b6c7768fb7a2cf5",
+  "times": [
+   0.0,
+   17.3,
+   34.5,
+   51.8,
+   69.0,
+   86.3,
+   103.5,
+   120.8
+  ],
+  "duration": 120.8
+ },
+ {
+  "page": 19,
+  "id": "ucf_crime_extra2__Normal_Videos766_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos766_x264.mp4",
+  "sha256": "c709c37ffaf30b135e6fe3e725927015313e1e680f8316e297359886e2b93677",
+  "times": [
+   0.0,
+   1.9,
+   3.8,
+   5.7,
+   7.6,
+   9.5,
+   11.4,
+   13.3
+  ],
+  "duration": 13.333333333333334
+ },
+ {
+  "page": 19,
+  "id": "ucf_crime_extra2__Normal_Videos767_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos767_x264.mp4",
+  "sha256": "faa96f65c4de6418482fc6e5d4dc83b0e92ab4b493bbac3adf7c9daa771455d0",
+  "times": [
+   0.0,
+   8.6,
+   17.2,
+   25.7,
+   34.3,
+   42.9,
+   51.5,
+   60.0
+  ],
+  "duration": 60.06666666666667
+ },
+ {
+  "page": 19,
+  "id": "ucf_crime_extra2__Normal_Videos768_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos768_x264.mp4",
+  "sha256": "1d2e85de6e0405a9fb86d55dd94fb2c60c4edb2a76b8d6537267a1172fe30239",
+  "times": [
+   0.0,
+   4.8,
+   9.6,
+   14.4,
+   19.2,
+   24.0,
+   28.8,
+   33.6
+  ],
+  "duration": 33.63333333333333
+ },
+ {
+  "page": 19,
+  "id": "ucf_crime_extra2__Normal_Videos779_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos779_x264.mp4",
+  "sha256": "efa7fd47d9a7054b9a98d7b936e45d7f9ce5054876252d7254183481d3f77c3c",
+  "times": [
+   0.0,
+   1.9,
+   3.8,
+   5.6,
+   7.5,
+   9.4,
+   11.3,
+   13.2
+  ],
+  "duration": 13.2
+ },
+ {
+  "page": 19,
+  "id": "ucf_crime_extra2__Normal_Videos786_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos786_x264.mp4",
+  "sha256": "d60ca12e60f2e35bbe837cd0758af60001343cf0548372d48a448c1aa48f5628",
+  "times": [
+   0.0,
+   27.1,
+   54.2,
+   81.3,
+   108.4,
+   135.5,
+   162.6,
+   189.7
+  ],
+  "duration": 189.7
+ },
+ {
+  "page": 20,
+  "id": "ucf_crime_extra2__Normal_Videos787_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos787_x264.mp4",
+  "sha256": "4ef30469a41f7aeaded694d1f3155f8b4a6e4af4d36ff0d77cc2bf7a31bd70ba",
+  "times": [
+   0.0,
+   28.6,
+   57.1,
+   85.7,
+   114.3,
+   142.8,
+   171.4,
+   200.0
+  ],
+  "duration": 200.0
+ },
+ {
+  "page": 20,
+  "id": "ucf_crime_extra2__Normal_Videos788_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos788_x264.mp4",
+  "sha256": "bac77d6f584d0380cb60133df990b78a91985213f8eb51967b4ba64c0957ba4b",
+  "times": [
+   0.0,
+   5.1,
+   10.3,
+   15.4,
+   20.6,
+   25.7,
+   30.8,
+   36.0
+  ],
+  "duration": 36.0
+ },
+ {
+  "page": 20,
+  "id": "ucf_crime_extra2__Normal_Videos789_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos789_x264.mp4",
+  "sha256": "e861ddbac2b44213013fe5ababd7c208ecb845eacce764fbf33fca3980f7b23d",
+  "times": [
+   0.0,
+   27.1,
+   54.2,
+   81.3,
+   108.4,
+   135.5,
+   162.5,
+   189.6
+  ],
+  "duration": 189.66666666666666
+ },
+ {
+  "page": 20,
+  "id": "ucf_crime_extra2__Normal_Videos790_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos790_x264.mp4",
+  "sha256": "43f1a76767d29dcedfcb71e7b36eb5a095c298e20f7821210b876ca09e997978",
+  "times": [
+   0.0,
+   5.7,
+   11.5,
+   17.2,
+   23.0,
+   28.7,
+   34.5,
+   40.2
+  ],
+  "duration": 40.266666666666666
+ },
+ {
+  "page": 20,
+  "id": "ucf_crime_extra2__Normal_Videos791_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos791_x264.mp4",
+  "sha256": "5ad072e787df9d6f7655eb25e632313db6acfe9d6cbb9a7e829d75b640568e64",
+  "times": [
+   0.0,
+   17.1,
+   34.3,
+   51.4,
+   68.6,
+   85.7,
+   102.8,
+   120.0
+  ],
+  "duration": 120.0
+ },
+ {
+  "page": 20,
+  "id": "ucf_crime_extra2__Normal_Videos792_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos792_x264.mp4",
+  "sha256": "463ac0752a5e539bfe9e6aa0a32ad2be8f42469fad3f8e938e24466d88620864",
+  "times": [
+   0.0,
+   40.0,
+   80.0,
+   120.0,
+   160.0,
+   200.0,
+   240.0,
+   280.0
+  ],
+  "duration": 280.0
+ },
+ {
+  "page": 21,
+  "id": "ucf_crime_extra2__Normal_Videos793_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos793_x264.mp4",
+  "sha256": "1266c2e4528061e5c766911e2cb62cf314651c333c3bc0f6b91a195b36f08c90",
+  "times": [
+   0.0,
+   13.8,
+   27.5,
+   41.3,
+   55.1,
+   68.8,
+   82.6,
+   96.4
+  ],
+  "duration": 96.4
+ },
+ {
+  "page": 21,
+  "id": "ucf_crime_extra2__Normal_Videos794_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos794_x264.mp4",
+  "sha256": "e3f8f5139fb40330a3c14c4d04747fc0d9f8494b06b53f59b5655ccef786b2a3",
+  "times": [
+   0.0,
+   21.5,
+   43.1,
+   64.6,
+   86.2,
+   107.7,
+   129.2,
+   150.8
+  ],
+  "duration": 150.8
+ },
+ {
+  "page": 21,
+  "id": "ucf_crime_extra2__Normal_Videos796_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos796_x264.mp4",
+  "sha256": "5ece88581ca90320265d83d92a423b69481e3aaa6e29531726aaee1768dcd6e9",
+  "times": [
+   0.0,
+   79.7,
+   159.5,
+   239.2,
+   319.0,
+   398.7,
+   478.5,
+   558.2
+  ],
+  "duration": 558.2666666666667
+ },
+ {
+  "page": 21,
+  "id": "ucf_crime_extra2__Normal_Videos797_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos797_x264.mp4",
+  "sha256": "a0419c7978a806284f5d14cef534cca0bad03fd4b05f751f0219dbcc664adb9b",
+  "times": [
+   0.0,
+   13.4,
+   26.7,
+   40.1,
+   53.5,
+   66.8,
+   80.2,
+   93.6
+  ],
+  "duration": 93.6
+ },
+ {
+  "page": 21,
+  "id": "ucf_crime_extra2__Normal_Videos800_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos800_x264.mp4",
+  "sha256": "b21d5c6e74c295ad02b73f3f72bb19f009608f72a45c5f6011185c92b5f2c633",
+  "times": [
+   0.0,
+   2.2,
+   4.4,
+   6.7,
+   8.9,
+   11.1,
+   13.3,
+   15.6
+  ],
+  "duration": 15.6
+ },
+ {
+  "page": 21,
+  "id": "ucf_crime_extra2__Normal_Videos802_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos802_x264.mp4",
+  "sha256": "56be3d612bff2ee8f2a0bfc560d6d11e155bbde0df548d26617a5090442c8090",
+  "times": [
+   0.0,
+   12.9,
+   25.9,
+   38.8,
+   51.8,
+   64.7,
+   77.7,
+   90.6
+  ],
+  "duration": 90.63333333333334
+ },
+ {
+  "page": 22,
+  "id": "ucf_crime_extra2__Normal_Videos804_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos804_x264.mp4",
+  "sha256": "dfe5c49bd3271473f52f1f784596d600e7ae4cb7d4a4e6f7cc227210b37cd90b",
+  "times": [
+   0.0,
+   13.0,
+   25.9,
+   38.9,
+   51.9,
+   64.9,
+   77.8,
+   90.8
+  ],
+  "duration": 90.83333333333333
+ },
+ {
+  "page": 22,
+  "id": "ucf_crime_extra2__Normal_Videos806_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos806_x264.mp4",
+  "sha256": "56c124a3f581a99a532a8a24899aac511dd2053f5504e370d792e1bad0bb6a4a",
+  "times": [
+   0.0,
+   12.9,
+   25.9,
+   38.8,
+   51.8,
+   64.7,
+   77.7,
+   90.6
+  ],
+  "duration": 90.63333333333334
+ },
+ {
+  "page": 22,
+  "id": "ucf_crime_extra2__Normal_Videos807_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos807_x264.mp4",
+  "sha256": "b3ed9396f5e6878d337021e273d4b05089a3300b832d7356a6ca089b8cd8461a",
+  "times": [
+   0.0,
+   12.9,
+   25.8,
+   38.8,
+   51.7,
+   64.6,
+   77.5,
+   90.4
+  ],
+  "duration": 90.46666666666667
+ },
+ {
+  "page": 22,
+  "id": "ucf_crime_extra2__Normal_Videos809_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos809_x264.mp4",
+  "sha256": "5f200a047d74a751539683bbc0e20b3cd9be178c2b5b26d0c50095b38104a204",
+  "times": [
+   0.0,
+   12.9,
+   25.8,
+   38.8,
+   51.7,
+   64.6,
+   77.5,
+   90.4
+  ],
+  "duration": 90.46666666666667
+ },
+ {
+  "page": 22,
+  "id": "ucf_crime_extra2__Normal_Videos810_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos810_x264.mp4",
+  "sha256": "ffc579cfb723c0673ca7dab95de4024ef61b0d535d0f1a4f3496d12c7386eb04",
+  "times": [
+   0.0,
+   12.9,
+   25.8,
+   38.8,
+   51.7,
+   64.6,
+   77.5,
+   90.4
+  ],
+  "duration": 90.46666666666667
+ },
+ {
+  "page": 22,
+  "id": "ucf_crime_extra2__Normal_Videos811_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos811_x264.mp4",
+  "sha256": "ba705ba674f4a080e2672cbd82bfaa9ffb464da2ef165230054674cc6409d0fb",
+  "times": [
+   0.0,
+   12.9,
+   25.8,
+   38.8,
+   51.7,
+   64.6,
+   77.5,
+   90.4
+  ],
+  "duration": 90.46666666666667
+ },
+ {
+  "page": 23,
+  "id": "ucf_crime_extra2__Normal_Videos814_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos814_x264.mp4",
+  "sha256": "5d1fd3b947f9b7dabed37c21c0b793eea6c9bd96f3664ea70fd24de5acf48f81",
+  "times": [
+   0.0,
+   12.9,
+   25.8,
+   38.8,
+   51.7,
+   64.6,
+   77.5,
+   90.4
+  ],
+  "duration": 90.46666666666667
+ },
+ {
+  "page": 23,
+  "id": "ucf_crime_extra2__Normal_Videos815_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos815_x264.mp4",
+  "sha256": "911015263312316a5debe7cb2c467cacd60475f5a89a16de8319d76a8612080c",
+  "times": [
+   0.0,
+   12.9,
+   25.8,
+   38.8,
+   51.7,
+   64.6,
+   77.5,
+   90.4
+  ],
+  "duration": 90.46666666666667
+ },
+ {
+  "page": 23,
+  "id": "ucf_crime_extra2__Normal_Videos816_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos816_x264.mp4",
+  "sha256": "a70ec309d120bc2516e898623693eff4397f9120cd67342bbdd9f01f79bf90bc",
+  "times": [
+   0.0,
+   12.9,
+   25.8,
+   38.8,
+   51.7,
+   64.6,
+   77.5,
+   90.4
+  ],
+  "duration": 90.46666666666667
+ },
+ {
+  "page": 23,
+  "id": "ucf_crime_extra2__Normal_Videos817_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos817_x264.mp4",
+  "sha256": "712cca9d33abc8670b9fdae2b1fd46a53271bf961ebbf65026891f4cb389c4bf",
+  "times": [
+   0.0,
+   12.9,
+   25.8,
+   38.8,
+   51.7,
+   64.6,
+   77.5,
+   90.4
+  ],
+  "duration": 90.46666666666667
+ },
+ {
+  "page": 23,
+  "id": "ucf_crime_extra2__Normal_Videos821_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos821_x264.mp4",
+  "sha256": "66dc2cd9d53e6879e0d8e06d62e6c63e42b5a1cd16a3dd0d15b1a48cd9c65381",
+  "times": [
+   0.0,
+   12.3,
+   24.6,
+   36.9,
+   49.2,
+   61.5,
+   73.9,
+   86.2
+  ],
+  "duration": 86.2
+ },
+ {
+  "page": 23,
+  "id": "ucf_crime_extra2__Normal_Videos822_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos822_x264.mp4",
+  "sha256": "a8f476ba25c514081b0a45c7e0fc45d3527a869e59f5373c4ebf628da400f254",
+  "times": [
+   0.0,
+   8.9,
+   17.9,
+   26.8,
+   35.7,
+   44.6,
+   53.6,
+   62.5
+  ],
+  "duration": 62.53333333333333
+ },
+ {
+  "page": 24,
+  "id": "ucf_crime_extra2__Normal_Videos823_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos823_x264.mp4",
+  "sha256": "471e580636a2504c0a30365b27ef483bfa9cc984cb99c05f25542de9d67b977b",
+  "times": [
+   0.0,
+   6.5,
+   13.0,
+   19.4,
+   25.9,
+   32.4,
+   38.9,
+   45.4
+  ],
+  "duration": 45.4
+ },
+ {
+  "page": 24,
+  "id": "ucf_crime_extra2__Normal_Videos829_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos829_x264.mp4",
+  "sha256": "73e3be5011f5e4b84973af3553602433f225671c87709c26570915abac700893",
+  "times": [
+   0.0,
+   6.7,
+   13.4,
+   20.1,
+   26.8,
+   33.5,
+   40.3,
+   47.0
+  ],
+  "duration": 47.0
+ },
+ {
+  "page": 24,
+  "id": "ucf_crime_extra2__Normal_Videos830_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos830_x264.mp4",
+  "sha256": "1a4a0b74c6c1569bd141ee95789df81e6acba86c8251be67a7e02d1d5ebf0d8b",
+  "times": [
+   0.0,
+   13.4,
+   26.8,
+   40.2,
+   53.6,
+   67.0,
+   80.4,
+   93.8
+  ],
+  "duration": 93.86666666666666
+ },
+ {
+  "page": 24,
+  "id": "ucf_crime_extra2__Normal_Videos838_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos838_x264.mp4",
+  "sha256": "3c91b105a459adb97f751ee9c8cfd869924efd4a3bd13e695c23382cd2297a1a",
+  "times": [
+   0.0,
+   17.5,
+   35.1,
+   52.6,
+   70.2,
+   87.7,
+   105.2,
+   122.8
+  ],
+  "duration": 122.8
+ },
+ {
+  "page": 24,
+  "id": "ucf_crime_extra2__Normal_Videos840_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos840_x264.mp4",
+  "sha256": "643f130ca94aeb85cfd887d9ad0e67082c0200f16de9a9f515314ecbd02c5845",
+  "times": [
+   0.0,
+   2.3,
+   4.6,
+   6.9,
+   9.2,
+   11.5,
+   13.8,
+   16.1
+  ],
+  "duration": 16.166666666666668
+ },
+ {
+  "page": 24,
+  "id": "ucf_crime_extra2__Normal_Videos842_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos842_x264.mp4",
+  "sha256": "a66d3902d86cd3d44aa3dcd9c4178b33dbee2b98966b8005c961a9ba4671697f",
+  "times": [
+   0.0,
+   4.4,
+   8.8,
+   13.1,
+   17.5,
+   21.9,
+   26.3,
+   30.6
+  ],
+  "duration": 30.666666666666668
+ },
+ {
+  "page": 25,
+  "id": "ucf_crime_extra2__Normal_Videos843_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos843_x264.mp4",
+  "sha256": "6aa33ef3d2c978327b6218b2693a4e623ac5db9b68cb11d47e05472da4b68752",
+  "times": [
+   0.0,
+   2.1,
+   4.2,
+   6.3,
+   8.4,
+   10.5,
+   12.7,
+   14.8
+  ],
+  "duration": 14.8
+ },
+ {
+  "page": 25,
+  "id": "ucf_crime_extra2__Normal_Videos844_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos844_x264.mp4",
+  "sha256": "de09b2cf694577ac01038490bc285e4dc7ca5b6049f5952fc128e6b3c155f78e",
+  "times": [
+   0.0,
+   3.2,
+   6.4,
+   9.6,
+   12.8,
+   16.0,
+   19.3,
+   22.5
+  ],
+  "duration": 22.5
+ },
+ {
+  "page": 25,
+  "id": "ucf_crime_extra2__Normal_Videos845_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos845_x264.mp4",
+  "sha256": "7034c9b49abd826b40e4845551eb9416c4eb1a8a97e08c06e2afa819d51fbb05",
+  "times": [
+   0.0,
+   2.7,
+   5.3,
+   8.0,
+   10.6,
+   13.3,
+   15.9,
+   18.6
+  ],
+  "duration": 18.633333333333333
+ },
+ {
+  "page": 25,
+  "id": "ucf_crime_extra2__Normal_Videos846_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos846_x264.mp4",
+  "sha256": "da05c9688088d86bf7de7e6a0c3cd2c048045265b4d76cbc53b4c15f5879a442",
+  "times": [
+   0.0,
+   8.7,
+   17.3,
+   26.0,
+   34.6,
+   43.3,
+   51.9,
+   60.6
+  ],
+  "duration": 60.63333333333333
+ },
+ {
+  "page": 25,
+  "id": "ucf_crime_extra2__Normal_Videos854_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos854_x264.mp4",
+  "sha256": "31cd7e700d5eab550ff9cdea97b93f682d8393b99583f32ef12fd97d0a6a2e35",
+  "times": [
+   0.0,
+   85.8,
+   171.7,
+   257.5,
+   343.3,
+   429.2,
+   515.0,
+   600.8
+  ],
+  "duration": 600.8666666666667
+ },
+ {
+  "page": 25,
+  "id": "ucf_crime_extra2__Normal_Videos855_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos855_x264.mp4",
+  "sha256": "9b634c1358d189590a5c24d3f3eb0c171a47609df9642dff4964aabbb3566c73",
+  "times": [
+   0.0,
+   85.9,
+   171.7,
+   257.6,
+   343.5,
+   429.3,
+   515.2,
+   601.1
+  ],
+  "duration": 601.1
+ },
+ {
+  "page": 26,
+  "id": "ucf_crime_extra2__Normal_Videos858_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos858_x264.mp4",
+  "sha256": "a5e34804152aa1d7e8fdb23e6e584214ab6aba9d2d778b28dcd7a1e36e059590",
+  "times": [
+   0.0,
+   5.8,
+   11.6,
+   17.4,
+   23.2,
+   29.0,
+   34.8,
+   40.6
+  ],
+  "duration": 40.63333333333333
+ },
+ {
+  "page": 26,
+  "id": "ucf_crime_extra2__Normal_Videos916_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos916_x264.mp4",
+  "sha256": "11ff1155741a69a33aa95d66f22946c95692823b284cbaf3f5ab03e86ef042ee",
+  "times": [
+   0.0,
+   1.2,
+   2.4,
+   3.6,
+   4.9,
+   6.1,
+   7.3,
+   8.5
+  ],
+  "duration": 8.533333333333333
+ },
+ {
+  "page": 26,
+  "id": "ucf_crime_extra2__Normal_Videos917_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos917_x264.mp4",
+  "sha256": "2feddb39c5c6675e095454851623192aa1e5895247244c1cd46b5cbebeafddd4",
+  "times": [
+   0.0,
+   4.7,
+   9.4,
+   14.1,
+   18.7,
+   23.4,
+   28.1,
+   32.8
+  ],
+  "duration": 32.833333333333336
+ },
+ {
+  "page": 26,
+  "id": "ucf_crime_extra2__Normal_Videos922_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos922_x264.mp4",
+  "sha256": "b0d84cec737d7a6f7a90a20e05b2f30193fe8976a08a75eb92cc7e6f18bfa7c5",
+  "times": [
+   0.0,
+   3.2,
+   6.4,
+   9.6,
+   12.7,
+   15.9,
+   19.1,
+   22.3
+  ],
+  "duration": 22.333333333333332
+ },
+ {
+  "page": 26,
+  "id": "ucf_crime_extra2__Normal_Videos948_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos948_x264.mp4",
+  "sha256": "60db80349190525e86ef9fe1421346e70c243205548cdc5ddc7b55c223359247",
+  "times": [
+   0.0,
+   17.1,
+   34.2,
+   51.3,
+   68.5,
+   85.6,
+   102.7,
+   119.8
+  ],
+  "duration": 119.83333333333333
+ },
+ {
+  "page": 26,
+  "id": "ucf_crime_extra2__Normal_Videos_006_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_006_x264.mp4",
+  "sha256": "48cf416b3907268a40d633600b4b14a6c841e128282b221f9a9b2e286dec8100",
+  "times": [
+   0.0,
+   2.1,
+   4.3,
+   6.4,
+   8.6,
+   10.7,
+   12.8,
+   15.0
+  ],
+  "duration": 15.0
+ },
+ {
+  "page": 27,
+  "id": "ucf_crime_extra2__Normal_Videos_033_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_033_x264.mp4",
+  "sha256": "5f972277a17564ec31d11e24392887b1e9648ef7ce05b063d347f9b7188dff34",
+  "times": [
+   0.0,
+   8.0,
+   16.0,
+   24.0,
+   32.0,
+   40.0,
+   48.0,
+   56.0
+  ],
+  "duration": 56.0
+ },
+ {
+  "page": 27,
+  "id": "ucf_crime_extra2__Normal_Videos_034_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_034_x264.mp4",
+  "sha256": "81cb2d7911b97aa0385eca048e969cdd3dd565e75d1e9929b58f790f8a462e9d",
+  "times": [
+   0.0,
+   6.3,
+   12.5,
+   18.8,
+   25.1,
+   31.4,
+   37.6,
+   43.9
+  ],
+  "duration": 43.93333333333333
+ },
+ {
+  "page": 27,
+  "id": "ucf_crime_extra2__Normal_Videos_050_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_050_x264.mp4",
+  "sha256": "0d6420c4455fd56e205747159e8c2cf97dd50cbc04b35a870090ecad18adbc77",
+  "times": [
+   0.0,
+   20.0,
+   40.0,
+   60.0,
+   79.9,
+   99.9,
+   119.9,
+   139.9
+  ],
+  "duration": 139.93333333333334
+ },
+ {
+  "page": 27,
+  "id": "ucf_crime_extra2__Normal_Videos_051_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_051_x264.mp4",
+  "sha256": "9f154014e91b8d56d5afc2816e94bf8f85246fdc591f92f520faefebb3171a46",
+  "times": [
+   0.0,
+   11.2,
+   22.4,
+   33.7,
+   44.9,
+   56.1,
+   67.3,
+   78.6
+  ],
+  "duration": 78.6
+ },
+ {
+  "page": 27,
+  "id": "ucf_crime_extra2__Normal_Videos_168_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_168_x264.mp4",
+  "sha256": "62627d6438e243ca96d8587c67078e86ccf2506eaf4b366b550c89e40680a801",
+  "times": [
+   0.0,
+   8.3,
+   16.6,
+   24.8,
+   33.1,
+   41.4,
+   49.7,
+   58.0
+  ],
+  "duration": 58.0
+ },
+ {
+  "page": 27,
+  "id": "ucf_crime_extra2__Normal_Videos_189_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_189_x264.mp4",
+  "sha256": "701602444956ab3ad4026f234b66865c9dbd54296e2d024328f81215636637a8",
+  "times": [
+   0.0,
+   3.5,
+   7.0,
+   10.5,
+   14.0,
+   17.5,
+   21.0,
+   24.5
+  ],
+  "duration": 24.566666666666666
+ },
+ {
+  "page": 28,
+  "id": "ucf_crime_extra2__Normal_Videos_210_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_210_x264.mp4",
+  "sha256": "5de087247447488c48faccc3fb910d13295eeb677aedb8b55f58c7fef4c207fe",
+  "times": [
+   0.0,
+   25.7,
+   51.5,
+   77.2,
+   103.0,
+   128.7,
+   154.5,
+   180.2
+  ],
+  "duration": 180.26666666666668
+ },
+ {
+  "page": 28,
+  "id": "ucf_crime_extra2__Normal_Videos_478_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_478_x264.mp4",
+  "sha256": "b1ebcd5a79dee78cf18d3175ff7901010bc991e28a4a5501784e2d76c717884d",
+  "times": [
+   0.0,
+   21.4,
+   42.9,
+   64.3,
+   85.7,
+   107.2,
+   128.6,
+   150.0
+  ],
+  "duration": 150.06666666666666
+ },
+ {
+  "page": 28,
+  "id": "ucf_crime_extra2__Normal_Videos_576_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_576_x264.mp4",
+  "sha256": "948bf09d7fc62186b20b7dc968a63a7113e0c9f83529974310bc125011d46671",
+  "times": [
+   0.0,
+   53.7,
+   107.4,
+   161.1,
+   214.7,
+   268.4,
+   322.1,
+   375.8
+  ],
+  "duration": 375.8333333333333
+ },
+ {
+  "page": 28,
+  "id": "ucf_crime_extra2__Normal_Videos_606_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_606_x264.mp4",
+  "sha256": "9175645e216cd0ab4fe23578324053566a6ab8718f98a77b4bb87d5c232c1596",
+  "times": [
+   0.0,
+   5.9,
+   11.7,
+   17.6,
+   23.5,
+   29.3,
+   35.2,
+   41.1
+  ],
+  "duration": 41.1
+ },
+ {
+  "page": 28,
+  "id": "ucf_crime_extra2__Normal_Videos_634_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_634_x264.mp4",
+  "sha256": "d7be0c73665231b889da0d405a7103be38968b4e5cdf55faf0fb91457d867de3",
+  "times": [
+   0.0,
+   64.1,
+   128.2,
+   192.3,
+   256.3,
+   320.4,
+   384.5,
+   448.6
+  ],
+  "duration": 448.6333333333333
+ },
+ {
+  "page": 28,
+  "id": "ucf_crime_extra2__Normal_Videos_656_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_656_x264.mp4",
+  "sha256": "0413cad9f3cf371a83231a28e875cc874181392077e48b7a7b1836307c56a6b8",
+  "times": [
+   0.0,
+   8.6,
+   17.3,
+   25.9,
+   34.6,
+   43.2,
+   51.8,
+   60.5
+  ],
+  "duration": 60.5
+ },
+ {
+  "page": 29,
+  "id": "ucf_crime_extra2__Normal_Videos_686_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_686_x264.mp4",
+  "sha256": "f89f9cb1cbebde7f7c4eefae3f5722727bac7f2110547b35b5f40b4a4f1bd0cb",
+  "times": [
+   0.0,
+   11.5,
+   22.9,
+   34.4,
+   45.9,
+   57.4,
+   68.8,
+   80.3
+  ],
+  "duration": 80.33333333333333
+ },
+ {
+  "page": 29,
+  "id": "ucf_crime_extra2__Normal_Videos_696_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_696_x264.mp4",
+  "sha256": "db406bf53b87e4c1314c08ace8077de46659f1033550a9b99c5d2fd94c9db82f",
+  "times": [
+   0.0,
+   17.3,
+   34.5,
+   51.8,
+   69.0,
+   86.3,
+   103.5,
+   120.8
+  ],
+  "duration": 120.83333333333333
+ },
+ {
+  "page": 29,
+  "id": "ucf_crime_extra2__Normal_Videos_780_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_780_x264.mp4",
+  "sha256": "7845de9759dcad9979f6fdb1a9d25ef2411a172419322f257bc89091c82488f5",
+  "times": [
+   0.0,
+   9.6,
+   19.2,
+   28.9,
+   38.5,
+   48.1,
+   57.7,
+   67.3
+  ],
+  "duration": 67.36666666666666
+ },
+ {
+  "page": 29,
+  "id": "ucf_crime_extra2__Normal_Videos_781_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_781_x264.mp4",
+  "sha256": "577635bc9bfe96e9e0f6a2e7701142f58ad0c39fa95045806f53d1c969ffc674",
+  "times": [
+   0.0,
+   18.9,
+   37.8,
+   56.8,
+   75.7,
+   94.6,
+   113.5,
+   132.5
+  ],
+  "duration": 132.5
+ },
+ {
+  "page": 29,
+  "id": "ucf_crime_extra2__Normal_Videos_798_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_798_x264.mp4",
+  "sha256": "4890b3324f3f749dea480078d16ab3819dd9f67c8cc7e43a08547be00afd0dc3",
+  "times": [
+   0.0,
+   28.6,
+   57.1,
+   85.7,
+   114.3,
+   142.9,
+   171.4,
+   200.0
+  ],
+  "duration": 200.03333333333333
+ },
+ {
+  "page": 29,
+  "id": "ucf_crime_extra2__Normal_Videos_831_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_831_x264.mp4",
+  "sha256": "85cc3f4149e7185e7d18d5028d7fb13f23ffa80f8663faf0f3268926c0767809",
+  "times": [
+   0.0,
+   2.1,
+   4.3,
+   6.4,
+   8.5,
+   10.6,
+   12.8,
+   14.9
+  ],
+  "duration": 14.933333333333334
+ },
+ {
+  "page": 30,
+  "id": "ucf_crime_extra2__Normal_Videos_872_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_872_x264.mp4",
+  "sha256": "40fefdb99ca7319695f281ffb90b9ee9d75b2c844b59ec9b896f5bde14a563bf",
+  "times": [
+   0.0,
+   2.5,
+   5.0,
+   7.6,
+   10.1,
+   12.6,
+   15.1,
+   17.6
+  ],
+  "duration": 17.666666666666668
+ },
+ {
+  "page": 30,
+  "id": "ucf_crime_extra2__Normal_Videos_875_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_875_x264.mp4",
+  "sha256": "d1a94d2c01bd3a830950e1a8b976ef792959d75228870f82a9b0c4f6e4460c2e",
+  "times": [
+   0.0,
+   12.2,
+   24.4,
+   36.6,
+   48.8,
+   61.0,
+   73.3,
+   85.5
+  ],
+  "duration": 85.5
+ },
+ {
+  "page": 30,
+  "id": "ucf_crime_extra2__Normal_Videos_877_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_877_x264.mp4",
+  "sha256": "135444b75c78a97b7ab795800de43ada177a75e9de5d4a2461c55b1d793e3352",
+  "times": [
+   0.0,
+   47.7,
+   95.5,
+   143.2,
+   190.9,
+   238.7,
+   286.4,
+   334.1
+  ],
+  "duration": 334.1666666666667
+ },
+ {
+  "page": 30,
+  "id": "ucf_crime_extra2__Normal_Videos_883_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_883_x264.mp4",
+  "sha256": "20ac022d8b7487cfedbc4b07ec9651eb59e920f929b2c1f1f6775a76e7fec416",
+  "times": [
+   0.0,
+   1.5,
+   3.1,
+   4.6,
+   6.2,
+   7.7,
+   9.3,
+   10.8
+  ],
+  "duration": 10.866666666666667
+ },
+ {
+  "page": 30,
+  "id": "ucf_crime_extra2__Normal_Videos_887_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_887_x264.mp4",
+  "sha256": "07381ee89b8bb37c8b13a9c30398278dff4ee5e1e9b44754215d08cfe2c84344",
+  "times": [
+   0.0,
+   36.3,
+   72.7,
+   109.0,
+   145.3,
+   181.6,
+   218.0,
+   254.3
+  ],
+  "duration": 254.33333333333334
+ },
+ {
+  "page": 30,
+  "id": "ucf_crime_extra2__Normal_Videos_895_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_895_x264.mp4",
+  "sha256": "8325a86dec53082bc1a31c9bc8632381d134a7e89663ca08312c10fb67746b62",
+  "times": [
+   0.0,
+   14.4,
+   28.8,
+   43.3,
+   57.7,
+   72.1,
+   86.5,
+   101.0
+  ],
+  "duration": 101.0
+ },
+ {
+  "page": 31,
+  "id": "ucf_crime_extra2__Normal_Videos_896_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_896_x264.mp4",
+  "sha256": "3240734f4a425208ccbbaa5845c695cceb418f16ee823a6f74e9a32cd85dca5b",
+  "times": [
+   0.0,
+   11.0,
+   21.9,
+   32.9,
+   43.8,
+   54.8,
+   65.8,
+   76.7
+  ],
+  "duration": 76.76666666666667
+ },
+ {
+  "page": 31,
+  "id": "ucf_crime_extra2__Normal_Videos_900_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_900_x264.mp4",
+  "sha256": "b773a5868ccbc5f4db76508e3a9869578c9c9c8767ee8c18af7141fe9ae5772c",
+  "times": [
+   0.0,
+   6.9,
+   13.8,
+   20.8,
+   27.7,
+   34.6,
+   41.5,
+   48.5
+  ],
+  "duration": 48.5
+ },
+ {
+  "page": 31,
+  "id": "ucf_crime_extra2__Normal_Videos_901_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_901_x264.mp4",
+  "sha256": "72b3d12bcb9663d0ff9668549b03b3885939e7d502bcc351ed1d2d89364ee61c",
+  "times": [
+   0.0,
+   5.6,
+   11.1,
+   16.7,
+   22.3,
+   27.8,
+   33.4,
+   39.0
+  ],
+  "duration": 39.0
+ },
+ {
+  "page": 31,
+  "id": "ucf_crime_extra2__Normal_Videos_903_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_903_x264.mp4",
+  "sha256": "f7f58c2d8139eacbbc0f0e16fb3d3e0fd941f0f6bed7cc22ebfc0659e9b88190",
+  "times": [
+   0.0,
+   3.8,
+   7.5,
+   11.3,
+   15.0,
+   18.8,
+   22.5,
+   26.3
+  ],
+  "duration": 26.333333333333332
+ },
+ {
+  "page": 31,
+  "id": "ucf_crime_extra2__Normal_Videos_905_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_905_x264.mp4",
+  "sha256": "2689ee443dad9e8040c0306a9f63523e204857e74ef82e6e479aec9cacc6e329",
+  "times": [
+   0.0,
+   5.7,
+   11.4,
+   17.1,
+   22.8,
+   28.5,
+   34.1,
+   39.8
+  ],
+  "duration": 39.86666666666667
+ },
+ {
+  "page": 31,
+  "id": "ucf_crime_extra2__Normal_Videos_906_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_906_x264.mp4",
+  "sha256": "a9cff503f9fc7a216ca33dcefda91e090484b75952275d68476a0f11d58a5a85",
+  "times": [
+   0.0,
+   3.2,
+   6.4,
+   9.6,
+   12.9,
+   16.1,
+   19.3,
+   22.5
+  ],
+  "duration": 22.533333333333335
+ },
+ {
+  "page": 32,
+  "id": "ucf_crime_extra2__Normal_Videos_907_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_907_x264.mp4",
+  "sha256": "29a762d1b934bd398aed126dfb128b6fe226f4a6950b37384d4da97d2441a8ee",
+  "times": [
+   0.0,
+   2.8,
+   5.7,
+   8.5,
+   11.4,
+   14.2,
+   17.1,
+   19.9
+  ],
+  "duration": 19.933333333333334
+ },
+ {
+  "page": 32,
+  "id": "ucf_crime_extra2__Normal_Videos_908_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_908_x264.mp4",
+  "sha256": "6bc4ba54ae90ea4031a480f475dab9503471be982f1c16bd128267c38954ab6c",
+  "times": [
+   0.0,
+   4.2,
+   8.5,
+   12.7,
+   16.9,
+   21.1,
+   25.4,
+   29.6
+  ],
+  "duration": 29.633333333333333
+ },
+ {
+  "page": 32,
+  "id": "ucf_crime_extra2__Normal_Videos_910_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_910_x264.mp4",
+  "sha256": "26f2416bbf9aa1a97d47ec18f0ad9d33cf585fe13a2bdd89496d0fe6e01fe66c",
+  "times": [
+   0.0,
+   2.7,
+   5.4,
+   8.1,
+   10.8,
+   13.5,
+   16.2,
+   18.9
+  ],
+  "duration": 18.9
+ },
+ {
+  "page": 32,
+  "id": "ucf_crime_extra2__Normal_Videos_911_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_911_x264.mp4",
+  "sha256": "a4b43e7339389e91b7fa5d9908e4e6a26d1cfaaec6d10b4aea1a8733c58df1de",
+  "times": [
+   0.0,
+   3.7,
+   7.4,
+   11.1,
+   14.8,
+   18.5,
+   22.1,
+   25.8
+  ],
+  "duration": 25.866666666666667
+ },
+ {
+  "page": 32,
+  "id": "ucf_crime_extra2__Normal_Videos_912_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_912_x264.mp4",
+  "sha256": "20dfc08ffb127c44fa0027abe1a480aa796b7582479bdf4e70790f88dc35122a",
+  "times": [
+   0.0,
+   3.5,
+   7.1,
+   10.6,
+   14.2,
+   17.7,
+   21.3,
+   24.8
+  ],
+  "duration": 24.866666666666667
+ },
+ {
+  "page": 32,
+  "id": "ucf_crime_extra2__Normal_Videos_915_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_915_x264.mp4",
+  "sha256": "26e1ccbd10e535c3659f16b30d8452e91b2d28d7b23d13041f572cbe747035d9",
+  "times": [
+   0.0,
+   5.9,
+   11.8,
+   17.8,
+   23.7,
+   29.6,
+   35.5,
+   41.5
+  ],
+  "duration": 41.5
+ },
+ {
+  "page": 33,
+  "id": "ucf_crime_extra2__Normal_Videos_936_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_936_x264.mp4",
+  "sha256": "9655db1270be2e0add48e627caeb2cc1767b7ca13c2ef84baf9e7898a9f7e8a9",
+  "times": [
+   0.0,
+   5.5,
+   10.9,
+   16.4,
+   21.9,
+   27.4,
+   32.8,
+   38.3
+  ],
+  "duration": 38.333333333333336
+ },
+ {
+  "page": 33,
+  "id": "ucf_crime_extra2__Normal_Videos_941_x264",
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_941_x264.mp4",
+  "sha256": "0b6c3d185a0d24615376a50fd5e18cb2463fdae1a19c33b826eec43f17d4fdba",
+  "times": [
+   0.0,
+   9.6,
+   19.2,
+   28.8,
+   38.5,
+   48.1,
+   57.7,
+   67.3
+  ],
+  "duration": 67.33333333333333
+ }
+]

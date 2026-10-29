@@ -1,0 +1,17 @@
+Verified cached four-sequence URFD preparation.
+Existing pose fall rule: urfd-fall-01 | current-3.2fps
+{"id": "urfd-fall-01", "policy": "current-3.2fps", "usable_person_observations": 12, "no_usable_pose_samples": 6, "fall_candidate": false, "events": []}
+Existing pose fall rule: urfd-fall-02 | current-3.2fps
+{"id": "urfd-fall-02", "policy": "current-3.2fps", "usable_person_observations": 11, "no_usable_pose_samples": 2, "fall_candidate": false, "events": []}
+Existing pose fall rule: urfd-adl-01 | current-3.2fps
+{"id": "urfd-adl-01", "policy": "current-3.2fps", "usable_person_observations": 15, "no_usable_pose_samples": 2, "fall_candidate": false, "events": []}
+Existing pose fall rule: urfd-adl-02 | current-3.2fps
+{"id": "urfd-adl-02", "policy": "current-3.2fps", "usable_person_observations": 12, "no_usable_pose_samples": 8, "fall_candidate": false, "events": []}
+Existing pose fall rule: urfd-fall-01 | script-default-stride3
+{"id": "urfd-fall-01", "policy": "script-default-stride3", "usable_person_observations": 38, "no_usable_pose_samples": 16, "fall_candidate": false, "events": []}
+Existing pose fall rule: urfd-fall-02 | script-default-stride3
+{"id": "urfd-fall-02", "policy": "script-default-stride3", "usable_person_observations": 29, "no_usable_pose_samples": 8, "fall_candidate": false, "events": []}
+Existing pose fall rule: urfd-adl-01 | script-default-stride3
+{"id": "urfd-adl-01", "policy": "script-default-stride3", "usable_person_observations": 46, "no_usable_pose_samples": 4, "fall_candidate": false, "events": []}
+Existing pose fall rule: urfd-adl-02 | script-default-stride3
+{"id": "urfd-adl-02", "policy": "script-default-stride3", "usable_person_observations": 41, "no_usable_pose_samples": 19, "fall_candidate": false, "events": []}

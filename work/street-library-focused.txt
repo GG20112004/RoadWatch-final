@@ -1,0 +1,11 @@
+test_changed_input_and_traversal_are_rejected (test_street_video_library.StreetVideoTests.test_changed_input_and_traversal_are_rejected) ... ok
+test_library_handoff_runs_before_tab_widget_instantiation (test_street_video_library.StreetVideoTests.test_library_handoff_runs_before_tab_widget_instantiation) ... 2026-10-15 23:18:54.011 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_library_selects_fight_pair_and_explains_proxies (test_street_video_library.StreetVideoTests.test_library_selects_fight_pair_and_explains_proxies) ... 2026-10-15 23:18:56.334 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_prepared_pairs_and_guided_replay_allowlist (test_street_video_library.StreetVideoTests.test_prepared_pairs_and_guided_replay_allowlist) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 3.710s
+
+OK

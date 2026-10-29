@@ -1,0 +1,23 @@
+{
+  "objects": {
+    "repository": "Ultralytics/YOLOv8",
+    "revision": "27f858f2dc238503a66ce10248cf7ec71a3ded5d",
+    "url": "https://huggingface.co/Ultralytics/YOLOv8/resolve/27f858f2dc238503a66ce10248cf7ec71a3ded5d/yolov8n.pt",
+    "sha256": "31e20dde3def09e2cf938c7be6fe23d9150bbbe503982af13345706515f2ef95",
+    "size_bytes": 6534387,
+    "classes_used": [
+      "person",
+      "bicycle",
+      "car",
+      "motorcycle",
+      "bus",
+      "truck"
+    ]
+  },
+  "pose": {
+    "source": "Existing hospital-surveillance/yolov8n-pose.pt from the earlier official model smoke test",
+    "sha256": "c6fa93dd1ee4a2c18c900a45c1d864a1c6f7aba75d84f91648a30b7fb641d212",
+    "size_bytes": 6832633
+  },
+  "scope": "Generic detections and numeric pose coordinates, not trained fall, mugging or collision classification."
+}

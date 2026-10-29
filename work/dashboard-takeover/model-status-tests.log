@@ -1,0 +1,10 @@
+test_model_with_two_frozen_tests_is_judged_by_the_weaker_one (test_model_status.ModelStatusTests.test_model_with_two_frozen_tests_is_judged_by_the_weaker_one) ... ok
+test_numbers_come_from_saved_reports_with_counts (test_model_status.ModelStatusTests.test_numbers_come_from_saved_reports_with_counts) ... ok
+test_status_uses_target_and_floor_on_all_three_metrics (test_model_status.ModelStatusTests.test_status_uses_target_and_floor_on_all_three_metrics) ... ok
+test_summary_renders_simple_top_and_details_on_demand (test_model_status.ModelStatusTests.test_summary_renders_simple_top_and_details_on_demand) ... 2026-10-21 21:50:18.316 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.838s
+
+OK

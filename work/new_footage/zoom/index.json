@@ -1,0 +1,554 @@
+[
+ {
+  "id": "accident_benchmark_extra__1D0KxP4drTU_00",
+  "accident_time": 8.1081,
+  "box_width": 0.216,
+  "duration": 13.980633333333333,
+  "type": "single",
+  "layout": "city_street"
+ },
+ {
+  "id": "accident_benchmark_extra__1Utldy8lKBo_00",
+  "accident_time": 5.2052,
+  "box_width": 0.152,
+  "duration": 7.1738333333333335,
+  "type": "single",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__1ot_Dyi6XyI_00",
+  "accident_time": 8.167,
+  "box_width": 0.101,
+  "duration": 30.03333333333333,
+  "type": "single",
+  "layout": "highway"
+ },
+ {
+  "id": "accident_benchmark_extra__1ww7Jv5v3QA_00",
+  "accident_time": 3.542,
+  "box_width": 0.19,
+  "duration": 30.125,
+  "type": "t-bone",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__2IY6PpDm85k_00",
+  "accident_time": 1.5419999999999998,
+  "box_width": 0.145,
+  "duration": 21.083333333333332,
+  "type": "t-bone",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__2W7S_-7F6S8_00",
+  "accident_time": 4.667,
+  "box_width": 0.14,
+  "duration": 29.958333333333336,
+  "type": "t-bone",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__2aYst3H2hjo_00",
+  "accident_time": 6.1,
+  "box_width": 0.117,
+  "duration": 11.233333333333334,
+  "type": "single",
+  "layout": "highway"
+ },
+ {
+  "id": "accident_benchmark_extra__2wWw4MidlLY_00",
+  "accident_time": 3.2,
+  "box_width": 0.176,
+  "duration": 30.1,
+  "type": "t-bone",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__2xFyklpa54I_00",
+  "accident_time": 6.167,
+  "box_width": 0.149,
+  "duration": 30.066666666666666,
+  "type": "t-bone",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__34Q7DXby2s4_00",
+  "accident_time": 3.542,
+  "box_width": 0.21,
+  "duration": 29.999999999999996,
+  "type": "t-bone",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__3gY2nZW6ZCM_00",
+  "accident_time": 0.3670000000000009,
+  "box_width": 0.418,
+  "duration": 1.4,
+  "type": "t-bone",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__4Bde0lYQ4mg_00",
+  "accident_time": 2.958,
+  "box_width": 0.247,
+  "duration": 30.041666666666664,
+  "type": "t-bone",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__4XYVvTuLGCg_00",
+  "accident_time": 4.0,
+  "box_width": 0.233,
+  "duration": 30.066666666666666,
+  "type": "rear-end",
+  "layout": "highway"
+ },
+ {
+  "id": "accident_benchmark_extra__4ZGq9c3FKlE_00",
+  "accident_time": 3.933,
+  "box_width": 0.163,
+  "duration": 18.033333333333335,
+  "type": "t-bone",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__4qfPNqggweo_00",
+  "accident_time": 6.233333,
+  "box_width": 0.114,
+  "duration": 51.93333333333334,
+  "type": "t-bone",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__50uYv-SxT-o_00",
+  "accident_time": 9.0,
+  "box_width": 0.127,
+  "duration": 30.0,
+  "type": "t-bone",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__5ayuUyxh1aQ_00",
+  "accident_time": 4.433,
+  "box_width": 0.246,
+  "duration": 30.033333333333335,
+  "type": "t-bone",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__5kZFvkKPHsc_00",
+  "accident_time": 2.1660000000000004,
+  "box_width": 0.307,
+  "duration": 28.5,
+  "type": "t-bone",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__62-L7OtC4tg_00",
+  "accident_time": 9.208,
+  "box_width": 0.114,
+  "duration": 29.958333333333336,
+  "type": "rear-end",
+  "layout": "highway"
+ },
+ {
+  "id": "accident_benchmark_extra__63jg9PMxHZM_00",
+  "accident_time": 4.375,
+  "box_width": 0.117,
+  "duration": 29.333333333333332,
+  "type": "rear-end",
+  "layout": "highway"
+ },
+ {
+  "id": "accident_benchmark_extra__69UT4E3LoAc_00",
+  "accident_time": 8.767,
+  "box_width": 0.395,
+  "duration": 30.03333333333333,
+  "type": "t-bone",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__6AzIoSDn5Qs_00",
+  "accident_time": 1.5839999999999996,
+  "box_width": 0.154,
+  "duration": 18.041666666666668,
+  "type": "rear-end",
+  "layout": "highway"
+ },
+ {
+  "id": "accident_benchmark_extra__6EW9PrDqKA8_00",
+  "accident_time": 4.533,
+  "box_width": 0.125,
+  "duration": 27.200000000000003,
+  "type": "rear-end",
+  "layout": "city_street"
+ },
+ {
+  "id": "accident_benchmark_extra__6J-qSLHzj_k_00",
+  "accident_time": 5.033,
+  "box_width": 0.169,
+  "duration": 6.833333333333333,
+  "type": "t-bone",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__6fIB4cD0IrE_00",
+  "accident_time": 3.8000000000000007,
+  "box_width": 0.105,
+  "duration": 25.566666666666666,
+  "type": "rear-end",
+  "layout": "highway"
+ },
+ {
+  "id": "accident_benchmark_extra__6oymx7wBmjw_00",
+  "accident_time": 8.6086,
+  "box_width": 0.151,
+  "duration": 14.114099999999999,
+  "type": "t-bone",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__6rWXOsN-MDM_00",
+  "accident_time": 19.64,
+  "box_width": 0.198,
+  "duration": 30.04,
+  "type": "sideswipe",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__6s2KTCCo1Hw_00",
+  "accident_time": 6.167,
+  "box_width": 0.177,
+  "duration": 30.0,
+  "type": "rear-end",
+  "layout": "highway"
+ },
+ {
+  "id": "accident_benchmark_extra__6wS8Dv8-S8s_00",
+  "accident_time": 21.233333000000002,
+  "box_width": 0.2,
+  "duration": 30.0,
+  "type": "rear-end",
+  "layout": "grade_separated_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__7ORiNi_LtxY_00",
+  "accident_time": 3.792,
+  "box_width": 0.209,
+  "duration": 30.0,
+  "type": "sideswipe",
+  "layout": "highway"
+ },
+ {
+  "id": "accident_benchmark_extra__7sPi12elNPc_00",
+  "accident_time": 2.167,
+  "box_width": 0.109,
+  "duration": 22.583333333333332,
+  "type": "sideswipe",
+  "layout": "highway"
+ },
+ {
+  "id": "accident_benchmark_extra__7v3_mO6HyPk_00",
+  "accident_time": 4.167,
+  "box_width": 0.137,
+  "duration": 17.875,
+  "type": "sideswipe",
+  "layout": "highway"
+ },
+ {
+  "id": "accident_benchmark_extra__8G56ILxFFNM_00",
+  "accident_time": 11.379311000000001,
+  "box_width": 0.432,
+  "duration": 21.20689655172414,
+  "type": "sideswipe",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__8j-qfY6_Bxg_00",
+  "accident_time": 3.958333,
+  "box_width": 0.175,
+  "duration": 13.375,
+  "type": "sideswipe",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__94fta3ZwkM0_00",
+  "accident_time": 4.625,
+  "box_width": 0.126,
+  "duration": 30.000000000000004,
+  "type": "rear-end",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__95Tx-2p0O_E_00",
+  "accident_time": 13.292,
+  "box_width": 0.191,
+  "duration": 29.958333333333336,
+  "type": "rear-end",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__9XfMq4ikGTU_00",
+  "accident_time": 5.8333330000000005,
+  "box_width": 0.112,
+  "duration": 30.0,
+  "type": "rear-end",
+  "layout": "grade_separated_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__9eOu-gdsJD4_00",
+  "accident_time": 4.791666,
+  "box_width": 0.359,
+  "duration": 29.791666666666664,
+  "type": "head-on",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__ApyekBAgfg8_00",
+  "accident_time": 4.0,
+  "box_width": 0.259,
+  "duration": 30.041666666666664,
+  "type": "head-on",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__Au7DlgzqzEo_00",
+  "accident_time": 3.291666,
+  "box_width": 0.119,
+  "duration": 30.083333333333332,
+  "type": "head-on",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__BFN3VYJ9ARs_00",
+  "accident_time": 6.867,
+  "box_width": 0.149,
+  "duration": 25.333333333333332,
+  "type": "rear-end",
+  "layout": "highway"
+ },
+ {
+  "id": "accident_benchmark_extra__BLq2n48HYZc_00",
+  "accident_time": 19.033,
+  "box_width": 0.131,
+  "duration": 30.466666666666665,
+  "type": "rear-end",
+  "layout": "city_street"
+ },
+ {
+  "id": "accident_benchmark_extra__CQaoY2QypM8_00",
+  "accident_time": 3.25,
+  "box_width": 0.375,
+  "duration": 30.0,
+  "type": "head-on",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__CRu-S6GbqF0_00",
+  "accident_time": 4.958,
+  "box_width": 0.311,
+  "duration": 30.041666666666664,
+  "type": "head-on",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__Chf8yRqccCM_00",
+  "accident_time": 4.25,
+  "box_width": 0.142,
+  "duration": 11.041666666666666,
+  "type": "rear-end",
+  "layout": "city_street"
+ },
+ {
+  "id": "accident_benchmark_extra__FAEmPbAt0Wk_00",
+  "accident_time": 3.767,
+  "box_width": 0.113,
+  "duration": 30.03333333333333,
+  "type": "sideswipe",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__FJcKTvBI75U_01",
+  "accident_time": 10.844167,
+  "box_width": 0.183,
+  "duration": 15.882533333333335,
+  "type": "sideswipe",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__FVZu22TdJwc_00",
+  "accident_time": 2.542,
+  "box_width": 0.328,
+  "duration": 29.958333333333332,
+  "type": "head-on",
+  "layout": "city_street"
+ },
+ {
+  "id": "accident_benchmark_extra__F_UEUU6h33s_00",
+  "accident_time": 2.7083330000000005,
+  "box_width": 0.104,
+  "duration": 6.833333333333334,
+  "type": "sideswipe",
+  "layout": "highway"
+ },
+ {
+  "id": "accident_benchmark_extra__FnahNGsmeSQ_00",
+  "accident_time": 7.542,
+  "box_width": 0.363,
+  "duration": 30.041666666666668,
+  "type": "head-on",
+  "layout": "simple_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__Ga3FbFSHZdA_00",
+  "accident_time": 3.333,
+  "box_width": 0.364,
+  "duration": 8.833333333333334,
+  "type": "sideswipe",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__Hg0kgEuDppk_00",
+  "accident_time": 1.017,
+  "box_width": 0.187,
+  "duration": 30.122333931777376,
+  "type": "sideswipe",
+  "layout": "city_street"
+ },
+ {
+  "id": "accident_benchmark_extra__Hjax6nMPd6Q_00",
+  "accident_time": 20.52,
+  "box_width": 0.234,
+  "duration": 30.0,
+  "type": "head-on",
+  "layout": "city_street"
+ },
+ {
+  "id": "accident_benchmark_extra__J4EFIegLA-I_00",
+  "accident_time": 4.867,
+  "box_width": 0.259,
+  "duration": 30.03333333333333,
+  "type": "head-on",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__JEclWwaL-Ps_00",
+  "accident_time": 6.4,
+  "box_width": 0.126,
+  "duration": 30.033333333333335,
+  "type": "head-on",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__JTIfOGQql0A_00",
+  "accident_time": 8.267,
+  "box_width": 0.252,
+  "duration": 30.0,
+  "type": "head-on",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__KUBbn-T3XYI_00",
+  "accident_time": 12.08,
+  "box_width": 0.262,
+  "duration": 23.0,
+  "type": "head-on",
+  "layout": "parking_lot"
+ },
+ {
+  "id": "accident_benchmark_extra__LQ3ERldwsJQ_00",
+  "accident_time": 8.267,
+  "box_width": 0.157,
+  "duration": 30.066666666666666,
+  "type": "head-on",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__Mem77KKhF8c_00",
+  "accident_time": 1.208,
+  "box_width": 0.17,
+  "duration": 29.958333333333332,
+  "type": "head-on",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__NdXcu0X1nH8_00",
+  "accident_time": 9.292,
+  "box_width": 0.104,
+  "duration": 30.000000000000004,
+  "type": "head-on",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__QiPUrCmw4xk_00",
+  "accident_time": 7.292,
+  "box_width": 0.116,
+  "duration": 30.000000000000004,
+  "type": "head-on",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__RJWAkvcho-k_00",
+  "accident_time": 2.7,
+  "box_width": 0.218,
+  "duration": 30.033333333333335,
+  "type": "head-on",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__RcjhhMTuVSs_00",
+  "accident_time": 2.75,
+  "box_width": 0.197,
+  "duration": 30.035714285714285,
+  "type": "head-on",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__RpeH9OruLwI_00",
+  "accident_time": 0.875,
+  "box_width": 0.17,
+  "duration": 25.874999999999996,
+  "type": "head-on",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__SBTD7z4A1y8_00",
+  "accident_time": 1.6,
+  "box_width": 0.287,
+  "duration": 30.066666666666666,
+  "type": "head-on",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__UntkxMpwFSY_00",
+  "accident_time": 6.4,
+  "box_width": 0.101,
+  "duration": 30.0,
+  "type": "head-on",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__W0KJ7kxqtQo_00",
+  "accident_time": 3.667,
+  "box_width": 0.217,
+  "duration": 21.25,
+  "type": "head-on",
+  "layout": "signalized_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__YiQToVQInNw_00",
+  "accident_time": 2.569233,
+  "box_width": 0.127,
+  "duration": 6.006,
+  "type": "head-on",
+  "layout": "simple_intersection"
+ },
+ {
+  "id": "accident_benchmark_extra__YlhV3d6sFhY_00",
+  "accident_time": 2.5,
+  "box_width": 0.107,
+  "duration": 30.033333333333335,
+  "type": "head-on",
+  "layout": "signalized_intersection"
+ }
+]

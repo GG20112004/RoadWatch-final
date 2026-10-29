@@ -1,0 +1,7 @@
+{
+  "package": "@tensorflow/tfjs",
+  "version": "4.22.0",
+  "url": "https://registry.npmjs.org/@tensorflow/tfjs/-/tfjs-4.22.0.tgz",
+  "npm_integrity": "sha512-0TrIrXs6/b7FLhLVNmfh8Sah6JgjBPH4mZ8JGb7NU6WW+cx00qK5BcAZxw7NCzxj6N8MRAIfHq+oNbPUNG5VAg==",
+  "bundle_sha256": "de80c8f2ccaa56619b2451b549e890c04706ee2bc378ca9f8253d4c24a8824a7"
+}

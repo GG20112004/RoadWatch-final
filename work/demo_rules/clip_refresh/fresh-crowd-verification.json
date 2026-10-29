@@ -1,0 +1,23 @@
+{
+  "clips": [
+    {
+      "case": "crowd_risk-incident",
+      "alarm_seconds": [
+        11.6,
+        36.0
+      ],
+      "matches": true,
+      "sha256": "ec45bf49e37287072891134a95b88db7862d64886271371c5f5e45f830eaed52"
+    },
+    {
+      "case": "crowd_risk-normal",
+      "alarm_seconds": [],
+      "matches": true,
+      "sha256": "ab0d2fc03bce5e112abe9a173de7a2d70b39875c0af3eca49d6160c6e317e495"
+    }
+  ],
+  "all_match": true,
+  "rule_source_sha256": "8f11b9e37150df3ca48c873200efff24c3e82f2a8616d9a275632a19471eb4db",
+  "threshold_changes": false,
+  "frozen_test_scoring": false
+}

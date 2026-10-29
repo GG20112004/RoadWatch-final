@@ -1,0 +1,697 @@
+[
+  {
+    "id": "Fighting017_x264",
+    "split": "train",
+    "label": true,
+    "starts": [
+      20,
+      28
+    ],
+    "path": "data/training/videos/road_fight_trial/Fighting017_x264.mp4",
+    "source_group": "ucf:Fighting017_x264",
+    "source_sha256": "a0b8f3a58b5da1ac8e4b882489fe25a46873b722850d65be413e26c6226c84b5",
+    "source_url": "https://huggingface.co/datasets/mteb/ucf-crime/resolve/8d783bb55269300114f9773a3c068b48a4940e4a/videos/Fighting/Fighting017_x264.mp4",
+    "publisher_annotation": {
+      "duration": 69.27,
+      "timestamps": [
+        [
+          0.6,
+          12.9
+        ],
+        [
+          2.6,
+          4.9
+        ],
+        [
+          2.6,
+          14.9
+        ],
+        [
+          16.8,
+          18.2
+        ],
+        [
+          18.8,
+          39.2
+        ],
+        [
+          39.2,
+          67.4
+        ],
+        [
+          53.2,
+          55.4
+        ],
+        [
+          55.2,
+          57.4
+        ],
+        [
+          59.2,
+          67.4
+        ]
+      ],
+      "sentences": [
+        "Two men on the side of the road walked to the middle of the road",
+        "The man in black took off his coat to reveal yellow short sleeves",
+        "The man in gray on the left ran towards several people",
+        "The man in yellow punches the man in blue",
+        " Six people beat each other and struggled together on the ground.",
+        "Three men walking down",
+        "A man in beige clothes is chasing me",
+        "The man in beige clothes was knocked down by a punch from the man in blue clothes",
+        "The beige man climbed up and walked towards the pillar."
+      ]
+    }
+  },
+  {
+    "id": "Fighting020_x264",
+    "split": "train",
+    "label": true,
+    "starts": [
+      10,
+      17
+    ],
+    "path": "data/training/videos/road_fight_trial/Fighting020_x264.mp4",
+    "source_group": "ucf:Fighting020_x264",
+    "source_sha256": "85c13d7baa85f3a4c78703f575deb45092b82b6433f6edf73cd4b6438bceab03",
+    "source_url": "https://huggingface.co/datasets/mteb/ucf-crime/resolve/8d783bb55269300114f9773a3c068b48a4940e4a/videos/Fighting/Fighting020_x264.mp4",
+    "publisher_annotation": {
+      "duration": 73.69,
+      "timestamps": [
+        [
+          0.0,
+          1.3
+        ],
+        [
+          1.3,
+          2.3
+        ],
+        [
+          2.3,
+          4.3
+        ],
+        [
+          3.3,
+          7.0
+        ],
+        [
+          5.7,
+          8.8
+        ],
+        [
+          8.7,
+          13.8
+        ],
+        [
+          13.7,
+          22.8
+        ],
+        [
+          9.6,
+          24.3
+        ],
+        [
+          24.5,
+          35.5
+        ],
+        [
+          24.5,
+          35.5
+        ],
+        [
+          34.8,
+          43.8
+        ],
+        [
+          48.8,
+          59.8
+        ],
+        [
+          70.3,
+          73.0
+        ]
+      ],
+      "sentences": [
+        "Two women had a quarrel on the road",
+        "The woman in beige skirt on the left punches the woman in purple skirt",
+        "The man in the black jacket pulled the two apart",
+        "A woman in a coat from behind pulled the woman in a purple skirt to the ground",
+        "The man in the black jacket repels the woman in the black skirt and the woman in the coat",
+        "The man in the black jacket walks back and gets entangled with the woman in the beige skirt",
+        "The man in black jacket was pulled away by another man in black",
+        "The woman in the beige skirt pulled the hair of the woman in the purple skirt and tore it to the right",
+        "Three men tried to separate the two",
+        "The woman wearing a coat is constantly disturbing next to her",
+        "A woman and a man argue and pull",
+        "Several people gathered together to pull",
+        " Several people continued to push"
+      ]
+    }
+  },
+  {
+    "id": "Fighting036_x264",
+    "split": "train",
+    "label": true,
+    "starts": [
+      0,
+      5
+    ],
+    "path": "data/training/videos/road_fight_trial/Fighting036_x264.mp4",
+    "source_group": "ucf:Fighting036_x264",
+    "source_sha256": "10da7fe0107bc07ac654c659bdcf1c60d05ae4b4ae9069bd509b9a6f7b1e8c43",
+    "source_url": "https://huggingface.co/datasets/mteb/ucf-crime/resolve/8d783bb55269300114f9773a3c068b48a4940e4a/videos/Fighting/Fighting036_x264.mp4",
+    "publisher_annotation": {
+      "duration": 126.03,
+      "timestamps": [
+        [
+          0.0,
+          11.5
+        ],
+        [
+          11.5,
+          21.7
+        ],
+        [
+          23.5,
+          26.7
+        ],
+        [
+          42.6,
+          56.7
+        ],
+        [
+          37.5,
+          42.6
+        ],
+        [
+          115.1,
+          124.8
+        ],
+        [
+          57.5,
+          64.0
+        ],
+        [
+          68.3,
+          93.5
+        ],
+        [
+          94.4,
+          108.4
+        ]
+      ],
+      "sentences": [
+        "Two men and five men fighting in the street",
+        "A man was knocked to the ground",
+        "The man stood up and was kicked to the ground again",
+        " Several men continued to punch and kick the two men.",
+        " Several men came out from behind the background board and continued to punch and kick the two men before leaving.",
+        "Several men walked over to another fallen man and continued to punch and kick him",
+        "The two men walked away, and one man turned around and kicked him again",
+        "A man came back and kicked two men. More and more people came over to kick.",
+        " After a few people left, the remaining people left after playing."
+      ]
+    }
+  },
+  {
+    "id": "Fighting039_x264",
+    "split": "val",
+    "label": true,
+    "starts": [
+      120,
+      130
+    ],
+    "path": "data/training/videos/road_fight_trial/Fighting039_x264.mp4",
+    "source_group": "ucf:Fighting039_x264",
+    "source_sha256": "0d778edf90f4301ee04fd5278216732769a44ecb9ab2cbeaa6bcf2150bc2b018",
+    "source_url": "https://huggingface.co/datasets/mteb/ucf-crime/resolve/8d783bb55269300114f9773a3c068b48a4940e4a/videos/Fighting/Fighting039_x264.mp4",
+    "publisher_annotation": {
+      "duration": 227.4,
+      "timestamps": [
+        [
+          0.0,
+          6.9
+        ],
+        [
+          0.0,
+          15.8
+        ],
+        [
+          15.0,
+          25.8
+        ],
+        [
+          26.4,
+          38.4
+        ],
+        [
+          38.4,
+          47.4
+        ],
+        [
+          57.6,
+          60.4
+        ],
+        [
+          56.6,
+          93.4
+        ],
+        [
+          63.1,
+          74.3
+        ],
+        [
+          74.3,
+          89.0
+        ],
+        [
+          92.2,
+          104.0
+        ],
+        [
+          109.2,
+          116.0
+        ],
+        [
+          110.0,
+          118.7
+        ],
+        [
+          118.7,
+          127.8
+        ],
+        [
+          127.8,
+          146.0
+        ],
+        [
+          147.3,
+          155.8
+        ],
+        [
+          153.3,
+          160.8
+        ],
+        [
+          159.8,
+          173.1
+        ],
+        [
+          176.5,
+          201.1
+        ]
+      ],
+      "sentences": [
+        "A group of people walking by the roadside",
+        "A group of people were standing at the door chatting, a man carrying a bag was waving his hand",
+        "The crowd gathered together, and the man carrying the bag hugged a short man",
+        "Two men in the crowd had an argument, and then the two men were pulled apart",
+        "A few people walked to the front of the road",
+        "Two women walked out of the door",
+        "Two men had a dispute again",
+        "The hooded man is holding a man from behind and walking back",
+        "Two people holding each other and retreating",
+        "The two women left with several men again",
+        "Two hooded men walked by",
+        "A few men had a dispute in the upper left corner",
+        " Several people had a fight in the upper left corner and fell to the ground.",
+        " Several people beat each other and fell to the ground",
+        "Both parties separate",
+        "The police stopped and got out of the car",
+        "The police approached a person to talk, and a man left",
+        " Several men left, and one man ran wildly in the parking lot."
+      ]
+    }
+  },
+  {
+    "id": "Fighting048_x264",
+    "split": "val",
+    "label": true,
+    "starts": [
+      65,
+      68
+    ],
+    "path": "data/training/videos/road_fight_trial/Fighting048_x264.mp4",
+    "source_group": "ucf:Fighting048_x264",
+    "source_sha256": "f7d0321bdc7e137ce0c826a369d38725b39983d5372b73d3586f6724fc365e19",
+    "source_url": "https://huggingface.co/datasets/mteb/ucf-crime/resolve/8d783bb55269300114f9773a3c068b48a4940e4a/videos/Fighting/Fighting048_x264.mp4",
+    "publisher_annotation": {
+      "duration": 229.6,
+      "timestamps": [
+        [
+          12.3,
+          23.8
+        ],
+        [
+          38.3,
+          48.8
+        ],
+        [
+          96.1,
+          104.8
+        ],
+        [
+          145.5,
+          153.0
+        ],
+        [
+          181.4,
+          197.6
+        ],
+        [
+          204.1,
+          228.9
+        ],
+        [
+          0.0,
+          12.3
+        ],
+        [
+          23.8,
+          38.3
+        ],
+        [
+          48.8,
+          64.1
+        ],
+        [
+          64.1,
+          76.9
+        ],
+        [
+          76.9,
+          96.1
+        ],
+        [
+          104.8,
+          114.5
+        ],
+        [
+          114.5,
+          122.9
+        ],
+        [
+          122.9,
+          145.5
+        ],
+        [
+          153.0,
+          170.2
+        ]
+      ],
+      "sentences": [
+        "Several men had a dispute in the street",
+        "The rest of the men walked to the intersection",
+        "A man comes down to fight with another man",
+        "A man tried to ride away but was pulled down",
+        "A man set up his bicycle for the man to ride away. After that, the man stopped to check the bicycle. A man approached.",
+        "The man threw the bicycle away and punched another man. After a police car stopped, the man picked up the bicycle and pushed it.",
+        "Two cars passed the intersection and turned left",
+        "A man walks away, vehicles are driving at the intersection",
+        " Two people stood at the intersection, and the vehicle stopped at the intersection",
+        "Two men walked to the middle of the road to fight and the other man tried to break up the fight.",
+        "Three people continued to circle in the middle of the road",
+        "Two men were arguing over a bicycle",
+        "Two people were arguing in the middle of the road, and a man helped the bicycle up",
+        " Several people were walking around the bicycles to communicate",
+        "The man was intercepted and punched but was pulled away by another man"
+      ]
+    }
+  },
+  {
+    "id": "Normal_Videos572_x264",
+    "split": "train",
+    "label": false,
+    "starts": [
+      0,
+      8
+    ],
+    "path": "data/training/videos/road_fight_trial/Normal_Videos572_x264.mp4",
+    "source_group": "ucf:Normal_Videos572_x264",
+    "source_sha256": "f2b5fcdeb011a09d01bcc823c5649ecd5599fbff681063c1d9347023b5befa6f",
+    "source_url": "https://huggingface.co/datasets/mteb/ucf-crime/resolve/8d783bb55269300114f9773a3c068b48a4940e4a/videos/Training_Normal/Normal_Videos572_x264.mp4",
+    "publisher_annotation": {
+      "duration": 147.6,
+      "timestamps": [
+        [
+          0.0,
+          13.4
+        ],
+        [
+          8.2,
+          16.5
+        ],
+        [
+          11.2,
+          43.2
+        ],
+        [
+          131.0,
+          140.3
+        ],
+        [
+          142.4,
+          146.5
+        ]
+      ],
+      "sentences": [
+        "The picture is in an alley. In the center of the picture, a woman in a red coat, white pants and a white satchel holding an umbrella walks to the lower left corner of the alley.",
+        "A black electric car with a purple umbrella under the road drove towards the top of the road",
+        " An old man on the upper left side of the road is packing cardboard boxes",
+        "A woman in a purple top on the road is driving a woman in a pink top on an electric bike past the lower left corner of the road",
+        "A man in red riding a red electric car on the road passed the lower left corner"
+      ]
+    }
+  },
+  {
+    "id": "Normal_Videos575_x264",
+    "split": "train",
+    "label": false,
+    "starts": [
+      65.5,
+      69
+    ],
+    "path": "data/training/videos/road_fight_trial/Normal_Videos575_x264.mp4",
+    "source_group": "ucf:Normal_Videos575_x264",
+    "source_sha256": "ba9444b4bc74771bd170f8e502a5b4fbb21d36129bc8d9151ce41b7efcd8c9cc",
+    "source_url": "https://huggingface.co/datasets/mteb/ucf-crime/resolve/8d783bb55269300114f9773a3c068b48a4940e4a/videos/Training_Normal/Normal_Videos575_x264.mp4",
+    "publisher_annotation": {
+      "duration": 122.56,
+      "timestamps": [
+        [
+          0.0,
+          13.4
+        ],
+        [
+          5.0,
+          13.4
+        ],
+        [
+          13.5,
+          38.2
+        ],
+        [
+          65.5,
+          73.3
+        ],
+        [
+          78.1,
+          105.5
+        ]
+      ],
+      "sentences": [
+        " In the picture, a black car is parked on the side of the road. Many vehicles pass by on the right side. In the upper left corner of the road, there is a woman wearing a red hat, a black coat and jeans, and a man wearing black clothes and black pants.",
+        "A woman in a brown top and jeans walks past in the lower left corner",
+        "Many vehicles passed by the upper right corner of the road, and the owner of the red car was looking everywhere",
+        "There are many people walking on the sidewalk on the left side of the road, and many vehicles above the road drive to the lower right corner",
+        "The camera moves, a man in black clothes and black trousers and a woman in black clothes and black trousers on the left side of the sidewalk walk toward the bottom of the screen, followed by a man in black clothes and a blue A man in a plaid shirt and a man in an orange shirt and blue pants"
+      ]
+    }
+  },
+  {
+    "id": "Normal_Videos580_x264",
+    "split": "train",
+    "label": false,
+    "starts": [
+      35.5,
+      44
+    ],
+    "path": "data/training/videos/road_fight_trial/Normal_Videos580_x264.mp4",
+    "source_group": "ucf:Normal_Videos580_x264",
+    "source_sha256": "e48d69889cbbcc92dcf831533fb8d6e765b6213d0798d2a7c666cf2e18bd11e1",
+    "source_url": "https://huggingface.co/datasets/mteb/ucf-crime/resolve/8d783bb55269300114f9773a3c068b48a4940e4a/videos/Training_Normal/Normal_Videos580_x264.mp4",
+    "publisher_annotation": {
+      "duration": 120.0,
+      "timestamps": [
+        [
+          0.0,
+          5.4
+        ],
+        [
+          13.3,
+          17.0
+        ],
+        [
+          17.4,
+          20.5
+        ],
+        [
+          21.1,
+          24.5
+        ],
+        [
+          35.3,
+          59.4
+        ],
+        [
+          60.1,
+          63.2
+        ],
+        [
+          68.5,
+          70.3
+        ],
+        [
+          99.5,
+          100.3
+        ],
+        [
+          105.5,
+          115.3
+        ]
+      ],
+      "sentences": [
+        "The camera shows a parking lot on the left side of the road and a white housing area in the distance. A silver car enters the road on the right side of the road and drives past the left side of the road.",
+        "A blue car enters on the left side of the road and drives to the right",
+        "A red car enters the right side of the road and exits on the left",
+        " A box truck with a white body and blue patterns drove into the right side of the road and drove to the left side of the road.",
+        "A man in a white shirt and shorts on the left side of the road walked into the screen and walked to the right side of the road",
+        "There is a red STOP sign on the left side of the road, with a white building above it, and a black car driving past from left to right.",
+        "A black car on the right is driving to the left",
+        "A white van on the right passes by to the left.",
+        "A silver-white car and a silver-gray car drove past to the left"
+      ]
+    }
+  },
+  {
+    "id": "Normal_Videos581_x264",
+    "split": "val",
+    "label": false,
+    "starts": [
+      0,
+      6
+    ],
+    "path": "data/training/videos/road_fight_trial/Normal_Videos581_x264.mp4",
+    "source_group": "ucf:Normal_Videos581_x264",
+    "source_sha256": "ccdb3eff5f4060ca0c565f7a9522dccab286b4ba2de98476a2be69c7b906604f",
+    "source_url": "https://huggingface.co/datasets/mteb/ucf-crime/resolve/8d783bb55269300114f9773a3c068b48a4940e4a/videos/Training_Normal/Normal_Videos581_x264.mp4",
+    "publisher_annotation": {
+      "duration": 89.58,
+      "timestamps": [
+        [
+          0.0,
+          16.4
+        ],
+        [
+          17.2,
+          28.3
+        ],
+        [
+          28.1,
+          45.4
+        ],
+        [
+          28.1,
+          41.4
+        ],
+        [
+          51.1,
+          82.1
+        ],
+        [
+          73.2,
+          89.1
+        ]
+      ],
+      "sentences": [
+        "The picture is in an alley. There is a man in an orange shirt riding an electric bicycle and several cyclists riding by.",
+        " A woman\u2019s head poked out from under the alley, first moved to the right, then to the left, and finally to the right",
+        "A man in a blue shirt and helmet riding an electric bike came up and disappeared on the left side above the alley.",
+        " Below, a man in a gray shirt, black pants and a helmet rides an electric scooter towards the top of the road",
+        " An old man in a gray shirt riding a bicycle entered on the left side of the road, and a taxi drove to the left side of the road in the middle of the road.",
+        "A tricycle with a blue roof on the left side of the road enters the screen"
+      ]
+    }
+  },
+  {
+    "id": "Normal_Videos582_x264",
+    "split": "val",
+    "label": false,
+    "starts": [
+      37.5,
+      45
+    ],
+    "path": "data/training/videos/road_fight_trial/Normal_Videos582_x264.mp4",
+    "source_group": "ucf:Normal_Videos582_x264",
+    "source_sha256": "5d74f9569a276def13dc3f65fdd352d10f167eb79b68fca3228f9742f5f54a63",
+    "source_url": "https://huggingface.co/datasets/mteb/ucf-crime/resolve/8d783bb55269300114f9773a3c068b48a4940e4a/videos/Training_Normal/Normal_Videos582_x264.mp4",
+    "publisher_annotation": {
+      "duration": 141.57,
+      "timestamps": [
+        [
+          0.0,
+          24.1
+        ],
+        [
+          2.5,
+          31.3
+        ],
+        [
+          37.4,
+          52.4
+        ],
+        [
+          44.1,
+          55.3
+        ],
+        [
+          54.1,
+          63.5
+        ],
+        [
+          71.3,
+          80.2
+        ],
+        [
+          82.4,
+          84.5
+        ],
+        [
+          87.0,
+          106.2
+        ],
+        [
+          108.5,
+          119.3
+        ],
+        [
+          117.3,
+          122.4
+        ]
+      ],
+      "sentences": [
+        "The picture is on a road. A white van on the right side drives to the left side of the road and waits to turn around. Then it turns around and drives to the right side of the road.",
+        "A red car on the right side of the road, many black cars and a white box truck drove across the left side of the road",
+        "The white vehicle above the road drove to the right side of the road, and then a silver car and a black car drove to the right side of the road.",
+        "Two men in black clothes and black pants in the lower left corner of the camera walked to the bottom of the sidewalk",
+        "Under the road, a man with a yellow hat, black clothes and black pants pulling a black suitcase walked to the left side of the road",
+        "At night, a car drove in on the right side, turned around on the left side, and drove to the right side of the road.",
+        "A taxi on the left drives to the right",
+        "Three cars on the right turned to the top of the road, and two cars drove to the left side of the road",
+        "The picture is in an office. Two men are working in front of the computer. A red car parked outside the window.",
+        "The computer screen in front of the man wearing a brown shirt turns blue"
+      ]
+    }
+  }
+]

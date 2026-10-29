@@ -1,0 +1,15 @@
+# Wrong-way example lane correction — October 13, 2026
+
+**Superseded interpretation:** the subsequent [source/vehicle audit](traffic-source-audit.md) found that the original example's category 23 concerns the wrong side of a road. The broad Left setting below flagged normal circulation and does not verify that event. Its prior review is archived and revised case excluded. A separate category-22 example and continuous movement fix now confirm the source-annotated wrong-way car at 15.728s. The following text preserves the earlier configuration exercise for provenance.
+
+The missed warning came from the example's draft lane rectangle. The detector and ByteTrack kept the white car under ID `1:19` from 15.325s to 18.631s. Its bottom-center point moved right through normalized y coordinates 0.363–0.398, while the old lane began at y=0.39. The rule correctly discarded observations outside that area. Only the last three observations were inside, spanning 0.603s; confirmation needs at least four continuous observations spanning one second.
+
+The draft lane is now `[0.12, 0.30, 0.96, 0.45]`, covering the lower roundabout's observed vehicle path and excluding more of the foreground. Expected travel remains **Left**; the movement threshold remains **0.06 image diagonals**, with the same continuity requirements. The source-example preparation code uses the corrected draft for new registrations. Existing registrations and saved human reviews are preserved.
+
+The full five-video replay now confirms **one wrong-way candidate at 16.527s**, from track `1:19`, after 1.202s of continuous in-lane observations and 0.180 image diagonals of opposing movement. It produces one alarm-input message and verified coordinate-only evidence. Both reviewed normal road clips still produce zero wrong-way and zero stationary warnings. The stationary example still produces five exploratory candidates; the walking crowd false warning remains unresolved.
+
+All **142 Python tests passed**. A regression uses numeric points from this car's actual tracked path: the old lane reproduces the miss, the corrected lane confirms once, and travel in the expected direction stays quiet. A dashboard check confirms the corrected area and current one-candidate report render without exceptions. All seven evidence hashes from the full replay verified.
+
+This correction changes only the unreviewed offline example area and its preparation default. Live camera areas, model weights, thresholds and labels were preserved. No training, camera capture, sound playback or external dispatch occurred. The example remains a development case with unknown reference labels until human review, so it does not establish general accuracy. In particular, this model did not provide a continuous track before 15.325s.
+
+Refresh the dashboard, open **Evaluation → Highway and crowd**, and select **Wrong-way example (new)** to view its saved index history and warning time. Detailed numeric diagnosis is saved in `storage/traffic_diagnostics/wrong-way-lane-fix.json`; the current complete report is `storage/traffic_evaluation/latest.json`.

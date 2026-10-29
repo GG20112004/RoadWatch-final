@@ -1,0 +1,8334 @@
+{
+ "source": "work/demo_rules/clip_refresh/weapon_candidates/karachi_street_cctv.webm",
+ "source_sha256": "3021be5d2d496827aedf641edf13d4be214d6d7d60ae8b99c946329bba25af9b",
+ "model": "possible-weapon-yolov8n:07945f8642432db2ac23e7655e745b63932a7292737e8dcec88f0c16542426bb",
+ "threshold": 0.3,
+ "sample_rate_per_second": 10.0,
+ "decoded_frames": 3003,
+ "samples": [
+  {
+   "seconds": 0.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 0.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 0.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 0.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 0.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 0.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 0.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 0.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 0.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 0.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 1.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 1.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 1.2,
+   "score": 0.4134,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2794,
+      0.8958,
+      0.3168,
+      0.9704
+     ],
+     "score": 0.41338106989860535
+    }
+   ]
+  },
+  {
+   "seconds": 1.3,
+   "score": 0.4814,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2767,
+      0.8947,
+      0.3127,
+      0.9692
+     ],
+     "score": 0.4814324975013733
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.267,
+      0.8841,
+      0.3125,
+      0.9656
+     ],
+     "score": 0.3812052607536316
+    }
+   ]
+  },
+  {
+   "seconds": 1.4,
+   "score": 0.3561,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2735,
+      0.8954,
+      0.3092,
+      0.9805
+     ],
+     "score": 0.35609814524650574
+    }
+   ]
+  },
+  {
+   "seconds": 1.5,
+   "score": 0.3158,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2726,
+      0.8971,
+      0.3095,
+      0.9832
+     ],
+     "score": 0.3157513439655304
+    }
+   ]
+  },
+  {
+   "seconds": 1.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 1.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 1.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 1.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 2.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 2.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 2.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 2.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 2.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 2.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 2.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 2.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 2.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 2.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 3.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 3.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 3.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 3.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 3.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 3.5,
+   "score": 0.306,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0015,
+      0.6868,
+      0.0252,
+      0.75
+     ],
+     "score": 0.306045800447464
+    }
+   ]
+  },
+  {
+   "seconds": 3.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 3.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 3.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 3.9,
+   "score": 0.3065,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0018,
+      0.6852,
+      0.0255,
+      0.7521
+     ],
+     "score": 0.3065457046031952
+    }
+   ]
+  },
+  {
+   "seconds": 4.0,
+   "score": 0.3328,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0028,
+      0.6887,
+      0.0257,
+      0.7525
+     ],
+     "score": 0.3328302800655365
+    }
+   ]
+  },
+  {
+   "seconds": 4.1,
+   "score": 0.3229,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0027,
+      0.6882,
+      0.0257,
+      0.7529
+     ],
+     "score": 0.3229067921638489
+    }
+   ]
+  },
+  {
+   "seconds": 4.2,
+   "score": 0.3231,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0026,
+      0.6877,
+      0.0258,
+      0.7529
+     ],
+     "score": 0.3231157958507538
+    }
+   ]
+  },
+  {
+   "seconds": 4.3,
+   "score": 0.3043,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0022,
+      0.6867,
+      0.0255,
+      0.7527
+     ],
+     "score": 0.3042897582054138
+    }
+   ]
+  },
+  {
+   "seconds": 4.4,
+   "score": 0.3134,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.002,
+      0.6859,
+      0.0253,
+      0.7521
+     ],
+     "score": 0.3133774995803833
+    }
+   ]
+  },
+  {
+   "seconds": 4.5,
+   "score": 0.3059,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0019,
+      0.6855,
+      0.0253,
+      0.7522
+     ],
+     "score": 0.3059060573577881
+    }
+   ]
+  },
+  {
+   "seconds": 4.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 4.7,
+   "score": 0.3051,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0019,
+      0.6862,
+      0.0252,
+      0.7521
+     ],
+     "score": 0.3050752580165863
+    }
+   ]
+  },
+  {
+   "seconds": 4.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 4.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 5.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 5.1,
+   "score": 0.3092,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0221,
+      0.1742,
+      0.0376,
+      0.2166
+     ],
+     "score": 0.30918797850608826
+    }
+   ]
+  },
+  {
+   "seconds": 5.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 5.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 5.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 5.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 5.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 5.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 5.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 5.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 6.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 6.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 6.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 6.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 6.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 6.5,
+   "score": 0.3258,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9628,
+      0.9399,
+      0.9998,
+      1.0
+     ],
+     "score": 0.32580819725990295
+    }
+   ]
+  },
+  {
+   "seconds": 6.6,
+   "score": 0.3936,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9651,
+      0.9394,
+      1.0,
+      1.0
+     ],
+     "score": 0.3935874402523041
+    }
+   ]
+  },
+  {
+   "seconds": 6.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 6.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 6.9,
+   "score": 0.3098,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0023,
+      0.6974,
+      0.0252,
+      0.7519
+     ],
+     "score": 0.3097648322582245
+    }
+   ]
+  },
+  {
+   "seconds": 7.0,
+   "score": 0.3071,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0022,
+      0.6952,
+      0.025,
+      0.7518
+     ],
+     "score": 0.30709943175315857
+    }
+   ]
+  },
+  {
+   "seconds": 7.1,
+   "score": 0.3087,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0022,
+      0.6959,
+      0.0247,
+      0.7517
+     ],
+     "score": 0.3087110221385956
+    }
+   ]
+  },
+  {
+   "seconds": 7.2,
+   "score": 0.3075,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0023,
+      0.6953,
+      0.0249,
+      0.752
+     ],
+     "score": 0.30752328038215637
+    }
+   ]
+  },
+  {
+   "seconds": 7.3,
+   "score": 0.3028,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0024,
+      0.6958,
+      0.025,
+      0.7522
+     ],
+     "score": 0.30276861786842346
+    }
+   ]
+  },
+  {
+   "seconds": 7.4,
+   "score": 0.306,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0024,
+      0.696,
+      0.0249,
+      0.7523
+     ],
+     "score": 0.30602389574050903
+    }
+   ]
+  },
+  {
+   "seconds": 7.5,
+   "score": 0.3033,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0024,
+      0.6961,
+      0.025,
+      0.7525
+     ],
+     "score": 0.3032520115375519
+    }
+   ]
+  },
+  {
+   "seconds": 7.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 7.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 7.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 7.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 8.0,
+   "score": 0.3256,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0017,
+      0.6909,
+      0.0251,
+      0.7503
+     ],
+     "score": 0.32562169432640076
+    }
+   ]
+  },
+  {
+   "seconds": 8.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 8.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 8.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 8.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 8.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 8.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 8.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 8.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 8.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 9.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 9.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 9.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 9.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 9.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 9.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 9.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 9.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 9.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 9.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 10.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 10.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 10.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 10.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 10.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 10.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 10.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 10.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 10.8,
+   "score": 0.332,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9548,
+      0.7366,
+      0.9954,
+      0.8034
+     ],
+     "score": 0.3320460617542267
+    }
+   ]
+  },
+  {
+   "seconds": 10.9,
+   "score": 0.3392,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9642,
+      0.9461,
+      1.0,
+      1.0
+     ],
+     "score": 0.3392229378223419
+    }
+   ]
+  },
+  {
+   "seconds": 11.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 11.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 11.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 11.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 11.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 11.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 11.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 11.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 11.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 11.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 12.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 12.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 12.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 12.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 12.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 12.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 12.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 12.7,
+   "score": 0.3699,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.968,
+      0.7431,
+      1.0,
+      0.8081
+     ],
+     "score": 0.3698834776878357
+    }
+   ]
+  },
+  {
+   "seconds": 12.8,
+   "score": 0.5129,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9631,
+      0.7372,
+      1.0,
+      0.8092
+     ],
+     "score": 0.5129168033599854
+    }
+   ]
+  },
+  {
+   "seconds": 12.9,
+   "score": 0.5061,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9608,
+      0.7302,
+      0.9999,
+      0.8065
+     ],
+     "score": 0.5061303973197937
+    }
+   ]
+  },
+  {
+   "seconds": 13.0,
+   "score": 0.4694,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9583,
+      0.7307,
+      1.0,
+      0.8019
+     ],
+     "score": 0.46935221552848816
+    }
+   ]
+  },
+  {
+   "seconds": 13.1,
+   "score": 0.3534,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.958,
+      0.7273,
+      1.0,
+      0.7997
+     ],
+     "score": 0.3533961772918701
+    }
+   ]
+  },
+  {
+   "seconds": 13.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 13.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 13.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 13.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 13.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 13.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 13.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 13.9,
+   "score": 0.3726,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9633,
+      0.7307,
+      0.9999,
+      0.8011
+     ],
+     "score": 0.37255212664604187
+    }
+   ]
+  },
+  {
+   "seconds": 14.0,
+   "score": 0.5208,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9659,
+      0.7276,
+      1.0,
+      0.7979
+     ],
+     "score": 0.5207728743553162
+    }
+   ]
+  },
+  {
+   "seconds": 14.1,
+   "score": 0.3762,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9697,
+      0.7361,
+      1.0,
+      0.8196
+     ],
+     "score": 0.376242995262146
+    }
+   ]
+  },
+  {
+   "seconds": 14.2,
+   "score": 0.3044,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9695,
+      0.7331,
+      1.0,
+      0.8182
+     ],
+     "score": 0.30438029766082764
+    }
+   ]
+  },
+  {
+   "seconds": 14.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 14.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 14.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 14.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 14.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 14.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 14.9,
+   "score": 0.3848,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9111,
+      0.9488,
+      0.9419,
+      1.0
+     ],
+     "score": 0.38480308651924133
+    }
+   ]
+  },
+  {
+   "seconds": 15.0,
+   "score": 0.3696,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9137,
+      0.9551,
+      0.9416,
+      1.0
+     ],
+     "score": 0.36959314346313477
+    }
+   ]
+  },
+  {
+   "seconds": 15.1,
+   "score": 0.3408,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9141,
+      0.9534,
+      0.9418,
+      1.0
+     ],
+     "score": 0.3408374488353729
+    }
+   ]
+  },
+  {
+   "seconds": 15.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 15.3,
+   "score": 0.3718,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.282,
+      0.8793,
+      0.3226,
+      0.9458
+     ],
+     "score": 0.37183859944343567
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0,
+      0.6074,
+      0.0154,
+      0.6598
+     ],
+     "score": 0.3036314845085144
+    }
+   ]
+  },
+  {
+   "seconds": 15.4,
+   "score": 0.3996,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2672,
+      0.8818,
+      0.322,
+      0.9482
+     ],
+     "score": 0.3996239900588989
+    }
+   ]
+  },
+  {
+   "seconds": 15.5,
+   "score": 0.3067,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2664,
+      0.8863,
+      0.325,
+      0.9486
+     ],
+     "score": 0.3066522479057312
+    }
+   ]
+  },
+  {
+   "seconds": 15.6,
+   "score": 0.364,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2697,
+      0.8857,
+      0.3261,
+      0.9507
+     ],
+     "score": 0.36401331424713135
+    }
+   ]
+  },
+  {
+   "seconds": 15.7,
+   "score": 0.3009,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2682,
+      0.8849,
+      0.3255,
+      0.9564
+     ],
+     "score": 0.30089110136032104
+    }
+   ]
+  },
+  {
+   "seconds": 15.8,
+   "score": 0.3528,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2671,
+      0.8849,
+      0.3249,
+      0.958
+     ],
+     "score": 0.3527897000312805
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9161,
+      0.9602,
+      0.9497,
+      1.0
+     ],
+     "score": 0.350450336933136
+    }
+   ]
+  },
+  {
+   "seconds": 15.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 16.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 16.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 16.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 16.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 16.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 16.5,
+   "score": 0.5233,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5403,
+      0.7207,
+      0.5749,
+      0.799
+     ],
+     "score": 0.5232952237129211
+    }
+   ]
+  },
+  {
+   "seconds": 16.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 16.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 16.8,
+   "score": 0.4274,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5324,
+      0.7123,
+      0.573,
+      0.7893
+     ],
+     "score": 0.42739272117614746
+    }
+   ]
+  },
+  {
+   "seconds": 16.9,
+   "score": 0.3238,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9774,
+      0.8286,
+      0.9995,
+      0.8938
+     ],
+     "score": 0.32384175062179565
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5367,
+      0.7145,
+      0.5755,
+      0.7945
+     ],
+     "score": 0.3203892111778259
+    }
+   ]
+  },
+  {
+   "seconds": 17.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 17.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 17.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 17.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 17.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 17.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 17.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 17.7,
+   "score": 0.3466,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9155,
+      0.9533,
+      0.9444,
+      1.0
+     ],
+     "score": 0.3465869724750519
+    }
+   ]
+  },
+  {
+   "seconds": 17.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 17.9,
+   "score": 0.3786,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9168,
+      0.9577,
+      0.9454,
+      1.0
+     ],
+     "score": 0.37859997153282166
+    }
+   ]
+  },
+  {
+   "seconds": 18.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 18.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 18.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 18.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 18.4,
+   "score": 0.3229,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2563,
+      0.885,
+      0.3064,
+      0.9689
+     ],
+     "score": 0.32294145226478577
+    }
+   ]
+  },
+  {
+   "seconds": 18.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 18.6,
+   "score": 0.5401,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2594,
+      0.8821,
+      0.3046,
+      0.9844
+     ],
+     "score": 0.5401095747947693
+    }
+   ]
+  },
+  {
+   "seconds": 18.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 18.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 18.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 19.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 19.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 19.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 19.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 19.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 19.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 19.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 19.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 19.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 19.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 20.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 20.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 20.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 20.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 20.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 20.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 20.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 20.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 20.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 20.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 21.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 21.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 21.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 21.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 21.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 21.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 21.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 21.7,
+   "score": 0.3084,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.3544,
+      0.5015,
+      0.3763,
+      0.5799
+     ],
+     "score": 0.30838507413864136
+    }
+   ]
+  },
+  {
+   "seconds": 21.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 21.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 22.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 22.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 22.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 22.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 22.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 22.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 22.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 22.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 22.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 22.9,
+   "score": 0.3198,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.3544,
+      0.5003,
+      0.3768,
+      0.5814
+     ],
+     "score": 0.3197692930698395
+    }
+   ]
+  },
+  {
+   "seconds": 23.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 23.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 23.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 23.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 23.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 23.5,
+   "score": 0.3231,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.484,
+      0.7188,
+      0.5345,
+      0.7968
+     ],
+     "score": 0.32314884662628174
+    }
+   ]
+  },
+  {
+   "seconds": 23.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 23.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 23.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 23.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 24.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 24.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 24.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 24.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 24.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 24.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 24.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 24.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 24.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 24.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 25.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 25.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 25.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 25.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 25.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 25.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 25.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 25.7,
+   "score": 0.3639,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9166,
+      0.1119,
+      0.9396,
+      0.1733
+     ],
+     "score": 0.3638855814933777
+    }
+   ]
+  },
+  {
+   "seconds": 25.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 25.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 26.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 26.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 26.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 26.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 26.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 26.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 26.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 26.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 26.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 26.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 27.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 27.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 27.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 27.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 27.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 27.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 27.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 27.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 27.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 27.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 28.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 28.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 28.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 28.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 28.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 28.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 28.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 28.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 28.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 28.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 29.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 29.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 29.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 29.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 29.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 29.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 29.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 29.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 29.8,
+   "score": 0.3654,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.8079,
+      0.2289,
+      0.83,
+      0.2876
+     ],
+     "score": 0.36538460850715637
+    }
+   ]
+  },
+  {
+   "seconds": 29.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 30.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 30.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 30.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 30.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 30.4,
+   "score": 0.3105,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.6398,
+      0.2191,
+      0.6719,
+      0.2662
+     ],
+     "score": 0.3105102777481079
+    }
+   ]
+  },
+  {
+   "seconds": 30.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 30.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 30.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 30.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 30.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 31.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 31.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 31.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 31.3,
+   "score": 0.3113,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2515,
+      0.1566,
+      0.2822,
+      0.2068
+     ],
+     "score": 0.3113414943218231
+    }
+   ]
+  },
+  {
+   "seconds": 31.4,
+   "score": 0.3992,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2495,
+      0.1743,
+      0.2758,
+      0.2192
+     ],
+     "score": 0.3992432951927185
+    }
+   ]
+  },
+  {
+   "seconds": 31.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 31.6,
+   "score": 0.4618,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2359,
+      0.1863,
+      0.2642,
+      0.2431
+     ],
+     "score": 0.4618189036846161
+    }
+   ]
+  },
+  {
+   "seconds": 31.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 31.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 31.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 32.0,
+   "score": 0.4439,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2193,
+      0.2035,
+      0.2449,
+      0.2663
+     ],
+     "score": 0.44392573833465576
+    }
+   ]
+  },
+  {
+   "seconds": 32.1,
+   "score": 0.3216,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.217,
+      0.2061,
+      0.2454,
+      0.2635
+     ],
+     "score": 0.32158219814300537
+    }
+   ]
+  },
+  {
+   "seconds": 32.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 32.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 32.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 32.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 32.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 32.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 32.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 32.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 33.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 33.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 33.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 33.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 33.4,
+   "score": 0.6122,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1909,
+      0.4979,
+      0.2455,
+      0.5946
+     ],
+     "score": 0.6121789813041687
+    }
+   ]
+  },
+  {
+   "seconds": 33.5,
+   "score": 0.346,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1945,
+      0.4749,
+      0.2499,
+      0.5957
+     ],
+     "score": 0.3459681570529938
+    }
+   ]
+  },
+  {
+   "seconds": 33.6,
+   "score": 0.4941,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1854,
+      0.492,
+      0.2422,
+      0.6009
+     ],
+     "score": 0.4940672516822815
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1923,
+      0.4858,
+      0.2446,
+      0.5863
+     ],
+     "score": 0.33690083026885986
+    }
+   ]
+  },
+  {
+   "seconds": 33.7,
+   "score": 0.4396,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.161,
+      0.5203,
+      0.2003,
+      0.6089
+     ],
+     "score": 0.4395500123500824
+    }
+   ]
+  },
+  {
+   "seconds": 33.8,
+   "score": 0.3306,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1724,
+      0.5425,
+      0.2287,
+      0.634
+     ],
+     "score": 0.330610066652298
+    }
+   ]
+  },
+  {
+   "seconds": 33.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 34.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 34.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 34.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 34.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 34.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 34.5,
+   "score": 0.57,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2321,
+      0.5513,
+      0.2743,
+      0.6224
+     ],
+     "score": 0.5700104236602783
+    }
+   ]
+  },
+  {
+   "seconds": 34.6,
+   "score": 0.3841,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2404,
+      0.565,
+      0.2813,
+      0.6493
+     ],
+     "score": 0.3840823769569397
+    }
+   ]
+  },
+  {
+   "seconds": 34.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 34.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 34.9,
+   "score": 0.4441,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2569,
+      0.8195,
+      0.3045,
+      0.9303
+     ],
+     "score": 0.44409629702568054
+    }
+   ]
+  },
+  {
+   "seconds": 35.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 35.1,
+   "score": 0.3128,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2675,
+      0.8276,
+      0.3216,
+      0.9255
+     ],
+     "score": 0.31277862191200256
+    }
+   ]
+  },
+  {
+   "seconds": 35.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 35.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 35.4,
+   "score": 0.3703,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2627,
+      0.8401,
+      0.3035,
+      0.9137
+     ],
+     "score": 0.3703218102455139
+    }
+   ]
+  },
+  {
+   "seconds": 35.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 35.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 35.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 35.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 35.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 36.0,
+   "score": 0.3312,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9487,
+      0.7511,
+      0.9836,
+      0.8273
+     ],
+     "score": 0.33120378851890564
+    }
+   ]
+  },
+  {
+   "seconds": 36.1,
+   "score": 0.3411,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2683,
+      0.616,
+      0.3072,
+      0.7357
+     ],
+     "score": 0.3411438763141632
+    }
+   ]
+  },
+  {
+   "seconds": 36.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 36.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 36.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 36.5,
+   "score": 0.6228,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.272,
+      0.594,
+      0.3136,
+      0.7148
+     ],
+     "score": 0.6228044033050537
+    }
+   ]
+  },
+  {
+   "seconds": 36.6,
+   "score": 0.3233,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9485,
+      0.7568,
+      0.9783,
+      0.8253
+     ],
+     "score": 0.3233381509780884
+    }
+   ]
+  },
+  {
+   "seconds": 36.7,
+   "score": 0.3309,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.948,
+      0.7527,
+      0.9777,
+      0.8227
+     ],
+     "score": 0.330885648727417
+    }
+   ]
+  },
+  {
+   "seconds": 36.8,
+   "score": 0.3157,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9481,
+      0.7526,
+      0.9796,
+      0.8235
+     ],
+     "score": 0.31572917103767395
+    }
+   ]
+  },
+  {
+   "seconds": 36.9,
+   "score": 0.3376,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.948,
+      0.7501,
+      0.9804,
+      0.8218
+     ],
+     "score": 0.3376181125640869
+    }
+   ]
+  },
+  {
+   "seconds": 37.0,
+   "score": 0.4205,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.4278,
+      0.8747,
+      0.4694,
+      0.9528
+     ],
+     "score": 0.4205062985420227
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.948,
+      0.7478,
+      0.9802,
+      0.8207
+     ],
+     "score": 0.36398303508758545
+    }
+   ]
+  },
+  {
+   "seconds": 37.1,
+   "score": 0.3354,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9481,
+      0.7472,
+      0.9799,
+      0.8191
+     ],
+     "score": 0.3354409635066986
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0005,
+      0.5643,
+      0.0244,
+      0.6243
+     ],
+     "score": 0.3206632733345032
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.4349,
+      0.8418,
+      0.4915,
+      0.9252
+     ],
+     "score": 0.3187960386276245
+    }
+   ]
+  },
+  {
+   "seconds": 37.2,
+   "score": 0.414,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9784,
+      0.9445,
+      0.9998,
+      1.0
+     ],
+     "score": 0.4139898717403412
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.4238,
+      0.8346,
+      0.4798,
+      0.9219
+     ],
+     "score": 0.40317416191101074
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9481,
+      0.747,
+      0.9806,
+      0.8195
+     ],
+     "score": 0.3557593524456024
+    }
+   ]
+  },
+  {
+   "seconds": 37.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 37.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 37.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 37.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 37.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 37.8,
+   "score": 0.3653,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1418,
+      0.525,
+      0.1738,
+      0.5996
+     ],
+     "score": 0.3653270900249481
+    }
+   ]
+  },
+  {
+   "seconds": 37.9,
+   "score": 0.3853,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1431,
+      0.5222,
+      0.1737,
+      0.6022
+     ],
+     "score": 0.38526028394699097
+    }
+   ]
+  },
+  {
+   "seconds": 38.0,
+   "score": 0.3067,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9759,
+      0.9194,
+      1.0,
+      0.9957
+     ],
+     "score": 0.30670738220214844
+    }
+   ]
+  },
+  {
+   "seconds": 38.1,
+   "score": 0.3658,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.976,
+      0.9191,
+      1.0,
+      0.9948
+     ],
+     "score": 0.3658406734466553
+    }
+   ]
+  },
+  {
+   "seconds": 38.2,
+   "score": 0.3226,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9764,
+      0.9186,
+      1.0,
+      0.9941
+     ],
+     "score": 0.32264572381973267
+    }
+   ]
+  },
+  {
+   "seconds": 38.3,
+   "score": 0.4213,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2891,
+      0.5717,
+      0.3292,
+      0.6957
+     ],
+     "score": 0.42129069566726685
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2635,
+      0.5453,
+      0.2983,
+      0.6472
+     ],
+     "score": 0.41298907995224
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9764,
+      0.918,
+      1.0,
+      0.9934
+     ],
+     "score": 0.34505388140678406
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2679,
+      0.5535,
+      0.3151,
+      0.6616
+     ],
+     "score": 0.30563053488731384
+    }
+   ]
+  },
+  {
+   "seconds": 38.4,
+   "score": 0.4195,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0005,
+      0.5732,
+      0.0253,
+      0.633
+     ],
+     "score": 0.41950640082359314
+    }
+   ]
+  },
+  {
+   "seconds": 38.5,
+   "score": 0.3934,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0007,
+      0.5681,
+      0.0255,
+      0.6328
+     ],
+     "score": 0.39339718222618103
+    }
+   ]
+  },
+  {
+   "seconds": 38.6,
+   "score": 0.4704,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2707,
+      0.5364,
+      0.3155,
+      0.6518
+     ],
+     "score": 0.4703538119792938
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0011,
+      0.5703,
+      0.0255,
+      0.6299
+     ],
+     "score": 0.4061020612716675
+    }
+   ]
+  },
+  {
+   "seconds": 38.7,
+   "score": 0.3012,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0011,
+      0.5723,
+      0.0256,
+      0.6329
+     ],
+     "score": 0.3011656105518341
+    }
+   ]
+  },
+  {
+   "seconds": 38.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 38.9,
+   "score": 0.4842,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2876,
+      0.5362,
+      0.3429,
+      0.5864
+     ],
+     "score": 0.48417407274246216
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0002,
+      0.412,
+      0.0249,
+      0.4678
+     ],
+     "score": 0.3318675756454468
+    }
+   ]
+  },
+  {
+   "seconds": 39.0,
+   "score": 0.4697,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0002,
+      0.4169,
+      0.023,
+      0.4681
+     ],
+     "score": 0.4697014093399048
+    }
+   ]
+  },
+  {
+   "seconds": 39.1,
+   "score": 0.3924,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0004,
+      0.421,
+      0.0225,
+      0.4711
+     ],
+     "score": 0.3924424350261688
+    }
+   ]
+  },
+  {
+   "seconds": 39.2,
+   "score": 0.3382,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.3012,
+      0.5383,
+      0.3581,
+      0.588
+     ],
+     "score": 0.3381548225879669
+    }
+   ]
+  },
+  {
+   "seconds": 39.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 39.4,
+   "score": 0.452,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.3388,
+      0.5246,
+      0.3819,
+      0.598
+     ],
+     "score": 0.4519771933555603
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.3393,
+      0.5343,
+      0.3959,
+      0.5977
+     ],
+     "score": 0.4033024311065674
+    }
+   ]
+  },
+  {
+   "seconds": 39.5,
+   "score": 0.3636,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0673,
+      0.6029,
+      0.112,
+      0.6923
+     ],
+     "score": 0.36355188488960266
+    }
+   ]
+  },
+  {
+   "seconds": 39.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 39.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 39.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 39.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 40.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 40.1,
+   "score": 0.3712,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0043,
+      0.4877,
+      0.0319,
+      0.5503
+     ],
+     "score": 0.3711881637573242
+    }
+   ]
+  },
+  {
+   "seconds": 40.2,
+   "score": 0.4344,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0036,
+      0.478,
+      0.0307,
+      0.5395
+     ],
+     "score": 0.43437471985816956
+    }
+   ]
+  },
+  {
+   "seconds": 40.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 40.4,
+   "score": 0.3105,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.009,
+      0.4898,
+      0.0339,
+      0.5443
+     ],
+     "score": 0.31051069498062134
+    }
+   ]
+  },
+  {
+   "seconds": 40.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 40.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 40.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 40.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 40.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 41.0,
+   "score": 0.3044,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5407,
+      0.6992,
+      0.5771,
+      0.7706
+     ],
+     "score": 0.30440855026245117
+    }
+   ]
+  },
+  {
+   "seconds": 41.1,
+   "score": 0.5824,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5392,
+      0.6931,
+      0.5784,
+      0.7704
+     ],
+     "score": 0.5824010372161865
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2897,
+      0.8908,
+      0.3423,
+      0.9952
+     ],
+     "score": 0.3220197260379791
+    }
+   ]
+  },
+  {
+   "seconds": 41.2,
+   "score": 0.6055,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5374,
+      0.6912,
+      0.5792,
+      0.7702
+     ],
+     "score": 0.6054796576499939
+    }
+   ]
+  },
+  {
+   "seconds": 41.3,
+   "score": 0.4365,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5346,
+      0.7121,
+      0.5778,
+      0.7757
+     ],
+     "score": 0.4365483820438385
+    }
+   ]
+  },
+  {
+   "seconds": 41.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 41.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 41.6,
+   "score": 0.3415,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1066,
+      0.6707,
+      0.1374,
+      0.7354
+     ],
+     "score": 0.34153103828430176
+    }
+   ]
+  },
+  {
+   "seconds": 41.7,
+   "score": 0.3087,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1072,
+      0.6705,
+      0.1395,
+      0.7342
+     ],
+     "score": 0.30866584181785583
+    }
+   ]
+  },
+  {
+   "seconds": 41.8,
+   "score": 0.3826,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1085,
+      0.6682,
+      0.1447,
+      0.7377
+     ],
+     "score": 0.38257643580436707
+    }
+   ]
+  },
+  {
+   "seconds": 41.9,
+   "score": 0.3349,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1108,
+      0.6678,
+      0.1444,
+      0.7389
+     ],
+     "score": 0.334861695766449
+    }
+   ]
+  },
+  {
+   "seconds": 42.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 42.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 42.2,
+   "score": 0.3235,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1071,
+      0.6425,
+      0.1427,
+      0.7204
+     ],
+     "score": 0.32354915142059326
+    }
+   ]
+  },
+  {
+   "seconds": 42.3,
+   "score": 0.5897,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2524,
+      0.467,
+      0.2792,
+      0.5346
+     ],
+     "score": 0.5897052884101868
+    }
+   ]
+  },
+  {
+   "seconds": 42.4,
+   "score": 0.4513,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0048,
+      0.6289,
+      0.0434,
+      0.6921
+     ],
+     "score": 0.45127594470977783
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.051,
+      0.5835,
+      0.0778,
+      0.6472
+     ],
+     "score": 0.3544630706310272
+    }
+   ]
+  },
+  {
+   "seconds": 42.5,
+   "score": 0.4885,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0004,
+      0.6124,
+      0.0399,
+      0.6819
+     ],
+     "score": 0.4884989261627197
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.091,
+      0.5269,
+      0.1184,
+      0.5774
+     ],
+     "score": 0.3187475800514221
+    }
+   ]
+  },
+  {
+   "seconds": 42.6,
+   "score": 0.5755,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0003,
+      0.6041,
+      0.0382,
+      0.6817
+     ],
+     "score": 0.575534462928772
+    }
+   ]
+  },
+  {
+   "seconds": 42.7,
+   "score": 0.3884,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0,
+      0.5994,
+      0.0476,
+      0.6816
+     ],
+     "score": 0.3884255588054657
+    }
+   ]
+  },
+  {
+   "seconds": 42.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 42.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 43.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 43.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 43.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 43.3,
+   "score": 0.3452,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1433,
+      0.2832,
+      0.1619,
+      0.3319
+     ],
+     "score": 0.34519365429878235
+    }
+   ]
+  },
+  {
+   "seconds": 43.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 43.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 43.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 43.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 43.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 43.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 44.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 44.1,
+   "score": 0.4328,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0076,
+      0.624,
+      0.0573,
+      0.6847
+     ],
+     "score": 0.43276044726371765
+    }
+   ]
+  },
+  {
+   "seconds": 44.2,
+   "score": 0.3972,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0084,
+      0.6243,
+      0.056,
+      0.6816
+     ],
+     "score": 0.3971793055534363
+    }
+   ]
+  },
+  {
+   "seconds": 44.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 44.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 44.5,
+   "score": 0.3005,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0448,
+      0.1576,
+      0.0591,
+      0.1939
+     ],
+     "score": 0.30053606629371643
+    }
+   ]
+  },
+  {
+   "seconds": 44.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 44.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 44.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 44.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 45.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 45.1,
+   "score": 0.3634,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.098,
+      0.3533,
+      0.1165,
+      0.4123
+     ],
+     "score": 0.3634182810783386
+    }
+   ]
+  },
+  {
+   "seconds": 45.2,
+   "score": 0.6213,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0933,
+      0.3361,
+      0.1162,
+      0.3962
+     ],
+     "score": 0.6213024258613586
+    }
+   ]
+  },
+  {
+   "seconds": 45.3,
+   "score": 0.3955,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0724,
+      0.5618,
+      0.0999,
+      0.6233
+     ],
+     "score": 0.39553073048591614
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0891,
+      0.3321,
+      0.1104,
+      0.3974
+     ],
+     "score": 0.3812888562679291
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0098,
+      0.6149,
+      0.0513,
+      0.6822
+     ],
+     "score": 0.37690821290016174
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1216,
+      0.3291,
+      0.1444,
+      0.3864
+     ],
+     "score": 0.3016883134841919
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0,
+      0.3013,
+      0.01,
+      0.3644
+     ],
+     "score": 0.3006124198436737
+    }
+   ]
+  },
+  {
+   "seconds": 45.4,
+   "score": 0.4002,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0955,
+      0.3363,
+      0.1175,
+      0.4078
+     ],
+     "score": 0.400225967168808
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.009,
+      0.6223,
+      0.0536,
+      0.6898
+     ],
+     "score": 0.30923178791999817
+    }
+   ]
+  },
+  {
+   "seconds": 45.5,
+   "score": 0.3102,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.01,
+      0.6221,
+      0.0525,
+      0.6939
+     ],
+     "score": 0.3102405369281769
+    }
+   ]
+  },
+  {
+   "seconds": 45.6,
+   "score": 0.4182,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0113,
+      0.6219,
+      0.0547,
+      0.6951
+     ],
+     "score": 0.4181610643863678
+    }
+   ]
+  },
+  {
+   "seconds": 45.7,
+   "score": 0.4285,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0107,
+      0.6235,
+      0.052,
+      0.6939
+     ],
+     "score": 0.42847976088523865
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0897,
+      0.3389,
+      0.117,
+      0.4133
+     ],
+     "score": 0.41128337383270264
+    }
+   ]
+  },
+  {
+   "seconds": 45.8,
+   "score": 0.4031,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0863,
+      0.3549,
+      0.1136,
+      0.4178
+     ],
+     "score": 0.4031333327293396
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0572,
+      0.5226,
+      0.0821,
+      0.5937
+     ],
+     "score": 0.38009876012802124
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0537,
+      0.5193,
+      0.0783,
+      0.583
+     ],
+     "score": 0.370016872882843
+    }
+   ]
+  },
+  {
+   "seconds": 45.9,
+   "score": 0.5138,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0533,
+      0.5213,
+      0.0778,
+      0.592
+     ],
+     "score": 0.5138400197029114
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0853,
+      0.3598,
+      0.1092,
+      0.4235
+     ],
+     "score": 0.4745914936065674
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0574,
+      0.524,
+      0.0822,
+      0.5963
+     ],
+     "score": 0.30055901408195496
+    }
+   ]
+  },
+  {
+   "seconds": 46.0,
+   "score": 0.5012,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0487,
+      0.5263,
+      0.072,
+      0.6002
+     ],
+     "score": 0.5011798143386841
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0881,
+      0.3499,
+      0.1267,
+      0.4293
+     ],
+     "score": 0.3718545138835907
+    }
+   ]
+  },
+  {
+   "seconds": 46.1,
+   "score": 0.6427,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0806,
+      0.3577,
+      0.118,
+      0.4391
+     ],
+     "score": 0.6426986455917358
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0813,
+      0.3612,
+      0.1065,
+      0.4366
+     ],
+     "score": 0.4389188289642334
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1033,
+      0.3554,
+      0.1342,
+      0.4279
+     ],
+     "score": 0.3169258236885071
+    }
+   ]
+  },
+  {
+   "seconds": 46.2,
+   "score": 0.3191,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0882,
+      0.3612,
+      0.1169,
+      0.4385
+     ],
+     "score": 0.31908905506134033
+    }
+   ]
+  },
+  {
+   "seconds": 46.3,
+   "score": 0.4483,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0893,
+      0.3588,
+      0.127,
+      0.4394
+     ],
+     "score": 0.4482802748680115
+    }
+   ]
+  },
+  {
+   "seconds": 46.4,
+   "score": 0.3046,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0968,
+      0.3584,
+      0.1286,
+      0.4271
+     ],
+     "score": 0.3046129643917084
+    }
+   ]
+  },
+  {
+   "seconds": 46.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 46.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 46.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 46.8,
+   "score": 0.3103,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0316,
+      0.5174,
+      0.0576,
+      0.6063
+     ],
+     "score": 0.3102896213531494
+    }
+   ]
+  },
+  {
+   "seconds": 46.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 47.0,
+   "score": 0.3123,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0813,
+      0.3741,
+      0.1017,
+      0.447
+     ],
+     "score": 0.31231963634490967
+    }
+   ]
+  },
+  {
+   "seconds": 47.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 47.2,
+   "score": 0.3045,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.062,
+      0.9759,
+      0.1311,
+      1.0
+     ],
+     "score": 0.304540753364563
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0781,
+      0.3739,
+      0.1032,
+      0.4608
+     ],
+     "score": 0.3021595776081085
+    }
+   ]
+  },
+  {
+   "seconds": 47.3,
+   "score": 0.3611,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0767,
+      0.3775,
+      0.105,
+      0.455
+     ],
+     "score": 0.3611277639865875
+    }
+   ]
+  },
+  {
+   "seconds": 47.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 47.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 47.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 47.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 47.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 47.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 48.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 48.1,
+   "score": 0.5345,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.044,
+      0.5464,
+      0.0666,
+      0.6268
+     ],
+     "score": 0.5345377326011658
+    }
+   ]
+  },
+  {
+   "seconds": 48.2,
+   "score": 0.3389,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0554,
+      0.5451,
+      0.0778,
+      0.6314
+     ],
+     "score": 0.33886250853538513
+    }
+   ]
+  },
+  {
+   "seconds": 48.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 48.4,
+   "score": 0.4007,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0448,
+      0.5533,
+      0.0689,
+      0.6291
+     ],
+     "score": 0.40069669485092163
+    }
+   ]
+  },
+  {
+   "seconds": 48.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 48.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 48.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 48.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 48.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 49.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 49.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 49.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 49.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 49.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 49.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 49.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 49.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 49.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 49.9,
+   "score": 0.3008,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.052,
+      0.2354,
+      0.0696,
+      0.2852
+     ],
+     "score": 0.3008207082748413
+    }
+   ]
+  },
+  {
+   "seconds": 50.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 50.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 50.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 50.3,
+   "score": 0.3024,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1293,
+      0.3578,
+      0.1594,
+      0.4358
+     ],
+     "score": 0.3024403750896454
+    }
+   ]
+  },
+  {
+   "seconds": 50.4,
+   "score": 0.3406,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9769,
+      0.9524,
+      1.0,
+      0.9984
+     ],
+     "score": 0.3406473398208618
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1234,
+      0.3564,
+      0.1495,
+      0.4517
+     ],
+     "score": 0.30072131752967834
+    }
+   ]
+  },
+  {
+   "seconds": 50.5,
+   "score": 0.4127,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.124,
+      0.3507,
+      0.1502,
+      0.4538
+     ],
+     "score": 0.4126734435558319
+    }
+   ]
+  },
+  {
+   "seconds": 50.6,
+   "score": 0.3618,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1244,
+      0.3508,
+      0.1509,
+      0.4559
+     ],
+     "score": 0.36175066232681274
+    }
+   ]
+  },
+  {
+   "seconds": 50.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 50.8,
+   "score": 0.4233,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9757,
+      0.953,
+      0.9999,
+      0.9993
+     ],
+     "score": 0.4232986867427826
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1015,
+      0.3478,
+      0.1303,
+      0.4374
+     ],
+     "score": 0.3762783706188202
+    }
+   ]
+  },
+  {
+   "seconds": 50.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 51.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 51.1,
+   "score": 0.302,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9765,
+      0.9526,
+      0.9998,
+      0.9987
+     ],
+     "score": 0.30196717381477356
+    }
+   ]
+  },
+  {
+   "seconds": 51.2,
+   "score": 0.3242,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9813,
+      0.952,
+      0.9994,
+      0.9992
+     ],
+     "score": 0.3242160677909851
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.913,
+      0.9594,
+      0.9548,
+      1.0
+     ],
+     "score": 0.3007510006427765
+    }
+   ]
+  },
+  {
+   "seconds": 51.3,
+   "score": 0.3382,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9131,
+      0.9592,
+      0.9539,
+      1.0
+     ],
+     "score": 0.33818793296813965
+    }
+   ]
+  },
+  {
+   "seconds": 51.4,
+   "score": 0.4279,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1206,
+      0.3148,
+      0.1509,
+      0.3897
+     ],
+     "score": 0.42792776226997375
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9107,
+      0.9607,
+      0.9568,
+      1.0
+     ],
+     "score": 0.32781779766082764
+    }
+   ]
+  },
+  {
+   "seconds": 51.5,
+   "score": 0.4958,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.124,
+      0.3113,
+      0.1537,
+      0.3911
+     ],
+     "score": 0.4957684278488159
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1228,
+      0.3101,
+      0.1494,
+      0.3795
+     ],
+     "score": 0.33614376187324524
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.911,
+      0.9608,
+      0.958,
+      1.0
+     ],
+     "score": 0.32228919863700867
+    }
+   ]
+  },
+  {
+   "seconds": 51.6,
+   "score": 0.3258,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1252,
+      0.3141,
+      0.1553,
+      0.391
+     ],
+     "score": 0.32575488090515137
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9107,
+      0.9609,
+      0.9585,
+      1.0
+     ],
+     "score": 0.32373377680778503
+    }
+   ]
+  },
+  {
+   "seconds": 51.7,
+   "score": 0.3256,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9106,
+      0.9609,
+      0.9582,
+      1.0
+     ],
+     "score": 0.3256407380104065
+    }
+   ]
+  },
+  {
+   "seconds": 51.8,
+   "score": 0.4143,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1347,
+      0.3092,
+      0.1601,
+      0.3698
+     ],
+     "score": 0.4143029451370239
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9119,
+      0.9612,
+      0.9576,
+      1.0
+     ],
+     "score": 0.32489585876464844
+    }
+   ]
+  },
+  {
+   "seconds": 51.9,
+   "score": 0.3657,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9126,
+      0.9609,
+      0.9573,
+      1.0
+     ],
+     "score": 0.36565306782722473
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1345,
+      0.3016,
+      0.1611,
+      0.3605
+     ],
+     "score": 0.3161061108112335
+    }
+   ]
+  },
+  {
+   "seconds": 52.0,
+   "score": 0.3347,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1412,
+      0.2985,
+      0.1659,
+      0.3595
+     ],
+     "score": 0.33471280336380005
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9116,
+      0.9613,
+      0.9591,
+      1.0
+     ],
+     "score": 0.32223525643348694
+    }
+   ]
+  },
+  {
+   "seconds": 52.1,
+   "score": 0.3416,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9117,
+      0.9607,
+      0.9602,
+      1.0
+     ],
+     "score": 0.3416154086589813
+    }
+   ]
+  },
+  {
+   "seconds": 52.2,
+   "score": 0.3773,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9116,
+      0.961,
+      0.9597,
+      1.0
+     ],
+     "score": 0.37727469205856323
+    }
+   ]
+  },
+  {
+   "seconds": 52.3,
+   "score": 0.3648,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9117,
+      0.9611,
+      0.9588,
+      1.0
+     ],
+     "score": 0.36477747559547424
+    }
+   ]
+  },
+  {
+   "seconds": 52.4,
+   "score": 0.3352,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9122,
+      0.9612,
+      0.9591,
+      1.0
+     ],
+     "score": 0.33524033427238464
+    }
+   ]
+  },
+  {
+   "seconds": 52.5,
+   "score": 0.3676,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9126,
+      0.9611,
+      0.9582,
+      1.0
+     ],
+     "score": 0.36755555868148804
+    }
+   ]
+  },
+  {
+   "seconds": 52.6,
+   "score": 0.3536,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9124,
+      0.9613,
+      0.9574,
+      1.0
+     ],
+     "score": 0.35359254479408264
+    }
+   ]
+  },
+  {
+   "seconds": 52.7,
+   "score": 0.3363,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9123,
+      0.9613,
+      0.9576,
+      1.0
+     ],
+     "score": 0.3363339304924011
+    }
+   ]
+  },
+  {
+   "seconds": 52.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 52.9,
+   "score": 0.3036,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9108,
+      0.9611,
+      0.9583,
+      1.0
+     ],
+     "score": 0.3036375343799591
+    }
+   ]
+  },
+  {
+   "seconds": 53.0,
+   "score": 0.3079,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9107,
+      0.961,
+      0.958,
+      1.0
+     ],
+     "score": 0.3079499304294586
+    }
+   ]
+  },
+  {
+   "seconds": 53.1,
+   "score": 0.3131,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.911,
+      0.9609,
+      0.9574,
+      1.0
+     ],
+     "score": 0.3130648732185364
+    }
+   ]
+  },
+  {
+   "seconds": 53.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 53.3,
+   "score": 0.3798,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0,
+      0.4169,
+      0.0239,
+      0.488
+     ],
+     "score": 0.37977656722068787
+    }
+   ]
+  },
+  {
+   "seconds": 53.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 53.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 53.6,
+   "score": 0.3048,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9096,
+      0.9618,
+      0.9598,
+      1.0
+     ],
+     "score": 0.30482199788093567
+    }
+   ]
+  },
+  {
+   "seconds": 53.7,
+   "score": 0.301,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9097,
+      0.9618,
+      0.96,
+      1.0
+     ],
+     "score": 0.30097657442092896
+    }
+   ]
+  },
+  {
+   "seconds": 53.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 53.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 54.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 54.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 54.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 54.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 54.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 54.5,
+   "score": 0.4157,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0821,
+      0.3999,
+      0.1207,
+      0.463
+     ],
+     "score": 0.4156983494758606
+    }
+   ]
+  },
+  {
+   "seconds": 54.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 54.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 54.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 54.9,
+   "score": 0.3062,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9092,
+      0.9612,
+      0.9595,
+      1.0
+     ],
+     "score": 0.306167334318161
+    }
+   ]
+  },
+  {
+   "seconds": 55.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 55.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 55.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 55.3,
+   "score": 0.3108,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9111,
+      0.9629,
+      0.9595,
+      1.0
+     ],
+     "score": 0.3108330965042114
+    }
+   ]
+  },
+  {
+   "seconds": 55.4,
+   "score": 0.3241,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9112,
+      0.9627,
+      0.9594,
+      1.0
+     ],
+     "score": 0.3241282105445862
+    }
+   ]
+  },
+  {
+   "seconds": 55.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 55.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 55.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 55.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 55.9,
+   "score": 0.352,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0003,
+      0.6546,
+      0.0205,
+      0.7221
+     ],
+     "score": 0.3519827127456665
+    }
+   ]
+  },
+  {
+   "seconds": 56.0,
+   "score": 0.3707,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0003,
+      0.653,
+      0.018,
+      0.7225
+     ],
+     "score": 0.3707314133644104
+    }
+   ]
+  },
+  {
+   "seconds": 56.1,
+   "score": 0.3679,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0004,
+      0.6541,
+      0.0212,
+      0.7226
+     ],
+     "score": 0.36790332198143005
+    }
+   ]
+  },
+  {
+   "seconds": 56.2,
+   "score": 0.3982,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0003,
+      0.6527,
+      0.022,
+      0.7242
+     ],
+     "score": 0.3981758654117584
+    }
+   ]
+  },
+  {
+   "seconds": 56.3,
+   "score": 0.3685,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0003,
+      0.6509,
+      0.0234,
+      0.7269
+     ],
+     "score": 0.36845362186431885
+    }
+   ]
+  },
+  {
+   "seconds": 56.4,
+   "score": 0.3434,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0004,
+      0.6564,
+      0.0213,
+      0.7244
+     ],
+     "score": 0.3434353768825531
+    }
+   ]
+  },
+  {
+   "seconds": 56.5,
+   "score": 0.4089,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0004,
+      0.6565,
+      0.0204,
+      0.7233
+     ],
+     "score": 0.4089477062225342
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0002,
+      0.3764,
+      0.0167,
+      0.4335
+     ],
+     "score": 0.33583834767341614
+    }
+   ]
+  },
+  {
+   "seconds": 56.6,
+   "score": 0.4268,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0004,
+      0.6571,
+      0.0213,
+      0.7253
+     ],
+     "score": 0.42684435844421387
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0004,
+      0.3745,
+      0.0178,
+      0.4345
+     ],
+     "score": 0.3193590044975281
+    }
+   ]
+  },
+  {
+   "seconds": 56.7,
+   "score": 0.4367,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0003,
+      0.6566,
+      0.021,
+      0.7283
+     ],
+     "score": 0.43668171763420105
+    }
+   ]
+  },
+  {
+   "seconds": 56.8,
+   "score": 0.4074,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0003,
+      0.6585,
+      0.0203,
+      0.7266
+     ],
+     "score": 0.40740546584129333
+    }
+   ]
+  },
+  {
+   "seconds": 56.9,
+   "score": 0.3518,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0003,
+      0.6568,
+      0.0208,
+      0.7283
+     ],
+     "score": 0.35178065299987793
+    }
+   ]
+  },
+  {
+   "seconds": 57.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 57.1,
+   "score": 0.311,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0004,
+      0.6583,
+      0.0216,
+      0.7227
+     ],
+     "score": 0.3109845817089081
+    }
+   ]
+  },
+  {
+   "seconds": 57.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 57.3,
+   "score": 0.3695,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.123,
+      0.6866,
+      0.1574,
+      0.7674
+     ],
+     "score": 0.3694874942302704
+    }
+   ]
+  },
+  {
+   "seconds": 57.4,
+   "score": 0.5444,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1232,
+      0.6978,
+      0.1592,
+      0.7703
+     ],
+     "score": 0.5444203019142151
+    }
+   ]
+  },
+  {
+   "seconds": 57.5,
+   "score": 0.4979,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1227,
+      0.6996,
+      0.1595,
+      0.771
+     ],
+     "score": 0.49790123105049133
+    }
+   ]
+  },
+  {
+   "seconds": 57.6,
+   "score": 0.3642,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.122,
+      0.6955,
+      0.1583,
+      0.7699
+     ],
+     "score": 0.3641588091850281
+    }
+   ]
+  },
+  {
+   "seconds": 57.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 57.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 57.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 58.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 58.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 58.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 58.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 58.4,
+   "score": 0.5498,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1598,
+      0.715,
+      0.2195,
+      0.7758
+     ],
+     "score": 0.5498297214508057
+    }
+   ]
+  },
+  {
+   "seconds": 58.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 58.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 58.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 58.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 58.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 59.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 59.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 59.2,
+   "score": 0.4432,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5358,
+      0.747,
+      0.5708,
+      0.8152
+     ],
+     "score": 0.4432113468647003
+    }
+   ]
+  },
+  {
+   "seconds": 59.3,
+   "score": 0.3071,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0444,
+      0.9493,
+      0.1026,
+      1.0
+     ],
+     "score": 0.30714449286460876
+    }
+   ]
+  },
+  {
+   "seconds": 59.4,
+   "score": 0.3694,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5347,
+      0.7405,
+      0.5737,
+      0.8115
+     ],
+     "score": 0.3694135844707489
+    }
+   ]
+  },
+  {
+   "seconds": 59.5,
+   "score": 0.5261,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5355,
+      0.7464,
+      0.571,
+      0.8138
+     ],
+     "score": 0.526052713394165
+    }
+   ]
+  },
+  {
+   "seconds": 59.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 59.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 59.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 59.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 60.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 60.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 60.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 60.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 60.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 60.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 60.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 60.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 60.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 60.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 61.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 61.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 61.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 61.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 61.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 61.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 61.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 61.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 61.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 61.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 62.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 62.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 62.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 62.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 62.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 62.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 62.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 62.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 62.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 62.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 63.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 63.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 63.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 63.3,
+   "score": 0.4123,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5684,
+      0.2992,
+      0.5871,
+      0.3602
+     ],
+     "score": 0.4122656285762787
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0703,
+      0.7284,
+      0.0992,
+      0.8017
+     ],
+     "score": 0.34625953435897827
+    }
+   ]
+  },
+  {
+   "seconds": 63.4,
+   "score": 0.5458,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0706,
+      0.7215,
+      0.1008,
+      0.8002
+     ],
+     "score": 0.5457770228385925
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5682,
+      0.2961,
+      0.5871,
+      0.3652
+     ],
+     "score": 0.31942296028137207
+    }
+   ]
+  },
+  {
+   "seconds": 63.5,
+   "score": 0.4579,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0709,
+      0.7203,
+      0.1017,
+      0.7996
+     ],
+     "score": 0.45787304639816284
+    }
+   ]
+  },
+  {
+   "seconds": 63.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 63.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 63.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 63.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 64.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 64.1,
+   "score": 0.3049,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0436,
+      0.1558,
+      0.0599,
+      0.1951
+     ],
+     "score": 0.3049446642398834
+    }
+   ]
+  },
+  {
+   "seconds": 64.2,
+   "score": 0.3346,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0439,
+      0.1565,
+      0.0597,
+      0.1947
+     ],
+     "score": 0.33457818627357483
+    }
+   ]
+  },
+  {
+   "seconds": 64.3,
+   "score": 0.3442,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0441,
+      0.1576,
+      0.0596,
+      0.1946
+     ],
+     "score": 0.34417593479156494
+    }
+   ]
+  },
+  {
+   "seconds": 64.4,
+   "score": 0.3972,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1952,
+      0.4056,
+      0.2301,
+      0.4779
+     ],
+     "score": 0.39724060893058777
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.044,
+      0.1574,
+      0.0595,
+      0.1949
+     ],
+     "score": 0.36445343494415283
+    }
+   ]
+  },
+  {
+   "seconds": 64.5,
+   "score": 0.3652,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0441,
+      0.1574,
+      0.0595,
+      0.1948
+     ],
+     "score": 0.36515507102012634
+    }
+   ]
+  },
+  {
+   "seconds": 64.6,
+   "score": 0.339,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0442,
+      0.1578,
+      0.0595,
+      0.1947
+     ],
+     "score": 0.33898302912712097
+    }
+   ]
+  },
+  {
+   "seconds": 64.7,
+   "score": 0.3321,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0442,
+      0.158,
+      0.0595,
+      0.1947
+     ],
+     "score": 0.33213236927986145
+    }
+   ]
+  },
+  {
+   "seconds": 64.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 64.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 65.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 65.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 65.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 65.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 65.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 65.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 65.6,
+   "score": 0.3264,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1689,
+      0.7072,
+      0.2157,
+      0.7748
+     ],
+     "score": 0.3263873755931854
+    }
+   ]
+  },
+  {
+   "seconds": 65.7,
+   "score": 0.332,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9825,
+      0.9206,
+      0.9996,
+      0.9943
+     ],
+     "score": 0.3319844901561737
+    }
+   ]
+  },
+  {
+   "seconds": 65.8,
+   "score": 0.4831,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9829,
+      0.9303,
+      0.9996,
+      1.0
+     ],
+     "score": 0.48307716846466064
+    }
+   ]
+  },
+  {
+   "seconds": 65.9,
+   "score": 0.458,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9828,
+      0.9351,
+      0.9995,
+      1.0
+     ],
+     "score": 0.4579556882381439
+    }
+   ]
+  },
+  {
+   "seconds": 66.0,
+   "score": 0.3436,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9819,
+      0.9379,
+      0.9995,
+      1.0
+     ],
+     "score": 0.3436092436313629
+    }
+   ]
+  },
+  {
+   "seconds": 66.1,
+   "score": 0.3224,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9822,
+      0.9229,
+      0.9996,
+      0.9971
+     ],
+     "score": 0.3223898112773895
+    }
+   ]
+  },
+  {
+   "seconds": 66.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 66.3,
+   "score": 0.3226,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9823,
+      0.9255,
+      0.9996,
+      0.9989
+     ],
+     "score": 0.3225705921649933
+    }
+   ]
+  },
+  {
+   "seconds": 66.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 66.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 66.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 66.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 66.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 66.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 67.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 67.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 67.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 67.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 67.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 67.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 67.6,
+   "score": 0.3269,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.983,
+      0.9237,
+      0.9996,
+      0.9995
+     ],
+     "score": 0.32685908675193787
+    }
+   ]
+  },
+  {
+   "seconds": 67.7,
+   "score": 0.3458,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9836,
+      0.9249,
+      0.9996,
+      1.0
+     ],
+     "score": 0.3458351194858551
+    }
+   ]
+  },
+  {
+   "seconds": 67.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 67.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 68.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 68.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 68.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 68.3,
+   "score": 0.3573,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1496,
+      0.8934,
+      0.2072,
+      0.952
+     ],
+     "score": 0.3572860658168793
+    }
+   ]
+  },
+  {
+   "seconds": 68.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 68.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 68.6,
+   "score": 0.4298,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1924,
+      0.2896,
+      0.2198,
+      0.3542
+     ],
+     "score": 0.42977359890937805
+    }
+   ]
+  },
+  {
+   "seconds": 68.7,
+   "score": 0.3441,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.1985,
+      0.2815,
+      0.2247,
+      0.3548
+     ],
+     "score": 0.3440799117088318
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2132,
+      0.1325,
+      0.2332,
+      0.1741
+     ],
+     "score": 0.34307411313056946
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9799,
+      0.9415,
+      1.0,
+      1.0
+     ],
+     "score": 0.3031739294528961
+    }
+   ]
+  },
+  {
+   "seconds": 68.8,
+   "score": 0.3551,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9799,
+      0.941,
+      1.0,
+      1.0
+     ],
+     "score": 0.3550652265548706
+    }
+   ]
+  },
+  {
+   "seconds": 68.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 69.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 69.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 69.2,
+   "score": 0.4012,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2424,
+      0.3274,
+      0.2801,
+      0.396
+     ],
+     "score": 0.4011804461479187
+    }
+   ]
+  },
+  {
+   "seconds": 69.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 69.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 69.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 69.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 69.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 69.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 69.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 70.0,
+   "score": 0.326,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9846,
+      0.9409,
+      0.9995,
+      1.0
+     ],
+     "score": 0.32603931427001953
+    }
+   ]
+  },
+  {
+   "seconds": 70.1,
+   "score": 0.4674,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9838,
+      0.9396,
+      0.9995,
+      1.0
+     ],
+     "score": 0.4673665463924408
+    }
+   ]
+  },
+  {
+   "seconds": 70.2,
+   "score": 0.4813,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9837,
+      0.9378,
+      0.9995,
+      1.0
+     ],
+     "score": 0.48132404685020447
+    }
+   ]
+  },
+  {
+   "seconds": 70.3,
+   "score": 0.4879,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.9825,
+      0.9363,
+      0.9995,
+      1.0
+     ],
+     "score": 0.48785650730133057
+    }
+   ]
+  },
+  {
+   "seconds": 70.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 70.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 70.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 70.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 70.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 70.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 71.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 71.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 71.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 71.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 71.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 71.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 71.6,
+   "score": 0.3014,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.0,
+      0.5709,
+      0.008,
+      0.6256
+     ],
+     "score": 0.30137085914611816
+    }
+   ]
+  },
+  {
+   "seconds": 71.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 71.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 71.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 72.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 72.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 72.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 72.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 72.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 72.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 72.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 72.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 72.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 72.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 73.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 73.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 73.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 73.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 73.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 73.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 73.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 73.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 73.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 73.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 74.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 74.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 74.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 74.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 74.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 74.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 74.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 74.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 74.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 74.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 75.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 75.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 75.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 75.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 75.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 75.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 75.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 75.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 75.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 75.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 76.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 76.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 76.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 76.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 76.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 76.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 76.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 76.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 76.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 76.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 77.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 77.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 77.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 77.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 77.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 77.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 77.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 77.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 77.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 77.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 78.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 78.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 78.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 78.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 78.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 78.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 78.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 78.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 78.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 78.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 79.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 79.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 79.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 79.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 79.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 79.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 79.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 79.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 79.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 79.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 80.0,
+   "score": 0.3025,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2908,
+      0.5812,
+      0.3284,
+      0.6292
+     ],
+     "score": 0.30248501896858215
+    }
+   ]
+  },
+  {
+   "seconds": 80.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 80.2,
+   "score": 0.3215,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2907,
+      0.5806,
+      0.3295,
+      0.6288
+     ],
+     "score": 0.3215436041355133
+    }
+   ]
+  },
+  {
+   "seconds": 80.3,
+   "score": 0.3043,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.2907,
+      0.5807,
+      0.3285,
+      0.6293
+     ],
+     "score": 0.3042626976966858
+    }
+   ]
+  },
+  {
+   "seconds": 80.4,
+   "score": 0.4933,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.535,
+      0.7071,
+      0.5808,
+      0.7882
+     ],
+     "score": 0.4933491051197052
+    }
+   ]
+  },
+  {
+   "seconds": 80.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 80.6,
+   "score": 0.5466,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5338,
+      0.693,
+      0.5817,
+      0.7771
+     ],
+     "score": 0.5465637445449829
+    }
+   ]
+  },
+  {
+   "seconds": 80.7,
+   "score": 0.4547,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5366,
+      0.6886,
+      0.5801,
+      0.7796
+     ],
+     "score": 0.4546787440776825
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5384,
+      0.7102,
+      0.5807,
+      0.7851
+     ],
+     "score": 0.39956095814704895
+    },
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5352,
+      0.6536,
+      0.5798,
+      0.7731
+     ],
+     "score": 0.3137492537498474
+    }
+   ]
+  },
+  {
+   "seconds": 80.8,
+   "score": 0.4284,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5414,
+      0.7099,
+      0.5815,
+      0.7872
+     ],
+     "score": 0.42843541502952576
+    }
+   ]
+  },
+  {
+   "seconds": 80.9,
+   "score": 0.354,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5402,
+      0.7156,
+      0.5814,
+      0.7871
+     ],
+     "score": 0.35402917861938477
+    }
+   ]
+  },
+  {
+   "seconds": 81.0,
+   "score": 0.3113,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5374,
+      0.7117,
+      0.581,
+      0.7831
+     ],
+     "score": 0.3112524449825287
+    }
+   ]
+  },
+  {
+   "seconds": 81.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 81.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 81.3,
+   "score": 0.3363,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5391,
+      0.7144,
+      0.5803,
+      0.7854
+     ],
+     "score": 0.33625176548957825
+    }
+   ]
+  },
+  {
+   "seconds": 81.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 81.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 81.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 81.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 81.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 81.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 82.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 82.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 82.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 82.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 82.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 82.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 82.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 82.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 82.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 82.9,
+   "score": 0.3487,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5341,
+      0.7096,
+      0.5769,
+      0.7974
+     ],
+     "score": 0.34865647554397583
+    }
+   ]
+  },
+  {
+   "seconds": 83.0,
+   "score": 0.3482,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5303,
+      0.7124,
+      0.5741,
+      0.8004
+     ],
+     "score": 0.3481680750846863
+    }
+   ]
+  },
+  {
+   "seconds": 83.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 83.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 83.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 83.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 83.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 83.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 83.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 83.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 83.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 84.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 84.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 84.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 84.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 84.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 84.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 84.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 84.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 84.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 84.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 85.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 85.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 85.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 85.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 85.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 85.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 85.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 85.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 85.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 85.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 86.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 86.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 86.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 86.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 86.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 86.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 86.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 86.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 86.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 86.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 87.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 87.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 87.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 87.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 87.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 87.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 87.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 87.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 87.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 87.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 88.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 88.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 88.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 88.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 88.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 88.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 88.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 88.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 88.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 88.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 89.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 89.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 89.2,
+   "score": 0.302,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.524,
+      0.7067,
+      0.5708,
+      0.784
+     ],
+     "score": 0.30197086930274963
+    }
+   ]
+  },
+  {
+   "seconds": 89.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 89.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 89.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 89.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 89.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 89.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 89.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 90.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 90.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 90.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 90.3,
+   "score": 0.4001,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5351,
+      0.7373,
+      0.5739,
+      0.8064
+     ],
+     "score": 0.4001041352748871
+    }
+   ]
+  },
+  {
+   "seconds": 90.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 90.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 90.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 90.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 90.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 90.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 91.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 91.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 91.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 91.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 91.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 91.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 91.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 91.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 91.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 91.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 92.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 92.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 92.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 92.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 92.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 92.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 92.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 92.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 92.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 92.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 93.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 93.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 93.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 93.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 93.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 93.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 93.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 93.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 93.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 93.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 94.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 94.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 94.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 94.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 94.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 94.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 94.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 94.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 94.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 94.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 95.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 95.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 95.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 95.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 95.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 95.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 95.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 95.7,
+   "score": 0.4776,
+   "boxes": [
+    {
+     "kind": "possible weapon",
+     "box": [
+      0.5486,
+      0.7016,
+      0.5887,
+      0.7891
+     ],
+     "score": 0.47759780287742615
+    }
+   ]
+  },
+  {
+   "seconds": 95.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 95.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 96.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 96.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 96.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 96.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 96.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 96.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 96.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 96.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 96.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 96.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 97.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 97.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 97.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 97.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 97.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 97.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 97.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 97.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 97.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 97.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 98.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 98.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 98.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 98.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 98.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 98.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 98.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 98.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 98.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 98.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 99.0,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 99.1,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 99.2,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 99.3,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 99.4,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 99.5,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 99.6,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 99.7,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 99.8,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 99.9,
+   "score": 0.0,
+   "boxes": []
+  },
+  {
+   "seconds": 100.0,
+   "score": 0.0,
+   "boxes": []
+  }
+ ],
+ "samples_with_box": 238,
+ "candidates": [
+  {
+   "clock": 1.3,
+   "score": 0.4814
+  },
+  {
+   "clock": 4.0,
+   "score": 0.3328
+  },
+  {
+   "clock": 6.6,
+   "score": 0.3936
+  },
+  {
+   "clock": 7.0,
+   "score": 0.3071
+  },
+  {
+   "clock": 10.9,
+   "score": 0.3392
+  },
+  {
+   "clock": 12.8,
+   "score": 0.5129
+  },
+  {
+   "clock": 14.0,
+   "score": 0.5208
+  },
+  {
+   "clock": 15.0,
+   "score": 0.3696
+  },
+  {
+   "clock": 15.4,
+   "score": 0.3996
+  },
+  {
+   "clock": 16.9,
+   "score": 0.3238
+  },
+  {
+   "clock": 31.4,
+   "score": 0.3992
+  },
+  {
+   "clock": 32.1,
+   "score": 0.3216
+  },
+  {
+   "clock": 33.5,
+   "score": 0.346
+  },
+  {
+   "clock": 34.6,
+   "score": 0.3841
+  },
+  {
+   "clock": 36.1,
+   "score": 0.3411
+  },
+  {
+   "clock": 36.6,
+   "score": 0.3233
+  },
+  {
+   "clock": 37.9,
+   "score": 0.3853
+  },
+  {
+   "clock": 39.0,
+   "score": 0.4697
+  },
+  {
+   "clock": 39.5,
+   "score": 0.3636
+  },
+  {
+   "clock": 40.2,
+   "score": 0.4344
+  },
+  {
+   "clock": 41.1,
+   "score": 0.5824
+  },
+  {
+   "clock": 41.7,
+   "score": 0.3087
+  },
+  {
+   "clock": 42.3,
+   "score": 0.5897
+  },
+  {
+   "clock": 44.2,
+   "score": 0.3972
+  },
+  {
+   "clock": 45.2,
+   "score": 0.6213
+  },
+  {
+   "clock": 47.3,
+   "score": 0.3611
+  },
+  {
+   "clock": 48.2,
+   "score": 0.3389
+  },
+  {
+   "clock": 50.4,
+   "score": 0.3406
+  },
+  {
+   "clock": 51.2,
+   "score": 0.3242
+  },
+  {
+   "clock": 53.0,
+   "score": 0.3079
+  },
+  {
+   "clock": 53.7,
+   "score": 0.301
+  },
+  {
+   "clock": 55.4,
+   "score": 0.3241
+  },
+  {
+   "clock": 56.0,
+   "score": 0.3707
+  },
+  {
+   "clock": 57.4,
+   "score": 0.5444
+  },
+  {
+   "clock": 59.3,
+   "score": 0.3071
+  },
+  {
+   "clock": 63.4,
+   "score": 0.5458
+  },
+  {
+   "clock": 64.2,
+   "score": 0.3346
+  },
+  {
+   "clock": 65.7,
+   "score": 0.332
+  },
+  {
+   "clock": 67.7,
+   "score": 0.3458
+  },
+  {
+   "clock": 68.7,
+   "score": 0.3441
+  },
+  {
+   "clock": 70.1,
+   "score": 0.4674
+  },
+  {
+   "clock": 80.3,
+   "score": 0.3043
+  },
+  {
+   "clock": 80.7,
+   "score": 0.4547
+  },
+  {
+   "clock": 83.0,
+   "score": 0.3482
+  }
+ ],
+ "peak_score": 0.6426986455917358,
+ "rule": "candidate = boxes in 2 consecutive samples (one per episode); boxes only, never an alarm"
+}

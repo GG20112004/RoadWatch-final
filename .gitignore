@@ -1,0 +1,168 @@
+# RoadWatch — private repository. Code, tests, docs and manifests only.
+# Data, footage, model weights and local stores stay on this machine (see DATA_SOURCES.md and artifacts/MODELS.md).
+
+# --- Requested exclusions --------------------------------------------------
+data/external/
+data/training/videos/
+storage/
+artifacts/*
+!artifacts/MODELS.md
+backups/
+work/**/review*
+work/**/sheets/
+work/security-demo-tampered/
+test-temp/
+**/test-temp/
+*.db
+*.sqlite3
+*.sqlite3-*
+.env
+.env.*
+!.env.example
+
+# Stream and credential files (stream URLs may contain usernames/passwords)
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*
+*secret*
+!**/test_*secret*.py
+*.token
+streams*.json
+cameras*.json
+camera_streams*
+rtsp*.txt
+.streamlit/secrets.toml
+
+# --- Datasets and footage (third-party licences; not redistributed) ---------
+data/source/
+data/guided-uploads/
+data/road_demo/sources/
+data/road_demo/clips/
+data/evaluation/*.mp4
+data/evaluation/*.avi
+data/evaluation/*.part
+data/evaluation/ota-positive-sources/
+data/evaluation/umn-sources/
+data/detrac/
+data/detrac-expanded/
+data/detrac-holdout/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.m4v
+*.webm
+*.wav
+# Demo pack clips ARE tracked (Gowri, 25 Oct 2026; private repo only; non-commercial dataset footage — do not
+# redistribute). Exception applies to DEMO_VIDEOS only; every other video stays ignored.
+!DEMO_VIDEOS/**/*.mp4
+!DEMO_VIDEOS/**/*.avi
+
+# Dataset frames, archives and YOLO label files (third-party content); JSON/CSV manifests stay
+data/**/*.jpg
+data/**/*.jpeg
+data/**/*.png
+data/**/*.zip
+data/**/*.cache
+data/**/*.txt
+# Research by-products: frames/review sheets of dataset footage, dataset inventories and fingerprints,
+# regenerable observation caches and a vendored library. Scripts, reports and small results stay.
+work/**/*.jpg
+work/**/*.jpeg
+work/**/*.png
+work/**/*.gif
+work/**/*.zip
+work/tad_review/
+work/dataset_research_*/
+work/dataset_acquisition_*/
+work/road-source-probe/
+work/demo_rules/observations/
+work/demo_rules/replays/
+work/**/*fingerprints*.json
+work/**/*inventory*.json
+work/tad_accident/scene_signatures.json
+work/teammate-model-check/tfjs-*.cjs
+
+# --- Upstream snapshots (other people's code, weights and test videos) ------
+third_party/*
+!third_party/README.md
+!third_party/source-manifest.json
+# Copy of an upstream README containing its author's contact e-mail addresses
+docs/upstream-readme.md
+
+# --- Model weights anywhere --------------------------------------------------
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.safetensors
+*.engine
+*.tflite
+*.bin
+
+# --- Environments, caches, build output -------------------------------------
+.venv/
+.venv-hads/
+.uv-cache/
+.pip-cache/
+.hf-cache/
+.npm-cache/
+.ultralytics/
+__pycache__/
+*.pyc
+node_modules/
+blockchain/build/
+blockchain/cache/
+blockchain/artifacts/
+blockchain/typechain-types/
+# tools/video-runtime/ (bundled ffmpeg, 84 MB) IS tracked since 29 Oct 2026: Demo mode needs it to prepare playback copies.
+work/detrac-probe/
+
+# --- Added 29 Oct 2026 before pushing the teammate version (logins, secrets, access logs) ---
+storage_teammate_original/
+**/auth.json
+*.env
+*.bak-*
+**/access_log*
+**/*access-log*.csv
+*mfa-qr*.png
+*.kdbx
+id_rsa*
+id_ed25519*
+
+# --- Derived demo files that Demo mode needs (29 Oct 2026): an EXPLICIT list only. Everything else in storage/
+# (auth.json, access log, MFA secrets, databases, uploads, evidence) stays ignored.
+!storage/
+storage/*
+!storage/dashboard_demo_previews/
+storage/dashboard_demo_previews/*
+!storage/dashboard_demo_previews/27d50eaf457f034ffb46a6f0573a3541efbeb7e4594912d9dcfea39c3a07699f-weapon-boxes.json
+!storage/dashboard_demo_previews/27d50eaf457f034ffb46a6f0573a3541efbeb7e4594912d9dcfea39c3a07699f-weapon-boxes.mp4
+!storage/dashboard_demo_previews/89fbc9f6f4d20ed69b2408854ce2dba2e9fc27cfadcf292c397992dbaee933c8-weapon-boxes.json
+!storage/dashboard_demo_previews/89fbc9f6f4d20ed69b2408854ce2dba2e9fc27cfadcf292c397992dbaee933c8-weapon-boxes.mp4
+!storage/dashboard_demo_previews/b093b6a3b46539df7ce4308cab21c7b1a9cb23a7c2313cf07490b11e8230a0ed-weapon-boxes.json
+!storage/dashboard_demo_previews/b093b6a3b46539df7ce4308cab21c7b1a9cb23a7c2313cf07490b11e8230a0ed-weapon-boxes.mp4
+!storage/dashboard_demo_previews/cfe26088f620a44f437f9712ec66b96f26532788ccfde55a2cf00e71dc54591b-weapon-boxes.json
+!storage/dashboard_demo_previews/cfe26088f620a44f437f9712ec66b96f26532788ccfde55a2cf00e71dc54591b-weapon-boxes.mp4
+!storage/dashboard_demo_previews/eaa2fb25c437c3d5cb3538dafae0101f9f544b2ac35f7e729fc813dc329b47f8-weapon-boxes.json
+!storage/dashboard_demo_previews/eaa2fb25c437c3d5cb3538dafae0101f9f544b2ac35f7e729fc813dc329b47f8-weapon-boxes.mp4
+!storage/dashboard_demo_previews/karachi-weapon-boxes.json
+!storage/dashboard_demo_previews/karachi-weapon-boxes.mp4
+!storage/integration/
+storage/integration/*
+!storage/integration/road-video-check/
+storage/integration/road-video-check/*
+!storage/integration/road-video-check/20261021T155146573231Z/
+storage/integration/road-video-check/20261021T155146573231Z/*
+!storage/integration/road-video-check/20261021T155146573231Z/report.json
+!storage/integration/road-video-check/20261021T155152697188Z/
+storage/integration/road-video-check/20261021T155152697188Z/*
+!storage/integration/road-video-check/20261021T155152697188Z/report.json
+!storage/integration/road-video-check/20261021T155308551311Z/
+storage/integration/road-video-check/20261021T155308551311Z/*
+!storage/integration/road-video-check/20261021T155308551311Z/report.json
+!storage/integration/road-video-check/20261021T155312605978Z/
+storage/integration/road-video-check/20261021T155312605978Z/*
+!storage/integration/road-video-check/20261021T155312605978Z/report.json

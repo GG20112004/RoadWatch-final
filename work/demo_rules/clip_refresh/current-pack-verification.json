@@ -1,0 +1,69 @@
+{
+  "clips": [
+    {
+      "id": "fight-incident",
+      "source_sha256": "76dcf5fe0df936cc4d5fd971cdaef04a89299872d02d8e4ada6dec66b8bc0fda",
+      "alarm_seconds": [
+        12.5
+      ],
+      "verification": "Earlier full inference retained; source/trace/rule SHA reverified unchanged"
+    },
+    {
+      "id": "fight-normal",
+      "source_sha256": "e0f3398e7d8ad8067d6071c67a834d246e7da87ee10ebc43d624369d1d621aa8",
+      "alarm_seconds": [],
+      "verification": "Earlier full inference retained; source/trace/rule SHA reverified unchanged"
+    },
+    {
+      "id": "restricted_zone-incident",
+      "source_sha256": "e2ab80c9933ebe059e0b4ffff80f87c4e42b78788daa16da88f6d156eea23d4a",
+      "alarm_seconds": [
+        29.8,
+        32.6,
+        34.8,
+        37.4,
+        38.4,
+        40.8,
+        49.8
+      ],
+      "verification": "Earlier full inference retained; source/trace/rule SHA reverified unchanged"
+    },
+    {
+      "id": "restricted_zone-normal",
+      "source_sha256": "fbfc7f1d22ba01fd79ffa5b38f4bc357d658412771e92dafaf8d14c51b750b73",
+      "alarm_seconds": [],
+      "verification": "Earlier full inference retained; source/trace/rule SHA reverified unchanged"
+    },
+    {
+      "id": "fall-incident",
+      "source_sha256": "db2caf1e222ded17c1b80a69342125c01ffcfd96ead3f790dc8959af75399587",
+      "alarm_seconds": [
+        17.2
+      ],
+      "verification": "Earlier full inference retained; source/trace/rule SHA reverified unchanged"
+    },
+    {
+      "id": "fall-normal",
+      "source_sha256": "fb45cb7b714fb17d8a8da3b51d4275a9712f428699d178899a4189d6d2852681",
+      "alarm_seconds": [],
+      "verification": "Earlier full inference retained; source/trace/rule SHA reverified unchanged"
+    },
+    {
+      "id": "crowd_risk-incident",
+      "source_sha256": "ec45bf49e37287072891134a95b88db7862d64886271371c5f5e45f830eaed52",
+      "alarm_seconds": [
+        11.6,
+        36.0
+      ],
+      "verification": "Fresh inference on exact copied replacement"
+    },
+    {
+      "id": "crowd_risk-normal",
+      "source_sha256": "ab0d2fc03bce5e112abe9a173de7a2d70b39875c0af3eca49d6160c6e317e495",
+      "alarm_seconds": [],
+      "verification": "Fresh inference on exact copied replacement"
+    }
+  ],
+  "all_match": true,
+  "frozen_test_scoring": false
+}

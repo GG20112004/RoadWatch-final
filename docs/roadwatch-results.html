@@ -1,0 +1,190 @@
+<title>RoadWatch Detection Results</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column of report sections; wide tables scroll in their own frame. Road-sign condensed display, Plex body, Plex Mono for counts. */
+:root {
+  --bg: #f6f7f8; --surface: #ffffff; --fg: #1d232a; --muted: #5a6470; --line: #d9dee3;
+  --accent: #b97a00;           /* road-marking amber */
+  --ok: #1f7a4a; --ok-bg: #e3f3ea;
+  --warn: #8a5a00; --warn-bg: #fbf0d6;
+  --bad: #a3322b; --bad-bg: #f8e3e1;
+  --exp: #4b5563; --exp-bg: #eceef1;
+  --display: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #14181d; --surface: #1b2027; --fg: #e5e9ee; --muted: #9aa5b1; --line: #2e3640;
+  --accent: #e6a82a; --ok: #6fd39c; --ok-bg: #173226; --warn: #f0c060; --warn-bg: #3a2e12;
+  --bad: #f08a80; --bad-bg: #3a1c1a; --exp: #b8c0ca; --exp-bg: #262c34; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #14181d; --surface: #1b2027; --fg: #e5e9ee; --muted: #9aa5b1; --line: #2e3640;
+  --accent: #e6a82a; --ok: #6fd39c; --ok-bg: #173226; --warn: #f0c060; --warn-bg: #3a2e12;
+  --bad: #f08a80; --bad-bg: #3a1c1a; --exp: #b8c0ca; --exp-bg: #262c34; color-scheme: dark }
+
+body { background: var(--bg); color: var(--fg); font: 15px/1.6 var(--body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 32px 64px; }
+main { max-width: 920px; margin: 0 auto; display: grid; gap: 40px; }
+section { display: grid; gap: 14px; min-width: 0; }
+h1, h2 { font-family: var(--display); font-weight: 700; letter-spacing: .01em; text-wrap: balance; margin: 0; line-height: 1.1; }
+h1 { font-size: clamp(2.2rem, 5vw, 3.1rem); }
+h2 { font-size: 1.7rem; padding-top: 10px; border-top: 3px solid var(--accent); }
+h3 { font-size: 1rem; margin: 6px 0 0; }
+p, li { max-width: 68ch; margin: 0; }
+ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+.eyebrow { font: 600 .75rem var(--body); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.lede { font-size: 1.05rem; color: var(--muted); }
+.meta { font: .8rem var(--mono); color: var(--muted); }
+.verdicts { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.verdict { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 14px 16px; display: grid; gap: 6px; align-content: start; min-width: 0; }
+.verdict .big { font: 600 1.9rem/1 var(--display); }
+.verdict p { font-size: .9rem; color: var(--muted); }
+.chip { justify-self: start; font: 600 .72rem var(--body); letter-spacing: .06em; text-transform: uppercase; padding: 3px 8px; border-radius: 3px; }
+.ok { color: var(--ok); background: var(--ok-bg); } .warn { color: var(--warn); background: var(--warn-bg); }
+.bad { color: var(--bad); background: var(--bad-bg); } .exp { color: var(--exp); background: var(--exp-bg); }
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: .86rem; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font: 600 .72rem var(--body); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+td.n { font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+tr.current td { background: color-mix(in srgb, var(--accent) 9%, transparent); }
+.note { font-size: .85rem; color: var(--muted); }
+.callout { background: var(--surface); border-left: 4px solid var(--accent); padding: 12px 16px; border-radius: 0 6px 6px 0; }
+code { font: .85em var(--mono); }
+</style>
+
+<main>
+<header style="display:grid;gap:10px">
+  <div class="eyebrow">RoadWatch · final results · 21 October 2026</div>
+  <h1>RoadWatch Detection Results</h1>
+  <p class="lede">What was measured, how the data was reviewed, and how each detector did on held-out test clips that were frozen before training. Every number below comes from a saved result file; nothing is rounded up.</p>
+  <p class="meta">Target: precision, recall and F1 all ≥ 90% · floor: all ≥ 80% · scores are per clip (2 s fight windows, 2 s accident windows with 4 s of past video)</p>
+</header>
+
+<section>
+  <h2>Summary</h2>
+  <div class="verdicts">
+    <div class="verdict">
+      <span class="chip warn">Below 90% target</span>
+      <h3>Fight</h3>
+      <div class="big">F1 93.0%</div>
+      <p>Precision 100% and F1 93% are above 90%; recall is 87.0%, so not all three metrics reach the target. Above the 80% floor. The fight test has been scored <strong>3 times</strong>.</p>
+    </div>
+    <div class="verdict">
+      <span class="chip bad">Below 80% floor</span>
+      <h3>Accident</h3>
+      <div class="big">F1 79.7% / 81.3%</div>
+      <p>Traffic-camera test / street test. Close to the floor but below it: traffic precision 73.1%, street recall 74.3%. Scored 6 and 4 times.</p>
+    </div>
+    <div class="verdict">
+      <span class="chip exp">Experimental</span>
+      <h3>Stampede, mugging and the rest</h3>
+      <div class="big">Not measured</div>
+      <p>Stampede is an uncalibrated crowd index with no real crush footage to test on. Mugging has no classifier. Falls, stopped vehicles, wrong-way and restricted zones are rules without a frozen test.</p>
+    </div>
+  </div>
+  <p class="callout">Live alarms in the dashboard still come from the third-party accident and fight models, which have never been scored on a frozen test. The models below are offline candidates; switching live alarms to them has not been done.</p>
+</section>
+
+<section>
+  <h2>How the data was reviewed</h2>
+  <ul>
+    <li><strong>Every label is a visual review.</strong> Claude (an AI assistant) looked at timed contact sheets of each video, then 2-second window strips or zoomed crops for every clip used. Only clearly visible events were kept; anything indoor, edited, blurred, too small or ambiguous was excluded. This is one AI reviewer, not a human-adjudicated benchmark.</li>
+    <li><strong>Recordings, not clips, are the unit.</strong> Clips from the same recording or the same fixed camera were grouped using frame fingerprints plus the reviewer's notes. A group sits wholly in training, validation or test.</li>
+    <li><strong>Tests were frozen before training</strong> and stored with a SHA-256 record that the scorer checks. Footage already used during development, and anything that shares frames with test footage, was kept out of the tests.</li>
+    <li><strong>Model choice used validation only.</strong> The training epoch was always the one with the lowest validation loss. The accident threshold (0.70) and one fight threshold (0.60) were chosen by best validation F1, never below 0.50. Rules were written in the work log before each run.</li>
+    <li><strong>One score per candidate.</strong> The scorer refuses to rescore a test for the same model and threshold. Different candidates did score the same test, which is counted below.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Frozen tests and every score</h2>
+  <p class="note">Highlighted rows are the current candidates. P = precision (alarms that were real), R = recall (real events caught). Counts are TP / FP / TN / FN.</p>
+
+  <h3>Fight test · 59 clips (23 fight, 36 calm) from 14 UCF-Crime street recordings · scored 3 times</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Model</th><th>Threshold</th><th>TP/FP/TN/FN</th><th>P</th><th>R</th><th>F1</th></tr>
+    <tr><td>R(2+1)D 2 s, SCFD + reviewed UCF</td><td class="n">0.50</td><td class="n">21/6/30/2</td><td class="n">77.8%</td><td class="n">91.3%</td><td class="n">84.0%</td></tr>
+    <tr class="current"><td>+ street negatives (current)</td><td class="n">0.50</td><td class="n">20/0/36/3</td><td class="n">100.0%</td><td class="n">87.0%</td><td class="n">93.0%</td></tr>
+    <tr><td>+ 41 reviewed SCVD street-fight windows</td><td class="n">0.60</td><td class="n">16/1/35/7</td><td class="n">94.1%</td><td class="n">69.6%</td><td class="n">80.0%</td></tr>
+  </table></div>
+  <p class="note">The third model was not kept: on a common validation set the current model had lower validation loss. That comparison was run after the third model's test score was known; the log records this.</p>
+
+  <h3>Traffic-camera accident test · 187 clips (56 accident, 131 normal) from 39 TAD recordings · scored 6 times</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Model</th><th>Threshold</th><th>TP/FP/TN/FN</th><th>P</th><th>R</th><th>F1</th></tr>
+    <tr><td>R(2+1)D 2 s, TAD only</td><td class="n">0.50</td><td class="n">44/21/110/12</td><td class="n">67.7%</td><td class="n">78.6%</td><td class="n">72.7%</td></tr>
+    <tr><td>4 s context, TAD only</td><td class="n">0.50</td><td class="n">48/14/117/8</td><td class="n">77.4%</td><td class="n">85.7%</td><td class="n">81.4%</td></tr>
+    <tr><td>4 s + street negatives (trained on street-test clips)</td><td class="n">0.50</td><td class="n">53/28/103/3</td><td class="n">65.4%</td><td class="n">94.6%</td><td class="n">77.4%</td></tr>
+    <tr><td>v2, street test held out</td><td class="n">0.50</td><td class="n">50/18/113/6</td><td class="n">73.5%</td><td class="n">89.3%</td><td class="n">80.6%</td></tr>
+    <tr><td>v3, + 50 second-pass street crashes</td><td class="n">0.50</td><td class="n">51/27/104/5</td><td class="n">65.4%</td><td class="n">91.1%</td><td class="n">76.1%</td></tr>
+    <tr class="current"><td>v3 (current)</td><td class="n">0.70</td><td class="n">49/18/113/7</td><td class="n">73.1%</td><td class="n">87.5%</td><td class="n">79.7%</td></tr>
+  </table></div>
+
+  <h3>Street accident test · 134 clips (35 accident, 99 normal) from 32 street recordings · scored 4 times</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Model</th><th>Threshold</th><th>TP/FP/TN/FN</th><th>P</th><th>R</th><th>F1</th></tr>
+    <tr><td>4 s, TAD only (baseline)</td><td class="n">0.50</td><td class="n">23/58/41/12</td><td class="n">28.4%</td><td class="n">65.7%</td><td class="n">39.7%</td></tr>
+    <tr><td>v2, street test held out</td><td class="n">0.50</td><td class="n">14/7/92/21</td><td class="n">66.7%</td><td class="n">40.0%</td><td class="n">50.0%</td></tr>
+    <tr><td>v3, + 50 second-pass street crashes</td><td class="n">0.50</td><td class="n">30/5/94/5</td><td class="n">85.7%</td><td class="n">85.7%</td><td class="n">85.7%</td></tr>
+    <tr class="current"><td>v3 (current)</td><td class="n">0.70</td><td class="n">26/3/96/9</td><td class="n">89.7%</td><td class="n">74.3%</td><td class="n">81.3%</td></tr>
+  </table></div>
+  <p class="note">Repeated scoring of one test across several candidates makes the best-looking result slightly optimistic, even though no single choice was made on the test.</p>
+</section>
+
+<section>
+  <h2>Error patterns</h2>
+  <ul>
+    <li><strong>Fight misses</strong> come from long UCF assault recordings where the violence is brief or partly hidden: the current model misses one window each in Assault005, Assault018 and Assault036. The SCVD-trained variant missed six windows of Assault005, a scene unlike the short web clips it added.</li>
+    <li><strong>Accident false alarms on traffic cameras</strong> fall on normal highway clips and on the seconds just before a crash, which look like the crash itself. A stricter threshold (0.70) cut them from 27 to 18 at the cost of 2 more misses.</li>
+    <li><strong>Accident misses</strong> are mostly static aftermath shots (a crashed car already stopped, no impact on screen) and one street junction video.</li>
+    <li><strong>Training only on traffic cameras fails on streets.</strong> The TAD-only model flagged 58 of 99 normal street clips. Adding reviewed street scenes as negatives brought that to 3.</li>
+    <li><strong>The live third-party models are weak.</strong> On 247 reviewed TAD validation clips the deployed accident model alarmed on 1 of 160 accidents. It also mistakes groups of pedestrians for crashes; requiring a vehicle in the accident box removed those false alarms in testing, but this was not switched on.</li>
+    <li><strong>Development replay (16 street clips, not an accuracy test):</strong> after analysing original files instead of re-encoded copies, 2 of 8 incident clips are confirmed in the right category; the wrong-way car confirms at 15.728 s.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Data used</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Source</th><th>Reviewed</th><th>Kept and how used</th></tr>
+    <tr><td>TAD traffic cameras</td><td class="n">404 videos</td><td>236 accident, 117 normal, 51 excluded; 187-clip frozen traffic test from 39 recordings; rest train/val</td></tr>
+    <tr><td>ACCIDENT benchmark + TU-DAT (new)</td><td class="n">212 videos, then 69 zoomed</td><td>30 + 50 clear crashes kept for train/val and the street test; 132 excluded</td></tr>
+    <tr><td>UCF-Crime normal street (extra2)</td><td class="n">200 videos</td><td>123 calm street scenes kept; 3 dropped for sharing frames with the fight test</td></tr>
+    <tr><td>Street accident test (frozen)</td><td class="n">32 recordings</td><td>134 clips: 35 accident, 99 normal; no frame links to any other data</td></tr>
+    <tr><td>UCF-Crime fights (reviewed)</td><td class="n">432 windows, 110 videos</td><td>Train 115 fight / 171 calm, val 27 / 23; frozen fight test 59 clips from 14 recordings</td></tr>
+    <tr><td>SCFD</td><td class="n">300 clips</td><td>Fight train/val only (training-exposed elsewhere, never tested on)</td></tr>
+    <tr><td>Extra3: UCF Robbery + SCVD (new)</td><td class="n">180 accepted of 500</td><td>41 street-fight + 13 calm windows (third fight model only); UCF Robbery was almost all indoor</td></tr>
+    <tr><td>Current accident training set</td><td class="n">1,965 clips</td><td>Train 553 accident / 1,066 normal, val 181 / 165</td></tr>
+    <tr><td>Current fight training set</td><td class="n">1,162 clips</td><td>Train 229 fight / 765 calm, val 59 / 109</td></tr>
+  </table></div>
+
+  <h3>Codex's final data status</h3>
+  <p>Codex acquired and screened data only; it assigned no labels, splits or scores. From <code>CODEX_WORKLOG.md</code> and <code>DATA_APPENDIX.md</code>:</p>
+  <ul>
+    <li>Extra3: 500 videos downloaded (143 UCF Robbery, 357 SCVD); 180 passed duplicate screening and 320 were withheld.</li>
+    <li>Street pedestrian candidates: 10 MOT/TUD videos, 5 accepted for review, 5 withheld.</li>
+    <li>Normal-traffic controls ("negatives2", still partly in progress): 16 videos downloaded (UHD static traffic 3, Lisbon 8, Thika highway 2, MEVA 2, MOT15 1); 10 accepted for review, 6 withheld. Not reviewed or used in any model here.</li>
+    <li>Other acquired sets with no model-training role: road falls (4 videos), OTA traffic events (239 frames), UCSD crowd archives, Street Scene frames, BEHAVE, MOT20 crowd clips. CADP footage could not be downloaded (link returned 404).</li>
+    <li>Not available: RWF-2000 and NTU CCTV-Fights need author access requests; AI City access is unanswered.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Limits against the 90% target</h2>
+  <ul>
+    <li>No detector meets all three metrics at 90%. Fight comes closest (precision and F1 above 90%, recall 87%).</li>
+    <li>The tests are small: 59 fight clips and 134 to 187 accident clips. One fight clip moves a percentage by about 1.7 points.</li>
+    <li>Each test was scored several times across candidates (fight 3, traffic accident 6, street accident 4).</li>
+    <li>The fight test is UCF-Crime street footage and the accident tests are traffic cameras and city streets; other cameras, weather and night conditions are not covered well.</li>
+    <li>Stampede and mugging are experimental: no real crowd-crush footage exists to test on, and there is no mugging classifier. The crowd index is not a probability.</li>
+    <li>Falls, stopped vehicles, wrong-way and restricted zones have no frozen accuracy test.</li>
+    <li>Footage rights for several sources (UCF-Crime mirror, SCFD, TAD) are not independently established; publisher terms are kept with each download.</li>
+    <li>All scores are per short clip, not per incident or per hour of video; real-world false-alarm rates are unknown.</li>
+  </ul>
+  <p class="meta">Evidence: artifacts/models/training/video_runs/*/test-*.json · CLAUDE_WORKLOG.md · CLAUDE_HANDOFF.md §11 · work/tad_review/DATA_APPENDIX.md · 262 software tests pass</p>
+</section>
+</main>

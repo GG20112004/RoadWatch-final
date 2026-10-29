@@ -1,0 +1,28 @@
+{
+  "repository": "https://github.com/NgMQuang/Lightweight-YOLO-based-real-time-violence-detection-on-CPU",
+  "release": "https://github.com/NgMQuang/Lightweight-YOLO-based-real-time-violence-detection-on-CPU/releases/tag/v2",
+  "tag": "v2",
+  "files": [
+    {
+      "name": "violence_yolo.onnx",
+      "url": "https://github.com/NgMQuang/Lightweight-YOLO-based-real-time-violence-detection-on-CPU/releases/download/v2/violence_yolo.onnx",
+      "bytes": 38018598,
+      "sha256": "46deb81202325dd2094fea7a0b3fdfc6e23eaa27d90ab347d837c8d162b5f096",
+      "published_digest": "sha256:46deb81202325dd2094fea7a0b3fdfc6e23eaa27d90ab347d837c8d162b5f096"
+    },
+    {
+      "name": "temporal_classifier.onnx",
+      "url": "https://github.com/NgMQuang/Lightweight-YOLO-based-real-time-violence-detection-on-CPU/releases/download/v2/temporal_classifier.onnx",
+      "bytes": 39840,
+      "sha256": "933c7163415cc8cf5fe763009f90b2e8aa1d42b010cec469918441f1e949143b",
+      "published_digest": "sha256:933c7163415cc8cf5fe763009f90b2e8aa1d42b010cec469918441f1e949143b"
+    },
+    {
+      "name": "temporal_classifier.onnx.data",
+      "url": "https://github.com/NgMQuang/Lightweight-YOLO-based-real-time-violence-detection-on-CPU/releases/download/v2/temporal_classifier.onnx.data",
+      "bytes": 1552128,
+      "sha256": "ddbfe114e58b327ed6d0b2266e59696544feecd8bd6a30cf3ac69c6e5c809e52",
+      "published_digest": "sha256:ddbfe114e58b327ed6d0b2266e59696544feecd8bd6a30cf3ac69c6e5c809e52"
+    }
+  ]
+}

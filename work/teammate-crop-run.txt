@@ -1,0 +1,11 @@
+Paired crop check: walking-full
+  walking-full: 50 paired observations, source 5.9s
+  walking-full: 100 paired observations, source 11.9s
+{"interval_id": "walking-full", "variant": "full-frame", "scored_person_windows": 0, "maximum_reliable_pose_run": 23, "maximum_class_scores": {"normal": null, "fighting": null, "fall": null}, "top_class_window_counts": {}, "candidate_counts": {"fight": 0, "fall": 0}}
+{"interval_id": "walking-full", "variant": "person-crops", "scored_person_windows": 50, "maximum_reliable_pose_run": 30, "maximum_class_scores": {"normal": 0.36323362588882446, "fighting": 0.45427802205085754, "fall": 0.1833505630493164}, "top_class_window_counts": {"fighting": 50}, "candidate_counts": {"fight": 0, "fall": 0}}
+Paired crop check: restaurant-205.5-216
+  restaurant-205.5-216: 50 paired observations, source 210.4s
+  restaurant-205.5-216: 100 paired observations, source 215.4s
+{"interval_id": "restaurant-205.5-216", "variant": "full-frame", "scored_person_windows": 80, "maximum_reliable_pose_run": 30, "maximum_class_scores": {"normal": 0.36226850748062134, "fighting": 0.4608529210090637, "fall": 0.1813141405582428}, "top_class_window_counts": {"fighting": 80}, "candidate_counts": {"fight": 0, "fall": 0}}
+{"interval_id": "restaurant-205.5-216", "variant": "person-crops", "scored_person_windows": 98, "maximum_reliable_pose_run": 30, "maximum_class_scores": {"normal": 0.36283525824546814, "fighting": 0.458863765001297, "fall": 0.18353353440761566}, "top_class_window_counts": {"fighting": 98}, "candidate_counts": {"fight": 0, "fall": 0}}
+Saved offline crop comparison: C:\Users\Shree Gowri\Documents\Codex\2026-10-01\hospital-surveillance-prototype-solo-project-target\outputs\road-surveillance\storage\teammate_evaluation\crop-comparison.json

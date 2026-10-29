@@ -1,0 +1,30 @@
+# Labelled dataset alternatives — October 11, 2026
+
+The WTS annotation request is still pending according to the user. We can pursue another labelled dataset without waiting. This review checked publisher/research-project pages and advertised download routes; no full video archive was downloaded, label quality audited or training started during this review.
+
+## Recommended starting point: fixed-camera accident footage
+
+**TAD-Benchmark, UnicomAI:** [publisher repository](https://github.com/UnicomAI/UnicomBenchmark/tree/main/TADBench), [advertised Google Drive archive](https://drive.google.com/file/d/14GNlNcWLzN-sbzvmrMuSbAg_rZZ5yd26/view).
+
+This is a traffic-accident benchmark from video surveillance, with positive and negative videos. It fits the fixed roadside-camera task better than primarily dashcam datasets. The source README has inconsistent counts (its listed positive/negative totals do not match its total), so do not quote an exact sample count until inspecting the archive. The [NVIDIA download guide](https://huggingface.co/datasets/nvidia/PhysicalAI-Traffic-Anomaly-Reasoning/blob/main/DOWNLOADING.md) lists a roughly 4.5 GB zip and train/test/class folders. Web access confirmed the Drive file exists; payload download and the actual annotations/splits have not been verified. The exact temporal/bounding-box annotation availability must be inspected before selecting the training objective.
+
+Next concrete work: retrieve/archive-check this dataset, inventory original recordings/classes/splits, audit a few positives and negatives, then prepare an accident pilot. Whole positive clips must not automatically give every window an accident label. Our existing temporal trainer requires explicit window labels; either supply/review timestamps or add a deliberate weakly supervised multiple-instance objective.
+
+## Larger alternatives
+
+| Dataset | Scale and labels | Fit and limits |
+| --- | --- | --- |
+| [UCF-Crime, UCF publisher](https://www.crcv.ucf.edu/research/real-world-anomaly-detection-in-surveillance-videos/) | 1,900 long surveillance videos; normal footage and 13 anomaly categories including road accidents, fighting and robbery. Publisher provides splits and temporal annotations for test videos. | Broad incident coverage. Training labels are principally video-level; these are not precise positive labels for every frame/window. Full archive is about 96 GB according to NVIDIA's download guide. Start with selected categories/recordings. Preserve the published test split for evaluation; never train on test timestamps. |
+| [DoTA, authors' repository](https://github.com/MoonBlvd/Detection-of-Traffic-Anomaly) and [paper](https://arxiv.org/abs/2004.03044) | 4,677 driving clips with temporal, spatial and categorical anomaly annotations. Official pre-extracted frame archive is about 55 GB, also available in split archives. | Strong traffic annotation detail, but driving/dashcam views differ from stationary roadside cameras. Useful for additional accident research, not a complete source for fights, falls or stampede outcomes. |
+| [RWF-2000, authors' repository](https://github.com/mchengny/RWF2000-Video-Database-for-Violence-Detection) | 2,000 short surveillance clips labelled violent/nonviolent. | Useful fight data; the author repository currently says video downloads were removed for privacy. A [Zenodo record](https://zenodo.org/records/15687512) lists 9.4 GB of archive parts and attributes collection to Ming Cheng; uploader/redistribution provenance was not independently established. Do not describe it as an author-verified direct download. The existing upstream fight detector was trained/evaluated on RWF-2000, so performance on this dataset may overlap its training data and cannot automatically be called independent validation. |
+| [ShanghaiTech crowd-counting, dataset repository](https://github.com/desenzhou/ShanghaiTechDataset) and [CVPR paper](https://people.eecs.berkeley.edu/~yima/psfile/Single-Image-Crowd-Counting.pdf) | Approximately 1,200 still images and 330,000 manually annotated heads. Repository advertises Dropbox/Baidu downloads. | Can support head-count/density estimation. Still-image count labels are not crowd-motion, stampede-event or calibrated probability labels. Dense crowd warning remains a separately validated count/motion/growth index. |
+
+## A newer large traffic annotation collection
+
+[NVIDIA Traffic Anomaly Reasoning (TAR)](https://huggingface.co/datasets/nvidia/PhysicalAI-Traffic-Anomaly-Reasoning) lists 3,670 training CCTV videos and 44,040 task annotations, with helpers to retrieve videos from eight upstream sources. Training annotations are **pseudo-labels** from a VLM pipeline, with supplementary human context for a subset. They are not 44,040 independently human-labelled videos. Test answers are redacted for server evaluation. Source-video downloads total about 150 GB and retain upstream terms. It is an option for later video-language reasoning, not a ready-made fully human-labelled replacement for our small supervised CNN–LSTM pilot.
+
+## Can we use unlabelled videos?
+
+Yes: self-supervised learning can adapt video features without incident labels. A normal-only anomaly model can also learn a baseline from footage curated as normal and score deviations. Neither process alone identifies accident/fight/fall categories or validates a stampede risk percentage. An unusual scene may be harmless, and incident footage can contaminate an assumed-normal baseline. Labelled independent evaluation is still necessary.
+
+For the current time constraint, start with labelled fixed-camera accident footage and fine-tune/evaluate a modest pilot using existing pretrained features. Scale only after ingestion, labels and original-recording split separation work. Preserve distinct training/validation/test recordings, class-wise precision/recall/F1 and false-alert measurements. Dataset size or a published score does not guarantee project accuracy. Wrong-way/stalled/restricted-zone rules and crowd-risk validation need their own task-matched labels; none of the above alone covers every requested feature.

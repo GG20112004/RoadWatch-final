@@ -1,0 +1,16 @@
+{
+  "name": "roadwatch-local-evidence-ledger",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "compile": "node scripts/compile.mjs",
+    "node": "node scripts/server.mjs",
+    "test": "node --test tests/ledger.test.mjs"
+  },
+  "devDependencies": {
+    "ethers": "6.17.0",
+    "hardhat": "3.18.1",
+    "solc": "0.8.37"
+  }
+}

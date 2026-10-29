@@ -1,0 +1,365 @@
+{
+ "reviewer": "Claude (2 s window strips, 5 frames each, 20 Oct 2026)",
+ "windows": {
+  "scvd_public_v3__n192_converted@0.00": {
+   "video": "scvd_public_v3__n192_converted",
+   "start": 0.0,
+   "verdict": "no_fight",
+   "note": "road, van arriving"
+  },
+  "scvd_public_v3__n192_converted@2.00": {
+   "video": "scvd_public_v3__n192_converted",
+   "start": 2.0,
+   "verdict": "no_fight",
+   "note": "road, van close"
+  },
+  "scvd_public_v3__t_n016_converted@0.00": {
+   "video": "scvd_public_v3__t_n016_converted",
+   "start": 0.0,
+   "verdict": "no_fight",
+   "note": "car park, people talking calmly"
+  },
+  "scvd_public_v3__t_n038_converted@0.00": {
+   "video": "scvd_public_v3__t_n038_converted",
+   "start": 0.0,
+   "verdict": "no_fight",
+   "note": "empty yard"
+  },
+  "scvd_public_v3__t_n038_converted@2.00": {
+   "video": "scvd_public_v3__t_n038_converted",
+   "start": 2.0,
+   "verdict": "no_fight",
+   "note": "empty yard"
+  },
+  "scvd_public_v3__v003_converted@0.00": {
+   "video": "scvd_public_v3__v003_converted",
+   "start": 0.0,
+   "verdict": "fight",
+   "note": "men brawling, one on ground"
+  },
+  "scvd_public_v3__v004_converted@0.00": {
+   "video": "scvd_public_v3__v004_converted",
+   "start": 0.0,
+   "verdict": "fight",
+   "note": "men beating a man on the ground"
+  },
+  "scvd_public_v3__v008_converted@1.90": {
+   "video": "scvd_public_v3__v008_converted",
+   "start": 1.9,
+   "verdict": "fight",
+   "note": "alley scuffle, punches"
+  },
+  "scvd_public_v3__v009_converted@0.00": {
+   "video": "scvd_public_v3__v009_converted",
+   "start": 0.0,
+   "verdict": "fight",
+   "note": "man attacked and knocked down"
+  },
+  "scvd_public_v3__v009_converted@2.00": {
+   "video": "scvd_public_v3__v009_converted",
+   "start": 2.0,
+   "verdict": "exclude",
+   "note": "aftermath, man lying, attacker walking away"
+  },
+  "scvd_public_v3__v009_converted@4.00": {
+   "video": "scvd_public_v3__v009_converted",
+   "start": 4.0,
+   "verdict": "exclude",
+   "note": "aftermath, man lying"
+  },
+  "scvd_public_v3__v030_converted@3.60": {
+   "video": "scvd_public_v3__v030_converted",
+   "start": 3.6,
+   "verdict": "fight",
+   "note": "street crowd fighting around van"
+  },
+  "scvd_public_v3__v030_converted@5.60": {
+   "video": "scvd_public_v3__v030_converted",
+   "start": 5.6,
+   "verdict": "fight",
+   "note": "crowd brawl at van"
+  },
+  "scvd_public_v3__v032_converted@2.30": {
+   "video": "scvd_public_v3__v032_converted",
+   "start": 2.3,
+   "verdict": "fight",
+   "note": "night street group fight"
+  },
+  "scvd_public_v3__v032_converted@4.30": {
+   "video": "scvd_public_v3__v032_converted",
+   "start": 4.3,
+   "verdict": "fight",
+   "note": "night street group fight"
+  },
+  "scvd_public_v3__v036_converted@2.00": {
+   "video": "scvd_public_v3__v036_converted",
+   "start": 2.0,
+   "verdict": "fight",
+   "note": "man kicking person on ground"
+  },
+  "scvd_public_v3__v036_converted@4.00": {
+   "video": "scvd_public_v3__v036_converted",
+   "start": 4.0,
+   "verdict": "fight",
+   "note": "man beating person on ground"
+  },
+  "scvd_public_v3__v036_converted@6.00": {
+   "video": "scvd_public_v3__v036_converted",
+   "start": 6.0,
+   "verdict": "fight",
+   "note": "attacker dragging/beating man on ground"
+  },
+  "scvd_public_v3__v036_converted@8.00": {
+   "video": "scvd_public_v3__v036_converted",
+   "start": 8.0,
+   "verdict": "fight",
+   "note": "attacker on man on ground"
+  },
+  "scvd_public_v3__v038_converted@1.90": {
+   "video": "scvd_public_v3__v038_converted",
+   "start": 1.9,
+   "verdict": "fight",
+   "note": "men beating man on ground"
+  },
+  "scvd_public_v3__v038_converted@3.90": {
+   "video": "scvd_public_v3__v038_converted",
+   "start": 3.9,
+   "verdict": "fight",
+   "note": "grappling on ground"
+  },
+  "scvd_public_v3__v038_converted@5.90": {
+   "video": "scvd_public_v3__v038_converted",
+   "start": 5.9,
+   "verdict": "fight",
+   "note": "man on ground being hit"
+  },
+  "scvd_public_v3__v038_converted@7.90": {
+   "video": "scvd_public_v3__v038_converted",
+   "start": 7.9,
+   "verdict": "fight",
+   "note": "grappling on ground"
+  },
+  "scvd_public_v3__v039_converted@7.00": {
+   "video": "scvd_public_v3__v039_converted",
+   "start": 7.0,
+   "verdict": "fight",
+   "note": "crowd fight, man knocked down"
+  },
+  "scvd_public_v3__v040_converted@0.00": {
+   "video": "scvd_public_v3__v040_converted",
+   "start": 0.0,
+   "verdict": "fight",
+   "note": "street brawl, man thrown"
+  },
+  "scvd_public_v3__v040_converted@2.00": {
+   "video": "scvd_public_v3__v040_converted",
+   "start": 2.0,
+   "verdict": "fight",
+   "note": "street brawl continuing"
+  },
+  "scvd_public_v3__v041_converted@6.90": {
+   "video": "scvd_public_v3__v041_converted",
+   "start": 6.9,
+   "verdict": "exclude",
+   "note": "small figures, man on ground; violence not clear"
+  },
+  "scvd_public_v3__v047_converted@3.90": {
+   "video": "scvd_public_v3__v047_converted",
+   "start": 3.9,
+   "verdict": "exclude",
+   "note": "small figures, unclear"
+  },
+  "scvd_public_v3__v047_converted@5.90": {
+   "video": "scvd_public_v3__v047_converted",
+   "start": 5.9,
+   "verdict": "exclude",
+   "note": "small figures, unclear"
+  },
+  "scvd_public_v3__v054_converted@2.00": {
+   "video": "scvd_public_v3__v054_converted",
+   "start": 2.0,
+   "verdict": "exclude",
+   "note": "shopfront: shoving, not clearly violent"
+  },
+  "scvd_public_v3__v054_converted@4.00": {
+   "video": "scvd_public_v3__v054_converted",
+   "start": 4.0,
+   "verdict": "fight",
+   "note": "man punching another at shopfront"
+  },
+  "scvd_public_v3__v054_converted@6.00": {
+   "video": "scvd_public_v3__v054_converted",
+   "start": 6.0,
+   "verdict": "fight",
+   "note": "fistfight on sidewalk"
+  },
+  "scvd_public_v3__v054_converted@8.00": {
+   "video": "scvd_public_v3__v054_converted",
+   "start": 8.0,
+   "verdict": "fight",
+   "note": "punches at shopfront"
+  },
+  "scvd_public_v3__v055_converted@2.90": {
+   "video": "scvd_public_v3__v055_converted",
+   "start": 2.9,
+   "verdict": "fight",
+   "note": "fistfight outside venue"
+  },
+  "scvd_public_v3__v055_converted@4.90": {
+   "video": "scvd_public_v3__v055_converted",
+   "start": 4.9,
+   "verdict": "fight",
+   "note": "fistfight outside venue"
+  },
+  "scvd_public_v3__v055_converted@6.90": {
+   "video": "scvd_public_v3__v055_converted",
+   "start": 6.9,
+   "verdict": "fight",
+   "note": "grappling and punching by doorway"
+  },
+  "scvd_public_v3__v056_converted@0.00": {
+   "video": "scvd_public_v3__v056_converted",
+   "start": 0.0,
+   "verdict": "fight",
+   "note": "two men grappling, headlock"
+  },
+  "scvd_public_v3__v056_converted@2.00": {
+   "video": "scvd_public_v3__v056_converted",
+   "start": 2.0,
+   "verdict": "fight",
+   "note": "grappling"
+  },
+  "scvd_public_v3__v056_converted@4.00": {
+   "video": "scvd_public_v3__v056_converted",
+   "start": 4.0,
+   "verdict": "fight",
+   "note": "grappling"
+  },
+  "scvd_public_v3__v056_converted@6.00": {
+   "video": "scvd_public_v3__v056_converted",
+   "start": 6.0,
+   "verdict": "fight",
+   "note": "grappling"
+  },
+  "scvd_public_v3__v056_converted@8.00": {
+   "video": "scvd_public_v3__v056_converted",
+   "start": 8.0,
+   "verdict": "fight",
+   "note": "grappling against window"
+  },
+  "scvd_public_v3__v063_converted@1.40": {
+   "video": "scvd_public_v3__v063_converted",
+   "start": 1.4,
+   "verdict": "fight",
+   "note": "group scuffle on pedestrian street"
+  },
+  "scvd_public_v3__v063_converted@3.40": {
+   "video": "scvd_public_v3__v063_converted",
+   "start": 3.4,
+   "verdict": "fight",
+   "note": "man knocked down and kicked"
+  },
+  "scvd_public_v3__v072_converted@2.40": {
+   "video": "scvd_public_v3__v072_converted",
+   "start": 2.4,
+   "verdict": "fight",
+   "note": "group attack at shop doorway"
+  },
+  "scvd_public_v3__v072_converted@4.40": {
+   "video": "scvd_public_v3__v072_converted",
+   "start": 4.4,
+   "verdict": "fight",
+   "note": "group fighting at doorway"
+  },
+  "scvd_public_v3__v091_converted@1.00": {
+   "video": "scvd_public_v3__v091_converted",
+   "start": 1.0,
+   "verdict": "fight",
+   "note": "women fighting by car in car park"
+  },
+  "scvd_public_v3__v091_converted@3.00": {
+   "video": "scvd_public_v3__v091_converted",
+   "start": 3.0,
+   "verdict": "fight",
+   "note": "fight continues, people on ground"
+  },
+  "scvd_public_v3__v091_converted@5.00": {
+   "video": "scvd_public_v3__v091_converted",
+   "start": 5.0,
+   "verdict": "fight",
+   "note": "fight continues by car"
+  },
+  "scvd_public_v3__v091_converted@7.00": {
+   "video": "scvd_public_v3__v091_converted",
+   "start": 7.0,
+   "verdict": "fight",
+   "note": "women fighting on ground by car"
+  },
+  "scvd_public_v3__v095_converted@2.80": {
+   "video": "scvd_public_v3__v095_converted",
+   "start": 2.8,
+   "verdict": "fight",
+   "note": "pedestrian square brawl"
+  },
+  "scvd_public_v3__v095_converted@4.80": {
+   "video": "scvd_public_v3__v095_converted",
+   "start": 4.8,
+   "verdict": "fight",
+   "note": "brawl continues"
+  },
+  "scvd_public_v3__v095_converted@6.80": {
+   "video": "scvd_public_v3__v095_converted",
+   "start": 6.8,
+   "verdict": "fight",
+   "note": "brawl continues"
+  },
+  "ucf_crime_extra3__Robbery096_x264@0.00": {
+   "video": "ucf_crime_extra3__Robbery096_x264",
+   "start": 0.0,
+   "verdict": "no_fight",
+   "note": "gated driveway, empty"
+  },
+  "ucf_crime_extra3__Robbery096_x264@14.00": {
+   "video": "ucf_crime_extra3__Robbery096_x264",
+   "start": 14.0,
+   "verdict": "no_fight",
+   "note": "gated driveway, empty"
+  },
+  "ucf_crime_extra3__Robbery096_x264@30.00": {
+   "video": "ucf_crime_extra3__Robbery096_x264",
+   "start": 30.0,
+   "verdict": "no_fight",
+   "note": "gated driveway, empty"
+  },
+  "ucf_crime_extra3__Robbery096_x264@44.00": {
+   "video": "ucf_crime_extra3__Robbery096_x264",
+   "start": 44.0,
+   "verdict": "no_fight",
+   "note": "car arriving at gate"
+  },
+  "ucf_crime_extra3__Robbery112_x264@0.00": {
+   "video": "ucf_crime_extra3__Robbery112_x264",
+   "start": 0.0,
+   "verdict": "no_fight",
+   "note": "yard with van, person walking"
+  },
+  "ucf_crime_extra3__Robbery112_x264@6.00": {
+   "video": "ucf_crime_extra3__Robbery112_x264",
+   "start": 6.0,
+   "verdict": "no_fight",
+   "note": "person loading van"
+  },
+  "ucf_crime_extra3__Robbery112_x264@12.00": {
+   "video": "ucf_crime_extra3__Robbery112_x264",
+   "start": 12.0,
+   "verdict": "no_fight",
+   "note": "person at van, car passing"
+  },
+  "ucf_crime_extra3__Robbery112_x264@18.00": {
+   "video": "ucf_crime_extra3__Robbery112_x264",
+   "start": 18.0,
+   "verdict": "no_fight",
+   "note": "yard, people walking by van"
+  }
+ }
+}

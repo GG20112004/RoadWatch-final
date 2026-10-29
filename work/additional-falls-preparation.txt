@@ -1,0 +1,68 @@
+Cached fall-03-cam0-rgb.zip: 81.9 MB
+Cached fall-03-data.csv: 0.0 MB
+Cached fall-04-cam0-rgb.zip: 35.8 MB
+Cached fall-04-data.csv: 0.0 MB
+Cached adl-10-cam0-rgb.zip: 140.3 MB
+Cached adl-10-data.csv: 0.0 MB
+Cached adl-11-cam0-rgb.zip: 139.2 MB
+Cached adl-11-data.csv: 0.0 MB
+Cached urfall-cam0-falls.csv: 0.2 MB
+Cached urfall-cam0-adls.csv: 0.7 MB
+{
+  "downloaded_bytes": 398162990,
+  "clips": [
+    {
+      "id": "urfd-fall-03",
+      "frame_count": 215,
+      "size_hw": [
+        480,
+        640
+      ],
+      "labels": {
+        "fall": true,
+        "fight": null
+      }
+    },
+    {
+      "id": "urfd-fall-04",
+      "frame_count": 96,
+      "size_hw": [
+        480,
+        640
+      ],
+      "labels": {
+        "fall": true,
+        "fight": null
+      }
+    },
+    {
+      "id": "urfd-adl-10",
+      "frame_count": 300,
+      "size_hw": [
+        480,
+        640
+      ],
+      "labels": {
+        "fall": false,
+        "fight": null
+      }
+    },
+    {
+      "id": "urfd-adl-11",
+      "frame_count": 300,
+      "size_hw": [
+        480,
+        640
+      ],
+      "labels": {
+        "fall": false,
+        "fight": null
+      }
+    }
+  ]
+}
+urfd-fall-03: H.264 research preview verified
+urfd-fall-04: H.264 research preview verified
+urfd-adl-10: H.264 research preview verified
+urfd-adl-11: H.264 research preview verified
+Additional fall/control inputs prepared; original four-sequence manifest preserved.

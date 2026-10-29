@@ -1,0 +1,44 @@
+{
+  "street-fight-incident": {
+    "status": "Replay complete",
+    "saved_candidates": 0,
+    "confirmations": [],
+    "maximum_fight_score": 0.7813411122812128,
+    "report": "C:\\Users\\Shree Gowri\\Documents\\Codex\\2026-10-01\\hospital-surveillance-prototype-solo-project-target\\outputs\\road-surveillance\\storage\\integration\\street-pair-check\\20261015T174613081338Z\\report.json",
+    "source_sha256": "76dcf5fe0df936cc4d5fd971cdaef04a89299872d02d8e4ada6dec66b8bc0fda",
+    "model_versions": {
+      "accident": "accident.pt:2c75218e3acc597b93310a13af94b3472eb43e8bee852d81f3eefcbc9612f456",
+      "fight": "detector:46deb81202325dd2094fea7a0b3fdfc6e23eaa27d90ab347d837c8d162b5f096;classifier:933c7163415cc8cf5fe763009f90b2e8aa1d42b010cec469918441f1e949143b",
+      "objects": "yolov8n:31e20dde3def09e2cf938c7be6fe23d9150bbbe503982af13345706515f2ef95",
+      "pose": "yolov8n-pose:c6fa93dd1ee4a2c18c900a45c1d864a1c6f7aba75d84f91648a30b7fb641d212"
+    },
+    "threshold": {
+      "value": 0.8,
+      "strict": true
+    },
+    "minimum_consecutive_samples": 2,
+    "reference_label": true,
+    "accuracy_claim": false
+  },
+  "street-fight-normal": {
+    "status": "Replay complete",
+    "saved_candidates": 0,
+    "confirmations": [],
+    "maximum_fight_score": 0.38622792305733256,
+    "report": "C:\\Users\\Shree Gowri\\Documents\\Codex\\2026-10-01\\hospital-surveillance-prototype-solo-project-target\\outputs\\road-surveillance\\storage\\integration\\street-pair-check\\20261015T174626033204Z\\report.json",
+    "source_sha256": "e0f3398e7d8ad8067d6071c67a834d246e7da87ee10ebc43d624369d1d621aa8",
+    "model_versions": {
+      "accident": "accident.pt:2c75218e3acc597b93310a13af94b3472eb43e8bee852d81f3eefcbc9612f456",
+      "fight": "detector:46deb81202325dd2094fea7a0b3fdfc6e23eaa27d90ab347d837c8d162b5f096;classifier:933c7163415cc8cf5fe763009f90b2e8aa1d42b010cec469918441f1e949143b",
+      "objects": "yolov8n:31e20dde3def09e2cf938c7be6fe23d9150bbbe503982af13345706515f2ef95",
+      "pose": "yolov8n-pose:c6fa93dd1ee4a2c18c900a45c1d864a1c6f7aba75d84f91648a30b7fb641d212"
+    },
+    "threshold": {
+      "value": 0.8,
+      "strict": true
+    },
+    "minimum_consecutive_samples": 2,
+    "reference_label": false,
+    "accuracy_claim": false
+  }
+}

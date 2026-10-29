@@ -1,0 +1,2 @@
+2026-10-14 22:38:57.588 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+Full dashboard displays 3/3 actual core file groups, 0/1 inactive cameras, unknown audio status and 11 scoped features; refresh preserves inactive workers and starts no model/camera/alarm.

@@ -1,0 +1,4312 @@
+{
+  "schema_version": 1,
+  "classes": [
+    "accident"
+  ],
+  "status": "FROZEN road accident test (fixed CCTV, clearly visible, no overlays, no reused footage). Never train, tune or select on it.",
+  "frozen_at_utc": "2026-10-19T16:21:12.254144+00:00",
+  "seed": 154,
+  "windows": [
+    {
+      "id": "tad-test-normal-videox_test_F12-00000",
+      "path": "data/training/videos/tad_windows/tad-test-normal-videox_test_F12-00000.mp4",
+      "source_sha256": "1868e1b3a31c76e1c2e0fb5e525da1dfd681578ca64435cb456d3e2488be597f",
+      "source_group": "tad-tad-test-normal-videox_test_F12",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-test-normal-videox_test_F12 inside reviewed clr range; normal traffic; clock jumps back (replayed segments)",
+      "source_video": "tad-test-normal-videox_test_F12",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-test-normal-videox_test_F12-00400",
+      "path": "data/training/videos/tad_windows/tad-test-normal-videox_test_F12-00400.mp4",
+      "source_sha256": "db4973791aaecf6c8a732ad7127be64a292f1c46d22491c62742b0f99c4cbb98",
+      "source_group": "tad-tad-test-normal-videox_test_F12",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.00-6.00 s of tad-test-normal-videox_test_F12 inside reviewed clr range; normal traffic; clock jumps back (replayed segments)",
+      "source_video": "tad-test-normal-videox_test_F12",
+      "source_window_seconds": [
+        4.0,
+        6.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-test-normal-videox_test_F12-01000",
+      "path": "data/training/videos/tad_windows/tad-test-normal-videox_test_F12-01000.mp4",
+      "source_sha256": "fa73b8d07cd6773f4d4459dbcd614d555130c5a7e683928799f06b70ddb6a522",
+      "source_group": "tad-tad-test-normal-videox_test_F12",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 10.00-12.00 s of tad-test-normal-videox_test_F12 inside reviewed clr range; normal traffic; clock jumps back (replayed segments)",
+      "source_video": "tad-test-normal-videox_test_F12",
+      "source_window_seconds": [
+        10.0,
+        12.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-test-normal-videox_test_F12-01600",
+      "path": "data/training/videos/tad_windows/tad-test-normal-videox_test_F12-01600.mp4",
+      "source_sha256": "06501d5785c2c79e545106cebe7ef45f7f237815caf81eecc8d451912f09eb98",
+      "source_group": "tad-tad-test-normal-videox_test_F12",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 16.00-18.00 s of tad-test-normal-videox_test_F12 inside reviewed clr range; normal traffic; clock jumps back (replayed segments)",
+      "source_video": "tad-test-normal-videox_test_F12",
+      "source_window_seconds": [
+        16.0,
+        18.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-test-normal-videox_test_F15-00000",
+      "path": "data/training/videos/tad_windows/tad-test-normal-videox_test_F15-00000.mp4",
+      "source_sha256": "ef0b9a37165244629097a47a48ca28949c304f8b6df2b6611b4f66be60b2fee3",
+      "source_group": "tad-tad-test-normal-videox_test_F15",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-test-normal-videox_test_F15 inside reviewed clr range; night traffic",
+      "source_video": "tad-test-normal-videox_test_F15",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-test-normal-videox_test_F15-00400",
+      "path": "data/training/videos/tad_windows/tad-test-normal-videox_test_F15-00400.mp4",
+      "source_sha256": "aa64830c75e6adb91010b22fe075d33410ed74c7f5b0452641cd31e3ed5944a5",
+      "source_group": "tad-tad-test-normal-videox_test_F15",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.00-6.00 s of tad-test-normal-videox_test_F15 inside reviewed clr range; night traffic",
+      "source_video": "tad-test-normal-videox_test_F15",
+      "source_window_seconds": [
+        4.0,
+        6.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-test-normal-videox_test_F15-00800",
+      "path": "data/training/videos/tad_windows/tad-test-normal-videox_test_F15-00800.mp4",
+      "source_sha256": "323734032577b31f35233db65035265f6800259fd49fd054d80c7bd3bcb9aa2b",
+      "source_group": "tad-tad-test-normal-videox_test_F15",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 8.00-10.00 s of tad-test-normal-videox_test_F15 inside reviewed clr range; night traffic",
+      "source_video": "tad-test-normal-videox_test_F15",
+      "source_window_seconds": [
+        8.0,
+        10.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-test-normal-videox_test_F15-01200",
+      "path": "data/training/videos/tad_windows/tad-test-normal-videox_test_F15-01200.mp4",
+      "source_sha256": "3a588166eac0555b62be6a57171ad2f37906ee61ea4feeaeb50ed8903bb23d09",
+      "source_group": "tad-tad-test-normal-videox_test_F15",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 12.00-14.00 s of tad-test-normal-videox_test_F15 inside reviewed clr range; night traffic",
+      "source_video": "tad-test-normal-videox_test_F15",
+      "source_window_seconds": [
+        12.0,
+        14.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-test-normal-videox_test_F16-00000",
+      "path": "data/training/videos/tad_windows/tad-test-normal-videox_test_F16-00000.mp4",
+      "source_sha256": "781a8883fee357204d3addc0e7342065ec8931483ce0541008b5a07c2771b8b8",
+      "source_group": "tad-tad-test-normal-videox_test_F16",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-test-normal-videox_test_F16 inside reviewed clr range; dusk congestion",
+      "source_video": "tad-test-normal-videox_test_F16",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-test-normal-videox_test_F16-00200",
+      "path": "data/training/videos/tad_windows/tad-test-normal-videox_test_F16-00200.mp4",
+      "source_sha256": "60b2e407fa26912251efa68d74a0435df7f43dadc665a04215fe15c77901978f",
+      "source_group": "tad-tad-test-normal-videox_test_F16",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 2.00-4.00 s of tad-test-normal-videox_test_F16 inside reviewed clr range; dusk congestion",
+      "source_video": "tad-test-normal-videox_test_F16",
+      "source_window_seconds": [
+        2.0,
+        4.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-test-normal-videox_test_F16-00400",
+      "path": "data/training/videos/tad_windows/tad-test-normal-videox_test_F16-00400.mp4",
+      "source_sha256": "77f125feeeb5b02657ac9f380590b1fbe94440418b2fc98e25d50ac627cf0b08",
+      "source_group": "tad-tad-test-normal-videox_test_F16",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.00-6.00 s of tad-test-normal-videox_test_F16 inside reviewed clr range; dusk congestion",
+      "source_video": "tad-test-normal-videox_test_F16",
+      "source_window_seconds": [
+        4.0,
+        6.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-test-normal-videox_test_F16-00600",
+      "path": "data/training/videos/tad_windows/tad-test-normal-videox_test_F16-00600.mp4",
+      "source_sha256": "02ec149b2fdba9b05c99f0d4471498d45c49c9dca139fb33901a2cb08592762d",
+      "source_group": "tad-tad-test-normal-videox_test_F16",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 6.00-8.00 s of tad-test-normal-videox_test_F16 inside reviewed clr range; dusk congestion",
+      "source_video": "tad-test-normal-videox_test_F16",
+      "source_window_seconds": [
+        6.0,
+        8.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-test-normal-videox_test_F2-00000",
+      "path": "data/training/videos/tad_windows/tad-test-normal-videox_test_F2-00000.mp4",
+      "source_sha256": "f56915bafd37122329fb72eff2a74aed923c25eb0afd3c6a5e4bee2c6a9a44ad",
+      "source_group": "tad-tad-test-normal-videox_test_F2",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-test-normal-videox_test_F2 inside reviewed clr range; wide highway, light traffic",
+      "source_video": "tad-test-normal-videox_test_F2",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-test-normal-videox_test_F2-00600",
+      "path": "data/training/videos/tad_windows/tad-test-normal-videox_test_F2-00600.mp4",
+      "source_sha256": "6db4f3d3294bdd96c405b38f3308ba8a97fb83ec18c4d7e5597c61810182bb49",
+      "source_group": "tad-tad-test-normal-videox_test_F2",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 6.00-8.00 s of tad-test-normal-videox_test_F2 inside reviewed clr range; wide highway, light traffic",
+      "source_video": "tad-test-normal-videox_test_F2",
+      "source_window_seconds": [
+        6.0,
+        8.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-test-normal-videox_test_F2-01400",
+      "path": "data/training/videos/tad_windows/tad-test-normal-videox_test_F2-01400.mp4",
+      "source_sha256": "cf8cff63eb54a4735bd1f05c16e2f34a6113a75c64779392ed7f3fb75940e70b",
+      "source_group": "tad-tad-test-normal-videox_test_F2",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 14.00-16.00 s of tad-test-normal-videox_test_F2 inside reviewed clr range; wide highway, light traffic",
+      "source_video": "tad-test-normal-videox_test_F2",
+      "source_window_seconds": [
+        14.0,
+        16.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-test-normal-videox_test_F2-02000",
+      "path": "data/training/videos/tad_windows/tad-test-normal-videox_test_F2-02000.mp4",
+      "source_sha256": "7f6d7ac5df209641ffa20d6f64da2c46e524b20c550030a4f5ff8d241ec9d640",
+      "source_group": "tad-tad-test-normal-videox_test_F2",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 20.00-22.00 s of tad-test-normal-videox_test_F2 inside reviewed clr range; wide highway, light traffic",
+      "source_video": "tad-test-normal-videox_test_F2",
+      "source_window_seconds": [
+        20.0,
+        22.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video104-00000",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video104-00000.mp4",
+      "source_sha256": "e63cc0a175c3196ace02011265812fae93f6efbd44c3f3e0e9adba3309ec8de1",
+      "source_group": "tad-tad-train-accident-video104",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-accident-video104 inside reviewed clr range; tanker truck overturns on curve, shown twice (replay), heavy dust",
+      "source_video": "tad-train-accident-video104",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video104-00200",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video104-00200.mp4",
+      "source_sha256": "3860a40b71d4782fc2e1036aa74021d73b2666296960c6dcdf0fc9387377b5cf",
+      "source_group": "tad-tad-train-accident-video104",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 2.00-4.00 s of tad-train-accident-video104 inside reviewed clr range; tanker truck overturns on curve, shown twice (replay), heavy dust",
+      "source_video": "tad-train-accident-video104",
+      "source_window_seconds": [
+        2.0,
+        4.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video104-00500",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video104-00500.mp4",
+      "source_sha256": "f7e41bedea9d3f15f00981b52a77f3e036e9d7d46c55179a9b4fa480f8b3db2b",
+      "source_group": "tad-tad-train-accident-video104",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 5.00-7.00 s of tad-train-accident-video104 inside reviewed acc range; tanker truck overturns on curve, shown twice (replay), heavy dust",
+      "source_video": "tad-train-accident-video104",
+      "source_window_seconds": [
+        5.0,
+        7.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video104-00700",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video104-00700.mp4",
+      "source_sha256": "5ac44effe8728494ee88e753d77ba35ed73ead4d362c5fe008cd7a81aa8b22a0",
+      "source_group": "tad-tad-train-accident-video104",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 7.00-9.00 s of tad-train-accident-video104 inside reviewed acc range; tanker truck overturns on curve, shown twice (replay), heavy dust",
+      "source_video": "tad-train-accident-video104",
+      "source_window_seconds": [
+        7.0,
+        9.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video104-01550",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video104-01550.mp4",
+      "source_sha256": "c743e2e7496f8381e34f688995672bd10b352526b505e6d7a9312585b6e6a577",
+      "source_group": "tad-tad-train-accident-video104",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 15.50-17.50 s of tad-train-accident-video104 inside reviewed acc range; tanker truck overturns on curve, shown twice (replay), heavy dust",
+      "source_video": "tad-train-accident-video104",
+      "source_window_seconds": [
+        15.5,
+        17.5
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video104-01950",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video104-01950.mp4",
+      "source_sha256": "daf9c32421d07cc91bd88374608874178cc56f7651cfc87ff16d6185eff29e78",
+      "source_group": "tad-tad-train-accident-video104",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 19.50-21.50 s of tad-train-accident-video104 inside reviewed acc range; tanker truck overturns on curve, shown twice (replay), heavy dust",
+      "source_video": "tad-train-accident-video104",
+      "source_window_seconds": [
+        19.5,
+        21.5
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video108-00350",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video108-00350.mp4",
+      "source_sha256": "e51b0f67cf73eacf588a399c42a9a6c9247600004297a214aff2ee747db4ed59",
+      "source_group": "tad-tad-train-accident-video108",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 3.50-5.50 s of tad-train-accident-video108 inside reviewed acc range; junction in rain: car spins out 3-5 s; T-bone crash ~22 s, debris to end",
+      "source_video": "tad-train-accident-video108",
+      "source_window_seconds": [
+        3.5,
+        5.5
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video108-00700",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video108-00700.mp4",
+      "source_sha256": "2e29af3e717af03d2557c35aa237f62f59c6e8275ea48112c0fe74ffb3b48fec",
+      "source_group": "tad-tad-train-accident-video108",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 7.00-9.00 s of tad-train-accident-video108 inside reviewed clr range; junction in rain: car spins out 3-5 s; T-bone crash ~22 s, debris to end",
+      "source_video": "tad-train-accident-video108",
+      "source_window_seconds": [
+        7.0,
+        9.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video108-01100",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video108-01100.mp4",
+      "source_sha256": "bfa51643e544d45106e0f3c06ebe11f695397d5c55bcc19068d88237a8577f7b",
+      "source_group": "tad-tad-train-accident-video108",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 11.00-13.00 s of tad-train-accident-video108 inside reviewed clr range; junction in rain: car spins out 3-5 s; T-bone crash ~22 s, debris to end",
+      "source_video": "tad-train-accident-video108",
+      "source_window_seconds": [
+        11.0,
+        13.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video108-01500",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video108-01500.mp4",
+      "source_sha256": "bb4e63377f9f10a63a7cd0d65d1a1357fc3b25e28e95678d235d48f30eda619a",
+      "source_group": "tad-tad-train-accident-video108",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 15.00-17.00 s of tad-train-accident-video108 inside reviewed clr range; junction in rain: car spins out 3-5 s; T-bone crash ~22 s, debris to end",
+      "source_video": "tad-train-accident-video108",
+      "source_window_seconds": [
+        15.0,
+        17.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video108-02650",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video108-02650.mp4",
+      "source_sha256": "48033bba143b88578e3d3dfff6924053754904dcdbbcda3adf8fe46a351a2e66",
+      "source_group": "tad-tad-train-accident-video108",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 26.50-28.50 s of tad-train-accident-video108 inside reviewed acc range; junction in rain: car spins out 3-5 s; T-bone crash ~22 s, debris to end",
+      "source_video": "tad-train-accident-video108",
+      "source_window_seconds": [
+        26.5,
+        28.5
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video108-03250",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video108-03250.mp4",
+      "source_sha256": "a3aca8de28007e78153c48be393e3ea2c83fbc76409ff83b07852f968292159b",
+      "source_group": "tad-tad-train-accident-video108",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 32.50-34.50 s of tad-train-accident-video108 inside reviewed acc range; junction in rain: car spins out 3-5 s; T-bone crash ~22 s, debris to end",
+      "source_video": "tad-train-accident-video108",
+      "source_window_seconds": [
+        32.5,
+        34.5
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video108-03850",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video108-03850.mp4",
+      "source_sha256": "ed71f615fa748bd99f5642b368ba0c3fcc64058a4b8e94e865c8703413c4da40",
+      "source_group": "tad-tad-train-accident-video108",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 38.50-40.50 s of tad-train-accident-video108 inside reviewed acc range; junction in rain: car spins out 3-5 s; T-bone crash ~22 s, debris to end",
+      "source_video": "tad-train-accident-video108",
+      "source_window_seconds": [
+        38.5,
+        40.5
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video116-00000",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video116-00000.mp4",
+      "source_sha256": "d3f474e99a439707528e049956729e93b3580c91a30e256cfe07897b3b6d89cd",
+      "source_group": "tad-tad-train-accident-video116",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-accident-video116 inside reviewed clr range; street CCTV: scooter rider knocked down by car ~9.5 s, lying in road",
+      "source_video": "tad-train-accident-video116",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video116-00200",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video116-00200.mp4",
+      "source_sha256": "f39080165208f26b6d2a1ebd04f082b9cff4ce33dad557f362c69de896b43460",
+      "source_group": "tad-tad-train-accident-video116",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 2.00-4.00 s of tad-train-accident-video116 inside reviewed clr range; street CCTV: scooter rider knocked down by car ~9.5 s, lying in road",
+      "source_video": "tad-train-accident-video116",
+      "source_window_seconds": [
+        2.0,
+        4.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video116-00400",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video116-00400.mp4",
+      "source_sha256": "d12b49d709ec148154cda8d682b62bb6e16194084a345a634fc44aff972b3385",
+      "source_group": "tad-tad-train-accident-video116",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.00-6.00 s of tad-train-accident-video116 inside reviewed clr range; street CCTV: scooter rider knocked down by car ~9.5 s, lying in road",
+      "source_video": "tad-train-accident-video116",
+      "source_window_seconds": [
+        4.0,
+        6.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video116-01000",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video116-01000.mp4",
+      "source_sha256": "54cf106b8cd906f1815efe7b74eaf9cd2a57f32413987bc476a72daa4ec1826b",
+      "source_group": "tad-tad-train-accident-video116",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 10.00-12.00 s of tad-train-accident-video116 inside reviewed acc range; street CCTV: scooter rider knocked down by car ~9.5 s, lying in road",
+      "source_video": "tad-train-accident-video116",
+      "source_window_seconds": [
+        10.0,
+        12.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video116-01200",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video116-01200.mp4",
+      "source_sha256": "2d3d4175242aad35b5e97b8af464a554e99ed2d27c06d843eb0bdd2156f1190c",
+      "source_group": "tad-tad-train-accident-video116",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 12.00-14.00 s of tad-train-accident-video116 inside reviewed acc range; street CCTV: scooter rider knocked down by car ~9.5 s, lying in road",
+      "source_video": "tad-train-accident-video116",
+      "source_window_seconds": [
+        12.0,
+        14.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video116-01400",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video116-01400.mp4",
+      "source_sha256": "d931d43b15fc141a1b5f99a9a0506695b9cc86209ee8ad7c325e290f7723d983",
+      "source_group": "tad-tad-train-accident-video116",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 14.00-16.00 s of tad-train-accident-video116 inside reviewed acc range; street CCTV: scooter rider knocked down by car ~9.5 s, lying in road",
+      "source_video": "tad-train-accident-video116",
+      "source_window_seconds": [
+        14.0,
+        16.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video132-00000",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video132-00000.mp4",
+      "source_sha256": "afee28f2600770b3bd58f19f1438f1dd02562db41a569bab7e36a31b1332ddc2",
+      "source_group": "tad-tad-train-accident-video132",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-accident-video132 inside reviewed clr range; portrait: car crashes through verge ~5 s, debris; close replay",
+      "source_video": "tad-train-accident-video132",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video132-00200",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video132-00200.mp4",
+      "source_sha256": "9a2786d5a0eebb2429e2adfe0657b0595a4418d6f5a256aab71f610d58f0dd76",
+      "source_group": "tad-tad-train-accident-video132",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 2.00-4.00 s of tad-train-accident-video132 inside reviewed clr range; portrait: car crashes through verge ~5 s, debris; close replay",
+      "source_video": "tad-train-accident-video132",
+      "source_window_seconds": [
+        2.0,
+        4.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video132-00500",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video132-00500.mp4",
+      "source_sha256": "45c2c65fcd9a53837b78df867789481012f53a8b9378643409c5d5ee3d3be583",
+      "source_group": "tad-tad-train-accident-video132",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 5.00-7.00 s of tad-train-accident-video132 inside reviewed acc range; portrait: car crashes through verge ~5 s, debris; close replay",
+      "source_video": "tad-train-accident-video132",
+      "source_window_seconds": [
+        5.0,
+        7.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video132-00700",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video132-00700.mp4",
+      "source_sha256": "a8ad9eae2e7fc870d8796a29204453e64960d03d61d3ae28bb7bd1606a8deb24",
+      "source_group": "tad-tad-train-accident-video132",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 7.00-9.00 s of tad-train-accident-video132 inside reviewed acc range; portrait: car crashes through verge ~5 s, debris; close replay",
+      "source_video": "tad-train-accident-video132",
+      "source_window_seconds": [
+        7.0,
+        9.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video132-00900",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video132-00900.mp4",
+      "source_sha256": "56ee1c5a03061dcb091b443f9b03df757b7700b01e9c95d84807c172b49155c1",
+      "source_group": "tad-tad-train-accident-video132",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 9.00-11.00 s of tad-train-accident-video132 inside reviewed acc range; portrait: car crashes through verge ~5 s, debris; close replay",
+      "source_video": "tad-train-accident-video132",
+      "source_window_seconds": [
+        9.0,
+        11.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video139-00000",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video139-00000.mp4",
+      "source_sha256": "f5fc93a9c6442a2db61c379b5b420efbc9869352f65871e27f84733cf21618a4",
+      "source_group": "tad-tad-train-accident-video139",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-accident-video139 inside reviewed clr range; street: mixer truck loses control, crashes into building ~4.5 s",
+      "source_video": "tad-train-accident-video139",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video139-00450",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video139-00450.mp4",
+      "source_sha256": "a0fbdfbf0fe20071b213079bea9ff7f19dbe909a4ab3b2897f31a20f4ddc4703",
+      "source_group": "tad-tad-train-accident-video139",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.50-6.50 s of tad-train-accident-video139 inside reviewed acc range; street: mixer truck loses control, crashes into building ~4.5 s",
+      "source_video": "tad-train-accident-video139",
+      "source_window_seconds": [
+        4.5,
+        6.5
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video139-00650",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video139-00650.mp4",
+      "source_sha256": "004b4728e942b2b7e556a59b61721dead01a1ce29ae67834653802856b52b55b",
+      "source_group": "tad-tad-train-accident-video139",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 6.50-8.50 s of tad-train-accident-video139 inside reviewed acc range; street: mixer truck loses control, crashes into building ~4.5 s",
+      "source_video": "tad-train-accident-video139",
+      "source_window_seconds": [
+        6.5,
+        8.5
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video171-00000",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video171-00000.mp4",
+      "source_sha256": "15b459cc1e63a19a8f7bb543e09ca2263c895d0c400a08741d049f33617a4390",
+      "source_group": "tad-tad-train-accident-video171",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-accident-video171 inside reviewed clr range; rural road: car overturns ~8 s with dust",
+      "source_video": "tad-train-accident-video171",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video171-00200",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video171-00200.mp4",
+      "source_sha256": "5d6057a6383b46651acb84dedb7fdc1b06bd5594e8c02b8c33d015ffe29daa60",
+      "source_group": "tad-tad-train-accident-video171",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 2.00-4.00 s of tad-train-accident-video171 inside reviewed clr range; rural road: car overturns ~8 s with dust",
+      "source_video": "tad-train-accident-video171",
+      "source_window_seconds": [
+        2.0,
+        4.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video171-00400",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video171-00400.mp4",
+      "source_sha256": "9a8f9aee835ab71178d6577091bbe443df79ddd68c8cae8cb6e8c424a14a41f3",
+      "source_group": "tad-tad-train-accident-video171",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.00-6.00 s of tad-train-accident-video171 inside reviewed clr range; rural road: car overturns ~8 s with dust",
+      "source_video": "tad-train-accident-video171",
+      "source_window_seconds": [
+        4.0,
+        6.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video171-00800",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video171-00800.mp4",
+      "source_sha256": "aed34bbf3c2b59307b350ed90c12a7e07452b7f8b6687493fcbd6aed5c85c777",
+      "source_group": "tad-tad-train-accident-video171",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 8.00-10.00 s of tad-train-accident-video171 inside reviewed acc range; rural road: car overturns ~8 s with dust",
+      "source_video": "tad-train-accident-video171",
+      "source_window_seconds": [
+        8.0,
+        10.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video171-01000",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video171-01000.mp4",
+      "source_sha256": "f26516743a59059c74b30eb3a3a3205becf62ade48cf37deaae7d9d9a5b9f44a",
+      "source_group": "tad-tad-train-accident-video171",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 10.00-12.00 s of tad-train-accident-video171 inside reviewed acc range; rural road: car overturns ~8 s with dust",
+      "source_video": "tad-train-accident-video171",
+      "source_window_seconds": [
+        10.0,
+        12.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video180-00000",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video180-00000.mp4",
+      "source_sha256": "b8022f5509d277ad8f26518a20ab378d0f69400e34f25946126a025dfa3a7fe0",
+      "source_group": "tad-tad-train-accident-video180",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-accident-video180 inside reviewed clr range; highway: car rolls over after hitting another ~4.5 s",
+      "source_video": "tad-train-accident-video180",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video180-00200",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video180-00200.mp4",
+      "source_sha256": "d914aba86fcd512d09ec3d4d013bc43152556b02cb5e1182519a9fa6c34db0e2",
+      "source_group": "tad-tad-train-accident-video180",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 2.00-4.00 s of tad-train-accident-video180 inside reviewed clr range; highway: car rolls over after hitting another ~4.5 s",
+      "source_video": "tad-train-accident-video180",
+      "source_window_seconds": [
+        2.0,
+        4.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video180-00500",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video180-00500.mp4",
+      "source_sha256": "edc76074efc8e278ed82e4465a426e1469e501b822e42fd872631656ba8bc1ad",
+      "source_group": "tad-tad-train-accident-video180",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 5.00-7.00 s of tad-train-accident-video180 inside reviewed acc range; highway: car rolls over after hitting another ~4.5 s",
+      "source_video": "tad-train-accident-video180",
+      "source_window_seconds": [
+        5.0,
+        7.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video180-00700",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video180-00700.mp4",
+      "source_sha256": "d90d029f62d70bf6478be71022a89ad17f7ea01b717bada06716abe0a3647f48",
+      "source_group": "tad-tad-train-accident-video180",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 7.00-9.00 s of tad-train-accident-video180 inside reviewed acc range; highway: car rolls over after hitting another ~4.5 s",
+      "source_video": "tad-train-accident-video180",
+      "source_window_seconds": [
+        7.0,
+        9.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video180-00900",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video180-00900.mp4",
+      "source_sha256": "6ec24183f5176e52c1f0dce2c638d4a3f35198976e35fa008925c9bff89c0dd3",
+      "source_group": "tad-tad-train-accident-video180",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 9.00-11.00 s of tad-train-accident-video180 inside reviewed acc range; highway: car rolls over after hitting another ~4.5 s",
+      "source_video": "tad-train-accident-video180",
+      "source_window_seconds": [
+        9.0,
+        11.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video181-00000",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video181-00000.mp4",
+      "source_sha256": "f762a2dbdb97fe590470e13194d26491fb1c31778ffd07c7aed6886b836ef592",
+      "source_group": "tad-tad-train-accident-video181",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-accident-video181 inside reviewed clr range; street: van swerves around scooter and overturns ~4 s",
+      "source_video": "tad-train-accident-video181",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video181-00400",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video181-00400.mp4",
+      "source_sha256": "a5923581bd25be6c009bb829c1f920b8bd09f0962d21edc4a6b0bbe3a417ea8d",
+      "source_group": "tad-tad-train-accident-video181",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.00-6.00 s of tad-train-accident-video181 inside reviewed acc range; street: van swerves around scooter and overturns ~4 s",
+      "source_video": "tad-train-accident-video181",
+      "source_window_seconds": [
+        4.0,
+        6.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video181-00600",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video181-00600.mp4",
+      "source_sha256": "1f8b2707b8997bff5d36da8315fe0e955af2fe94e9b568c34a3e869b80bd53e2",
+      "source_group": "tad-tad-train-accident-video181",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 6.00-8.00 s of tad-train-accident-video181 inside reviewed acc range; street: van swerves around scooter and overturns ~4 s",
+      "source_video": "tad-train-accident-video181",
+      "source_window_seconds": [
+        6.0,
+        8.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video199-00100",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video199-00100.mp4",
+      "source_sha256": "4e2d7a76be810587b808f269116f5652923a8c558f29a3ce91de52836c8f5e29",
+      "source_group": "tad-tad-train-accident-video108",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 1.00-3.00 s of tad-train-accident-video199 inside reviewed clr range; rainy junction: car T-bones SUV ~9 s, debris; same junction camera as video108",
+      "source_video": "tad-train-accident-video199",
+      "source_window_seconds": [
+        1.0,
+        3.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video199-00300",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video199-00300.mp4",
+      "source_sha256": "edfaa288354cdcab30a08a917e23029bbab9eebc9361949b2c3e2fc8a172d462",
+      "source_group": "tad-tad-train-accident-video108",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 3.00-5.00 s of tad-train-accident-video199 inside reviewed clr range; rainy junction: car T-bones SUV ~9 s, debris; same junction camera as video108",
+      "source_video": "tad-train-accident-video199",
+      "source_window_seconds": [
+        3.0,
+        5.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video199-00500",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video199-00500.mp4",
+      "source_sha256": "ca6600cbc8e843fe86fb353467e865b80894a842cd74a3ae1f4652f6725e9718",
+      "source_group": "tad-tad-train-accident-video108",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 5.00-7.00 s of tad-train-accident-video199 inside reviewed clr range; rainy junction: car T-bones SUV ~9 s, debris; same junction camera as video108",
+      "source_video": "tad-train-accident-video199",
+      "source_window_seconds": [
+        5.0,
+        7.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video199-00900",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video199-00900.mp4",
+      "source_sha256": "0ceca1635749ece15e29c400044bf3002be0ad710a89f15de223ec97b33c06ac",
+      "source_group": "tad-tad-train-accident-video108",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 9.00-11.00 s of tad-train-accident-video199 inside reviewed acc range; rainy junction: car T-bones SUV ~9 s, debris; same junction camera as video108",
+      "source_video": "tad-train-accident-video199",
+      "source_window_seconds": [
+        9.0,
+        11.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video199-01300",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video199-01300.mp4",
+      "source_sha256": "23f9065043a261d4e250625b88b960b918ce6a8abf363923c173b49a7d3b37c0",
+      "source_group": "tad-tad-train-accident-video108",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 13.00-15.00 s of tad-train-accident-video199 inside reviewed acc range; rainy junction: car T-bones SUV ~9 s, debris; same junction camera as video108",
+      "source_video": "tad-train-accident-video199",
+      "source_window_seconds": [
+        13.0,
+        15.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video199-01700",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video199-01700.mp4",
+      "source_sha256": "b696be4dc8dbd22aaeaae696fbc2905aae744c8d8d35ba88435057f831b33a3b",
+      "source_group": "tad-tad-train-accident-video108",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 17.00-19.00 s of tad-train-accident-video199 inside reviewed acc range; rainy junction: car T-bones SUV ~9 s, debris; same junction camera as video108",
+      "source_video": "tad-train-accident-video199",
+      "source_window_seconds": [
+        17.0,
+        19.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video199-02100",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video199-02100.mp4",
+      "source_sha256": "04ca8fde07b99b666302b014de94bfc89160744dd141a8c7162f33537b22e211",
+      "source_group": "tad-tad-train-accident-video108",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 21.00-23.00 s of tad-train-accident-video199 inside reviewed acc range; rainy junction: car T-bones SUV ~9 s, debris; same junction camera as video108",
+      "source_video": "tad-train-accident-video199",
+      "source_window_seconds": [
+        21.0,
+        23.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video47-00000",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video47-00000.mp4",
+      "source_sha256": "ab7e7a8849b04f9422e04064be5e80786ee30f878eb2f123c960db07639882c9",
+      "source_group": "tad-tad-train-accident-video47",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-accident-video47 inside reviewed clr range; roadworks: car swerves, smoke and debris ~10 s; people walk among debris",
+      "source_video": "tad-train-accident-video47",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video47-00200",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video47-00200.mp4",
+      "source_sha256": "2c156d9427ea0ce26056cc84936cbec36ad85e2874e50e478fc0c77b8ecb8ee4",
+      "source_group": "tad-tad-train-accident-video47",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 2.00-4.00 s of tad-train-accident-video47 inside reviewed clr range; roadworks: car swerves, smoke and debris ~10 s; people walk among debris",
+      "source_video": "tad-train-accident-video47",
+      "source_window_seconds": [
+        2.0,
+        4.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video47-00400",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video47-00400.mp4",
+      "source_sha256": "580030c5410f2a142f4779c087d3945130b746c28d4a4b91b886e68e9fa44fae",
+      "source_group": "tad-tad-train-accident-video47",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.00-6.00 s of tad-train-accident-video47 inside reviewed clr range; roadworks: car swerves, smoke and debris ~10 s; people walk among debris",
+      "source_video": "tad-train-accident-video47",
+      "source_window_seconds": [
+        4.0,
+        6.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video47-01000",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video47-01000.mp4",
+      "source_sha256": "8dacc297435e1bc81fb80e2e0177ddcbd7762d068769f717fdd59a6fbd4972c2",
+      "source_group": "tad-tad-train-accident-video47",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 10.00-12.00 s of tad-train-accident-video47 inside reviewed acc range; roadworks: car swerves, smoke and debris ~10 s; people walk among debris",
+      "source_video": "tad-train-accident-video47",
+      "source_window_seconds": [
+        10.0,
+        12.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video47-02200",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video47-02200.mp4",
+      "source_sha256": "f24734aadf71d5074f91537d639ef2761a2f48c1306b5ee74433566b4392e579",
+      "source_group": "tad-tad-train-accident-video47",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 22.00-24.00 s of tad-train-accident-video47 inside reviewed acc range; roadworks: car swerves, smoke and debris ~10 s; people walk among debris",
+      "source_video": "tad-train-accident-video47",
+      "source_window_seconds": [
+        22.0,
+        24.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video47-03400",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video47-03400.mp4",
+      "source_sha256": "83efdf03e1d49ed5035f5c9ac7ab47857f98848f79b9cd4c728669d375056444",
+      "source_group": "tad-tad-train-accident-video47",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 34.00-36.00 s of tad-train-accident-video47 inside reviewed acc range; roadworks: car swerves, smoke and debris ~10 s; people walk among debris",
+      "source_video": "tad-train-accident-video47",
+      "source_window_seconds": [
+        34.0,
+        36.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video47-04600",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video47-04600.mp4",
+      "source_sha256": "b3ce2333048ff32331babba8c061b0d4eb6eee7194f8d83874933ca4ad5e2389",
+      "source_group": "tad-tad-train-accident-video47",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 46.00-48.00 s of tad-train-accident-video47 inside reviewed acc range; roadworks: car swerves, smoke and debris ~10 s; people walk among debris",
+      "source_video": "tad-train-accident-video47",
+      "source_window_seconds": [
+        46.0,
+        48.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video67-00000",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video67-00000.mp4",
+      "source_sha256": "84864f4e11d7695d2aa5dafc329e00e931fa1b04d21d4ed38f187a8e3d4da622",
+      "source_group": "tad-tad-train-accident-video67",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-accident-video67 inside reviewed clr range; roadside: van crashes into shopfront ~6.5 s, smoke",
+      "source_video": "tad-train-accident-video67",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video67-00200",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video67-00200.mp4",
+      "source_sha256": "280a48665700c223a383ad5d505f6aac0fc9803396cbd0759f75061440f95558",
+      "source_group": "tad-tad-train-accident-video67",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 2.00-4.00 s of tad-train-accident-video67 inside reviewed clr range; roadside: van crashes into shopfront ~6.5 s, smoke",
+      "source_video": "tad-train-accident-video67",
+      "source_window_seconds": [
+        2.0,
+        4.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video67-00700",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video67-00700.mp4",
+      "source_sha256": "b22eaa665d34ace85d7f7f15b53dce122b2195d5deac790c690998911894886b",
+      "source_group": "tad-tad-train-accident-video67",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 7.00-9.00 s of tad-train-accident-video67 inside reviewed acc range; roadside: van crashes into shopfront ~6.5 s, smoke",
+      "source_video": "tad-train-accident-video67",
+      "source_window_seconds": [
+        7.0,
+        9.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video67-00900",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video67-00900.mp4",
+      "source_sha256": "920d1cdfa1f4347111e7eda5b30b8c47fe35413604dbef4967fa08c00c08d2e8",
+      "source_group": "tad-tad-train-accident-video67",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 9.00-11.00 s of tad-train-accident-video67 inside reviewed acc range; roadside: van crashes into shopfront ~6.5 s, smoke",
+      "source_video": "tad-train-accident-video67",
+      "source_window_seconds": [
+        9.0,
+        11.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video67-01100",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video67-01100.mp4",
+      "source_sha256": "e2dc57b302b972f248a746ba446b58e4220bd563638f67aee35c38d13437d366",
+      "source_group": "tad-tad-train-accident-video67",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 11.00-13.00 s of tad-train-accident-video67 inside reviewed acc range; roadside: van crashes into shopfront ~6.5 s, smoke",
+      "source_video": "tad-train-accident-video67",
+      "source_window_seconds": [
+        11.0,
+        13.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video67-01300",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video67-01300.mp4",
+      "source_sha256": "a4b82b11ad6c8638515ae983168b2864f897f3b459f85a44cc31b53e38c69005",
+      "source_group": "tad-tad-train-accident-video67",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 13.00-15.00 s of tad-train-accident-video67 inside reviewed acc range; roadside: van crashes into shopfront ~6.5 s, smoke",
+      "source_video": "tad-train-accident-video67",
+      "source_window_seconds": [
+        13.0,
+        15.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video80-00000",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video80-00000.mp4",
+      "source_sha256": "3d1d652bd452d9445a2fce141b8400995ad60f6b8dd4241819319f770fb66884",
+      "source_group": "tad-tad-train-accident-video80",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-accident-video80 inside reviewed clr range; street: dump truck rear-ends tractor ~4 s with dust; wheelchair user nearby",
+      "source_video": "tad-train-accident-video80",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video80-00400",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video80-00400.mp4",
+      "source_sha256": "00ee59d57034d3214241637fba8ecd3da299787523b8503a116dfed086e98194",
+      "source_group": "tad-tad-train-accident-video80",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.00-6.00 s of tad-train-accident-video80 inside reviewed acc range; street: dump truck rear-ends tractor ~4 s with dust; wheelchair user nearby",
+      "source_video": "tad-train-accident-video80",
+      "source_window_seconds": [
+        4.0,
+        6.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video80-00600",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video80-00600.mp4",
+      "source_sha256": "3a82fcd84ea32aaf6de5b4d1c27b73a85a03923ecba8a0d627c2f23c6b6b8b3f",
+      "source_group": "tad-tad-train-accident-video80",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 6.00-8.00 s of tad-train-accident-video80 inside reviewed acc range; street: dump truck rear-ends tractor ~4 s with dust; wheelchair user nearby",
+      "source_video": "tad-train-accident-video80",
+      "source_window_seconds": [
+        6.0,
+        8.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video83-00000",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video83-00000.mp4",
+      "source_sha256": "bf444ade2b6f61ef60884225a98a6ca0e4a0799fa7ce0fdfbddeb2bc1b0f2e31",
+      "source_group": "tad-tad-train-accident-video83",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-accident-video83 inside reviewed clr range; shopfront CCTV: car hits motorcycle and parked cars ~9 s with dust",
+      "source_video": "tad-train-accident-video83",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video83-00200",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video83-00200.mp4",
+      "source_sha256": "604ee60f49d73ed0c8277aaa3ff868db1cf27b1c78736a25f2ddd3cdf18d5ede",
+      "source_group": "tad-tad-train-accident-video83",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 2.00-4.00 s of tad-train-accident-video83 inside reviewed clr range; shopfront CCTV: car hits motorcycle and parked cars ~9 s with dust",
+      "source_video": "tad-train-accident-video83",
+      "source_window_seconds": [
+        2.0,
+        4.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video83-00400",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video83-00400.mp4",
+      "source_sha256": "43fd881fc581a83cdca7d2464b8a7e368d7f20a89a2552844d1c5947e98169b0",
+      "source_group": "tad-tad-train-accident-video83",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.00-6.00 s of tad-train-accident-video83 inside reviewed clr range; shopfront CCTV: car hits motorcycle and parked cars ~9 s with dust",
+      "source_video": "tad-train-accident-video83",
+      "source_window_seconds": [
+        4.0,
+        6.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video83-00900",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video83-00900.mp4",
+      "source_sha256": "57f2266508ef081883b78188595bd3d8138fa47ed9cabf023678b1f234087e69",
+      "source_group": "tad-tad-train-accident-video83",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 9.00-11.00 s of tad-train-accident-video83 inside reviewed acc range; shopfront CCTV: car hits motorcycle and parked cars ~9 s with dust",
+      "source_video": "tad-train-accident-video83",
+      "source_window_seconds": [
+        9.0,
+        11.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video83-01100",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video83-01100.mp4",
+      "source_sha256": "39b6b8fa8fab440d093dcf1b3aa7559280300ae8d88463e1b94c5d3030791e31",
+      "source_group": "tad-tad-train-accident-video83",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 11.00-13.00 s of tad-train-accident-video83 inside reviewed acc range; shopfront CCTV: car hits motorcycle and parked cars ~9 s with dust",
+      "source_video": "tad-train-accident-video83",
+      "source_window_seconds": [
+        11.0,
+        13.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video83-01500",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video83-01500.mp4",
+      "source_sha256": "d302c73c25bfedccbf4c6680d2f620259fb81924cc04d6f9f4997124b03a7cb6",
+      "source_group": "tad-tad-train-accident-video83",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 15.00-17.00 s of tad-train-accident-video83 inside reviewed acc range; shopfront CCTV: car hits motorcycle and parked cars ~9 s with dust",
+      "source_video": "tad-train-accident-video83",
+      "source_window_seconds": [
+        15.0,
+        17.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video83-01700",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video83-01700.mp4",
+      "source_sha256": "842af327da1b56c66765eae8cdae2974d85772cc0a6abeb8a9e1df57d4f126e1",
+      "source_group": "tad-tad-train-accident-video83",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 17.00-19.00 s of tad-train-accident-video83 inside reviewed acc range; shopfront CCTV: car hits motorcycle and parked cars ~9 s with dust",
+      "source_video": "tad-train-accident-video83",
+      "source_window_seconds": [
+        17.0,
+        19.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video85-00000",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video85-00000.mp4",
+      "source_sha256": "0f19742fbc13d4048839482ba4cc6a585e0768306f2c901c28c893754521362c",
+      "source_group": "tad-tad-train-accident-video85",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-accident-video85 inside reviewed clr range; road: truck runs over motorcyclist ~6 s, overturns with dust",
+      "source_video": "tad-train-accident-video85",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video85-00200",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video85-00200.mp4",
+      "source_sha256": "ef672c7b80ba84b2dbca3c6e55acefcade992bec6242872b67d2d311cc84ef53",
+      "source_group": "tad-tad-train-accident-video85",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 2.00-4.00 s of tad-train-accident-video85 inside reviewed clr range; road: truck runs over motorcyclist ~6 s, overturns with dust",
+      "source_video": "tad-train-accident-video85",
+      "source_window_seconds": [
+        2.0,
+        4.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video85-00600",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video85-00600.mp4",
+      "source_sha256": "d9bc4396bc773db863d28098141fae371eefedb31da67f0ac0c1d40941ee9159",
+      "source_group": "tad-tad-train-accident-video85",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 6.00-8.00 s of tad-train-accident-video85 inside reviewed acc range; road: truck runs over motorcyclist ~6 s, overturns with dust",
+      "source_video": "tad-train-accident-video85",
+      "source_window_seconds": [
+        6.0,
+        8.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video85-00800",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video85-00800.mp4",
+      "source_sha256": "9c88e3c64f5a5f48ee7d5c7952767ce0db036850fd8c7dcb7cc7332c1d86f6bc",
+      "source_group": "tad-tad-train-accident-video85",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 8.00-10.00 s of tad-train-accident-video85 inside reviewed acc range; road: truck runs over motorcyclist ~6 s, overturns with dust",
+      "source_video": "tad-train-accident-video85",
+      "source_window_seconds": [
+        8.0,
+        10.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-video85-01000",
+      "path": "data/training/videos/tad_windows/tad-train-accident-video85-01000.mp4",
+      "source_sha256": "3090110254bf352bbfce2409f91ae72ae2f18f455f93af8f550d1590d54bd1f2",
+      "source_group": "tad-tad-train-accident-video85",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 10.00-12.00 s of tad-train-accident-video85 inside reviewed acc range; road: truck runs over motorcyclist ~6 s, overturns with dust",
+      "source_video": "tad-train-accident-video85",
+      "source_window_seconds": [
+        10.0,
+        12.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-videox13_1-00000",
+      "path": "data/training/videos/tad_windows/tad-train-accident-videox13_1-00000.mp4",
+      "source_sha256": "78699567dc33dd1b6b7a8c9d36227c214666a45989fd0283ab3800783ad58a87",
+      "source_group": "tad-tad-train-accident-videox13_1",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-accident-videox13_1 inside reviewed acc range; native highway CCTV: stopped red car and workers with cones in lane (aftermath) throughout",
+      "source_video": "tad-train-accident-videox13_1",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-videox13_1-00200",
+      "path": "data/training/videos/tad_windows/tad-train-accident-videox13_1-00200.mp4",
+      "source_sha256": "94ac8b24713c06e350934036e64d2371ed6cdb2a75be74af5d77646777c82d4c",
+      "source_group": "tad-tad-train-accident-videox13_1",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 2.00-4.00 s of tad-train-accident-videox13_1 inside reviewed acc range; native highway CCTV: stopped red car and workers with cones in lane (aftermath) throughout",
+      "source_video": "tad-train-accident-videox13_1",
+      "source_window_seconds": [
+        2.0,
+        4.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-videox13_1-00400",
+      "path": "data/training/videos/tad_windows/tad-train-accident-videox13_1-00400.mp4",
+      "source_sha256": "b55a801252d49978e697fae1b73efe291aac3dac5790933b94d1179e2f52ab86",
+      "source_group": "tad-tad-train-accident-videox13_1",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.00-6.00 s of tad-train-accident-videox13_1 inside reviewed acc range; native highway CCTV: stopped red car and workers with cones in lane (aftermath) throughout",
+      "source_video": "tad-train-accident-videox13_1",
+      "source_window_seconds": [
+        4.0,
+        6.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-videox13_1-00600",
+      "path": "data/training/videos/tad_windows/tad-train-accident-videox13_1-00600.mp4",
+      "source_sha256": "444929e02938f3f8b66353db5120370384c3a49a0b71a02c92f738703d1f7b6f",
+      "source_group": "tad-tad-train-accident-videox13_1",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 6.00-8.00 s of tad-train-accident-videox13_1 inside reviewed acc range; native highway CCTV: stopped red car and workers with cones in lane (aftermath) throughout",
+      "source_video": "tad-train-accident-videox13_1",
+      "source_window_seconds": [
+        6.0,
+        8.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-videox20_1-00000",
+      "path": "data/training/videos/tad_windows/tad-train-accident-videox20_1-00000.mp4",
+      "source_sha256": "cadcc57cd95c357c89bd9978426b63fd8cc0c1438b2a022dac4d17a2e4235676",
+      "source_group": "tad-tad-train-accident-videox20_1",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-accident-videox20_1 inside reviewed acc range; native highway CCTV in rain: damaged SUV at barrier with officer throughout",
+      "source_video": "tad-train-accident-videox20_1",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-videox20_1-00200",
+      "path": "data/training/videos/tad_windows/tad-train-accident-videox20_1-00200.mp4",
+      "source_sha256": "38ff50decb45d76bbecd4cbe687457bf85d8782029e9b1b899b299c7363a03b5",
+      "source_group": "tad-tad-train-accident-videox20_1",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 2.00-4.00 s of tad-train-accident-videox20_1 inside reviewed acc range; native highway CCTV in rain: damaged SUV at barrier with officer throughout",
+      "source_video": "tad-train-accident-videox20_1",
+      "source_window_seconds": [
+        2.0,
+        4.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-videox20_1-00400",
+      "path": "data/training/videos/tad_windows/tad-train-accident-videox20_1-00400.mp4",
+      "source_sha256": "815105b28369d49e39f512aad35a911d390d74f32bdb9a2ea291b60f36404713",
+      "source_group": "tad-tad-train-accident-videox20_1",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.00-6.00 s of tad-train-accident-videox20_1 inside reviewed acc range; native highway CCTV in rain: damaged SUV at barrier with officer throughout",
+      "source_video": "tad-train-accident-videox20_1",
+      "source_window_seconds": [
+        4.0,
+        6.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-videox20_1-00600",
+      "path": "data/training/videos/tad_windows/tad-train-accident-videox20_1-00600.mp4",
+      "source_sha256": "0c40c0f2463e4664c7e282d7ba3dde16af4568b22c762602ea12b34f8b2e8815",
+      "source_group": "tad-tad-train-accident-videox20_1",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 6.00-8.00 s of tad-train-accident-videox20_1 inside reviewed acc range; native highway CCTV in rain: damaged SUV at barrier with officer throughout",
+      "source_video": "tad-train-accident-videox20_1",
+      "source_window_seconds": [
+        6.0,
+        8.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-videox30_1-00000",
+      "path": "data/training/videos/tad_windows/tad-train-accident-videox30_1-00000.mp4",
+      "source_sha256": "7822592110f318a6565875017bfd3cb2f99bc8fb5672b0b665623d3bd8a1e711",
+      "source_group": "tad-tad-train-accident-videox30_1",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-accident-videox30_1 inside reviewed acc range; native highway CCTV: damaged red car stopped in lane with people and police throughout",
+      "source_video": "tad-train-accident-videox30_1",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-videox30_1-00200",
+      "path": "data/training/videos/tad_windows/tad-train-accident-videox30_1-00200.mp4",
+      "source_sha256": "fe0b35cc19772fb0d3357e7f288bdce67227e5537e6bfd6500d1d2dd96d44635",
+      "source_group": "tad-tad-train-accident-videox30_1",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 2.00-4.00 s of tad-train-accident-videox30_1 inside reviewed acc range; native highway CCTV: damaged red car stopped in lane with people and police throughout",
+      "source_video": "tad-train-accident-videox30_1",
+      "source_window_seconds": [
+        2.0,
+        4.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-videox30_1-00600",
+      "path": "data/training/videos/tad_windows/tad-train-accident-videox30_1-00600.mp4",
+      "source_sha256": "d2ea3d5dea4ff6bfd81b35fc62fa9b8515427494f47f5979f10913c584b4637b",
+      "source_group": "tad-tad-train-accident-videox30_1",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 6.00-8.00 s of tad-train-accident-videox30_1 inside reviewed acc range; native highway CCTV: damaged red car stopped in lane with people and police throughout",
+      "source_video": "tad-train-accident-videox30_1",
+      "source_window_seconds": [
+        6.0,
+        8.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-accident-videox30_1-00800",
+      "path": "data/training/videos/tad_windows/tad-train-accident-videox30_1-00800.mp4",
+      "source_sha256": "bd9d4ebc47fd780e5fb1b1c9624eae8d1c18ba631b8799f92f2367790f9f5e29",
+      "source_group": "tad-tad-train-accident-videox30_1",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": true
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 8.00-10.00 s of tad-train-accident-videox30_1 inside reviewed acc range; native highway CCTV: damaged red car stopped in lane with people and police throughout",
+      "source_video": "tad-train-accident-videox30_1",
+      "source_window_seconds": [
+        8.0,
+        10.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220518_acci-bg3-00000",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220518_acci-bg3-00000.mp4",
+      "source_sha256": "37919fb3a902dad962db6197bf7f9ac15f363cc8b5e219520168a8276ed88ffd",
+      "source_group": "tad-tad-train-normal-20220518_acci-bg3",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-normal-20220518_acci-bg3 inside reviewed clr range; busy highway curve",
+      "source_video": "tad-train-normal-20220518_acci-bg3",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220518_acci-bg3-00400",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220518_acci-bg3-00400.mp4",
+      "source_sha256": "7137ea8655bf2e6c374b33947a9fe47150077390472894a70dc71fe5daac0fb6",
+      "source_group": "tad-tad-train-normal-20220518_acci-bg3",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.00-6.00 s of tad-train-normal-20220518_acci-bg3 inside reviewed clr range; busy highway curve",
+      "source_video": "tad-train-normal-20220518_acci-bg3",
+      "source_window_seconds": [
+        4.0,
+        6.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220518_acci-bg3-01000",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220518_acci-bg3-01000.mp4",
+      "source_sha256": "860594996618badf47b5d3e63e893500c467ca5c87c98942bff291c79393b403",
+      "source_group": "tad-tad-train-normal-20220518_acci-bg3",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 10.00-12.00 s of tad-train-normal-20220518_acci-bg3 inside reviewed clr range; busy highway curve",
+      "source_video": "tad-train-normal-20220518_acci-bg3",
+      "source_window_seconds": [
+        10.0,
+        12.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220518_acci-bg3-01400",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220518_acci-bg3-01400.mp4",
+      "source_sha256": "0b5c06bc46f2c7fd2ce01e615bde14de95a76a62c6a8862e63ebe52fbb90ef9b",
+      "source_group": "tad-tad-train-normal-20220518_acci-bg3",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 14.00-16.00 s of tad-train-normal-20220518_acci-bg3 inside reviewed clr range; busy highway curve",
+      "source_video": "tad-train-normal-20220518_acci-bg3",
+      "source_window_seconds": [
+        14.0,
+        16.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220518_acci-bg46-00000",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220518_acci-bg46-00000.mp4",
+      "source_sha256": "aca2aa978df8b0485ad93560fc4d97165492726c2e98ed3ea7a57c44436df2f1",
+      "source_group": "tad-tad-train-normal-20220518_acci-bg46",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-normal-20220518_acci-bg46 inside reviewed clr range; highway normal traffic",
+      "source_video": "tad-train-normal-20220518_acci-bg46",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220518_acci-bg46-00400",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220518_acci-bg46-00400.mp4",
+      "source_sha256": "7269adfa68dc455d21ee083c2cab7771cbda25ae2b0aeb380a64c02da8d4f814",
+      "source_group": "tad-tad-train-normal-20220518_acci-bg46",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.00-6.00 s of tad-train-normal-20220518_acci-bg46 inside reviewed clr range; highway normal traffic",
+      "source_video": "tad-train-normal-20220518_acci-bg46",
+      "source_window_seconds": [
+        4.0,
+        6.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220518_acci-bg46-00800",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220518_acci-bg46-00800.mp4",
+      "source_sha256": "802fd39e182b4e8e30438b4a259d03406c3277556a24f132a2361464a3a94c2c",
+      "source_group": "tad-tad-train-normal-20220518_acci-bg46",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 8.00-10.00 s of tad-train-normal-20220518_acci-bg46 inside reviewed clr range; highway normal traffic",
+      "source_video": "tad-train-normal-20220518_acci-bg46",
+      "source_window_seconds": [
+        8.0,
+        10.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220518_acci-bg46-01200",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220518_acci-bg46-01200.mp4",
+      "source_sha256": "8c971ca78772d50b2b8a7ce6f52a3193b0efa9549406ece4963259179a887524",
+      "source_group": "tad-tad-train-normal-20220518_acci-bg46",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 12.00-14.00 s of tad-train-normal-20220518_acci-bg46 inside reviewed clr range; highway normal traffic",
+      "source_video": "tad-train-normal-20220518_acci-bg46",
+      "source_window_seconds": [
+        12.0,
+        14.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220518_acci-bg54-00000",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220518_acci-bg54-00000.mp4",
+      "source_sha256": "eaa49298f6a05fe12b279a097b33025bf4e7ebe28f7eb74ac61f2cc0b579f54f",
+      "source_group": "tad-tad-train-normal-20220518_acci-bg54",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-normal-20220518_acci-bg54 inside reviewed clr range; highway normal",
+      "source_video": "tad-train-normal-20220518_acci-bg54",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220518_acci-bg54-00400",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220518_acci-bg54-00400.mp4",
+      "source_sha256": "8da29d7fb4f84443a56a03bcb44a9371e620c779cc6191e76ae700f05a83dc05",
+      "source_group": "tad-tad-train-normal-20220518_acci-bg54",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.00-6.00 s of tad-train-normal-20220518_acci-bg54 inside reviewed clr range; highway normal",
+      "source_video": "tad-train-normal-20220518_acci-bg54",
+      "source_window_seconds": [
+        4.0,
+        6.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220518_acci-bg54-01000",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220518_acci-bg54-01000.mp4",
+      "source_sha256": "f8dff37e839122290c38f2f28cf84c3df40f6f5e5645d3e0818d66712f5c3d17",
+      "source_group": "tad-tad-train-normal-20220518_acci-bg54",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 10.00-12.00 s of tad-train-normal-20220518_acci-bg54 inside reviewed clr range; highway normal",
+      "source_video": "tad-train-normal-20220518_acci-bg54",
+      "source_window_seconds": [
+        10.0,
+        12.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220518_acci-bg54-01400",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220518_acci-bg54-01400.mp4",
+      "source_sha256": "70c66e121b4ffaea170cfe742375dc9ff5ef29c32bd8ad2fb4b34fbc7e432b7d",
+      "source_group": "tad-tad-train-normal-20220518_acci-bg54",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 14.00-16.00 s of tad-train-normal-20220518_acci-bg54 inside reviewed clr range; highway normal",
+      "source_video": "tad-train-normal-20220518_acci-bg54",
+      "source_window_seconds": [
+        14.0,
+        16.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220518_acci-bg62-00000",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220518_acci-bg62-00000.mp4",
+      "source_sha256": "d64552e4a36c09946eefd31d39d9203191bd430b1d0e274c2dacf8badbace370",
+      "source_group": "tad-tad-train-normal-20220518_acci-bg62",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-normal-20220518_acci-bg62 inside reviewed clr range; interchange normal",
+      "source_video": "tad-train-normal-20220518_acci-bg62",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220518_acci-bg62-00200",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220518_acci-bg62-00200.mp4",
+      "source_sha256": "4251302a722715b2b6a5f5d007337d30eb616029a7db5dbd507ee760d1a10007",
+      "source_group": "tad-tad-train-normal-20220518_acci-bg62",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 2.00-4.00 s of tad-train-normal-20220518_acci-bg62 inside reviewed clr range; interchange normal",
+      "source_video": "tad-train-normal-20220518_acci-bg62",
+      "source_window_seconds": [
+        2.0,
+        4.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220518_acci-bg62-00600",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220518_acci-bg62-00600.mp4",
+      "source_sha256": "3fd671b2122c4cd10beacfd2393001d7680bfc390ee179d85b9799d292391193",
+      "source_group": "tad-tad-train-normal-20220518_acci-bg62",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 6.00-8.00 s of tad-train-normal-20220518_acci-bg62 inside reviewed clr range; interchange normal",
+      "source_video": "tad-train-normal-20220518_acci-bg62",
+      "source_window_seconds": [
+        6.0,
+        8.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220518_acci-bg62-00800",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220518_acci-bg62-00800.mp4",
+      "source_sha256": "846725f41c0d7ba476f3154afd5bda2bb0123ad482c3b9a1cde4c1e0c72cbc70",
+      "source_group": "tad-tad-train-normal-20220518_acci-bg62",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 8.00-10.00 s of tad-train-normal-20220518_acci-bg62 inside reviewed clr range; interchange normal",
+      "source_video": "tad-train-normal-20220518_acci-bg62",
+      "source_window_seconds": [
+        8.0,
+        10.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220620_acci-bg29-00000",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220620_acci-bg29-00000.mp4",
+      "source_sha256": "73d5f7c446964ba26f17cb85f2baa44770f9799ea37c5fa4f81116a68ccc59ac",
+      "source_group": "tad-tad-train-normal-20220620_acci-bg29",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-normal-20220620_acci-bg29 inside reviewed clr range; dusk highway",
+      "source_video": "tad-train-normal-20220620_acci-bg29",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220620_acci-bg29-00400",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220620_acci-bg29-00400.mp4",
+      "source_sha256": "18a2817c269d34e76cab4a73520e1bfe7b1e364e8b67b15b58e9172fb6efd5c2",
+      "source_group": "tad-tad-train-normal-20220620_acci-bg29",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.00-6.00 s of tad-train-normal-20220620_acci-bg29 inside reviewed clr range; dusk highway",
+      "source_video": "tad-train-normal-20220620_acci-bg29",
+      "source_window_seconds": [
+        4.0,
+        6.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220620_acci-bg29-00800",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220620_acci-bg29-00800.mp4",
+      "source_sha256": "35f279b99ea174319d00d87ac1aaf8937695ba3c7f8755b196b64f9cfe6808ff",
+      "source_group": "tad-tad-train-normal-20220620_acci-bg29",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 8.00-10.00 s of tad-train-normal-20220620_acci-bg29 inside reviewed clr range; dusk highway",
+      "source_video": "tad-train-normal-20220620_acci-bg29",
+      "source_window_seconds": [
+        8.0,
+        10.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220620_acci-bg29-01200",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220620_acci-bg29-01200.mp4",
+      "source_sha256": "82ca4deae6bdef5abfb1d2d7a4cb415aae7ab5529cd191ea0c9b4942ba7b2ad7",
+      "source_group": "tad-tad-train-normal-20220620_acci-bg29",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 12.00-14.00 s of tad-train-normal-20220620_acci-bg29 inside reviewed clr range; dusk highway",
+      "source_video": "tad-train-normal-20220620_acci-bg29",
+      "source_window_seconds": [
+        12.0,
+        14.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220620_acci-bg33-00000",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220620_acci-bg33-00000.mp4",
+      "source_sha256": "9c954244764c591a60939ddc69ab547820870c20dbf7cfba4f957469fc92e251",
+      "source_group": "tad-tad-train-normal-20220620_acci-bg29",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-normal-20220620_acci-bg33 inside reviewed clr range; identical footage to bg29 (grouped)",
+      "source_video": "tad-train-normal-20220620_acci-bg33",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220620_acci-bg33-00400",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220620_acci-bg33-00400.mp4",
+      "source_sha256": "4193c1f212a70ab9a2aefcf482ae9ef9bc464a95090d4c28c73c7812d8bedb99",
+      "source_group": "tad-tad-train-normal-20220620_acci-bg29",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.00-6.00 s of tad-train-normal-20220620_acci-bg33 inside reviewed clr range; identical footage to bg29 (grouped)",
+      "source_video": "tad-train-normal-20220620_acci-bg33",
+      "source_window_seconds": [
+        4.0,
+        6.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220620_acci-bg33-00800",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220620_acci-bg33-00800.mp4",
+      "source_sha256": "221ecc224ab008c63721522deecc15b2a462d7dd2827daddd2d64ddfa0c3a771",
+      "source_group": "tad-tad-train-normal-20220620_acci-bg29",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 8.00-10.00 s of tad-train-normal-20220620_acci-bg33 inside reviewed clr range; identical footage to bg29 (grouped)",
+      "source_video": "tad-train-normal-20220620_acci-bg33",
+      "source_window_seconds": [
+        8.0,
+        10.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220620_acci-bg33-01200",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220620_acci-bg33-01200.mp4",
+      "source_sha256": "281565ab3c39cc89ff2b832b019306db245dcd17c0c1ae76f2c4337b5bcd3b68",
+      "source_group": "tad-tad-train-normal-20220620_acci-bg29",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 12.00-14.00 s of tad-train-normal-20220620_acci-bg33 inside reviewed clr range; identical footage to bg29 (grouped)",
+      "source_video": "tad-train-normal-20220620_acci-bg33",
+      "source_window_seconds": [
+        12.0,
+        14.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220620_acci-bg37-00000",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220620_acci-bg37-00000.mp4",
+      "source_sha256": "a072c105bf32573e75dc675772d4d70d398b7236f68dfd041c8cc67f3b95c40d",
+      "source_group": "tad-tad-train-normal-20220620_acci-bg37",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-normal-20220620_acci-bg37 inside reviewed clr range; rainy hills highway",
+      "source_video": "tad-train-normal-20220620_acci-bg37",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220620_acci-bg37-00400",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220620_acci-bg37-00400.mp4",
+      "source_sha256": "1570831b728ae37e5c538f322194f2c2af5e3bfe5091e5df742972d23bf50d61",
+      "source_group": "tad-tad-train-normal-20220620_acci-bg37",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.00-6.00 s of tad-train-normal-20220620_acci-bg37 inside reviewed clr range; rainy hills highway",
+      "source_video": "tad-train-normal-20220620_acci-bg37",
+      "source_window_seconds": [
+        4.0,
+        6.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220620_acci-bg37-00800",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220620_acci-bg37-00800.mp4",
+      "source_sha256": "b2076684a61659e24ac900ddfdbbe07166ca3c5ce845c1157230797764efaac1",
+      "source_group": "tad-tad-train-normal-20220620_acci-bg37",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 8.00-10.00 s of tad-train-normal-20220620_acci-bg37 inside reviewed clr range; rainy hills highway",
+      "source_video": "tad-train-normal-20220620_acci-bg37",
+      "source_window_seconds": [
+        8.0,
+        10.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220620_acci-bg37-01200",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220620_acci-bg37-01200.mp4",
+      "source_sha256": "348e26f73fbd102ab2d015307bdc64ee8ae17fc7d52de2bee1d02f8c9f33f5e7",
+      "source_group": "tad-tad-train-normal-20220620_acci-bg37",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 12.00-14.00 s of tad-train-normal-20220620_acci-bg37 inside reviewed clr range; rainy hills highway",
+      "source_video": "tad-train-normal-20220620_acci-bg37",
+      "source_window_seconds": [
+        12.0,
+        14.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220620_acci-bg44-00000",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220620_acci-bg44-00000.mp4",
+      "source_sha256": "2a06150da2d9fd0c03cad9833cd181722f8b221e2f678fb2b4f214641afbb9fb",
+      "source_group": "tad-tad-train-normal-20220620_acci-bg44",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-normal-20220620_acci-bg44 inside reviewed clr range; highway curve normal",
+      "source_video": "tad-train-normal-20220620_acci-bg44",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220620_acci-bg44-00400",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220620_acci-bg44-00400.mp4",
+      "source_sha256": "5c0de061c07d0f63ac6dcc62c76a4a456cfeb6b87b558496b72ae37c81b782e3",
+      "source_group": "tad-tad-train-normal-20220620_acci-bg44",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.00-6.00 s of tad-train-normal-20220620_acci-bg44 inside reviewed clr range; highway curve normal",
+      "source_video": "tad-train-normal-20220620_acci-bg44",
+      "source_window_seconds": [
+        4.0,
+        6.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220620_acci-bg44-01000",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220620_acci-bg44-01000.mp4",
+      "source_sha256": "37300c5d119c7703a40103674e774c000e9e114f2bb0df688fc7b8a091adc3dc",
+      "source_group": "tad-tad-train-normal-20220620_acci-bg44",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 10.00-12.00 s of tad-train-normal-20220620_acci-bg44 inside reviewed clr range; highway curve normal",
+      "source_video": "tad-train-normal-20220620_acci-bg44",
+      "source_window_seconds": [
+        10.0,
+        12.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220620_acci-bg44-01400",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220620_acci-bg44-01400.mp4",
+      "source_sha256": "3921099df4a15dd650816529b5297a1e8fd1077faaa522f911115263f1706afe",
+      "source_group": "tad-tad-train-normal-20220620_acci-bg44",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 14.00-16.00 s of tad-train-normal-20220620_acci-bg44 inside reviewed clr range; highway curve normal",
+      "source_video": "tad-train-normal-20220620_acci-bg44",
+      "source_window_seconds": [
+        14.0,
+        16.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220620_acci-bg9-00000",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220620_acci-bg9-00000.mp4",
+      "source_sha256": "ebd5eb32b632f175b71c53169f4757818be8574cf968818dd1938cdc898b63b3",
+      "source_group": "tad-tad-train-normal-20220620_acci-bg9",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-normal-20220620_acci-bg9 inside reviewed clr range; highway normal",
+      "source_video": "tad-train-normal-20220620_acci-bg9",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220620_acci-bg9-00400",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220620_acci-bg9-00400.mp4",
+      "source_sha256": "734e657396f8d161b79ac8bf5fdd770f16d112b239bd39fa091a4272dae961d0",
+      "source_group": "tad-tad-train-normal-20220620_acci-bg9",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.00-6.00 s of tad-train-normal-20220620_acci-bg9 inside reviewed clr range; highway normal",
+      "source_video": "tad-train-normal-20220620_acci-bg9",
+      "source_window_seconds": [
+        4.0,
+        6.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220620_acci-bg9-01000",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220620_acci-bg9-01000.mp4",
+      "source_sha256": "2aa6dcdc153b6a75a2b62dae85d06741d4df8cdc68a2e555d9fa6c263e1b13ae",
+      "source_group": "tad-tad-train-normal-20220620_acci-bg9",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 10.00-12.00 s of tad-train-normal-20220620_acci-bg9 inside reviewed clr range; highway normal",
+      "source_video": "tad-train-normal-20220620_acci-bg9",
+      "source_window_seconds": [
+        10.0,
+        12.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20220620_acci-bg9-01400",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20220620_acci-bg9-01400.mp4",
+      "source_sha256": "14b95d1eaf84769c84da966d023c7d353c318e460189b2251f20a00ccfedb47d",
+      "source_group": "tad-tad-train-normal-20220620_acci-bg9",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 14.00-16.00 s of tad-train-normal-20220620_acci-bg9 inside reviewed clr range; highway normal",
+      "source_video": "tad-train-normal-20220620_acci-bg9",
+      "source_window_seconds": [
+        14.0,
+        16.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_1-00000",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_1-00000.mp4",
+      "source_sha256": "e96c117eebca568b81cd51c7f630d3fc0b1e8645e4cf3164317ac7587a687b4c",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_1",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-normal-20230818_acci-bg_1 inside reviewed clr range; mountain toll road",
+      "source_video": "tad-train-normal-20230818_acci-bg_1",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_1-00200",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_1-00200.mp4",
+      "source_sha256": "a5294729f553dcb8685aaad9a936ddfbd186ced017a27aa54fd25029e646fa77",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_1",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 2.00-4.00 s of tad-train-normal-20230818_acci-bg_1 inside reviewed clr range; mountain toll road",
+      "source_video": "tad-train-normal-20230818_acci-bg_1",
+      "source_window_seconds": [
+        2.0,
+        4.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_1-00600",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_1-00600.mp4",
+      "source_sha256": "2f7336f8269f2d649442eeaeb96a2d2e77c09ef3c9c354fd635ee455e8c95e9e",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_1",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 6.00-8.00 s of tad-train-normal-20230818_acci-bg_1 inside reviewed clr range; mountain toll road",
+      "source_video": "tad-train-normal-20230818_acci-bg_1",
+      "source_window_seconds": [
+        6.0,
+        8.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_1-00800",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_1-00800.mp4",
+      "source_sha256": "4f33ac1fd9b4812e2f434343adbc4a56a7a0f64ee82b83ed02f1dcbd35cb0e89",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_1",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 8.00-10.00 s of tad-train-normal-20230818_acci-bg_1 inside reviewed clr range; mountain toll road",
+      "source_video": "tad-train-normal-20230818_acci-bg_1",
+      "source_window_seconds": [
+        8.0,
+        10.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_11-00000",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_11-00000.mp4",
+      "source_sha256": "6856de29fa16a04bf4a7be04ded3aa001cb355c6ac114f4179439d911851e386",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_11",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-normal-20230818_acci-bg_11 inside reviewed clr range; urban congestion",
+      "source_video": "tad-train-normal-20230818_acci-bg_11",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_11-00200",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_11-00200.mp4",
+      "source_sha256": "5f81f3736d106ae87a30e7ea2c8a14efdcec495736d21c96b45d567f13ce9d53",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_11",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 2.00-4.00 s of tad-train-normal-20230818_acci-bg_11 inside reviewed clr range; urban congestion",
+      "source_video": "tad-train-normal-20230818_acci-bg_11",
+      "source_window_seconds": [
+        2.0,
+        4.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_11-00400",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_11-00400.mp4",
+      "source_sha256": "fbca8a7116524e5b130185ef63a7aedb0fad390e7004616f7a4fd1551fc5bcc0",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_11",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.00-6.00 s of tad-train-normal-20230818_acci-bg_11 inside reviewed clr range; urban congestion",
+      "source_video": "tad-train-normal-20230818_acci-bg_11",
+      "source_window_seconds": [
+        4.0,
+        6.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_11-00600",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_11-00600.mp4",
+      "source_sha256": "379dee357ef1598290b4c66dee019e52e90aba7161b9e8802ebcc5fc07637982",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_11",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 6.00-8.00 s of tad-train-normal-20230818_acci-bg_11 inside reviewed clr range; urban congestion",
+      "source_video": "tad-train-normal-20230818_acci-bg_11",
+      "source_window_seconds": [
+        6.0,
+        8.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_119-00000",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_119-00000.mp4",
+      "source_sha256": "ebe75c5163cd84de5d3228a6a7a3c1ffacd1ea87f21a4e015ca6522bf0f0ed26",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_1",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-normal-20230818_acci-bg_119 inside reviewed clr range; same camera as bg_1 (grouped)",
+      "source_video": "tad-train-normal-20230818_acci-bg_119",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_119-00200",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_119-00200.mp4",
+      "source_sha256": "62355fe50a5e94dadd5faef3ef0f9295633c84248aac1b485cb13fd8adfc170f",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_1",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 2.00-4.00 s of tad-train-normal-20230818_acci-bg_119 inside reviewed clr range; same camera as bg_1 (grouped)",
+      "source_video": "tad-train-normal-20230818_acci-bg_119",
+      "source_window_seconds": [
+        2.0,
+        4.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_119-00400",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_119-00400.mp4",
+      "source_sha256": "85de58f9b9674ede7b989e2c49ec16d87ce57f5d6ad78a27f86479d5427e6943",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_1",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.00-6.00 s of tad-train-normal-20230818_acci-bg_119 inside reviewed clr range; same camera as bg_1 (grouped)",
+      "source_video": "tad-train-normal-20230818_acci-bg_119",
+      "source_window_seconds": [
+        4.0,
+        6.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_119-00600",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_119-00600.mp4",
+      "source_sha256": "f3b409c24d0ee25100934aae3bedf4dbfb6bf627a7c626103926e8155a264b45",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_1",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 6.00-8.00 s of tad-train-normal-20230818_acci-bg_119 inside reviewed clr range; same camera as bg_1 (grouped)",
+      "source_video": "tad-train-normal-20230818_acci-bg_119",
+      "source_window_seconds": [
+        6.0,
+        8.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_137-00000",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_137-00000.mp4",
+      "source_sha256": "018e5f37611b0ae2ac34860869403eed01c13db26541276e219d4cd74b132e95",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_137",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-normal-20230818_acci-bg_137 inside reviewed clr range; busy viaduct",
+      "source_video": "tad-train-normal-20230818_acci-bg_137",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_139-00000",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_139-00000.mp4",
+      "source_sha256": "27aebea1745179253df5901c6088b06bd0fa0a7af529f15c6c083e2dfc6058e7",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_139",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-normal-20230818_acci-bg_139 inside reviewed clr range; cutting highway",
+      "source_video": "tad-train-normal-20230818_acci-bg_139",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_139-00200",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_139-00200.mp4",
+      "source_sha256": "eb50ceb4fcba2f2eff497bea2475378c0ddc394a95c03599bbd24d26ec2b9164",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_139",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 2.00-4.00 s of tad-train-normal-20230818_acci-bg_139 inside reviewed clr range; cutting highway",
+      "source_video": "tad-train-normal-20230818_acci-bg_139",
+      "source_window_seconds": [
+        2.0,
+        4.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_139-00400",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_139-00400.mp4",
+      "source_sha256": "33d8b3c03811cd8700f5dd0b6afb701d66eeac2b71ed4279066598f933e0d2cc",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_139",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.00-6.00 s of tad-train-normal-20230818_acci-bg_139 inside reviewed clr range; cutting highway",
+      "source_video": "tad-train-normal-20230818_acci-bg_139",
+      "source_window_seconds": [
+        4.0,
+        6.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_139-00600",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_139-00600.mp4",
+      "source_sha256": "29c1be2906f654e48812e171535b49a547358d7d67f29f98448d8452d921bdd2",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_139",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 6.00-8.00 s of tad-train-normal-20230818_acci-bg_139 inside reviewed clr range; cutting highway",
+      "source_video": "tad-train-normal-20230818_acci-bg_139",
+      "source_window_seconds": [
+        6.0,
+        8.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_147-00000",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_147-00000.mp4",
+      "source_sha256": "0fc88e54d6cc7d4b42a75cb6762e9e3c4065351cebee68316ae3050b6816938f",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_147",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-normal-20230818_acci-bg_147 inside reviewed clr range; busy viaduct",
+      "source_video": "tad-train-normal-20230818_acci-bg_147",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_147-00200",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_147-00200.mp4",
+      "source_sha256": "0f71124a63e36f1035a2d32847e411af685a9dc4ef33019b329b782dca098e56",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_147",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 2.00-4.00 s of tad-train-normal-20230818_acci-bg_147 inside reviewed clr range; busy viaduct",
+      "source_video": "tad-train-normal-20230818_acci-bg_147",
+      "source_window_seconds": [
+        2.0,
+        4.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_147-00400",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_147-00400.mp4",
+      "source_sha256": "728147c6610d927c20d5eb4b0233d0e8d5b940bfba0d365ea027c7936ed9d908",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_147",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.00-6.00 s of tad-train-normal-20230818_acci-bg_147 inside reviewed clr range; busy viaduct",
+      "source_video": "tad-train-normal-20230818_acci-bg_147",
+      "source_window_seconds": [
+        4.0,
+        6.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_147-00600",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_147-00600.mp4",
+      "source_sha256": "6b68ddb38a37c89ad4d85aa0e3d013db86d0ae2a9c6f7846737719a1742ee26f",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_147",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 6.00-8.00 s of tad-train-normal-20230818_acci-bg_147 inside reviewed clr range; busy viaduct",
+      "source_video": "tad-train-normal-20230818_acci-bg_147",
+      "source_window_seconds": [
+        6.0,
+        8.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_17-00000",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_17-00000.mp4",
+      "source_sha256": "9c4a514c3e4c298f4cc7bb191c1af71c6848e18555e09c9b085f5d5252eca511",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_17",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-normal-20230818_acci-bg_17 inside reviewed clr range; urban highway",
+      "source_video": "tad-train-normal-20230818_acci-bg_17",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_17-00200",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_17-00200.mp4",
+      "source_sha256": "965d2521d8372dca380d77eb1e034057821baf2ca07e37f147d630d9ca239888",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_17",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 2.00-4.00 s of tad-train-normal-20230818_acci-bg_17 inside reviewed clr range; urban highway",
+      "source_video": "tad-train-normal-20230818_acci-bg_17",
+      "source_window_seconds": [
+        2.0,
+        4.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_17-00400",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_17-00400.mp4",
+      "source_sha256": "2d3533a11e0564d5215b8be338ca322105e3a5de6790750a4829db90d58aeb99",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_17",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.00-6.00 s of tad-train-normal-20230818_acci-bg_17 inside reviewed clr range; urban highway",
+      "source_video": "tad-train-normal-20230818_acci-bg_17",
+      "source_window_seconds": [
+        4.0,
+        6.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_17-00600",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_17-00600.mp4",
+      "source_sha256": "5750b465ef49ef0c5495d546a66e76d7741ce50aa5cfb0a0283ddb2843b42e54",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_17",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 6.00-8.00 s of tad-train-normal-20230818_acci-bg_17 inside reviewed clr range; urban highway",
+      "source_video": "tad-train-normal-20230818_acci-bg_17",
+      "source_window_seconds": [
+        6.0,
+        8.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_3-00000",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_3-00000.mp4",
+      "source_sha256": "ac32e326ac621131076ed751afc1b99f5b60072a1cb261104797e06d39369541",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_3",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-normal-20230818_acci-bg_3 inside reviewed clr range; rural road with riders",
+      "source_video": "tad-train-normal-20230818_acci-bg_3",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_3-00200",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_3-00200.mp4",
+      "source_sha256": "afc866639664b053c1baec6fcdfcec104f0cdc9da7a4a92f9958cc74dabded14",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_3",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 2.00-4.00 s of tad-train-normal-20230818_acci-bg_3 inside reviewed clr range; rural road with riders",
+      "source_video": "tad-train-normal-20230818_acci-bg_3",
+      "source_window_seconds": [
+        2.0,
+        4.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_31-00000",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_31-00000.mp4",
+      "source_sha256": "d143ff3d640f08fa3fdd7d36d68044e88b9465c3d3c3622e31d83b6c58f75f57",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_31",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-normal-20230818_acci-bg_31 inside reviewed clr range; highway normal",
+      "source_video": "tad-train-normal-20230818_acci-bg_31",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_31-00200",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_31-00200.mp4",
+      "source_sha256": "6fcb0d58a95bde548e070e920199b2791221dfd60cefa995769435845a8bbdbe",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_31",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 2.00-4.00 s of tad-train-normal-20230818_acci-bg_31 inside reviewed clr range; highway normal",
+      "source_video": "tad-train-normal-20230818_acci-bg_31",
+      "source_window_seconds": [
+        2.0,
+        4.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_31-00400",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_31-00400.mp4",
+      "source_sha256": "ffac5df10cd775140b87d39a6efe02837ccbda13375dfce4fd4d5b9677986d0a",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_31",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.00-6.00 s of tad-train-normal-20230818_acci-bg_31 inside reviewed clr range; highway normal",
+      "source_video": "tad-train-normal-20230818_acci-bg_31",
+      "source_window_seconds": [
+        4.0,
+        6.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_31-00600",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_31-00600.mp4",
+      "source_sha256": "dc607615462906bd4e5c98fa175406d46af4e3c3f766faca6012b4d145f9c6b5",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_31",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 6.00-8.00 s of tad-train-normal-20230818_acci-bg_31 inside reviewed clr range; highway normal",
+      "source_video": "tad-train-normal-20230818_acci-bg_31",
+      "source_window_seconds": [
+        6.0,
+        8.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_47-00000",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_47-00000.mp4",
+      "source_sha256": "209234aba578021ea4497586d0e80fc8fb95f27c0c4f36f7a6d88e23045e2d17",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_139",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-normal-20230818_acci-bg_47 inside reviewed clr range; slow yellow vehicle on shoulder; same camera as bg_139 (grouped)",
+      "source_video": "tad-train-normal-20230818_acci-bg_47",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_47-00200",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_47-00200.mp4",
+      "source_sha256": "a91875a4967a1bc64cf55c98f0b116e668e26aa5b008afc3feacb77496b58ca0",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_139",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 2.00-4.00 s of tad-train-normal-20230818_acci-bg_47 inside reviewed clr range; slow yellow vehicle on shoulder; same camera as bg_139 (grouped)",
+      "source_video": "tad-train-normal-20230818_acci-bg_47",
+      "source_window_seconds": [
+        2.0,
+        4.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_47-00400",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_47-00400.mp4",
+      "source_sha256": "ab31522d326cc27f3ed60c45c2f759c0bf37edd3c0a868085aafb96acac4dd18",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_139",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.00-6.00 s of tad-train-normal-20230818_acci-bg_47 inside reviewed clr range; slow yellow vehicle on shoulder; same camera as bg_139 (grouped)",
+      "source_video": "tad-train-normal-20230818_acci-bg_47",
+      "source_window_seconds": [
+        4.0,
+        6.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_47-00600",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_47-00600.mp4",
+      "source_sha256": "04025960e34aba4f9a89c48aec7e20e7b1a47965c1079d4426d833b5faa5b8b8",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_139",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 6.00-8.00 s of tad-train-normal-20230818_acci-bg_47 inside reviewed clr range; slow yellow vehicle on shoulder; same camera as bg_139 (grouped)",
+      "source_video": "tad-train-normal-20230818_acci-bg_47",
+      "source_window_seconds": [
+        6.0,
+        8.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_59-00000",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_59-00000.mp4",
+      "source_sha256": "92b374d388cc2f810fa53fdc4c6234b02ecfaa936f089a948c348542395c27a4",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_59",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-normal-20230818_acci-bg_59 inside reviewed clr range; highway normal",
+      "source_video": "tad-train-normal-20230818_acci-bg_59",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_59-00200",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_59-00200.mp4",
+      "source_sha256": "3609cb541d80a627ba76b8a77b9607f687e8393e3b48e30749a250aaaa207c50",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_59",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 2.00-4.00 s of tad-train-normal-20230818_acci-bg_59 inside reviewed clr range; highway normal",
+      "source_video": "tad-train-normal-20230818_acci-bg_59",
+      "source_window_seconds": [
+        2.0,
+        4.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_59-00400",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_59-00400.mp4",
+      "source_sha256": "6837dd0fa3a24273a2095f2d72369a393558c18cb94aa96ba6fca1b2fedb5d28",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_59",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.00-6.00 s of tad-train-normal-20230818_acci-bg_59 inside reviewed clr range; highway normal",
+      "source_video": "tad-train-normal-20230818_acci-bg_59",
+      "source_window_seconds": [
+        4.0,
+        6.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_63-00000",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_63-00000.mp4",
+      "source_sha256": "59bc956aaba0ea087bc75dd38ec6062fffb68386b537d3b48a9f0cff7080aa8d",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_63",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-normal-20230818_acci-bg_63 inside reviewed clr range; rain drops on lens",
+      "source_video": "tad-train-normal-20230818_acci-bg_63",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_63-00200",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_63-00200.mp4",
+      "source_sha256": "8143dcb7c66ace4e563a15be1e2f939098ccf14008f41f9b859b5abd44231b97",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_63",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 2.00-4.00 s of tad-train-normal-20230818_acci-bg_63 inside reviewed clr range; rain drops on lens",
+      "source_video": "tad-train-normal-20230818_acci-bg_63",
+      "source_window_seconds": [
+        2.0,
+        4.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_63-00400",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_63-00400.mp4",
+      "source_sha256": "0d7946ca2cc51ee5f381ec7c223b1af63bfd777e38d341b4453ccdc1551796a1",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_63",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.00-6.00 s of tad-train-normal-20230818_acci-bg_63 inside reviewed clr range; rain drops on lens",
+      "source_video": "tad-train-normal-20230818_acci-bg_63",
+      "source_window_seconds": [
+        4.0,
+        6.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_63-00600",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_63-00600.mp4",
+      "source_sha256": "0a99e011ea90c5f91a0b052333ec56534a89f00623fa6bb57076f2429f68204e",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_63",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 6.00-8.00 s of tad-train-normal-20230818_acci-bg_63 inside reviewed clr range; rain drops on lens",
+      "source_video": "tad-train-normal-20230818_acci-bg_63",
+      "source_window_seconds": [
+        6.0,
+        8.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_79-00000",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_79-00000.mp4",
+      "source_sha256": "a38cb12638ef55203566d6fc4ff970dfa8411b60fc90e1171316173ebb26c4eb",
+      "source_group": "tad-tad-train-accident-video104",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-normal-20230818_acci-bg_79 inside reviewed clr range; infrared night highway; grouped with accident video104 by inventory",
+      "source_video": "tad-train-normal-20230818_acci-bg_79",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_79-00200",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_79-00200.mp4",
+      "source_sha256": "a6c3285ad89444bd15e4cdba548ea3d91d8c32eb11aafce5b796434decd565a2",
+      "source_group": "tad-tad-train-accident-video104",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 2.00-4.00 s of tad-train-normal-20230818_acci-bg_79 inside reviewed clr range; infrared night highway; grouped with accident video104 by inventory",
+      "source_video": "tad-train-normal-20230818_acci-bg_79",
+      "source_window_seconds": [
+        2.0,
+        4.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_87-00000",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_87-00000.mp4",
+      "source_sha256": "be214298208fd7356aa82faba2f6a4026d75a5a5a9b3d9a3fe69a6260c130e25",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_87",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 0.00-2.00 s of tad-train-normal-20230818_acci-bg_87 inside reviewed clr range; valley highway",
+      "source_video": "tad-train-normal-20230818_acci-bg_87",
+      "source_window_seconds": [
+        0.0,
+        2.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_87-00200",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_87-00200.mp4",
+      "source_sha256": "4e62f5a8e91959aee2a8f85152cbc3042d1bafb214c3040d75ee6f68b62b5d45",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_87",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 2.00-4.00 s of tad-train-normal-20230818_acci-bg_87 inside reviewed clr range; valley highway",
+      "source_video": "tad-train-normal-20230818_acci-bg_87",
+      "source_window_seconds": [
+        2.0,
+        4.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_87-00400",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_87-00400.mp4",
+      "source_sha256": "03de9b2af937a4ab23b6de7f94049e0d4aa52c199647355b5a0c9c38d69eed49",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_87",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 4.00-6.00 s of tad-train-normal-20230818_acci-bg_87 inside reviewed clr range; valley highway",
+      "source_video": "tad-train-normal-20230818_acci-bg_87",
+      "source_window_seconds": [
+        4.0,
+        6.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    },
+    {
+      "id": "tad-train-normal-20230818_acci-bg_87-00600",
+      "path": "data/training/videos/tad_windows/tad-train-normal-20230818_acci-bg_87-00600.mp4",
+      "source_sha256": "fc0c98603ee0bc508bfcc41e9fc79697cbdfd152ade6217471064fa1952a6c9f",
+      "source_group": "tad-tad-train-normal-20230818_acci-bg_87",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "accident": false
+      },
+      "reviewer": "Claude (visual review of timed contact sheets, 19 Oct 2026)",
+      "label_basis": "Window 6.00-8.00 s of tad-train-normal-20230818_acci-bg_87 inside reviewed clr range; valley highway",
+      "source_video": "tad-train-normal-20230818_acci-bg_87",
+      "source_window_seconds": [
+        6.0,
+        8.0
+      ],
+      "camera": "fixed",
+      "confidence": "high",
+      "overlay": false,
+      "origin": "TAD benchmark (data/external/tad), receipt-verified"
+    }
+  ]
+}

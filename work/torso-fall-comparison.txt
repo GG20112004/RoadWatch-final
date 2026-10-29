@@ -1,0 +1,8 @@
+{"id": "urfd-fall-01", "rate": "current-3.2fps", "baseline": [], "experiment": []}
+{"id": "urfd-fall-02", "rate": "current-3.2fps", "baseline": [], "experiment": []}
+{"id": "urfd-adl-01", "rate": "current-3.2fps", "baseline": [], "experiment": []}
+{"id": "urfd-adl-02", "rate": "current-3.2fps", "baseline": [], "experiment": []}
+{"id": "urfd-fall-01", "rate": "script-default-stride3", "baseline": [], "experiment": [{"kind": "fall", "track_id": "1:1", "start": 3.503, "end": 3.603, "reason": "Offline experiment: recent hip drop >= 0.35 torso lengths and horizontal torso in two usable observations. Unvalidated sensitivity."}]}
+{"id": "urfd-fall-02", "rate": "script-default-stride3", "baseline": [], "experiment": [{"kind": "fall", "track_id": "1:1", "start": 2.102, "end": 2.202, "reason": "Offline experiment: recent hip drop >= 0.35 torso lengths and horizontal torso in two usable observations. Unvalidated sensitivity."}]}
+{"id": "urfd-adl-01", "rate": "script-default-stride3", "baseline": [], "experiment": []}
+{"id": "urfd-adl-02", "rate": "script-default-stride3", "baseline": [], "experiment": []}

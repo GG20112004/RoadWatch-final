@@ -1,0 +1,2561 @@
+{
+  "schema_version": 1,
+  "classes": [
+    "accident"
+  ],
+  "status": "FROZEN street accident test (new reviewed street footage; no fingerprint links to any other data; no overlays). Never train, tune or select on it.",
+  "frozen_at_utc": "2026-10-20T09:46:25.036944+00:00",
+  "seed": 154,
+  "input": "4 s causal context ending at each labelled 2 s window (same as road-accident-test.context4.json)",
+  "ineligible_models": [
+    "20261020T085434862308Z (trained on these clips)"
+  ],
+  "windows": [
+    {
+      "source_group": "new-accident_benchmark_extra__24IyPsinbH8_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__24IyPsinbH8_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/24IyPsinbH8_00.mp4",
+        "video_sha256": "e1d568e178e97f4a64bf54a99579ea814b76403f8b336d244e14ad09aebd1b63"
+      },
+      "id": "accident_benchmark_extra__24IyPsinbH8_00-001090",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__24IyPsinbH8_00-001090.mp4",
+      "source_sha256": "c3316475079830711a6148a55b5e72c03e4beb76b45b16f58de865cf6fa5925f",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 10.90-12.90 s of accident_benchmark_extra__24IyPsinbH8_00 inside reviewed acc range; car leaves highway into median raising dust ~10 s | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__24IyPsinbH8_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__24IyPsinbH8_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/24IyPsinbH8_00.mp4",
+        "video_sha256": "e1d568e178e97f4a64bf54a99579ea814b76403f8b336d244e14ad09aebd1b63"
+      },
+      "id": "accident_benchmark_extra__24IyPsinbH8_00-001290",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__24IyPsinbH8_00-001290.mp4",
+      "source_sha256": "3d42fd18185be17e4c056fbfcf0c767e5a92c3274ab3032944814dfaf7545367",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 12.90-14.90 s of accident_benchmark_extra__24IyPsinbH8_00 inside reviewed acc range; car leaves highway into median raising dust ~10 s | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__24IyPsinbH8_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__24IyPsinbH8_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/24IyPsinbH8_00.mp4",
+        "video_sha256": "e1d568e178e97f4a64bf54a99579ea814b76403f8b336d244e14ad09aebd1b63"
+      },
+      "id": "accident_benchmark_extra__24IyPsinbH8_00-001490",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__24IyPsinbH8_00-001490.mp4",
+      "source_sha256": "3e1e5d5745c8b7b0a660030b23d36ace6f3c8adc30c5f7a38c4e3eae1f0ff6fc",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 14.90-16.90 s of accident_benchmark_extra__24IyPsinbH8_00 inside reviewed acc range; car leaves highway into median raising dust ~10 s | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__24IyPsinbH8_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__24IyPsinbH8_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/24IyPsinbH8_00.mp4",
+        "video_sha256": "e1d568e178e97f4a64bf54a99579ea814b76403f8b336d244e14ad09aebd1b63"
+      },
+      "id": "accident_benchmark_extra__24IyPsinbH8_00-001690",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__24IyPsinbH8_00-001690.mp4",
+      "source_sha256": "bcecf3831098439b52baec165274e28c0e86a8c7553cccd8369518b088ff6179",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 16.90-18.90 s of accident_benchmark_extra__24IyPsinbH8_00 inside reviewed acc range; car leaves highway into median raising dust ~10 s | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__24IyPsinbH8_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__24IyPsinbH8_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/24IyPsinbH8_00.mp4",
+        "video_sha256": "e1d568e178e97f4a64bf54a99579ea814b76403f8b336d244e14ad09aebd1b63"
+      },
+      "id": "accident_benchmark_extra__24IyPsinbH8_00-000200",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__24IyPsinbH8_00-000200.mp4",
+      "source_sha256": "5b480cca405271abdbbeab5ab57b0954b6d30c7695b6f81eeb50d87ce09a3789",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 2.00-4.00 s of accident_benchmark_extra__24IyPsinbH8_00 inside reviewed clr range; car leaves highway into median raising dust ~10 s | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__24IyPsinbH8_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__24IyPsinbH8_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/24IyPsinbH8_00.mp4",
+        "video_sha256": "e1d568e178e97f4a64bf54a99579ea814b76403f8b336d244e14ad09aebd1b63"
+      },
+      "id": "accident_benchmark_extra__24IyPsinbH8_00-000400",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__24IyPsinbH8_00-000400.mp4",
+      "source_sha256": "f200e52993627361736d0a6e67fa6c485d4ec11612ba3d0921b988cbf8e5b8f3",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 4.00-6.00 s of accident_benchmark_extra__24IyPsinbH8_00 inside reviewed clr range; car leaves highway into median raising dust ~10 s | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__29O6I-sITyw_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__29O6I-sITyw_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/29O6I-sITyw_00.mp4",
+        "video_sha256": "e54e8f417d0abf1d6eb0f71bb06470975135c6b54cd79b46ee15734e0a02f603"
+      },
+      "id": "accident_benchmark_extra__29O6I-sITyw_00-001090",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__29O6I-sITyw_00-001090.mp4",
+      "source_sha256": "734fbfcf9eff9cf201440c8a9ed51fdf6e67db5ca7b141e3a5540a3d46d8b689",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 10.90-12.90 s of accident_benchmark_extra__29O6I-sITyw_00 inside reviewed acc range; dust plume from vehicle off carriageway ~10 s, persists | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__29O6I-sITyw_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__29O6I-sITyw_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/29O6I-sITyw_00.mp4",
+        "video_sha256": "e54e8f417d0abf1d6eb0f71bb06470975135c6b54cd79b46ee15734e0a02f603"
+      },
+      "id": "accident_benchmark_extra__29O6I-sITyw_00-001290",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__29O6I-sITyw_00-001290.mp4",
+      "source_sha256": "b3dfa69bc969061ee4ebfeafe7da57d15d99577a99a40d289383f999fdc50c6c",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 12.90-14.90 s of accident_benchmark_extra__29O6I-sITyw_00 inside reviewed acc range; dust plume from vehicle off carriageway ~10 s, persists | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__29O6I-sITyw_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__29O6I-sITyw_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/29O6I-sITyw_00.mp4",
+        "video_sha256": "e54e8f417d0abf1d6eb0f71bb06470975135c6b54cd79b46ee15734e0a02f603"
+      },
+      "id": "accident_benchmark_extra__29O6I-sITyw_00-001690",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__29O6I-sITyw_00-001690.mp4",
+      "source_sha256": "b3cf4e8037f540a91ae80c9e3fedef791643884fe2f5ed607bb60919be6eae63",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 16.90-18.90 s of accident_benchmark_extra__29O6I-sITyw_00 inside reviewed acc range; dust plume from vehicle off carriageway ~10 s, persists | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__29O6I-sITyw_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__29O6I-sITyw_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/29O6I-sITyw_00.mp4",
+        "video_sha256": "e54e8f417d0abf1d6eb0f71bb06470975135c6b54cd79b46ee15734e0a02f603"
+      },
+      "id": "accident_benchmark_extra__29O6I-sITyw_00-001890",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__29O6I-sITyw_00-001890.mp4",
+      "source_sha256": "a4dd742ddd19c76b2a82c78da809f4726c8aab5bc0ec1c6256307c7aa9b210de",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 18.90-20.90 s of accident_benchmark_extra__29O6I-sITyw_00 inside reviewed acc range; dust plume from vehicle off carriageway ~10 s, persists | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__29O6I-sITyw_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__29O6I-sITyw_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/29O6I-sITyw_00.mp4",
+        "video_sha256": "e54e8f417d0abf1d6eb0f71bb06470975135c6b54cd79b46ee15734e0a02f603"
+      },
+      "id": "accident_benchmark_extra__29O6I-sITyw_00-000200",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__29O6I-sITyw_00-000200.mp4",
+      "source_sha256": "bb59b20687b6b562864b9c1a5669812b2db6dfc4b9e2397a3b2eec146a7f3e22",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 2.00-4.00 s of accident_benchmark_extra__29O6I-sITyw_00 inside reviewed clr range; dust plume from vehicle off carriageway ~10 s, persists | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__29O6I-sITyw_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__29O6I-sITyw_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/29O6I-sITyw_00.mp4",
+        "video_sha256": "e54e8f417d0abf1d6eb0f71bb06470975135c6b54cd79b46ee15734e0a02f603"
+      },
+      "id": "accident_benchmark_extra__29O6I-sITyw_00-000400",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__29O6I-sITyw_00-000400.mp4",
+      "source_sha256": "f0581d5b43820aa92f3b8d6768c0ce09905cc80cddcfe06d7196f4bd56be65b0",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 4.00-6.00 s of accident_benchmark_extra__29O6I-sITyw_00 inside reviewed clr range; dust plume from vehicle off carriageway ~10 s, persists | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__2BBwMYE-FC4_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__2BBwMYE-FC4_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/2BBwMYE-FC4_00.mp4",
+        "video_sha256": "bd788fa6457610b6078532a643b414e581dc0f0552f5ccfb9f1393e26d451417"
+      },
+      "id": "accident_benchmark_extra__2BBwMYE-FC4_00-001090",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__2BBwMYE-FC4_00-001090.mp4",
+      "source_sha256": "5130c12befd0a00ba0525749b5684e46cf9867c7602a9f09f60ff8ae54d15666",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 10.90-12.90 s of accident_benchmark_extra__2BBwMYE-FC4_00 inside reviewed acc range; night intersection: cars collide ~9-10 s, one spun askew after | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__2BBwMYE-FC4_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__2BBwMYE-FC4_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/2BBwMYE-FC4_00.mp4",
+        "video_sha256": "bd788fa6457610b6078532a643b414e581dc0f0552f5ccfb9f1393e26d451417"
+      },
+      "id": "accident_benchmark_extra__2BBwMYE-FC4_00-001290",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__2BBwMYE-FC4_00-001290.mp4",
+      "source_sha256": "e67836e4e04ab4d9ef466bf7319ea3d59e31c2a4a82bdc3e8126f3a9f082c2fd",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 12.90-14.90 s of accident_benchmark_extra__2BBwMYE-FC4_00 inside reviewed acc range; night intersection: cars collide ~9-10 s, one spun askew after | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__2BBwMYE-FC4_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__2BBwMYE-FC4_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/2BBwMYE-FC4_00.mp4",
+        "video_sha256": "bd788fa6457610b6078532a643b414e581dc0f0552f5ccfb9f1393e26d451417"
+      },
+      "id": "accident_benchmark_extra__2BBwMYE-FC4_00-001490",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__2BBwMYE-FC4_00-001490.mp4",
+      "source_sha256": "4ddf90d955d66c3a20ce28f117a29be74bffe22f4dd64d6e245bed2396a0746c",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 14.90-16.90 s of accident_benchmark_extra__2BBwMYE-FC4_00 inside reviewed acc range; night intersection: cars collide ~9-10 s, one spun askew after | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__2BBwMYE-FC4_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__2BBwMYE-FC4_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/2BBwMYE-FC4_00.mp4",
+        "video_sha256": "bd788fa6457610b6078532a643b414e581dc0f0552f5ccfb9f1393e26d451417"
+      },
+      "id": "accident_benchmark_extra__2BBwMYE-FC4_00-001690",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__2BBwMYE-FC4_00-001690.mp4",
+      "source_sha256": "a26cb0b5b1580a2ab4410a2634fa48af8152a485d3955a27a67044add7b509ed",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 16.90-18.90 s of accident_benchmark_extra__2BBwMYE-FC4_00 inside reviewed acc range; night intersection: cars collide ~9-10 s, one spun askew after | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__2BBwMYE-FC4_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__2BBwMYE-FC4_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/2BBwMYE-FC4_00.mp4",
+        "video_sha256": "bd788fa6457610b6078532a643b414e581dc0f0552f5ccfb9f1393e26d451417"
+      },
+      "id": "accident_benchmark_extra__2BBwMYE-FC4_00-000200",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__2BBwMYE-FC4_00-000200.mp4",
+      "source_sha256": "63e945e9f336026ec3dc4ab4c03aab671d00b8c9b594f233c9e6993dd502c2c1",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 2.00-4.00 s of accident_benchmark_extra__2BBwMYE-FC4_00 inside reviewed clr range; night intersection: cars collide ~9-10 s, one spun askew after | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__3AvjUT91bJA_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__3AvjUT91bJA_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/3AvjUT91bJA_00.mp4",
+        "video_sha256": "788994eb532966a908229adf2ffbadbf30b91c3ea88bbda3679f3ae696deeaf2"
+      },
+      "id": "accident_benchmark_extra__3AvjUT91bJA_00-000540",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__3AvjUT91bJA_00-000540.mp4",
+      "source_sha256": "8494cdfb41ecb01836d66080bbcd318fad1f49352ab5552c2cd05d972e524993",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 5.40-7.40 s of accident_benchmark_extra__3AvjUT91bJA_00 inside reviewed acc range; intersection: dark car turned sideways mid-junction after collision ~3-5 s | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__3AvjUT91bJA_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__3AvjUT91bJA_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/3AvjUT91bJA_00.mp4",
+        "video_sha256": "788994eb532966a908229adf2ffbadbf30b91c3ea88bbda3679f3ae696deeaf2"
+      },
+      "id": "accident_benchmark_extra__3AvjUT91bJA_00-000740",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__3AvjUT91bJA_00-000740.mp4",
+      "source_sha256": "13bc86a138585f8b106cecdcac2bcdcfe2c7667f33b52192b58587b796fd9961",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 7.40-9.40 s of accident_benchmark_extra__3AvjUT91bJA_00 inside reviewed acc range; intersection: dark car turned sideways mid-junction after collision ~3-5 s | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__3AvjUT91bJA_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__3AvjUT91bJA_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/3AvjUT91bJA_00.mp4",
+        "video_sha256": "788994eb532966a908229adf2ffbadbf30b91c3ea88bbda3679f3ae696deeaf2"
+      },
+      "id": "accident_benchmark_extra__3AvjUT91bJA_00-000940",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__3AvjUT91bJA_00-000940.mp4",
+      "source_sha256": "ee9f160d4d6ae55b45ee8ad5327919ce147c9e7ebcd48e3a46a58ab2a3d3cf45",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 9.40-11.40 s of accident_benchmark_extra__3AvjUT91bJA_00 inside reviewed acc range; intersection: dark car turned sideways mid-junction after collision ~3-5 s | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__3AvjUT91bJA_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__3AvjUT91bJA_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/3AvjUT91bJA_00.mp4",
+        "video_sha256": "788994eb532966a908229adf2ffbadbf30b91c3ea88bbda3679f3ae696deeaf2"
+      },
+      "id": "accident_benchmark_extra__3AvjUT91bJA_00-001140",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__3AvjUT91bJA_00-001140.mp4",
+      "source_sha256": "5f300fd9fbd8a3e55db011425f3cc29cd0ecded252686a93d7a6ff720e6c2443",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 11.40-13.40 s of accident_benchmark_extra__3AvjUT91bJA_00 inside reviewed acc range; intersection: dark car turned sideways mid-junction after collision ~3-5 s | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__3oxYxwfTwro_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__3oxYxwfTwro_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/3oxYxwfTwro_00.mp4",
+        "video_sha256": "75606ba9ee398fccc4482d615fd2bfa51ca4b1de907c5b9a60eed9dce8ab90bb"
+      },
+      "id": "accident_benchmark_extra__3oxYxwfTwro_00-000400",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__3oxYxwfTwro_00-000400.mp4",
+      "source_sha256": "73a566c4bc5647fb8fcb8aeb1be91e859d77424edd60ae1a105df94fad14f116",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 4.00-6.00 s of accident_benchmark_extra__3oxYxwfTwro_00 inside reviewed acc range; car struck and debris thrown at junction ~3.5-4 s | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__6Oro7le8ZLQ_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__6Oro7le8ZLQ_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/6Oro7le8ZLQ_00.mp4",
+        "video_sha256": "e1d70280574c9fd319ec3c20a3ad063bb15154bf4ed3fdd8405510a4bdc1f80d"
+      },
+      "id": "accident_benchmark_extra__6Oro7le8ZLQ_00-000550",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__6Oro7le8ZLQ_00-000550.mp4",
+      "source_sha256": "ffb2e29eb29f74c29e4aebde9a5019ac3bcd4c70e51d4e6bf93e767f0773e938",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 5.50-7.50 s of accident_benchmark_extra__6Oro7le8ZLQ_00 inside reviewed acc range; junction: T-bone with debris spray ~5 s | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__6Oro7le8ZLQ_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__6Oro7le8ZLQ_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/6Oro7le8ZLQ_00.mp4",
+        "video_sha256": "e1d70280574c9fd319ec3c20a3ad063bb15154bf4ed3fdd8405510a4bdc1f80d"
+      },
+      "id": "accident_benchmark_extra__6Oro7le8ZLQ_00-000750",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__6Oro7le8ZLQ_00-000750.mp4",
+      "source_sha256": "186866e86506605d902c1206fabe69dc31363e8b309f6abff22310e2b90751b3",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 7.50-9.50 s of accident_benchmark_extra__6Oro7le8ZLQ_00 inside reviewed acc range; junction: T-bone with debris spray ~5 s | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__75qRY47mjfQ_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__75qRY47mjfQ_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/75qRY47mjfQ_00.mp4",
+        "video_sha256": "f1cba57c2b69fefd1a371d60f5d5311f599f3e91497c315b44352db1e81d65f4"
+      },
+      "id": "accident_benchmark_extra__75qRY47mjfQ_00-000550",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__75qRY47mjfQ_00-000550.mp4",
+      "source_sha256": "d0df6f23540372cb3fbfb0c8a9d74910b195545a06c3d157bed4a4ecb4ec6123",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 5.50-7.50 s of accident_benchmark_extra__75qRY47mjfQ_00 inside reviewed acc range; night junction: car spins with smoke after impact ~3-5 s, wreck stays mid-junction | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__75qRY47mjfQ_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__75qRY47mjfQ_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/75qRY47mjfQ_00.mp4",
+        "video_sha256": "f1cba57c2b69fefd1a371d60f5d5311f599f3e91497c315b44352db1e81d65f4"
+      },
+      "id": "accident_benchmark_extra__75qRY47mjfQ_00-000950",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__75qRY47mjfQ_00-000950.mp4",
+      "source_sha256": "598afc13304072bdfbcdb461caf393598e47bc70c21a5f3b7ae155d53943d855",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 9.50-11.50 s of accident_benchmark_extra__75qRY47mjfQ_00 inside reviewed acc range; night junction: car spins with smoke after impact ~3-5 s, wreck stays mid-junction | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__75qRY47mjfQ_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__75qRY47mjfQ_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/75qRY47mjfQ_00.mp4",
+        "video_sha256": "f1cba57c2b69fefd1a371d60f5d5311f599f3e91497c315b44352db1e81d65f4"
+      },
+      "id": "accident_benchmark_extra__75qRY47mjfQ_00-001350",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__75qRY47mjfQ_00-001350.mp4",
+      "source_sha256": "d87e9d5d74aa2da9b5788ccd562340409d90b2c14ccb10302d2ba1334a021fc3",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 13.50-15.50 s of accident_benchmark_extra__75qRY47mjfQ_00 inside reviewed acc range; night junction: car spins with smoke after impact ~3-5 s, wreck stays mid-junction | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__75qRY47mjfQ_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__75qRY47mjfQ_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/75qRY47mjfQ_00.mp4",
+        "video_sha256": "f1cba57c2b69fefd1a371d60f5d5311f599f3e91497c315b44352db1e81d65f4"
+      },
+      "id": "accident_benchmark_extra__75qRY47mjfQ_00-001750",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__75qRY47mjfQ_00-001750.mp4",
+      "source_sha256": "c2982422b4def61995f5a5a3aef745ac2e9332d3cb99c60c76762b68ed1a0a4e",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 17.50-19.50 s of accident_benchmark_extra__75qRY47mjfQ_00 inside reviewed acc range; night junction: car spins with smoke after impact ~3-5 s, wreck stays mid-junction | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__7O4STdn35L0_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__7O4STdn35L0_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/7O4STdn35L0_00.mp4",
+        "video_sha256": "dff8fc6b657c8462aada1fe8ca24117c414e12232a04b0c1d9912ca5b9ef3821"
+      },
+      "id": "accident_benchmark_extra__7O4STdn35L0_00-000210",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__7O4STdn35L0_00-000210.mp4",
+      "source_sha256": "ada21aea95f51bf27fb58c2ee606383109852356b77c9d92b9d16d4d79981dcf",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 2.10-4.10 s of accident_benchmark_extra__7O4STdn35L0_00 inside reviewed acc range; intersection: car struck and spun ~1.5-2 s | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__7O4STdn35L0_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__7O4STdn35L0_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/7O4STdn35L0_00.mp4",
+        "video_sha256": "dff8fc6b657c8462aada1fe8ca24117c414e12232a04b0c1d9912ca5b9ef3821"
+      },
+      "id": "accident_benchmark_extra__7O4STdn35L0_00-000410",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__7O4STdn35L0_00-000410.mp4",
+      "source_sha256": "eb5825bcd945a30ad2e16a6cbf1bd17c7343727faa620f29ab29fc6b599a3369",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 4.10-6.10 s of accident_benchmark_extra__7O4STdn35L0_00 inside reviewed acc range; intersection: car struck and spun ~1.5-2 s | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__9AO9fQexSIo_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__9AO9fQexSIo_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/9AO9fQexSIo_00.mp4",
+        "video_sha256": "2162644dde2eb4a6c3c3cc4d17addaebee1afc560d0b6d44a4aaa3221aa914be"
+      },
+      "id": "accident_benchmark_extra__9AO9fQexSIo_00-001380",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__9AO9fQexSIo_00-001380.mp4",
+      "source_sha256": "1209c17a3c2aafed8e6723a940340dbe54e2e10d183bb441f01a31e285c54c83",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 13.80-15.80 s of accident_benchmark_extra__9AO9fQexSIo_00 inside reviewed acc range; highway: vehicle runs off into verge raising dust ~12-14 s | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__9AO9fQexSIo_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__9AO9fQexSIo_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/9AO9fQexSIo_00.mp4",
+        "video_sha256": "2162644dde2eb4a6c3c3cc4d17addaebee1afc560d0b6d44a4aaa3221aa914be"
+      },
+      "id": "accident_benchmark_extra__9AO9fQexSIo_00-001580",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__9AO9fQexSIo_00-001580.mp4",
+      "source_sha256": "4e3760e7b27b9fe9fed3d7e46c39e3a24b3ffcdafadcc3381ae140bac66d85ed",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 15.80-17.80 s of accident_benchmark_extra__9AO9fQexSIo_00 inside reviewed acc range; highway: vehicle runs off into verge raising dust ~12-14 s | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__9AO9fQexSIo_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__9AO9fQexSIo_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/9AO9fQexSIo_00.mp4",
+        "video_sha256": "2162644dde2eb4a6c3c3cc4d17addaebee1afc560d0b6d44a4aaa3221aa914be"
+      },
+      "id": "accident_benchmark_extra__9AO9fQexSIo_00-001780",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__9AO9fQexSIo_00-001780.mp4",
+      "source_sha256": "a2982106d008ef86967c7a45a8d197798122731f03611dec6f708e2dd3a12a64",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 17.80-19.80 s of accident_benchmark_extra__9AO9fQexSIo_00 inside reviewed acc range; highway: vehicle runs off into verge raising dust ~12-14 s | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__9AO9fQexSIo_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__9AO9fQexSIo_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/9AO9fQexSIo_00.mp4",
+        "video_sha256": "2162644dde2eb4a6c3c3cc4d17addaebee1afc560d0b6d44a4aaa3221aa914be"
+      },
+      "id": "accident_benchmark_extra__9AO9fQexSIo_00-001980",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__9AO9fQexSIo_00-001980.mp4",
+      "source_sha256": "427eabb54372b01b4c40de8804da6618b363d4e0f98d5dfb5744e4e242a70bfa",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 19.80-21.80 s of accident_benchmark_extra__9AO9fQexSIo_00 inside reviewed acc range; highway: vehicle runs off into verge raising dust ~12-14 s | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__9AO9fQexSIo_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__9AO9fQexSIo_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/9AO9fQexSIo_00.mp4",
+        "video_sha256": "2162644dde2eb4a6c3c3cc4d17addaebee1afc560d0b6d44a4aaa3221aa914be"
+      },
+      "id": "accident_benchmark_extra__9AO9fQexSIo_00-000200",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__9AO9fQexSIo_00-000200.mp4",
+      "source_sha256": "f2a05be2764f38f33702e7e6a543234174bb650d72cb6659741cd5bf69c5f34c",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 2.00-4.00 s of accident_benchmark_extra__9AO9fQexSIo_00 inside reviewed clr range; highway: vehicle runs off into verge raising dust ~12-14 s | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__9AO9fQexSIo_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__9AO9fQexSIo_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/9AO9fQexSIo_00.mp4",
+        "video_sha256": "2162644dde2eb4a6c3c3cc4d17addaebee1afc560d0b6d44a4aaa3221aa914be"
+      },
+      "id": "accident_benchmark_extra__9AO9fQexSIo_00-000600",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__9AO9fQexSIo_00-000600.mp4",
+      "source_sha256": "d2ccb12f983b1c02aef9ad1d95126bbb4d5eed7ee54db45babdabd6fa698c29a",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 6.00-8.00 s of accident_benchmark_extra__9AO9fQexSIo_00 inside reviewed clr range; highway: vehicle runs off into verge raising dust ~12-14 s | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__YDret7_VHUQ_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__YDret7_VHUQ_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/YDret7_VHUQ_00.mp4",
+        "video_sha256": "7a47d28a70926a59a85a57824565a6d319c76cdbbe5d2169406872c2e14154a6"
+      },
+      "id": "accident_benchmark_extra__YDret7_VHUQ_00-000540",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__YDret7_VHUQ_00-000540.mp4",
+      "source_sha256": "c690ddc680d5fdbe43a51630ba8e8d4ad6a7e0c7018dc62a1f9c83fc2fad3b0e",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 5.40-7.40 s of accident_benchmark_extra__YDret7_VHUQ_00 inside reviewed acc range; junction: car crash with dust/debris ~4-5 s | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__YDret7_VHUQ_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__YDret7_VHUQ_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/YDret7_VHUQ_00.mp4",
+        "video_sha256": "7a47d28a70926a59a85a57824565a6d319c76cdbbe5d2169406872c2e14154a6"
+      },
+      "id": "accident_benchmark_extra__YDret7_VHUQ_00-000740",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__YDret7_VHUQ_00-000740.mp4",
+      "source_sha256": "4d512c314476ab6fe2cfe2148d398a182bb8636d0a597ddfc4ce6f1476645761",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 7.40-9.40 s of accident_benchmark_extra__YDret7_VHUQ_00 inside reviewed acc range; junction: car crash with dust/debris ~4-5 s | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__YDret7_VHUQ_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__YDret7_VHUQ_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/YDret7_VHUQ_00.mp4",
+        "video_sha256": "7a47d28a70926a59a85a57824565a6d319c76cdbbe5d2169406872c2e14154a6"
+      },
+      "id": "accident_benchmark_extra__YDret7_VHUQ_00-000940",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__YDret7_VHUQ_00-000940.mp4",
+      "source_sha256": "3a1888e7605e7b1a56ec4a6bf1840362ffe9f223fd56606c19c015c73abf8513",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 9.40-11.40 s of accident_benchmark_extra__YDret7_VHUQ_00 inside reviewed acc range; junction: car crash with dust/debris ~4-5 s | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-accident_benchmark_extra__YDret7_VHUQ_00",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "accident_benchmark_extra__YDret7_VHUQ_00",
+      "origin": {
+        "video": "data/external/accident_benchmark_extra/raw/real_videos/YDret7_VHUQ_00.mp4",
+        "video_sha256": "7a47d28a70926a59a85a57824565a6d319c76cdbbe5d2169406872c2e14154a6"
+      },
+      "id": "accident_benchmark_extra__YDret7_VHUQ_00-001140",
+      "path": "data/training/videos/street_sets/ctx4/accident_benchmark_extra__YDret7_VHUQ_00-001140.mp4",
+      "source_sha256": "eba5d726c28b20a07b0bd477f705e2da9ade1e2394d897dece2f5456655c8a10",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 11.40-13.40 s of accident_benchmark_extra__YDret7_VHUQ_00 inside reviewed acc range; junction: car crash with dust/debris ~4-5 s | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-tu_dat_public__v22",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "tu_dat_public__v22",
+      "origin": {
+        "video": "data/external/tu_dat_public/raw/v22.mov",
+        "video_sha256": "f98ec8d36c91b0702e908a1f351aa744e6d9a87fd20d3543796272b642e757e8"
+      },
+      "id": "tu_dat_public__v22-000390",
+      "path": "data/training/videos/street_sets/ctx4/tu_dat_public__v22-000390.mp4",
+      "source_sha256": "317ca3ad15dcf078edd75f1727ba5abd447654a108dbee7ff38307a39ac02bc2",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 3.90-5.90 s of tu_dat_public__v22 inside reviewed acc range; junction: minibus collides with car ~3.5-3.9 s, tilts | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-tu_dat_public__v40",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "tu_dat_public__v40",
+      "origin": {
+        "video": "data/external/tu_dat_public/raw/v40.mov",
+        "video_sha256": "cf0a6d8d9d58e458674adb15e2a085a35584007f5276d8934c8c60fbc366fa3d"
+      },
+      "id": "tu_dat_public__v40-000360",
+      "path": "data/training/videos/street_sets/ctx4/tu_dat_public__v40-000360.mp4",
+      "source_sha256": "b4f52b405ad4dc8ea4c28213573ceef9cfb6c9f5fc65ccbf6a45546971eb3e2f",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": true
+      },
+      "label_basis": "Window 3.60-5.60 s of tu_dat_public__v40 inside reviewed acc range; junction: truck hits cars ~3.6 s | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos339_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos339_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos339_x264.mp4",
+        "video_sha256": "bcd000c2a0b8145239b8abce921079244c4347b32f06148524269a45ae432feb"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos339_x264-000200",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos339_x264-000200.mp4",
+      "source_sha256": "62150e7d069368503859f63f3c5d625be32c616be63dc02a042f56777fb7a3cf",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 2.00-4.00 s of ucf_crime_extra2__Normal_Videos339_x264 inside reviewed clr range; construction site by road, digger (hard negative) | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos339_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos339_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos339_x264.mp4",
+        "video_sha256": "bcd000c2a0b8145239b8abce921079244c4347b32f06148524269a45ae432feb"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos339_x264-007600",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos339_x264-007600.mp4",
+      "source_sha256": "60894fc3e7625d3ed7df312b556698ca35af549f2159ab75f0a3ed92cd1a1392",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 76.00-78.00 s of ucf_crime_extra2__Normal_Videos339_x264 inside reviewed clr range; construction site by road, digger (hard negative) | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos339_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos339_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos339_x264.mp4",
+        "video_sha256": "bcd000c2a0b8145239b8abce921079244c4347b32f06148524269a45ae432feb"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos339_x264-015000",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos339_x264-015000.mp4",
+      "source_sha256": "5d6863551f6bbd0bbf932d6ad4e46208590dc9dc05a3b20b3871105a463eb4ce",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 150.00-152.00 s of ucf_crime_extra2__Normal_Videos339_x264 inside reviewed clr range; construction site by road, digger (hard negative) | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos339_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos339_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos339_x264.mp4",
+        "video_sha256": "bcd000c2a0b8145239b8abce921079244c4347b32f06148524269a45ae432feb"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos339_x264-022400",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos339_x264-022400.mp4",
+      "source_sha256": "762b465e92728b694073879230737ed153ab79fff4cb823a75128fcd66913111",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 224.00-226.00 s of ucf_crime_extra2__Normal_Videos339_x264 inside reviewed clr range; construction site by road, digger (hard negative) | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos257_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos257_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos257_x264.mp4",
+        "video_sha256": "41fd88a6dce471b526cab885fa1fdbdfcf273e97594b85e7dfd6fd38e4de7226"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos257_x264-000200",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos257_x264-000200.mp4",
+      "source_sha256": "668684cf577c26e153e3203a1f5064118cf2e5799a55af11eaee6e98b5613a10",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 2.00-4.00 s of ucf_crime_extra2__Normal_Videos257_x264 inside reviewed clr range; busy street; same camera as Normal_Videos348 | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos257_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos257_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos257_x264.mp4",
+        "video_sha256": "41fd88a6dce471b526cab885fa1fdbdfcf273e97594b85e7dfd6fd38e4de7226"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos257_x264-001200",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos257_x264-001200.mp4",
+      "source_sha256": "6637f55de89cbdcfb44868e16ab0be3edec647267b84461b618b195ed464486c",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 12.00-14.00 s of ucf_crime_extra2__Normal_Videos257_x264 inside reviewed clr range; busy street; same camera as Normal_Videos348 | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos257_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos257_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos257_x264.mp4",
+        "video_sha256": "41fd88a6dce471b526cab885fa1fdbdfcf273e97594b85e7dfd6fd38e4de7226"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos257_x264-002400",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos257_x264-002400.mp4",
+      "source_sha256": "ead65cc8391138de5ebb22a5abc2a8e7dea0a6b73ba80691a892d4cd5a6d9449",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 24.00-26.00 s of ucf_crime_extra2__Normal_Videos257_x264 inside reviewed clr range; busy street; same camera as Normal_Videos348 | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos257_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos257_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos257_x264.mp4",
+        "video_sha256": "41fd88a6dce471b526cab885fa1fdbdfcf273e97594b85e7dfd6fd38e4de7226"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos257_x264-003400",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos257_x264-003400.mp4",
+      "source_sha256": "822be6b484284a4c501bc5882c23eb97f28fe677f596edb9bfb8694fbf0eb37c",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 34.00-36.00 s of ucf_crime_extra2__Normal_Videos257_x264 inside reviewed clr range; busy street; same camera as Normal_Videos348 | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos257_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos348_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos348_x264.mp4",
+        "video_sha256": "90626e47e30c2c1a68fe253c00c69a1792445eb84b50e39fdfe765051396910f"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos348_x264-000200",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos348_x264-000200.mp4",
+      "source_sha256": "f302790b450ff7274b03d7f45af66e887aaff7563031b393435770994b35f8e3",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 2.00-4.00 s of ucf_crime_extra2__Normal_Videos348_x264 inside reviewed clr range; busy street; same camera as Normal_Videos257 | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos257_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos348_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos348_x264.mp4",
+        "video_sha256": "90626e47e30c2c1a68fe253c00c69a1792445eb84b50e39fdfe765051396910f"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos348_x264-001200",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos348_x264-001200.mp4",
+      "source_sha256": "347cf8dc661ff82341a6bde7de3c92851fff371536349b4ff8a4e9a54c41b618",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 12.00-14.00 s of ucf_crime_extra2__Normal_Videos348_x264 inside reviewed clr range; busy street; same camera as Normal_Videos257 | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos257_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos348_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos348_x264.mp4",
+        "video_sha256": "90626e47e30c2c1a68fe253c00c69a1792445eb84b50e39fdfe765051396910f"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos348_x264-002400",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos348_x264-002400.mp4",
+      "source_sha256": "304bd7c766f5d4498b5bac8b39af0751951050120276cdfc98640e4ecf2386f2",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 24.00-26.00 s of ucf_crime_extra2__Normal_Videos348_x264 inside reviewed clr range; busy street; same camera as Normal_Videos257 | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos257_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos348_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos348_x264.mp4",
+        "video_sha256": "90626e47e30c2c1a68fe253c00c69a1792445eb84b50e39fdfe765051396910f"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos348_x264-003400",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos348_x264-003400.mp4",
+      "source_sha256": "350882ccd024d1d1d78ea96e9b416b41f4600c9033a6b0f5ce4d1a008225c23d",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 34.00-36.00 s of ucf_crime_extra2__Normal_Videos348_x264 inside reviewed clr range; busy street; same camera as Normal_Videos257 | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos444_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos444_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos444_x264.mp4",
+        "video_sha256": "1b00b813289b01d64dec68b113668167cad8250dbaee06c83567bcaa4257f81f"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos444_x264-000200",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos444_x264-000200.mp4",
+      "source_sha256": "92cb4683d23f81cdf66a286bd56cfa51f38ad2b62aee30c140c2921c41d5f237",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 2.00-4.00 s of ucf_crime_extra2__Normal_Videos444_x264 inside reviewed clr range; street sidewalk | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos444_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos444_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos444_x264.mp4",
+        "video_sha256": "1b00b813289b01d64dec68b113668167cad8250dbaee06c83567bcaa4257f81f"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos444_x264-000800",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos444_x264-000800.mp4",
+      "source_sha256": "b7db123251a7eeadd8a622b566367246647d634ed60eebb6b3410071831c3529",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 8.00-10.00 s of ucf_crime_extra2__Normal_Videos444_x264 inside reviewed clr range; street sidewalk | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos444_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos444_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos444_x264.mp4",
+        "video_sha256": "1b00b813289b01d64dec68b113668167cad8250dbaee06c83567bcaa4257f81f"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos444_x264-001400",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos444_x264-001400.mp4",
+      "source_sha256": "6c79f0e680340084762f615c86a696936c71dee27dbebfaae5ae843bece1e683",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 14.00-16.00 s of ucf_crime_extra2__Normal_Videos444_x264 inside reviewed clr range; street sidewalk | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos444_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos444_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos444_x264.mp4",
+        "video_sha256": "1b00b813289b01d64dec68b113668167cad8250dbaee06c83567bcaa4257f81f"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos444_x264-002000",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos444_x264-002000.mp4",
+      "source_sha256": "280909a05e2a71e5b141868a50968aa16ab90847a7c915191ab36944f0644e6b",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 20.00-22.00 s of ucf_crime_extra2__Normal_Videos444_x264 inside reviewed clr range; street sidewalk | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos447_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos447_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos447_x264.mp4",
+        "video_sha256": "d7be0c73665231b889da0d405a7103be38968b4e5cdf55faf0fb91457d867de3"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos447_x264-000200",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos447_x264-000200.mp4",
+      "source_sha256": "6ed764eb5452ac93d85c5b5b43dcc2c168cccd55c704a22537563bdc3e55deef",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 2.00-4.00 s of ucf_crime_extra2__Normal_Videos447_x264 inside reviewed clr range; elevated street view; same camera as Normal_Videos448 | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos447_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos447_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos447_x264.mp4",
+        "video_sha256": "d7be0c73665231b889da0d405a7103be38968b4e5cdf55faf0fb91457d867de3"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos447_x264-011200",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos447_x264-011200.mp4",
+      "source_sha256": "22a4a1fc68af4865e9512bc486e042805e28dafca5fd6697500ec2f80b1eb0b0",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 112.00-114.00 s of ucf_crime_extra2__Normal_Videos447_x264 inside reviewed clr range; elevated street view; same camera as Normal_Videos448 | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos447_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos447_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos447_x264.mp4",
+        "video_sha256": "d7be0c73665231b889da0d405a7103be38968b4e5cdf55faf0fb91457d867de3"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos447_x264-022400",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos447_x264-022400.mp4",
+      "source_sha256": "5ab9000a88807745b519114ac94ca672c76bb09f0e3cd5818f60d80b6aba0b0d",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 224.00-226.00 s of ucf_crime_extra2__Normal_Videos447_x264 inside reviewed clr range; elevated street view; same camera as Normal_Videos448 | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos447_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos447_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos447_x264.mp4",
+        "video_sha256": "d7be0c73665231b889da0d405a7103be38968b4e5cdf55faf0fb91457d867de3"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos447_x264-033600",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos447_x264-033600.mp4",
+      "source_sha256": "27f7ed4008b721f9ed3dc17f70ef07ab7a799cbf5d62ce91d25af8368990003a",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 336.00-338.00 s of ucf_crime_extra2__Normal_Videos447_x264 inside reviewed clr range; elevated street view; same camera as Normal_Videos448 | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos447_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos448_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos448_x264.mp4",
+        "video_sha256": "d1aca3dc8e97152cc717d4e3844fb77a5c5e3734bd2a3576f6fa8a5feffd3c39"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos448_x264-000200",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos448_x264-000200.mp4",
+      "source_sha256": "a9839a7493d2df3d4a9222b852087d9619ff36fa46008be1c39e37c9311f0480",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 2.00-4.00 s of ucf_crime_extra2__Normal_Videos448_x264 inside reviewed clr range; same camera as Normal_Videos447 | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos447_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos448_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos448_x264.mp4",
+        "video_sha256": "d1aca3dc8e97152cc717d4e3844fb77a5c5e3734bd2a3576f6fa8a5feffd3c39"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos448_x264-014600",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos448_x264-014600.mp4",
+      "source_sha256": "06caaad7f66bd890cc1527ce087a6790cd40e9323bde3ea88a4eef219a7639fb",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 146.00-148.00 s of ucf_crime_extra2__Normal_Videos448_x264 inside reviewed clr range; same camera as Normal_Videos447 | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos447_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos448_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos448_x264.mp4",
+        "video_sha256": "d1aca3dc8e97152cc717d4e3844fb77a5c5e3734bd2a3576f6fa8a5feffd3c39"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos448_x264-029000",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos448_x264-029000.mp4",
+      "source_sha256": "4d6a7cbc5b9ee9f17fc476f675d8b8929687ece236758a153e1579329260eb44",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 290.00-292.00 s of ucf_crime_extra2__Normal_Videos448_x264 inside reviewed clr range; same camera as Normal_Videos447 | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos447_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos448_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos448_x264.mp4",
+        "video_sha256": "d1aca3dc8e97152cc717d4e3844fb77a5c5e3734bd2a3576f6fa8a5feffd3c39"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos448_x264-043400",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos448_x264-043400.mp4",
+      "source_sha256": "e6449eea4a6294fa64506b9fd170012a3f648b7bdc5770a579e074cead6bea81",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 434.00-436.00 s of ucf_crime_extra2__Normal_Videos448_x264 inside reviewed clr range; same camera as Normal_Videos447 | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos447_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_634_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_634_x264.mp4",
+        "video_sha256": "d7be0c73665231b889da0d405a7103be38968b4e5cdf55faf0fb91457d867de3"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_634_x264-000200",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_634_x264-000200.mp4",
+      "source_sha256": "6ed764eb5452ac93d85c5b5b43dcc2c168cccd55c704a22537563bdc3e55deef",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 2.00-4.00 s of ucf_crime_extra2__Normal_Videos_634_x264 inside reviewed clr range; elevated street; same camera as Normal_Videos447/448 | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos447_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_634_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_634_x264.mp4",
+        "video_sha256": "d7be0c73665231b889da0d405a7103be38968b4e5cdf55faf0fb91457d867de3"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_634_x264-011200",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_634_x264-011200.mp4",
+      "source_sha256": "22a4a1fc68af4865e9512bc486e042805e28dafca5fd6697500ec2f80b1eb0b0",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 112.00-114.00 s of ucf_crime_extra2__Normal_Videos_634_x264 inside reviewed clr range; elevated street; same camera as Normal_Videos447/448 | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos447_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_634_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_634_x264.mp4",
+        "video_sha256": "d7be0c73665231b889da0d405a7103be38968b4e5cdf55faf0fb91457d867de3"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_634_x264-022400",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_634_x264-022400.mp4",
+      "source_sha256": "5ab9000a88807745b519114ac94ca672c76bb09f0e3cd5818f60d80b6aba0b0d",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 224.00-226.00 s of ucf_crime_extra2__Normal_Videos_634_x264 inside reviewed clr range; elevated street; same camera as Normal_Videos447/448 | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos447_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_634_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_634_x264.mp4",
+        "video_sha256": "d7be0c73665231b889da0d405a7103be38968b4e5cdf55faf0fb91457d867de3"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_634_x264-033600",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_634_x264-033600.mp4",
+      "source_sha256": "27f7ed4008b721f9ed3dc17f70ef07ab7a799cbf5d62ce91d25af8368990003a",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 336.00-338.00 s of ucf_crime_extra2__Normal_Videos_634_x264 inside reviewed clr range; elevated street; same camera as Normal_Videos447/448 | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos519_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos519_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos519_x264.mp4",
+        "video_sha256": "a8f72769d0e7318397b3819aabbd6ce73644425724966bd8303351e6507fd06d"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos519_x264-000200",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos519_x264-000200.mp4",
+      "source_sha256": "a793b987ff5af39c81450534174b9f9d16ec95ffcf9148e9f6e360b464b86637",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 2.00-4.00 s of ucf_crime_extra2__Normal_Videos519_x264 inside reviewed clr range; toll gate road | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos519_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos519_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos519_x264.mp4",
+        "video_sha256": "a8f72769d0e7318397b3819aabbd6ce73644425724966bd8303351e6507fd06d"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos519_x264-001600",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos519_x264-001600.mp4",
+      "source_sha256": "216ac5e3926843fae6b7c5ef3c3f12010301e0031caa41517ec29b088350c86e",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 16.00-18.00 s of ucf_crime_extra2__Normal_Videos519_x264 inside reviewed clr range; toll gate road | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos519_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos519_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos519_x264.mp4",
+        "video_sha256": "a8f72769d0e7318397b3819aabbd6ce73644425724966bd8303351e6507fd06d"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos519_x264-003000",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos519_x264-003000.mp4",
+      "source_sha256": "b16009d93f288cf7202247bafd78cba59c7e96976919ba42a96b342434fc570a",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 30.00-32.00 s of ucf_crime_extra2__Normal_Videos519_x264 inside reviewed clr range; toll gate road | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos519_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos519_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos519_x264.mp4",
+        "video_sha256": "a8f72769d0e7318397b3819aabbd6ce73644425724966bd8303351e6507fd06d"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos519_x264-004400",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos519_x264-004400.mp4",
+      "source_sha256": "efb73d85f933f9366d0aad3f836be7e2c5234e079e60974257003c28024ea788",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 44.00-46.00 s of ucf_crime_extra2__Normal_Videos519_x264 inside reviewed clr range; toll gate road | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos568_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos568_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos568_x264.mp4",
+        "video_sha256": "c997ef23f5221fa0f4f735a7ae86b8b1f1156105f8bd5d463d51405a827be96e"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos568_x264-000200",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos568_x264-000200.mp4",
+      "source_sha256": "2cdd456986a78e18531d0b3e4eadcb03ac3aaa1a8ccb8abc1f067d607f6d4b37",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 2.00-4.00 s of ucf_crime_extra2__Normal_Videos568_x264 inside reviewed clr range; shop doorway by street with people | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos568_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos568_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos568_x264.mp4",
+        "video_sha256": "c997ef23f5221fa0f4f735a7ae86b8b1f1156105f8bd5d463d51405a827be96e"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos568_x264-006000",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos568_x264-006000.mp4",
+      "source_sha256": "7908c0abc4d75d7883a8c01626c09a7c29e1cc5e79b335deb562cc5c26d4d5a8",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 60.00-62.00 s of ucf_crime_extra2__Normal_Videos568_x264 inside reviewed clr range; shop doorway by street with people | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos568_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos568_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos568_x264.mp4",
+        "video_sha256": "c997ef23f5221fa0f4f735a7ae86b8b1f1156105f8bd5d463d51405a827be96e"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos568_x264-011800",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos568_x264-011800.mp4",
+      "source_sha256": "6bed0bba8f896a2d184206c562d6fc484dd6683fad5b57f2ff4a2e1b08d79e91",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 118.00-120.00 s of ucf_crime_extra2__Normal_Videos568_x264 inside reviewed clr range; shop doorway by street with people | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos568_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos568_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos568_x264.mp4",
+        "video_sha256": "c997ef23f5221fa0f4f735a7ae86b8b1f1156105f8bd5d463d51405a827be96e"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos568_x264-017600",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos568_x264-017600.mp4",
+      "source_sha256": "bfc2a66cd9a9f0d589bb4c2f2005d338b1433de3040c53906fefadef01701dda",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 176.00-178.00 s of ucf_crime_extra2__Normal_Videos568_x264 inside reviewed clr range; shop doorway by street with people | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos578_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos578_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos578_x264.mp4",
+        "video_sha256": "5293489174c2eeb905ee2a1782fba5cb3aa2c6f92009a6bdbb33a017c1b5bd05"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos578_x264-000200",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos578_x264-000200.mp4",
+      "source_sha256": "6cfb6fd1a61ba31efd159df8cbf009adb8d61152951db6b0d5a51d1c7f29d1c3",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 2.00-4.00 s of ucf_crime_extra2__Normal_Videos578_x264 inside reviewed clr range; residential street by fence | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos578_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos578_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos578_x264.mp4",
+        "video_sha256": "5293489174c2eeb905ee2a1782fba5cb3aa2c6f92009a6bdbb33a017c1b5bd05"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos578_x264-003800",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos578_x264-003800.mp4",
+      "source_sha256": "4cb88a335516594fd2fcf18a3b4746e8e770e0edcff2b206210e935eca829a45",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 38.00-40.00 s of ucf_crime_extra2__Normal_Videos578_x264 inside reviewed clr range; residential street by fence | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos578_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos578_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos578_x264.mp4",
+        "video_sha256": "5293489174c2eeb905ee2a1782fba5cb3aa2c6f92009a6bdbb33a017c1b5bd05"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos578_x264-007400",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos578_x264-007400.mp4",
+      "source_sha256": "1408e68819fc19411e19dc3723a81ae1ff37e3428e712d970273183a2c762894",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 74.00-76.00 s of ucf_crime_extra2__Normal_Videos578_x264 inside reviewed clr range; residential street by fence | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos578_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos578_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos578_x264.mp4",
+        "video_sha256": "5293489174c2eeb905ee2a1782fba5cb3aa2c6f92009a6bdbb33a017c1b5bd05"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos578_x264-011000",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos578_x264-011000.mp4",
+      "source_sha256": "c821ce11a3e491abbe3a06f59ac4f28b4e8dbb064e70f7ae5215f88f596ec204",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 110.00-112.00 s of ucf_crime_extra2__Normal_Videos578_x264 inside reviewed clr range; residential street by fence | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos594_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos594_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos594_x264.mp4",
+        "video_sha256": "73684bf2ee4e9c825c0a019e245a7bf94208ac8c9e2a3a20e995e3ceddbefa93"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos594_x264-000200",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos594_x264-000200.mp4",
+      "source_sha256": "4da936397e2804d183f3c3227392c86672a1eba8c77e8ed003e19ecd44a057b1",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 2.00-4.00 s of ucf_crime_extra2__Normal_Videos594_x264 inside reviewed clr range; petrol station forecourt | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos594_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos594_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos594_x264.mp4",
+        "video_sha256": "73684bf2ee4e9c825c0a019e245a7bf94208ac8c9e2a3a20e995e3ceddbefa93"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos594_x264-001600",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos594_x264-001600.mp4",
+      "source_sha256": "a4da6105244261c01bc706512cc3054dcd20860301268f77890fdb8802003582",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 16.00-18.00 s of ucf_crime_extra2__Normal_Videos594_x264 inside reviewed clr range; petrol station forecourt | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos594_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos594_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos594_x264.mp4",
+        "video_sha256": "73684bf2ee4e9c825c0a019e245a7bf94208ac8c9e2a3a20e995e3ceddbefa93"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos594_x264-003000",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos594_x264-003000.mp4",
+      "source_sha256": "c327dab8a009034c713afacef7400fdd0645fc2c621695057b1c97b3cedb6a77",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 30.00-32.00 s of ucf_crime_extra2__Normal_Videos594_x264 inside reviewed clr range; petrol station forecourt | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos594_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos594_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos594_x264.mp4",
+        "video_sha256": "73684bf2ee4e9c825c0a019e245a7bf94208ac8c9e2a3a20e995e3ceddbefa93"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos594_x264-004400",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos594_x264-004400.mp4",
+      "source_sha256": "45463967ec5d7369744bfb6ce5ecf1d84723d245805a0f71af6ff7e3211109a7",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 44.00-46.00 s of ucf_crime_extra2__Normal_Videos594_x264 inside reviewed clr range; petrol station forecourt | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos728_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos728_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos728_x264.mp4",
+        "video_sha256": "775380d6bd3e42eccd76d03549fadf022790614f259887168a407e7d8968714c"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos728_x264-001070",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos728_x264-001070.mp4",
+      "source_sha256": "494098b6af8d0ef56da0ead727b323a144672c49fd9f234fb28b195bd64261ed",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 10.70-12.70 s of ucf_crime_extra2__Normal_Videos728_x264 inside reviewed clr range; night gate with tow truck; black start excluded | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos728_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos728_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos728_x264.mp4",
+        "video_sha256": "775380d6bd3e42eccd76d03549fadf022790614f259887168a407e7d8968714c"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos728_x264-002670",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos728_x264-002670.mp4",
+      "source_sha256": "b01c3bee302939833efe1841fece98ee8b539ee1eb9c3e80ada75c6d3b0aa228",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 26.70-28.70 s of ucf_crime_extra2__Normal_Videos728_x264 inside reviewed clr range; night gate with tow truck; black start excluded | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos728_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos728_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos728_x264.mp4",
+        "video_sha256": "775380d6bd3e42eccd76d03549fadf022790614f259887168a407e7d8968714c"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos728_x264-004270",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos728_x264-004270.mp4",
+      "source_sha256": "1553c0dc02226546b6bbfc381dd6b70c2b3695dd2257a8fd09670286e7891516",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 42.70-44.70 s of ucf_crime_extra2__Normal_Videos728_x264 inside reviewed clr range; night gate with tow truck; black start excluded | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos728_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos728_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos728_x264.mp4",
+        "video_sha256": "775380d6bd3e42eccd76d03549fadf022790614f259887168a407e7d8968714c"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos728_x264-005870",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos728_x264-005870.mp4",
+      "source_sha256": "8c16865d5989b7cf232a1f4ef49ef075dd9800c12cd897f0f93005d82cdf8526",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 58.70-60.70 s of ucf_crime_extra2__Normal_Videos728_x264 inside reviewed clr range; night gate with tow truck; black start excluded | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos791_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos791_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos791_x264.mp4",
+        "video_sha256": "5ad072e787df9d6f7655eb25e632313db6acfe9d6cbb9a7e829d75b640568e64"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos791_x264-000200",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos791_x264-000200.mp4",
+      "source_sha256": "776d911a1280955fae57e4378c62d285ccfd130120a67d6c27ae29e33b9ef49e",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 2.00-4.00 s of ucf_crime_extra2__Normal_Videos791_x264 inside reviewed clr range; car park | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos791_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos791_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos791_x264.mp4",
+        "video_sha256": "5ad072e787df9d6f7655eb25e632313db6acfe9d6cbb9a7e829d75b640568e64"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos791_x264-003000",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos791_x264-003000.mp4",
+      "source_sha256": "07cf9f243f35e698163a9f83a3ca6b050df77a2c8b94908df704dfafb19a345c",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 30.00-32.00 s of ucf_crime_extra2__Normal_Videos791_x264 inside reviewed clr range; car park | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos791_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos791_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos791_x264.mp4",
+        "video_sha256": "5ad072e787df9d6f7655eb25e632313db6acfe9d6cbb9a7e829d75b640568e64"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos791_x264-006000",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos791_x264-006000.mp4",
+      "source_sha256": "660b030583c82ab49722019eb5dea2e2504f5b83605cfd628fcf312f9b6f3199",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 60.00-62.00 s of ucf_crime_extra2__Normal_Videos791_x264 inside reviewed clr range; car park | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos791_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos791_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos791_x264.mp4",
+        "video_sha256": "5ad072e787df9d6f7655eb25e632313db6acfe9d6cbb9a7e829d75b640568e64"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos791_x264-009000",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos791_x264-009000.mp4",
+      "source_sha256": "316d4941508b609ef1ec3daead3602a1fef3e411bd683f8b5a21ccd5636528eb",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 90.00-92.00 s of ucf_crime_extra2__Normal_Videos791_x264 inside reviewed clr range; car park | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos792_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos792_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos792_x264.mp4",
+        "video_sha256": "463ac0752a5e539bfe9e6aa0a32ad2be8f42469fad3f8e938e24466d88620864"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos792_x264-000200",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos792_x264-000200.mp4",
+      "source_sha256": "b82199175aa66a1fef91223e9dcdd0eecc876fe8ce28534e6895c69ab8b42e1b",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 2.00-4.00 s of ucf_crime_extra2__Normal_Videos792_x264 inside reviewed clr range; busy motorway | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos792_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos792_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos792_x264.mp4",
+        "video_sha256": "463ac0752a5e539bfe9e6aa0a32ad2be8f42469fad3f8e938e24466d88620864"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos792_x264-007000",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos792_x264-007000.mp4",
+      "source_sha256": "8f746aeeb922f4c40ab9f1c29ae53f6e39671a9d60eeecaaebcf63acbe27efcf",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 70.00-72.00 s of ucf_crime_extra2__Normal_Videos792_x264 inside reviewed clr range; busy motorway | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos792_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos792_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos792_x264.mp4",
+        "video_sha256": "463ac0752a5e539bfe9e6aa0a32ad2be8f42469fad3f8e938e24466d88620864"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos792_x264-014000",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos792_x264-014000.mp4",
+      "source_sha256": "1e68069a472ace31822702f25d8320740c9d8901c44f3d8c4bd88565c52008e2",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 140.00-142.00 s of ucf_crime_extra2__Normal_Videos792_x264 inside reviewed clr range; busy motorway | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos792_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos792_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos792_x264.mp4",
+        "video_sha256": "463ac0752a5e539bfe9e6aa0a32ad2be8f42469fad3f8e938e24466d88620864"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos792_x264-021000",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos792_x264-021000.mp4",
+      "source_sha256": "1c926e0107280f46d36b41ea0098e4ab3e3497c6e5d0d0247e333234fb812bdd",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 210.00-212.00 s of ucf_crime_extra2__Normal_Videos792_x264 inside reviewed clr range; busy motorway | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos845_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos845_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos845_x264.mp4",
+        "video_sha256": "7034c9b49abd826b40e4845551eb9416c4eb1a8a97e08c06e2afa819d51fbb05"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos845_x264-000200",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos845_x264-000200.mp4",
+      "source_sha256": "0d7521fdcd01bc8aaaa26cf52997698903df41a09e23e8b1c011b1816a7d259d",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 2.00-4.00 s of ucf_crime_extra2__Normal_Videos845_x264 inside reviewed clr range; street behind sign | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos845_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos845_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos845_x264.mp4",
+        "video_sha256": "7034c9b49abd826b40e4845551eb9416c4eb1a8a97e08c06e2afa819d51fbb05"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos845_x264-000600",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos845_x264-000600.mp4",
+      "source_sha256": "a97b0e70ddfd5b687c8115354fbbc2851d27e1635bbb29584cc4607e264b73b9",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 6.00-8.00 s of ucf_crime_extra2__Normal_Videos845_x264 inside reviewed clr range; street behind sign | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos845_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos845_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos845_x264.mp4",
+        "video_sha256": "7034c9b49abd826b40e4845551eb9416c4eb1a8a97e08c06e2afa819d51fbb05"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos845_x264-001000",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos845_x264-001000.mp4",
+      "source_sha256": "cefc50c4e5dc891a57aad792de5901adcca5247a31f2cdfea07986199f97c382",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 10.00-12.00 s of ucf_crime_extra2__Normal_Videos845_x264 inside reviewed clr range; street behind sign | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos845_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos845_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos845_x264.mp4",
+        "video_sha256": "7034c9b49abd826b40e4845551eb9416c4eb1a8a97e08c06e2afa819d51fbb05"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos845_x264-001400",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos845_x264-001400.mp4",
+      "source_sha256": "2bd6ebb74e21cd67560e362f0d935c0af25246e5cca53bb0c5b0f291d114d3be",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 14.00-16.00 s of ucf_crime_extra2__Normal_Videos845_x264 inside reviewed clr range; street behind sign | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_006_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_006_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_006_x264.mp4",
+        "video_sha256": "48cf416b3907268a40d633600b4b14a6c841e128282b221f9a9b2e286dec8100"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_006_x264-000200",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_006_x264-000200.mp4",
+      "source_sha256": "934742968916932fad537159e334deca06431e8ada8e412f0530e811c96c1d4b",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 2.00-4.00 s of ucf_crime_extra2__Normal_Videos_006_x264 inside reviewed clr range; roadside with parked cars | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_006_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_006_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_006_x264.mp4",
+        "video_sha256": "48cf416b3907268a40d633600b4b14a6c841e128282b221f9a9b2e286dec8100"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_006_x264-000400",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_006_x264-000400.mp4",
+      "source_sha256": "5ba9c6c3e1c805413939d13a777ceaf86e97d7bd985be6be1b5bcb8b9d27b70c",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 4.00-6.00 s of ucf_crime_extra2__Normal_Videos_006_x264 inside reviewed clr range; roadside with parked cars | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_006_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_006_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_006_x264.mp4",
+        "video_sha256": "48cf416b3907268a40d633600b4b14a6c841e128282b221f9a9b2e286dec8100"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_006_x264-000800",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_006_x264-000800.mp4",
+      "source_sha256": "bf4ef2bc4132a6782f2e8dc0722e3e8e422c8ca9b4dc9bd59effc54c7a086abe",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 8.00-10.00 s of ucf_crime_extra2__Normal_Videos_006_x264 inside reviewed clr range; roadside with parked cars | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_006_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_006_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_006_x264.mp4",
+        "video_sha256": "48cf416b3907268a40d633600b4b14a6c841e128282b221f9a9b2e286dec8100"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_006_x264-001000",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_006_x264-001000.mp4",
+      "source_sha256": "1c7ff0c5bc3ced4d45c8e754258b933cde21c1f7d44231044c9a398dca6a110d",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 10.00-12.00 s of ucf_crime_extra2__Normal_Videos_006_x264 inside reviewed clr range; roadside with parked cars | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_034_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_034_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_034_x264.mp4",
+        "video_sha256": "81cb2d7911b97aa0385eca048e969cdd3dd565e75d1e9929b58f790f8a462e9d"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_034_x264-000200",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_034_x264-000200.mp4",
+      "source_sha256": "27d5a57cc702372367ab7dc3ac527f93c39629bcb823d100fad13f33df5aa085",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 2.00-4.00 s of ucf_crime_extra2__Normal_Videos_034_x264 inside reviewed clr range; street by shops | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_034_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_034_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_034_x264.mp4",
+        "video_sha256": "81cb2d7911b97aa0385eca048e969cdd3dd565e75d1e9929b58f790f8a462e9d"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_034_x264-001200",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_034_x264-001200.mp4",
+      "source_sha256": "36a35793e5c5b6f091aab5b4349f48328b4b71bd6128c981aa5f99ae1e07fbe9",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 12.00-14.00 s of ucf_crime_extra2__Normal_Videos_034_x264 inside reviewed clr range; street by shops | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_034_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_034_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_034_x264.mp4",
+        "video_sha256": "81cb2d7911b97aa0385eca048e969cdd3dd565e75d1e9929b58f790f8a462e9d"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_034_x264-002200",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_034_x264-002200.mp4",
+      "source_sha256": "19e6a98d4896508f934603e32271d7c9d61a743bd639d2d593f338662e685e21",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 22.00-24.00 s of ucf_crime_extra2__Normal_Videos_034_x264 inside reviewed clr range; street by shops | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_034_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_034_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_034_x264.mp4",
+        "video_sha256": "81cb2d7911b97aa0385eca048e969cdd3dd565e75d1e9929b58f790f8a462e9d"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_034_x264-003200",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_034_x264-003200.mp4",
+      "source_sha256": "4a74bc823e6b97d4bfa459d44b9b719ab9b46dbfb43ab79c1c902c17ba57a1f4",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 32.00-34.00 s of ucf_crime_extra2__Normal_Videos_034_x264 inside reviewed clr range; street by shops | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_168_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_168_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_168_x264.mp4",
+        "video_sha256": "62627d6438e243ca96d8587c67078e86ccf2506eaf4b366b550c89e40680a801"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_168_x264-000200",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_168_x264-000200.mp4",
+      "source_sha256": "40d339c1fca3d8b54e4612ab376e104513ed1223a1aa6a68b43bf5a0fbfa5ea0",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 2.00-4.00 s of ucf_crime_extra2__Normal_Videos_168_x264 inside reviewed clr range; narrow street with trucks | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_168_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_168_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_168_x264.mp4",
+        "video_sha256": "62627d6438e243ca96d8587c67078e86ccf2506eaf4b366b550c89e40680a801"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_168_x264-001600",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_168_x264-001600.mp4",
+      "source_sha256": "95e4e0bbe0e15d9cdb72b6c49823169d49effbb0347d429d484642fe687d5547",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 16.00-18.00 s of ucf_crime_extra2__Normal_Videos_168_x264 inside reviewed clr range; narrow street with trucks | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_168_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_168_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_168_x264.mp4",
+        "video_sha256": "62627d6438e243ca96d8587c67078e86ccf2506eaf4b366b550c89e40680a801"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_168_x264-003000",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_168_x264-003000.mp4",
+      "source_sha256": "d18b82118b027ff619a47cba66ac6b066486e503646b11320e3f4d7ebd8cbe2a",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 30.00-32.00 s of ucf_crime_extra2__Normal_Videos_168_x264 inside reviewed clr range; narrow street with trucks | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_168_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_168_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_168_x264.mp4",
+        "video_sha256": "62627d6438e243ca96d8587c67078e86ccf2506eaf4b366b550c89e40680a801"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_168_x264-004400",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_168_x264-004400.mp4",
+      "source_sha256": "f213b1f10034820215c3768209b3e0901a2be945affebc319a0f96c4e6a942d0",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 44.00-46.00 s of ucf_crime_extra2__Normal_Videos_168_x264 inside reviewed clr range; narrow street with trucks | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_576_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_576_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_576_x264.mp4",
+        "video_sha256": "948bf09d7fc62186b20b7dc968a63a7113e0c9f83529974310bc125011d46671"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_576_x264-000200",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_576_x264-000200.mp4",
+      "source_sha256": "45b3d184b2f4b8d7f3318a1fd0c198a275d6cb021254c6a47553b69fe4e2c149",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 2.00-4.00 s of ucf_crime_extra2__Normal_Videos_576_x264 inside reviewed clr range; street with jeepney and cyclists | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_576_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_576_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_576_x264.mp4",
+        "video_sha256": "948bf09d7fc62186b20b7dc968a63a7113e0c9f83529974310bc125011d46671"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_576_x264-009400",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_576_x264-009400.mp4",
+      "source_sha256": "46e32225b94d5b99403a5ed291a61e36e967f00b1c50e83637f28a98b8a56fb5",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 94.00-96.00 s of ucf_crime_extra2__Normal_Videos_576_x264 inside reviewed clr range; street with jeepney and cyclists | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_576_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_576_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_576_x264.mp4",
+        "video_sha256": "948bf09d7fc62186b20b7dc968a63a7113e0c9f83529974310bc125011d46671"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_576_x264-018800",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_576_x264-018800.mp4",
+      "source_sha256": "8cc07fba827649fb04625729e54aea8a124adf2f80de878256c21a419c92e082",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 188.00-190.00 s of ucf_crime_extra2__Normal_Videos_576_x264 inside reviewed clr range; street with jeepney and cyclists | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_576_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_576_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_576_x264.mp4",
+        "video_sha256": "948bf09d7fc62186b20b7dc968a63a7113e0c9f83529974310bc125011d46671"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_576_x264-028000",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_576_x264-028000.mp4",
+      "source_sha256": "00827df4edc4611f6e98ba52b315fcbf14f3ac7a491861f494588411b71aaba6",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 280.00-282.00 s of ucf_crime_extra2__Normal_Videos_576_x264 inside reviewed clr range; street with jeepney and cyclists | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_656_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_656_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_656_x264.mp4",
+        "video_sha256": "0413cad9f3cf371a83231a28e875cc874181392077e48b7a7b1836307c56a6b8"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_656_x264-000200",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_656_x264-000200.mp4",
+      "source_sha256": "56bc55748ce18536eaca090e917ea1403cbab5e05cc311c62ea01190d7ed865b",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 2.00-4.00 s of ucf_crime_extra2__Normal_Videos_656_x264 inside reviewed clr range; street with parked cars | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_656_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_656_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_656_x264.mp4",
+        "video_sha256": "0413cad9f3cf371a83231a28e875cc874181392077e48b7a7b1836307c56a6b8"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_656_x264-001600",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_656_x264-001600.mp4",
+      "source_sha256": "a87208da491ec87798edc02371245614b5c5db7c97f370bbdf5d7b6220a0bbd4",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 16.00-18.00 s of ucf_crime_extra2__Normal_Videos_656_x264 inside reviewed clr range; street with parked cars | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_656_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_656_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_656_x264.mp4",
+        "video_sha256": "0413cad9f3cf371a83231a28e875cc874181392077e48b7a7b1836307c56a6b8"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_656_x264-003000",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_656_x264-003000.mp4",
+      "source_sha256": "4bf40b70d848a055780dabe3db97b8695f071cd3b058710016c56c4191e27648",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 30.00-32.00 s of ucf_crime_extra2__Normal_Videos_656_x264 inside reviewed clr range; street with parked cars | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_656_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_656_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_656_x264.mp4",
+        "video_sha256": "0413cad9f3cf371a83231a28e875cc874181392077e48b7a7b1836307c56a6b8"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_656_x264-004400",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_656_x264-004400.mp4",
+      "source_sha256": "7bcdf9ded19333379e6528d709fa8381edb31e858f848bfa137414050e5adfa8",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 44.00-46.00 s of ucf_crime_extra2__Normal_Videos_656_x264 inside reviewed clr range; street with parked cars | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_781_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_781_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_781_x264.mp4",
+        "video_sha256": "577635bc9bfe96e9e0f6a2e7701142f58ad0c39fa95045806f53d1c969ffc674"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_781_x264-000200",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_781_x264-000200.mp4",
+      "source_sha256": "dd1ec4bfaae1513da65a8942eef585a787e1e02589e18da9cdd0eec34ad5613e",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 2.00-4.00 s of ucf_crime_extra2__Normal_Videos_781_x264 inside reviewed clr range; sidewalk with people near traffic cones | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_781_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_781_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_781_x264.mp4",
+        "video_sha256": "577635bc9bfe96e9e0f6a2e7701142f58ad0c39fa95045806f53d1c969ffc674"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_781_x264-003400",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_781_x264-003400.mp4",
+      "source_sha256": "b405b8a9ff969a4295b5fea18cc467db01e4de8cf425157507e78ca021ecfd35",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 34.00-36.00 s of ucf_crime_extra2__Normal_Videos_781_x264 inside reviewed clr range; sidewalk with people near traffic cones | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_781_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_781_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_781_x264.mp4",
+        "video_sha256": "577635bc9bfe96e9e0f6a2e7701142f58ad0c39fa95045806f53d1c969ffc674"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_781_x264-006600",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_781_x264-006600.mp4",
+      "source_sha256": "281d368cee1ba960ae65d09a78f6536eaee7a8280201f60204f732cee7df716f",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 66.00-68.00 s of ucf_crime_extra2__Normal_Videos_781_x264 inside reviewed clr range; sidewalk with people near traffic cones | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_781_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_781_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_781_x264.mp4",
+        "video_sha256": "577635bc9bfe96e9e0f6a2e7701142f58ad0c39fa95045806f53d1c969ffc674"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_781_x264-009800",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_781_x264-009800.mp4",
+      "source_sha256": "81f652cfc1f3b4eb7cc10bae1d4cac501075358ff9ecb44f777c743b322d9d34",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 98.00-100.00 s of ucf_crime_extra2__Normal_Videos_781_x264 inside reviewed clr range; sidewalk with people near traffic cones | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_895_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_895_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_895_x264.mp4",
+        "video_sha256": "8325a86dec53082bc1a31c9bc8632381d134a7e89663ca08312c10fb67746b62"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_895_x264-000200",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_895_x264-000200.mp4",
+      "source_sha256": "055077c031c9a9cccae3f0cede32a1e665f8348170c6d962a7e6f83621f6fcdc",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 2.00-4.00 s of ucf_crime_extra2__Normal_Videos_895_x264 inside reviewed clr range; front lawn by street | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_895_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_895_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_895_x264.mp4",
+        "video_sha256": "8325a86dec53082bc1a31c9bc8632381d134a7e89663ca08312c10fb67746b62"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_895_x264-002600",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_895_x264-002600.mp4",
+      "source_sha256": "35ffc722175a5d420e6544772938d01eccfe266475af7986567d9852ffed9885",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 26.00-28.00 s of ucf_crime_extra2__Normal_Videos_895_x264 inside reviewed clr range; front lawn by street | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_895_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_895_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_895_x264.mp4",
+        "video_sha256": "8325a86dec53082bc1a31c9bc8632381d134a7e89663ca08312c10fb67746b62"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_895_x264-005000",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_895_x264-005000.mp4",
+      "source_sha256": "e8a5104d1c474400859e76880f81237b8481b0c795026678a03ccbdb834445f9",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 50.00-52.00 s of ucf_crime_extra2__Normal_Videos_895_x264 inside reviewed clr range; front lawn by street | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_895_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_895_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_895_x264.mp4",
+        "video_sha256": "8325a86dec53082bc1a31c9bc8632381d134a7e89663ca08312c10fb67746b62"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_895_x264-007400",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_895_x264-007400.mp4",
+      "source_sha256": "4d684ca74c7275b58c15e7db76dbe5521b90b1f15974acfb7aff87d001a702db",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 74.00-76.00 s of ucf_crime_extra2__Normal_Videos_895_x264 inside reviewed clr range; front lawn by street | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_896_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_896_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_896_x264.mp4",
+        "video_sha256": "3240734f4a425208ccbbaa5845c695cceb418f16ee823a6f74e9a32cd85dca5b"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_896_x264-000200",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_896_x264-000200.mp4",
+      "source_sha256": "667b27a6e6fc6f89ac0c3e0ce47aadbaa1aea652cff7e7839d87af9f2a1ca192",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 2.00-4.00 s of ucf_crime_extra2__Normal_Videos_896_x264 inside reviewed clr range; street with parked cars | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_896_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_896_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_896_x264.mp4",
+        "video_sha256": "3240734f4a425208ccbbaa5845c695cceb418f16ee823a6f74e9a32cd85dca5b"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_896_x264-002000",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_896_x264-002000.mp4",
+      "source_sha256": "1e5ccdb6345861d11e1281202b7130766d66faf513c2e225777a16cb85263911",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 20.00-22.00 s of ucf_crime_extra2__Normal_Videos_896_x264 inside reviewed clr range; street with parked cars | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_896_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_896_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_896_x264.mp4",
+        "video_sha256": "3240734f4a425208ccbbaa5845c695cceb418f16ee823a6f74e9a32cd85dca5b"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_896_x264-003800",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_896_x264-003800.mp4",
+      "source_sha256": "67dcf4a87407d8c5a6a987f9416d35b53ef0314db0ee764d820944016a7c4888",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 38.00-40.00 s of ucf_crime_extra2__Normal_Videos_896_x264 inside reviewed clr range; street with parked cars | input: 4 s causal context"
+    },
+    {
+      "source_group": "new-ucf_crime_extra2__Normal_Videos_896_x264",
+      "split": "test",
+      "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+      "source_video": "ucf_crime_extra2__Normal_Videos_896_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_896_x264.mp4",
+        "video_sha256": "3240734f4a425208ccbbaa5845c695cceb418f16ee823a6f74e9a32cd85dca5b"
+      },
+      "id": "ucf_crime_extra2__Normal_Videos_896_x264-005600",
+      "path": "data/training/videos/street_sets/ctx4/ucf_crime_extra2__Normal_Videos_896_x264-005600.mp4",
+      "source_sha256": "43fb297bd200f35e68e22afb1c0f03899d962f6d6d377fe12807ae495c735a54",
+      "start_seconds": 0.05,
+      "end_seconds": 3.85,
+      "labels": {
+        "accident": false
+      },
+      "label_basis": "Window 56.00-58.00 s of ucf_crime_extra2__Normal_Videos_896_x264 inside reviewed clr range; street with parked cars | input: 4 s causal context"
+    }
+  ]
+}

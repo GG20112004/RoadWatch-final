@@ -1,0 +1,4 @@
+2026-10-13 23:42:58.024 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-10-13 23:43:10.772 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+Actual-data panel passed both rates and all four H.264 previews; misses, false warning and unavailable decisions are explicit.
+Changed source-manifest fingerprint hides stale fall results without modifying files.

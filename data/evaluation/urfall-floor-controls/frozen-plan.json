@@ -1,0 +1,37 @@
+{
+  "plan": [
+    "adl-31",
+    "adl-32"
+  ],
+  "rule_sha256": {
+    "shared/scene_rules.py": "321f701cb73f97b6b48d7a920b034e944333015bb8527e66b3598a3847d68425",
+    "shared/experimental_fall_rules.py": "21db0fa0f2218ea12a500483babbe0719e89e1dc05a3d02640837a4b52a16661",
+    "shared/fall_box_experiment.py": "7b91fa89f9214c1dd1dd00daf57d25e39087d60dc8329f605078691a46226ff8"
+  },
+  "selection": "Two previously unused publisher ADL sequences with lying references, selected as floor-activity controls before new inference.",
+  "parameters": {
+    "minimum_torso_pixels": 12,
+    "drop_ratio": 0.35,
+    "upright_angle_below": 35,
+    "horizontal_angle_above": 60,
+    "confirmation_observations": 2,
+    "maximum_sample_gap": 0.7,
+    "anchor_maximum_age": 1.5,
+    "sampling": [
+      "current-3.2fps",
+      "script-default-stride3"
+    ],
+    "box_hypothesis": {
+      "height_ratio_at_most": 0.55,
+      "pixel_aspect_above": 1.1,
+      "upright_pixel_aspect_below": 0.8,
+      "border_margin": 0.01,
+      "anchor_minimum_observations": 2,
+      "allow_clipped_anchor_variants": [
+        true,
+        false
+      ]
+    }
+  },
+  "frozen_before_download_at_utc": "2026-10-14T08:03:34.874406+00:00"
+}

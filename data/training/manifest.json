@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "classes": [
+    "accident"
+  ],
+  "windows": [
+    {
+      "id": "wts-pilot-01",
+      "split": "train",
+      "source_group": "wts:20230707_12_SN17_T1",
+      "wts_relative_path": "videos/train/20230707_12_SN17_T1/overhead_view/20230707_12_SN17_T1_Camera1_0.mp4",
+      "path": "data/training/videos/train/20230707_12_SN17_T1/overhead_view/20230707_12_SN17_T1_Camera1_0.mp4",
+      "source_sha256": null,
+      "start_seconds": null,
+      "end_seconds": null,
+      "labels": {
+        "accident": null
+      },
+      "reviewer": null,
+      "label_basis": null,
+      "folder_hint_normal": false,
+      "training_overlap": "unknown"
+    },
+    {
+      "id": "wts-pilot-02",
+      "split": "train",
+      "source_group": "wts:20230707_15_SY4_T1",
+      "wts_relative_path": "videos/train/20230707_15_SY4_T1/overhead_view/20230707_15_SY4_T1_Camera1_0.mp4",
+      "path": "data/training/videos/train/20230707_15_SY4_T1/overhead_view/20230707_15_SY4_T1_Camera1_0.mp4",
+      "source_sha256": null,
+      "start_seconds": null,
+      "end_seconds": null,
+      "labels": {
+        "accident": null
+      },
+      "reviewer": null,
+      "label_basis": null,
+      "folder_hint_normal": false,
+      "training_overlap": "unknown"
+    },
+    {
+      "id": "wts-pilot-03",
+      "split": "train",
+      "source_group": "wts:20231013_101813",
+      "wts_relative_path": "videos/train/normal_trimmed/20231013_101813_normal_192.168.0.11_1_event_1/overhead_view/20231013_101813_normal_192.168.0.11_1_event_1.mp4",
+      "path": "data/training/videos/train/normal_trimmed/20231013_101813_normal_192.168.0.11_1_event_1/overhead_view/20231013_101813_normal_192.168.0.11_1_event_1.mp4",
+      "source_sha256": null,
+      "start_seconds": null,
+      "end_seconds": null,
+      "labels": {
+        "accident": null
+      },
+      "reviewer": null,
+      "label_basis": null,
+      "folder_hint_normal": true,
+      "training_overlap": "unknown"
+    },
+    {
+      "id": "wts-pilot-04",
+      "split": "train",
+      "source_group": "wts:20231013_101824",
+      "wts_relative_path": "videos/train/normal_trimmed/20231013_101824_normal_192.168.0.11_1_event_2/overhead_view/20231013_101824_normal_192.168.0.11_1_event_2.mp4",
+      "path": "data/training/videos/train/normal_trimmed/20231013_101824_normal_192.168.0.11_1_event_2/overhead_view/20231013_101824_normal_192.168.0.11_1_event_2.mp4",
+      "source_sha256": null,
+      "start_seconds": null,
+      "end_seconds": null,
+      "labels": {
+        "accident": null
+      },
+      "reviewer": null,
+      "label_basis": null,
+      "folder_hint_normal": true,
+      "training_overlap": "unknown"
+    },
+    {
+      "id": "wts-pilot-05",
+      "split": "val",
+      "source_group": "wts:20230707_18_CY23_T1",
+      "wts_relative_path": "videos/val/20230707_18_CY23_T1/overhead_view/20230707_18_CY23_T1_Camera1_0.mp4",
+      "path": "data/training/videos/val/20230707_18_CY23_T1/overhead_view/20230707_18_CY23_T1_Camera1_0.mp4",
+      "source_sha256": null,
+      "start_seconds": null,
+      "end_seconds": null,
+      "labels": {
+        "accident": null
+      },
+      "reviewer": null,
+      "label_basis": null,
+      "folder_hint_normal": false,
+      "training_overlap": "unknown"
+    },
+    {
+      "id": "wts-pilot-06",
+      "split": "val",
+      "source_group": "wts:20230707_23_SN10_T1",
+      "wts_relative_path": "videos/val/20230707_23_SN10_T1/overhead_view/20230707_23_SN10_T1_Camera3_0.mp4",
+      "path": "data/training/videos/val/20230707_23_SN10_T1/overhead_view/20230707_23_SN10_T1_Camera3_0.mp4",
+      "source_sha256": null,
+      "start_seconds": null,
+      "end_seconds": null,
+      "labels": {
+        "accident": null
+      },
+      "reviewer": null,
+      "label_basis": null,
+      "folder_hint_normal": false,
+      "training_overlap": "unknown"
+    },
+    {
+      "id": "wts-pilot-07",
+      "split": "val",
+      "source_group": "wts:20231013_101845",
+      "wts_relative_path": "videos/val/normal_trimmed/20231013_101845_normal_192.168.0.12_4_event_2/overhead_view/20231013_101845_normal_192.168.0.12_4_event_2.mp4",
+      "path": "data/training/videos/val/normal_trimmed/20231013_101845_normal_192.168.0.12_4_event_2/overhead_view/20231013_101845_normal_192.168.0.12_4_event_2.mp4",
+      "source_sha256": null,
+      "start_seconds": null,
+      "end_seconds": null,
+      "labels": {
+        "accident": null
+      },
+      "reviewer": null,
+      "label_basis": null,
+      "folder_hint_normal": true,
+      "training_overlap": "unknown"
+    },
+    {
+      "id": "wts-pilot-08",
+      "split": "val",
+      "source_group": "wts:20231013_104036",
+      "wts_relative_path": "videos/val/normal_trimmed/20231013_104036_normal_192.168.0.11_1_event_0/overhead_view/20231013_104036_normal_192.168.0.11_1_event_0.mp4",
+      "path": "data/training/videos/val/normal_trimmed/20231013_104036_normal_192.168.0.11_1_event_0/overhead_view/20231013_104036_normal_192.168.0.11_1_event_0.mp4",
+      "source_sha256": null,
+      "start_seconds": null,
+      "end_seconds": null,
+      "labels": {
+        "accident": null
+      },
+      "reviewer": null,
+      "label_basis": null,
+      "folder_hint_normal": true,
+      "training_overlap": "unknown"
+    }
+  ]
+}

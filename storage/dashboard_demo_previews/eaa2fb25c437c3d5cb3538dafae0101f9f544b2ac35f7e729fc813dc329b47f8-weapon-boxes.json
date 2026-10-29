@@ -1,0 +1,8 @@
+{
+  "source_sha256": "eaa2fb25c437c3d5cb3538dafae0101f9f544b2ac35f7e729fc813dc329b47f8",
+  "trace_sha256": "d730f2631c75759dc9ecb2ad1136f1e318d8521b975e6670d59d1738be360d17",
+  "preview_sha256": "6c5adce56880ef286afc1a720384d6e622c01859dc8925c34f219dddcdb39c42",
+  "frames": 229,
+  "fps": 30.0,
+  "purpose": "Browser playback of recorded detector boxes; not an inference input"
+}

@@ -1,0 +1,3976 @@
+{
+ "reviewer": "Claude (quick visual review of compact timed pages, 20 Oct 2026; high-confidence only)",
+ "method": "Accident pages: 12 evenly spaced timed frames per video; normal pages: 8. acc = collision or aftermath visibly in frame; clr = verified accident-free and fight-free street scene. Fixed cameras, no burned-in overlays, clearly visible events only; everything else excluded.",
+ "videos": {
+  "accident_benchmark_extra__0J5lP1YbTHc_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "foggy highway; crash not visible at review size"
+  },
+  "accident_benchmark_extra__0Kh7K1ftejg_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "2.4 s, no crash visible"
+  },
+  "accident_benchmark_extra__0jlyeLcFLVc_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     7.0,
+     25.83
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     4.0
+    ]
+   ],
+   "note": "toll plaza: car crashes with debris spray ~5-7 s, stays askew; red frame border overlay"
+  },
+  "accident_benchmark_extra__0puo8kJOlmU_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "highway, crash not visible"
+  },
+  "accident_benchmark_extra__0sxbjc7SAZA_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "highway, crash not visible"
+  },
+  "accident_benchmark_extra__0vD3cfW9BtI_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "highway, crash not visible"
+  },
+  "accident_benchmark_extra__1AfecaLCueU_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "night IR, not visible"
+  },
+  "accident_benchmark_extra__1BIZOZtxRpY_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "night glare"
+  },
+  "accident_benchmark_extra__1BsCOLh_qEs_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "distant, not visible"
+  },
+  "accident_benchmark_extra__1D0KxP4drTU_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     7.61,
+     10.61
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     6.61
+    ]
+   ],
+   "note": "snowy street: bus slides into kiosk/pole, people scatter ~8 s; channel text overlay",
+   "second_pass": true,
+   "basis": "publisher accident_time 8.11s + visual confirmation on zoom sheet",
+   "accident_time": 8.1081
+  },
+  "accident_benchmark_extra__1DTzvlqxm5c_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "smoke/haze, unclear"
+  },
+  "accident_benchmark_extra__1Utldy8lKBo_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "car brushes kerb at junction; contact unclear",
+   "second_pass": true,
+   "basis": "publisher accident_time 5.21s + visual confirmation on zoom sheet"
+  },
+  "accident_benchmark_extra__1VI1lKlJQd0_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "wet highway, not visible"
+  },
+  "accident_benchmark_extra__1_iNUkyy46E_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "night, not visible"
+  },
+  "accident_benchmark_extra__1koo-2ZTC9U_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "night glare"
+  },
+  "accident_benchmark_extra__1lD9kE-VJ7I_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     3.7,
+     6.5
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     1.8
+    ]
+   ],
+   "note": "junction: two dark cars collide mid-intersection ~3-4 s"
+  },
+  "accident_benchmark_extra__1ot_Dyi6XyI_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     7.67,
+     10.67
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     6.67
+    ]
+   ],
+   "note": "highway: dump truck crash with dust cloud ~8-10 s",
+   "second_pass": true,
+   "basis": "publisher accident_time 8.17s + visual confirmation on zoom sheet",
+   "accident_time": 8.167
+  },
+  "accident_benchmark_extra__1ww7Jv5v3QA_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     3.04,
+     6.04
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     2.04
+    ]
+   ],
+   "note": "intersection t-bone ~3.5 s, pickup spun; Traffic Cam Watch watermark",
+   "second_pass": true,
+   "basis": "publisher accident_time 3.54s + visual confirmation on zoom sheet",
+   "accident_time": 3.542
+  },
+  "accident_benchmark_extra__1ySfr7IZBs8_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "night, not visible"
+  },
+  "accident_benchmark_extra__1yedrznGA8g_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "night, not visible"
+  },
+  "accident_benchmark_extra__20zWZEGQ7GY_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "dusk distant"
+  },
+  "accident_benchmark_extra__24IyPsinbH8_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     10.9,
+     19.0
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     8.1
+    ]
+   ],
+   "note": "car leaves highway into median raising dust ~10 s"
+  },
+  "accident_benchmark_extra__24R72DZBQ5k_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "night, unclear"
+  },
+  "accident_benchmark_extra__29O6I-sITyw_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     10.9,
+     24.5
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     8.2
+    ]
+   ],
+   "note": "dust plume from vehicle off carriageway ~10 s, persists"
+  },
+  "accident_benchmark_extra__2BBwMYE-FC4_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     10.9,
+     19.1
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     5.4
+    ]
+   ],
+   "note": "night intersection: cars collide ~9-10 s, one spun askew after"
+  },
+  "accident_benchmark_extra__2CilSgyYnK0_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "rain distant"
+  },
+  "accident_benchmark_extra__2IY6PpDm85k_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     1.04,
+     4.04
+    ]
+   ],
+   "clr": [],
+   "note": "night t-bone at frame bottom ~1.5 s, white car spun",
+   "second_pass": true,
+   "basis": "publisher accident_time 1.54s + visual confirmation on zoom sheet",
+   "accident_time": 1.5419999999999998
+  },
+  "accident_benchmark_extra__2PtXKoTbv0c_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "street, unclear"
+  },
+  "accident_benchmark_extra__2QZf8MiIRK0_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "street, unclear"
+  },
+  "accident_benchmark_extra__2U2gPpmCg_o_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "night, unclear"
+  },
+  "accident_benchmark_extra__2UWHJTklurQ_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "night, unclear"
+  },
+  "accident_benchmark_extra__2W7S_-7F6S8_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     4.17,
+     7.17
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     3.17
+    ]
+   ],
+   "note": "intersection t-bone ~4.7 s, cars spun; 511 banner",
+   "second_pass": true,
+   "basis": "publisher accident_time 4.67s + visual confirmation on zoom sheet",
+   "accident_time": 4.667
+  },
+  "accident_benchmark_extra__2aYst3H2hjo_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     5.6,
+     8.6
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     4.6
+    ]
+   ],
+   "note": "snowy highway: SUV spins into median barrier with snow spray ~6 s",
+   "second_pass": true,
+   "basis": "publisher accident_time 6.10s + visual confirmation on zoom sheet",
+   "accident_time": 6.1
+  },
+  "accident_benchmark_extra__2dgMA7afLFc_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "night glare"
+  },
+  "accident_benchmark_extra__2vEysG50vYY_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "night, unclear"
+  },
+  "accident_benchmark_extra__2wWw4MidlLY_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     2.7,
+     5.7
+    ]
+   ],
+   "clr": [],
+   "note": "junction: white car t-boned ~3.2 s, both pushed to kerb",
+   "second_pass": true,
+   "basis": "publisher accident_time 3.20s + visual confirmation on zoom sheet",
+   "accident_time": 3.2
+  },
+  "accident_benchmark_extra__2xFyklpa54I_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     5.67,
+     8.67
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     4.67
+    ]
+   ],
+   "note": "night junction: white SUV t-bones dark car ~6.2 s, stay together",
+   "second_pass": true,
+   "basis": "publisher accident_time 6.17s + visual confirmation on zoom sheet",
+   "accident_time": 6.167
+  },
+  "accident_benchmark_extra__2xyiKlvOZUQ_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "rain fog"
+  },
+  "accident_benchmark_extra__34Q7DXby2s4_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     3.04,
+     6.04
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     2.04
+    ]
+   ],
+   "note": "junction: SUV and silver car collide ~3.5 s, people out after",
+   "second_pass": true,
+   "basis": "publisher accident_time 3.54s + visual confirmation on zoom sheet",
+   "accident_time": 3.542
+  },
+  "accident_benchmark_extra__3AvjUT91bJA_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     5.4,
+     16.3
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     1.0
+    ]
+   ],
+   "note": "intersection: dark car turned sideways mid-junction after collision ~3-5 s"
+  },
+  "accident_benchmark_extra__3Gc1wi2Qp4g_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "snow, distant"
+  },
+  "accident_benchmark_extra__3N9sKQIYMy4_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "haze, distant"
+  },
+  "accident_benchmark_extra__3Si9WUEcmK8_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible"
+  },
+  "accident_benchmark_extra__3gFe7GtkEPk_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible"
+  },
+  "accident_benchmark_extra__3gY2nZW6ZCM_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "collision clearly visible but clip is only 1.4 s (no full window)",
+   "second_pass": true,
+   "basis": "publisher accident_time 0.37s + visual confirmation on zoom sheet"
+  },
+  "accident_benchmark_extra__3yNBYymxHys_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible"
+  },
+  "accident_benchmark_extra__3oxYxwfTwro_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     4.0,
+     6.4
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     2.3
+    ]
+   ],
+   "note": "car struck and debris thrown at junction ~3.5-4 s"
+  },
+  "accident_benchmark_extra__3rBm5RyfhOw_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     5.2,
+     14.29
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     2.6
+    ]
+   ],
+   "note": "junction: box truck crash with spray ~4-5 s, stopped wreck after"
+  },
+  "accident_benchmark_extra__42g5gRbzYhY_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__47M8fAuFNOs_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__4AWUHOvuV9I_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__4Bde0lYQ4mg_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     2.46,
+     5.46
+    ]
+   ],
+   "clr": [],
+   "note": "night IR junction: t-bone ~3 s, car spun",
+   "second_pass": true,
+   "basis": "publisher accident_time 2.96s + visual confirmation on zoom sheet",
+   "accident_time": 2.958
+  },
+  "accident_benchmark_extra__4C5ZiBP7R04_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__4EJgJ6IcI9E_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__4IUmjPBj5ik_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__4XYVvTuLGCg_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     3.5,
+     6.5
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     2.5
+    ]
+   ],
+   "note": "highway ramp: pickup rear-ends truck trailer ~4 s, debris",
+   "second_pass": true,
+   "basis": "publisher accident_time 4.00s + visual confirmation on zoom sheet",
+   "accident_time": 4.0
+  },
+  "accident_benchmark_extra__4ZGq9c3FKlE_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "night junction, car motion-blurred; contact not visible",
+   "second_pass": true,
+   "basis": "publisher accident_time 3.93s + visual confirmation on zoom sheet"
+  },
+  "accident_benchmark_extra__4geYk_miUzo_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__4jVVNw9AF2s_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__4qfPNqggweo_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     5.73,
+     8.73
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     4.73
+    ]
+   ],
+   "note": "snowy night junction: car slides into pole with snow spray ~6-7 s",
+   "second_pass": true,
+   "basis": "publisher accident_time 6.23s + visual confirmation on zoom sheet",
+   "accident_time": 6.233333
+  },
+  "accident_benchmark_extra__4tOmPxnuANw_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__5-sIe-O1b8I_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__50uYv-SxT-o_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     8.5,
+     11.5
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     7.5
+    ]
+   ],
+   "note": "night junction: pickup t-bones car ~9 s, both spin",
+   "second_pass": true,
+   "basis": "publisher accident_time 9.00s + visual confirmation on zoom sheet",
+   "accident_time": 9.0
+  },
+  "accident_benchmark_extra__5CNGhR8vBBk_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__5GV2ouD2_hA_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__5UK0XveIgBA_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__5ayuUyxh1aQ_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "night, dark car; contact not clearly visible",
+   "second_pass": true,
+   "basis": "publisher accident_time 4.43s + visual confirmation on zoom sheet"
+  },
+  "accident_benchmark_extra__5kZFvkKPHsc_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     1.67,
+     4.67
+    ]
+   ],
+   "clr": [],
+   "note": "junction: red and white cars collide ~2.2 s",
+   "second_pass": true,
+   "basis": "publisher accident_time 2.17s + visual confirmation on zoom sheet",
+   "accident_time": 2.1660000000000004
+  },
+  "accident_benchmark_extra__5lfIORCL5FA_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__5uh8-3q51uI_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__62-L7OtC4tg_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "night rear-end, too dark/blurred to see contact",
+   "second_pass": true,
+   "basis": "publisher accident_time 9.21s + visual confirmation on zoom sheet"
+  },
+  "accident_benchmark_extra__63jg9PMxHZM_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "rear-end at frame edge, contact not visible",
+   "second_pass": true,
+   "basis": "publisher accident_time 4.38s + visual confirmation on zoom sheet"
+  },
+  "accident_benchmark_extra__64ZEWTQY7SY_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__69UT4E3LoAc_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     8.27,
+     11.27
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     7.27
+    ]
+   ],
+   "note": "junction: semi truck t-bones pickup with trailer ~8.8 s, tractor thrown",
+   "second_pass": true,
+   "basis": "publisher accident_time 8.77s + visual confirmation on zoom sheet",
+   "accident_time": 8.767
+  },
+  "accident_benchmark_extra__6AzIoSDn5Qs_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     1.08,
+     4.08
+    ]
+   ],
+   "clr": [],
+   "note": "night highway: pickup rear-ends car ~1.6 s, sparks after",
+   "second_pass": true,
+   "basis": "publisher accident_time 1.58s + visual confirmation on zoom sheet",
+   "accident_time": 1.5839999999999996
+  },
+  "accident_benchmark_extra__6EW9PrDqKA8_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     4.03,
+     7.03
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     3.03
+    ]
+   ],
+   "note": "street: pickup rear-ends car ~4.5 s, debris cloud",
+   "second_pass": true,
+   "basis": "publisher accident_time 4.53s + visual confirmation on zoom sheet",
+   "accident_time": 4.533
+  },
+  "accident_benchmark_extra__6J-qSLHzj_k_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     4.53,
+     6.78
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     3.53
+    ]
+   ],
+   "note": "junction: white pickup t-bones dark car ~5 s",
+   "second_pass": true,
+   "basis": "publisher accident_time 5.03s + visual confirmation on zoom sheet",
+   "accident_time": 5.033
+  },
+  "accident_benchmark_extra__6Oro7le8ZLQ_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     5.5,
+     10.9
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     2.7
+    ]
+   ],
+   "note": "junction: T-bone with debris spray ~5 s"
+  },
+  "accident_benchmark_extra__6T58bsyZz40_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__6fIB4cD0IrE_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     3.3,
+     6.3
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     2.3
+    ]
+   ],
+   "note": "night highway: rear-end ~3.8 s, damaged white car with debris",
+   "second_pass": true,
+   "basis": "publisher accident_time 3.80s + visual confirmation on zoom sheet",
+   "accident_time": 3.8000000000000007
+  },
+  "accident_benchmark_extra__6nlROBgKAnA_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__6oAeUvxmeME_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     5.4,
+     30.04
+    ]
+   ],
+   "clr": [],
+   "note": "intersection: two cars collide ~3-5 s, damaged car left in junction"
+  },
+  "accident_benchmark_extra__6oymx7wBmjw_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     8.11,
+     11.11
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     7.11
+    ]
+   ],
+   "note": "snowy junction: garbage truck hits car ~8.6 s",
+   "second_pass": true,
+   "basis": "publisher accident_time 8.61s + visual confirmation on zoom sheet",
+   "accident_time": 8.6086
+  },
+  "accident_benchmark_extra__6rWXOsN-MDM_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     19.14,
+     22.14
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     18.14
+    ]
+   ],
+   "note": "junction sideswipe ~19.6 s, car spun with debris",
+   "second_pass": true,
+   "basis": "publisher accident_time 19.64s + visual confirmation on zoom sheet",
+   "accident_time": 19.64
+  },
+  "accident_benchmark_extra__6s2KTCCo1Hw_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     5.67,
+     8.67
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     4.67
+    ]
+   ],
+   "note": "congested highway: SUV rear-ended ~6-7 s, debris",
+   "second_pass": true,
+   "basis": "publisher accident_time 6.17s + visual confirmation on zoom sheet",
+   "accident_time": 6.167
+  },
+  "accident_benchmark_extra__6sgXO96LXOE_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__6wS8Dv8-S8s_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     20.73,
+     23.73
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     19.73
+    ]
+   ],
+   "note": "ramp: sedan rear-ends car ~21.2 s, other vehicles spin",
+   "second_pass": true,
+   "basis": "publisher accident_time 21.23s + visual confirmation on zoom sheet",
+   "accident_time": 21.233333000000002
+  },
+  "accident_benchmark_extra__6yQNWmpmUPk_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__70935VkkZSM_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__75qRY47mjfQ_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     5.5,
+     24.6
+    ]
+   ],
+   "clr": [],
+   "note": "night junction: car spins with smoke after impact ~3-5 s, wreck stays mid-junction"
+  },
+  "accident_benchmark_extra__7AFnEpBVrr4_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__7CO_LqgfiFg_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__7DhAOb5V7_Y_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__7DnAOa6rGgg_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__7NMgRqMghNs_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__7O4STdn35L0_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     2.1,
+     7.6
+    ]
+   ],
+   "clr": [],
+   "note": "intersection: car struck and spun ~1.5-2 s"
+  },
+  "accident_benchmark_extra__7O6n0GkXt_g_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__7ORiNi_LtxY_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     3.29,
+     6.29
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     2.29
+    ]
+   ],
+   "note": "highway sideswipe ~3.8 s, cars spin with debris",
+   "second_pass": true,
+   "basis": "publisher accident_time 3.79s + visual confirmation on zoom sheet",
+   "accident_time": 3.792
+  },
+  "accident_benchmark_extra__7jr-TzLKTrU_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__7sPi12elNPc_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "highway sideswipe at frame bottom; blurred, contact not clear",
+   "second_pass": true,
+   "basis": "publisher accident_time 2.17s + visual confirmation on zoom sheet"
+  },
+  "accident_benchmark_extra__7v3_mO6HyPk_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "night highway, glare; contact not clear",
+   "second_pass": true,
+   "basis": "publisher accident_time 4.17s + visual confirmation on zoom sheet"
+  },
+  "accident_benchmark_extra__8G56ILxFFNM_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     10.88,
+     13.88
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     9.88
+    ]
+   ],
+   "note": "city junction: black car sideswipes red pickup ~11.4 s",
+   "second_pass": true,
+   "basis": "publisher accident_time 11.38s + visual confirmation on zoom sheet",
+   "accident_time": 11.379311000000001
+  },
+  "accident_benchmark_extra__8XV9oXxTZlI_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__8ZzJdjQi-aM_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__8eSV1Aza1uE_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__8j-qfY6_Bxg_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     3.46,
+     6.46
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     2.46
+    ]
+   ],
+   "note": "night junction: truck sideswipes car ~4 s, car spun",
+   "second_pass": true,
+   "basis": "publisher accident_time 3.96s + visual confirmation on zoom sheet",
+   "accident_time": 3.958333
+  },
+  "accident_benchmark_extra__94fta3ZwkM0_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "night junction, white van and dark car; contact not clear",
+   "second_pass": true,
+   "basis": "publisher accident_time 4.62s + visual confirmation on zoom sheet"
+  },
+  "accident_benchmark_extra__95Tx-2p0O_E_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     12.79,
+     15.79
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     11.79
+    ]
+   ],
+   "note": "street: SUV rear-ends parked tow truck ~13 s, edited frames before",
+   "second_pass": true,
+   "basis": "publisher accident_time 13.29s + visual confirmation on zoom sheet",
+   "accident_time": 13.292
+  },
+  "accident_benchmark_extra__9AO9fQexSIo_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     13.8,
+     21.8
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     11.0
+    ]
+   ],
+   "note": "highway: vehicle runs off into verge raising dust ~12-14 s"
+  },
+  "accident_benchmark_extra__9AnFK85qRjM_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__9BbYjDDO59w_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__9PeFHB3oBKg_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     8.2,
+     12.0
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     5.4
+    ]
+   ],
+   "note": "dust plume at median from vehicle off road ~7-8 s"
+  },
+  "accident_benchmark_extra__9XfMq4ikGTU_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     5.33,
+     8.33
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     4.33
+    ]
+   ],
+   "note": "ramp: SUV rear-ends car ~5.8 s, damaged car spun",
+   "second_pass": true,
+   "basis": "publisher accident_time 5.83s + visual confirmation on zoom sheet",
+   "accident_time": 5.8333330000000005
+  },
+  "accident_benchmark_extra__9eOu-gdsJD4_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "night truck turning; contact not clear",
+   "second_pass": true,
+   "basis": "publisher accident_time 4.79s + visual confirmation on zoom sheet"
+  },
+  "accident_benchmark_extra__9jbzA3-ub9c_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__ACcnz_yNp6Q_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__AOlLjNQ2vu4_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__Ah1BmOi3V4Q_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__AjhYRdkLdRc_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__ApyekBAgfg8_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     3.5,
+     6.5
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     2.5
+    ]
+   ],
+   "note": "night junction head-on ~4 s, debris",
+   "second_pass": true,
+   "basis": "publisher accident_time 4.00s + visual confirmation on zoom sheet",
+   "accident_time": 4.0
+  },
+  "accident_benchmark_extra__Aq_-v8khHjQ_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__As0H5IK0CBI_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__At-4-Y2g7Y8_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__Au7DlgzqzEo_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     2.79,
+     5.79
+    ]
+   ],
+   "clr": [],
+   "note": "rainy junction head-on ~3.3 s",
+   "second_pass": true,
+   "basis": "publisher accident_time 3.29s + visual confirmation on zoom sheet",
+   "accident_time": 3.291666
+  },
+  "accident_benchmark_extra__BEBYF3xd0Lk_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__BEZNd0pYy-4_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__BFN3VYJ9ARs_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "highway truck rear-end hidden behind sign",
+   "second_pass": true,
+   "basis": "publisher accident_time 6.87s + visual confirmation on zoom sheet"
+  },
+  "accident_benchmark_extra__BGXx55xRiic_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__BJ2kS9k9sZI_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__BLq2n48HYZc_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "low-speed van reversing into parked car; damage not visible",
+   "second_pass": true,
+   "basis": "publisher accident_time 19.03s + visual confirmation on zoom sheet"
+  },
+  "accident_benchmark_extra__BcZnPHU8nvY_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__BdL1TIuXeuY_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__BiAj8Q5I710_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__BwSlVnQTtNo_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__C0faYXs1tA4_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__CJYMnDmGxio_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__CLxtkUlDwYs_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__CQaoY2QypM8_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     2.75,
+     5.75
+    ]
+   ],
+   "clr": [],
+   "note": "night junction head-on ~3.3 s with sparks",
+   "second_pass": true,
+   "basis": "publisher accident_time 3.25s + visual confirmation on zoom sheet",
+   "accident_time": 3.25
+  },
+  "accident_benchmark_extra__CRu-S6GbqF0_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     4.46,
+     7.46
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     3.46
+    ]
+   ],
+   "note": "night IR junction: pickup head-on ~5 s",
+   "second_pass": true,
+   "basis": "publisher accident_time 4.96s + visual confirmation on zoom sheet",
+   "accident_time": 4.958
+  },
+  "accident_benchmark_extra__CU0w8gexxew_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__Cfot7TRlxAQ_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__Chf8yRqccCM_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     3.75,
+     6.75
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     2.75
+    ]
+   ],
+   "note": "street: pickup rear-ends SUV ~4.2 s",
+   "second_pass": true,
+   "basis": "publisher accident_time 4.25s + visual confirmation on zoom sheet",
+   "accident_time": 4.25
+  },
+  "accident_benchmark_extra__Cu3dl1ABN2k_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     4.4,
+     24.07
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     2.2
+    ]
+   ],
+   "note": "junction: pickup and grey truck collide ~3-4 s, both stopped together after"
+  },
+  "accident_benchmark_extra__Cu647jk6n_s_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__CzOWGXrwbp4_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__Czp_f_DrRB8_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__D7D-zT4wxC4_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__DU2mJPGb3ys_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__EOylWdC12mY_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__F8PPMv46IQk_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     10.4,
+     16.47
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     7.5
+    ]
+   ],
+   "note": "street: white car overturned on its side ~10 s, stays"
+  },
+  "accident_benchmark_extra__FAEmPbAt0Wk_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     3.27,
+     6.27
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     2.27
+    ]
+   ],
+   "note": "junction sideswipe ~3.8 s, debris and spun car",
+   "second_pass": true,
+   "basis": "publisher accident_time 3.77s + visual confirmation on zoom sheet",
+   "accident_time": 3.767
+  },
+  "accident_benchmark_extra__FJcKTvBI75U_01": {
+   "verdict": "accident",
+   "acc": [
+    [
+     10.34,
+     13.34
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     9.34
+    ]
+   ],
+   "note": "snowy junction: car sideswipes estate car ~10.8 s, debris",
+   "second_pass": true,
+   "basis": "publisher accident_time 10.84s + visual confirmation on zoom sheet",
+   "accident_time": 10.844167
+  },
+  "accident_benchmark_extra__FV6XO5Yg9VU_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__FVZu22TdJwc_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     2.04,
+     5.04
+    ]
+   ],
+   "clr": [],
+   "note": "night city street head-on ~2.5 s, car pushed onto kerb",
+   "second_pass": true,
+   "basis": "publisher accident_time 2.54s + visual confirmation on zoom sheet",
+   "accident_time": 2.542
+  },
+  "accident_benchmark_extra__F_UEUU6h33s_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "highway truck sideswipe hidden behind trailer",
+   "second_pass": true,
+   "basis": "publisher accident_time 2.71s + visual confirmation on zoom sheet"
+  },
+  "accident_benchmark_extra__FbMyX_ZWAm8_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     3.9,
+     8.6
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     3.1
+    ]
+   ],
+   "note": "street CCTV: motorcycle and scooter collide ~3.5 s, rider thrown, debris; CCTV LIVE badge"
+  },
+  "accident_benchmark_extra__FnahNGsmeSQ_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     7.04,
+     10.04
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     6.04
+    ]
+   ],
+   "note": "rural junction head-on ~7.5-8.5 s, dust and debris",
+   "second_pass": true,
+   "basis": "publisher accident_time 7.54s + visual confirmation on zoom sheet",
+   "accident_time": 7.542
+  },
+  "accident_benchmark_extra__GD6usZ7O7UU_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     5.4,
+     30.0
+    ]
+   ],
+   "clr": [],
+   "note": "car struck at side of road, red car and dark SUV stopped damaged from ~5 s"
+  },
+  "accident_benchmark_extra__Ga3FbFSHZdA_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     2.83,
+     5.83
+    ]
+   ],
+   "clr": [],
+   "note": "junction: school bus sideswiped by tram ~3.3-4.3 s",
+   "second_pass": true,
+   "basis": "publisher accident_time 3.33s + visual confirmation on zoom sheet",
+   "accident_time": 3.333
+  },
+  "accident_benchmark_extra__HYr1QeHHFkI_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__Hg0kgEuDppk_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     0.52,
+     3.52
+    ]
+   ],
+   "clr": [],
+   "note": "night street: white SUV sideswipes parked car ~1-2 s",
+   "second_pass": true,
+   "basis": "publisher accident_time 1.02s + visual confirmation on zoom sheet",
+   "accident_time": 1.017
+  },
+  "accident_benchmark_extra__Hjax6nMPd6Q_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "low-speed driveway bump; damage not visible",
+   "second_pass": true,
+   "basis": "publisher accident_time 20.52s + visual confirmation on zoom sheet"
+  },
+  "accident_benchmark_extra__IF-F7mUXhas_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__J4EFIegLA-I_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "night IR junction; contact not clear",
+   "second_pass": true,
+   "basis": "publisher accident_time 4.87s + visual confirmation on zoom sheet"
+  },
+  "accident_benchmark_extra__J4QZ5vJy-3E_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     7.4,
+     12.3
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     4.9
+    ]
+   ],
+   "note": "junction: red car T-bones dark SUV ~6-7 s"
+  },
+  "accident_benchmark_extra__JEclWwaL-Ps_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     5.9,
+     8.9
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     4.9
+    ]
+   ],
+   "note": "rainy night junction head-on ~6.4 s, cars stay locked",
+   "second_pass": true,
+   "basis": "publisher accident_time 6.40s + visual confirmation on zoom sheet",
+   "accident_time": 6.4
+  },
+  "accident_benchmark_extra__JTIfOGQql0A_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     7.77,
+     10.77
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     6.77
+    ]
+   ],
+   "note": "junction: truck head-on with pickup ~8.3 s",
+   "second_pass": true,
+   "basis": "publisher accident_time 8.27s + visual confirmation on zoom sheet",
+   "accident_time": 8.267
+  },
+  "accident_benchmark_extra__KJdY94Xu5x0_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__KUBbn-T3XYI_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "car park bump hidden behind timestamp overlay",
+   "second_pass": true,
+   "basis": "publisher accident_time 12.08s + visual confirmation on zoom sheet"
+  },
+  "accident_benchmark_extra__KZ8uvPQdYdk_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__LQ3ERldwsJQ_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     7.77,
+     10.77
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     6.77
+    ]
+   ],
+   "note": "night junction: white car hit ~7-8 s, cars stopped together",
+   "second_pass": true,
+   "basis": "publisher accident_time 8.27s + visual confirmation on zoom sheet",
+   "accident_time": 8.267
+  },
+  "accident_benchmark_extra__Mem77KKhF8c_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "night, blurred; contact not clear",
+   "second_pass": true,
+   "basis": "publisher accident_time 1.21s + visual confirmation on zoom sheet"
+  },
+  "accident_benchmark_extra__NdXcu0X1nH8_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash mostly occluded by camera housing",
+   "second_pass": true,
+   "basis": "publisher accident_time 9.29s + visual confirmation on zoom sheet"
+  },
+  "accident_benchmark_extra__O0v2MBUkTGk_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__Q5YnuRI6QSM_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__QiPUrCmw4xk_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     6.79,
+     9.79
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     5.79
+    ]
+   ],
+   "note": "night junction head-on ~7.3 s, cars locked together",
+   "second_pass": true,
+   "basis": "publisher accident_time 7.29s + visual confirmation on zoom sheet",
+   "accident_time": 7.292
+  },
+  "accident_benchmark_extra__RJWAkvcho-k_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     2.2,
+     5.2
+    ]
+   ],
+   "clr": [],
+   "note": "night junction head-on ~2.7 s, car spun",
+   "second_pass": true,
+   "basis": "publisher accident_time 2.70s + visual confirmation on zoom sheet",
+   "accident_time": 2.7
+  },
+  "accident_benchmark_extra__RcjhhMTuVSs_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     2.25,
+     5.25
+    ]
+   ],
+   "clr": [],
+   "note": "junction head-on ~2.75 s, both cars stopped",
+   "second_pass": true,
+   "basis": "publisher accident_time 2.75s + visual confirmation on zoom sheet",
+   "accident_time": 2.75
+  },
+  "accident_benchmark_extra__RpeH9OruLwI_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     0.38,
+     3.38
+    ]
+   ],
+   "clr": [],
+   "note": "junction head-on ~0.9 s, smoke after",
+   "second_pass": true,
+   "basis": "publisher accident_time 0.88s + visual confirmation on zoom sheet",
+   "accident_time": 0.875
+  },
+  "accident_benchmark_extra__SBTD7z4A1y8_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     1.1,
+     4.1
+    ]
+   ],
+   "clr": [],
+   "note": "junction: SUV hits car ~1.6 s, skid marks",
+   "second_pass": true,
+   "basis": "publisher accident_time 1.60s + visual confirmation on zoom sheet",
+   "accident_time": 1.6
+  },
+  "accident_benchmark_extra__TilBcBFe1gc_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     5.4,
+     30.0
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     2.7
+    ]
+   ],
+   "note": "junction: blue car and grey SUV collide ~4-5 s, blue car stays damaged"
+  },
+  "accident_benchmark_extra__UjEFjnXKXXc_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash not clearly visible at review size"
+  },
+  "accident_benchmark_extra__UntkxMpwFSY_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     5.9,
+     8.9
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     4.9
+    ]
+   ],
+   "note": "junction: red car hits silver car ~6.4 s, stay together",
+   "second_pass": true,
+   "basis": "publisher accident_time 6.40s + visual confirmation on zoom sheet",
+   "accident_time": 6.4
+  },
+  "accident_benchmark_extra__W0KJ7kxqtQo_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     3.17,
+     6.17
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     2.17
+    ]
+   ],
+   "note": "city junction: red pickup hits white SUV ~3.7 s",
+   "second_pass": true,
+   "basis": "publisher accident_time 3.67s + visual confirmation on zoom sheet",
+   "accident_time": 3.667
+  },
+  "accident_benchmark_extra__YDret7_VHUQ_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     5.4,
+     13.6
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     2.7
+    ]
+   ],
+   "note": "junction: car crash with dust/debris ~4-5 s"
+  },
+  "accident_benchmark_extra__YiQToVQInNw_00": {
+   "verdict": "accident",
+   "acc": [
+    [
+     2.07,
+     5.07
+    ]
+   ],
+   "clr": [],
+   "note": "snowy night street: car hits another ~2.6 s, both spun",
+   "second_pass": true,
+   "basis": "publisher accident_time 2.57s + visual confirmation on zoom sheet",
+   "accident_time": 2.569233
+  },
+  "accident_benchmark_extra__YlhV3d6sFhY_00": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "rainy night junction; contact not clear",
+   "second_pass": true,
+   "basis": "publisher accident_time 2.50s + visual confirmation on zoom sheet"
+  },
+  "tu_dat_public__v12": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "collision unclear"
+  },
+  "tu_dat_public__v18": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "car swerve, contact unclear"
+  },
+  "tu_dat_public__v19": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "occluded view"
+  },
+  "tu_dat_public__v2": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "unclear"
+  },
+  "tu_dat_public__v22": {
+   "verdict": "accident",
+   "acc": [
+    [
+     3.9,
+     7.24
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     2.6
+    ]
+   ],
+   "note": "junction: minibus collides with car ~3.5-3.9 s, tilts"
+  },
+  "tu_dat_public__v23": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "unclear"
+  },
+  "tu_dat_public__v24": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "unclear"
+  },
+  "tu_dat_public__v27": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "unclear"
+  },
+  "tu_dat_public__v28": {
+   "verdict": "accident",
+   "acc": [
+    [
+     2.3,
+     6.36
+    ]
+   ],
+   "clr": [],
+   "note": "two cars collide ~1.7-2.3 s, stay together"
+  },
+  "tu_dat_public__v29": {
+   "verdict": "accident",
+   "acc": [
+    [
+     8.9,
+     14.01
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     6.4
+    ]
+   ],
+   "note": "junction: truck crash spills load across road ~8-9 s; small corner logo"
+  },
+  "tu_dat_public__v31": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "tram scene, unclear"
+  },
+  "tu_dat_public__v32": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "night glare"
+  },
+  "tu_dat_public__v33": {
+   "verdict": "accident",
+   "acc": [
+    [
+     1.9,
+     4.2
+    ]
+   ],
+   "clr": [],
+   "note": "van strikes parked cars ~1.5-1.9 s; TV watermark"
+  },
+  "tu_dat_public__v34": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "crash too short after impact"
+  },
+  "tu_dat_public__v36": {
+   "verdict": "accident",
+   "acc": [
+    [
+     3.1,
+     5.7
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     2.1
+    ]
+   ],
+   "note": "night junction: car hit and spun ~2.6-3.1 s"
+  },
+  "tu_dat_public__v37": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "unclear"
+  },
+  "tu_dat_public__v38": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "unclear"
+  },
+  "tu_dat_public__v39": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "unclear"
+  },
+  "tu_dat_public__v40": {
+   "verdict": "accident",
+   "acc": [
+    [
+     3.6,
+     5.68
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     3.1
+    ]
+   ],
+   "note": "junction: truck hits cars ~3.6 s"
+  },
+  "tu_dat_public__v44": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "night, rider down unclear"
+  },
+  "tu_dat_public__v45": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "unclear"
+  },
+  "tu_dat_public__v46": {
+   "verdict": "accident",
+   "acc": [
+    [
+     3.1,
+     6.7
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     1.8
+    ]
+   ],
+   "note": "car hits motorcyclist ~2.4-3.1 s, rider on road; TV watermark"
+  },
+  "tu_dat_public__v47": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "unclear"
+  },
+  "tu_dat_public__v8": {
+   "verdict": "accident",
+   "acc": [
+    [
+     4.2,
+     7.6
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     2.8
+    ]
+   ],
+   "note": "car collides with truck ~3.5-4.2 s"
+  },
+  "tu_dat_public__v9": {
+   "verdict": "accident",
+   "acc": [
+    [
+     4.3,
+     7.6
+    ]
+   ],
+   "clr": [
+    [
+     0.0,
+     2.9
+    ]
+   ],
+   "note": "night junction: car hits tanker ~3.6-4.3 s"
+  },
+  "ucf_crime_extra2__Normal_Videos045_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     51.6
+    ]
+   ],
+   "note": "plaza pedestrians, fixed"
+  },
+  "ucf_crime_extra2__Normal_Videos131_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     63.13
+    ]
+   ],
+   "note": "street entrance pedestrians, fixed"
+  },
+  "ucf_crime_extra2__Normal_Videos132_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited, several views"
+  },
+  "ucf_crime_extra2__Normal_Videos170_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     36.2
+    ]
+   ],
+   "note": "street with parked cars, letterboxed"
+  },
+  "ucf_crime_extra2__Normal_Videos183_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited, several views"
+  },
+  "ucf_crime_extra2__Normal_Videos184_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     64.23
+    ]
+   ],
+   "note": "busy street, buses and motorbikes"
+  },
+  "ucf_crime_extra2__Normal_Videos187_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     299.97
+    ]
+   ],
+   "note": "night IR courtyard by street"
+  },
+  "ucf_crime_extra2__Normal_Videos188_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     299.63
+    ]
+   ],
+   "note": "parking street"
+  },
+  "ucf_crime_extra2__Normal_Videos200_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     123.53
+    ]
+   ],
+   "note": "busy street junction"
+  },
+  "ucf_crime_extra2__Normal_Videos214_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited indoor/outdoor, person lying"
+  },
+  "ucf_crime_extra2__Normal_Videos216_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     114.0
+    ]
+   ],
+   "note": "side street"
+  },
+  "ucf_crime_extra2__Normal_Videos257_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     46.87
+    ]
+   ],
+   "note": "busy street; same camera as Normal_Videos348"
+  },
+  "ucf_crime_extra2__Normal_Videos264_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited day/night views"
+  },
+  "ucf_crime_extra2__Normal_Videos279_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     141.97
+    ]
+   ],
+   "note": "shopfront street"
+  },
+  "ucf_crime_extra2__Normal_Videos284_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     71.83
+    ]
+   ],
+   "note": "front porch by street; same camera as Normal_Videos285"
+  },
+  "ucf_crime_extra2__Normal_Videos285_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     64.0
+    ]
+   ],
+   "note": "IR porch; same camera as Normal_Videos284"
+  },
+  "ucf_crime_extra2__Normal_Videos301_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     60.17
+    ]
+   ],
+   "note": "busy street; same camera as Normal_Videos302"
+  },
+  "ucf_crime_extra2__Normal_Videos302_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     60.13
+    ]
+   ],
+   "note": "night street; same camera as Normal_Videos301"
+  },
+  "ucf_crime_extra2__Normal_Videos311_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     84.9
+    ]
+   ],
+   "note": "night city road, wide"
+  },
+  "ucf_crime_extra2__Normal_Videos324_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "in-vehicle view, edited start"
+  },
+  "ucf_crime_extra2__Normal_Videos338_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     31.8
+    ]
+   ],
+   "note": "driveway / car park entrance"
+  },
+  "ucf_crime_extra2__Normal_Videos339_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     300.0
+    ]
+   ],
+   "note": "construction site by road, digger (hard negative)"
+  },
+  "ucf_crime_extra2__Normal_Videos348_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     46.87
+    ]
+   ],
+   "note": "busy street; same camera as Normal_Videos257"
+  },
+  "ucf_crime_extra2__Normal_Videos351_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "indoor car park"
+  },
+  "ucf_crime_extra2__Normal_Videos355_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     29.6
+    ]
+   ],
+   "note": "shop street"
+  },
+  "ucf_crime_extra2__Normal_Videos373_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited"
+  },
+  "ucf_crime_extra2__Normal_Videos377_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     460.7
+    ]
+   ],
+   "note": "alley by street"
+  },
+  "ucf_crime_extra2__Normal_Videos380_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     106.97
+    ]
+   ],
+   "note": "street corner with motorbikes"
+  },
+  "ucf_crime_extra2__Normal_Videos386_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited"
+  },
+  "ucf_crime_extra2__Normal_Videos421_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     85.83
+    ]
+   ],
+   "note": "busy sidewalk street"
+  },
+  "ucf_crime_extra2__Normal_Videos434_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited compilation"
+  },
+  "ucf_crime_extra2__Normal_Videos444_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     28.47
+    ]
+   ],
+   "note": "street sidewalk"
+  },
+  "ucf_crime_extra2__Normal_Videos447_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     448.63
+    ]
+   ],
+   "note": "elevated street view; same camera as Normal_Videos448"
+  },
+  "ucf_crime_extra2__Normal_Videos448_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     579.03
+    ]
+   ],
+   "note": "same camera as Normal_Videos447"
+  },
+  "ucf_crime_extra2__Normal_Videos463_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited"
+  },
+  "ucf_crime_extra2__Normal_Videos464_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     170.97
+    ]
+   ],
+   "note": "yard by street"
+  },
+  "ucf_crime_extra2__Normal_Videos467_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     181.97
+    ]
+   ],
+   "note": "night car park by road"
+  },
+  "ucf_crime_extra2__Normal_Videos469_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited with title card"
+  },
+  "ucf_crime_extra2__Normal_Videos474_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited"
+  },
+  "ucf_crime_extra2__Normal_Videos475_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited"
+  },
+  "ucf_crime_extra2__Normal_Videos477_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited (same as Normal_Videos183)"
+  },
+  "ucf_crime_extra2__Normal_Videos481_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     300.0
+    ]
+   ],
+   "note": "rainy road; camera spec text overlay"
+  },
+  "ucf_crime_extra2__Normal_Videos482_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "time jumps / cuts"
+  },
+  "ucf_crime_extra2__Normal_Videos483_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     142.0
+    ]
+   ],
+   "note": "shopfront street; same footage as Normal_Videos279"
+  },
+  "ucf_crime_extra2__Normal_Videos485_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     38.0
+    ]
+   ],
+   "note": "tram street; same camera as Normal_Videos486/487/488"
+  },
+  "ucf_crime_extra2__Normal_Videos486_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     90.2
+    ]
+   ],
+   "note": "same camera as Normal_Videos485"
+  },
+  "ucf_crime_extra2__Normal_Videos487_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     12.3
+    ]
+   ],
+   "note": "same camera as Normal_Videos485"
+  },
+  "ucf_crime_extra2__Normal_Videos488_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     38.67
+    ]
+   ],
+   "note": "same camera as Normal_Videos485"
+  },
+  "ucf_crime_extra2__Normal_Videos489_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     137.2
+    ]
+   ],
+   "note": "crossing with pedestrians"
+  },
+  "ucf_crime_extra2__Normal_Videos490_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited multi-camera"
+  },
+  "ucf_crime_extra2__Normal_Videos491_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited multi-camera"
+  },
+  "ucf_crime_extra2__Normal_Videos499_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     77.43
+    ]
+   ],
+   "note": "sidewalk parking street"
+  },
+  "ucf_crime_extra2__Normal_Videos514_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited (same as Normal_Videos386)"
+  },
+  "ucf_crime_extra2__Normal_Videos515_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "product demo"
+  },
+  "ucf_crime_extra2__Normal_Videos516_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited with title card"
+  },
+  "ucf_crime_extra2__Normal_Videos517_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "PTZ, moving"
+  },
+  "ucf_crime_extra2__Normal_Videos518_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited with title cards"
+  },
+  "ucf_crime_extra2__Normal_Videos519_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     58.17
+    ]
+   ],
+   "note": "toll gate road"
+  },
+  "ucf_crime_extra2__Normal_Videos524_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     334.7
+    ]
+   ],
+   "note": "dense street traffic close-up (hard negative)"
+  },
+  "ucf_crime_extra2__Normal_Videos528_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     5.7,
+     40.27
+    ]
+   ],
+   "note": "night crossing; black frames at start excluded"
+  },
+  "ucf_crime_extra2__Normal_Videos535_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited multi-camera"
+  },
+  "ucf_crime_extra2__Normal_Videos536_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited multi-camera"
+  },
+  "ucf_crime_extra2__Normal_Videos537_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "time-lapse day/night jumps"
+  },
+  "ucf_crime_extra2__Normal_Videos539_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     4.9,
+     34.23
+    ]
+   ],
+   "note": "night crossing; same camera as Normal_Videos528"
+  },
+  "ucf_crime_extra2__Normal_Videos542_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "indoor shop"
+  },
+  "ucf_crime_extra2__Normal_Videos545_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited multi-camera"
+  },
+  "ucf_crime_extra2__Normal_Videos546_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited multi-view"
+  },
+  "ucf_crime_extra2__Normal_Videos549_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "vehicle crashed into building lobby \u00e2\u20ac\u201d not normal"
+  },
+  "ucf_crime_extra2__Normal_Videos553_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     404.2
+    ]
+   ],
+   "note": "rainy street by parked cars"
+  },
+  "ucf_crime_extra2__Normal_Videos554_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     106.67
+    ]
+   ],
+   "note": "street with plaza"
+  },
+  "ucf_crime_extra2__Normal_Videos557_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited multi-view"
+  },
+  "ucf_crime_extra2__Normal_Videos568_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     235.97
+    ]
+   ],
+   "note": "shop doorway by street with people"
+  },
+  "ucf_crime_extra2__Normal_Videos577_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited views / night"
+  },
+  "ucf_crime_extra2__Normal_Videos578_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     147.43
+    ]
+   ],
+   "note": "residential street by fence"
+  },
+  "ucf_crime_extra2__Normal_Videos583_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited multi-camera"
+  },
+  "ucf_crime_extra2__Normal_Videos588_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     252.9
+    ]
+   ],
+   "note": "parked cars by street"
+  },
+  "ucf_crime_extra2__Normal_Videos589_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     174.63
+    ]
+   ],
+   "note": "front walkway by street"
+  },
+  "ucf_crime_extra2__Normal_Videos590_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     299.63
+    ]
+   ],
+   "note": "parking street; same camera as Normal_Videos188"
+  },
+  "ucf_crime_extra2__Normal_Videos591_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     301.0
+    ]
+   ],
+   "note": "street junction with stop sign"
+  },
+  "ucf_crime_extra2__Normal_Videos592_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     85.7
+    ]
+   ],
+   "note": "car park by street"
+  },
+  "ucf_crime_extra2__Normal_Videos594_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     60.57
+    ]
+   ],
+   "note": "petrol station forecourt"
+  },
+  "ucf_crime_extra2__Normal_Videos601_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     82.43
+    ]
+   ],
+   "note": "elevated wide street/car park"
+  },
+  "ucf_crime_extra2__Normal_Videos602_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     383.5
+    ]
+   ],
+   "note": "snowy yard with truck"
+  },
+  "ucf_crime_extra2__Normal_Videos604_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     48.03
+    ]
+   ],
+   "note": "street with parked cars"
+  },
+  "ucf_crime_extra2__Normal_Videos608_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     298.07
+    ]
+   ],
+   "note": "busy street with trucks/buses"
+  },
+  "ucf_crime_extra2__Normal_Videos609_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     20.07
+    ]
+   ],
+   "note": "street corner with people"
+  },
+  "ucf_crime_extra2__Normal_Videos610_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     28.07
+    ]
+   ],
+   "note": "same camera as Normal_Videos609"
+  },
+  "ucf_crime_extra2__Normal_Videos614_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     11.7,
+     81.97
+    ]
+   ],
+   "note": "street and car park; grey start excluded"
+  },
+  "ucf_crime_extra2__Normal_Videos615_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited demo"
+  },
+  "ucf_crime_extra2__Normal_Videos617_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited / focus changes"
+  },
+  "ucf_crime_extra2__Normal_Videos618_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     64.6
+    ]
+   ],
+   "note": "sidewalk; same footage as Normal_Videos499"
+  },
+  "ucf_crime_extra2__Normal_Videos623_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     374.23
+    ]
+   ],
+   "note": "street with parked cars"
+  },
+  "ucf_crime_extra2__Normal_Videos624_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     140.0
+    ]
+   ],
+   "note": "multi-lane city road"
+  },
+  "ucf_crime_extra2__Normal_Videos629_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "day/night edited"
+  },
+  "ucf_crime_extra2__Normal_Videos640_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     61.0
+    ]
+   ],
+   "note": "shop street with people"
+  },
+  "ucf_crime_extra2__Normal_Videos644_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited day/night"
+  },
+  "ucf_crime_extra2__Normal_Videos645_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited with WDR title cards"
+  },
+  "ucf_crime_extra2__Normal_Videos667_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     46.83
+    ]
+   ],
+   "note": "street corner, snowy"
+  },
+  "ucf_crime_extra2__Normal_Videos668_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     93.5
+    ]
+   ],
+   "note": "street with fire engine passing (hard negative); watermark text"
+  },
+  "ucf_crime_extra2__Normal_Videos673_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited demo"
+  },
+  "ucf_crime_extra2__Normal_Videos691_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     523.2
+    ]
+   ],
+   "note": "car park by road"
+  },
+  "ucf_crime_extra2__Normal_Videos692_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "indoor mall"
+  },
+  "ucf_crime_extra2__Normal_Videos697_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     57.63
+    ]
+   ],
+   "note": "service yard with van"
+  },
+  "ucf_crime_extra2__Normal_Videos698_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     27.97
+    ]
+   ],
+   "note": "same camera as Normal_Videos697"
+  },
+  "ucf_crime_extra2__Normal_Videos700_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     223.2
+    ]
+   ],
+   "note": "petrol station with tractor"
+  },
+  "ucf_crime_extra2__Normal_Videos712_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     119.3
+    ]
+   ],
+   "note": "market street with pedestrians"
+  },
+  "ucf_crime_extra2__Normal_Videos719_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "white frames, day/night cuts"
+  },
+  "ucf_crime_extra2__Normal_Videos721_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     60.97
+    ]
+   ],
+   "note": "night shop street"
+  },
+  "ucf_crime_extra2__Normal_Videos723_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "title card start"
+  },
+  "ucf_crime_extra2__Normal_Videos727_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     37.77
+    ]
+   ],
+   "note": "driveway with vans"
+  },
+  "ucf_crime_extra2__Normal_Videos728_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     10.7,
+     75.0
+    ]
+   ],
+   "note": "night gate with tow truck; black start excluded"
+  },
+  "ucf_crime_extra2__Normal_Videos732_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "title/overlay demo"
+  },
+  "ucf_crime_extra2__Normal_Videos741_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     187.17
+    ]
+   ],
+   "note": "elevated street with parked cars"
+  },
+  "ucf_crime_extra2__Normal_Videos752_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited indoor/outdoor"
+  },
+  "ucf_crime_extra2__Normal_Videos763_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "indoor entrance"
+  },
+  "ucf_crime_extra2__Normal_Videos766_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "indoor mall"
+  },
+  "ucf_crime_extra2__Normal_Videos767_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "indoor mall"
+  },
+  "ucf_crime_extra2__Normal_Videos768_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "outdoor plaza, edited at end"
+  },
+  "ucf_crime_extra2__Normal_Videos779_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     13.2
+    ]
+   ],
+   "note": "outdoor walkway by shops"
+  },
+  "ucf_crime_extra2__Normal_Videos786_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited (same as Normal_Videos474)"
+  },
+  "ucf_crime_extra2__Normal_Videos787_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     200.0
+    ]
+   ],
+   "note": "street from shop corner"
+  },
+  "ucf_crime_extra2__Normal_Videos788_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     36.0
+    ]
+   ],
+   "note": "highway overpass view"
+  },
+  "ucf_crime_extra2__Normal_Videos789_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited multi-view"
+  },
+  "ucf_crime_extra2__Normal_Videos790_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     5.7,
+     40.27
+    ]
+   ],
+   "note": "crossing with scooters; same camera as Normal_Videos528/539"
+  },
+  "ucf_crime_extra2__Normal_Videos791_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     120.0
+    ]
+   ],
+   "note": "car park"
+  },
+  "ucf_crime_extra2__Normal_Videos792_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     280.0
+    ]
+   ],
+   "note": "busy motorway"
+  },
+  "ucf_crime_extra2__Normal_Videos793_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     96.4
+    ]
+   ],
+   "note": "store frontage walkway"
+  },
+  "ucf_crime_extra2__Normal_Videos794_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     150.8
+    ]
+   ],
+   "note": "car park"
+  },
+  "ucf_crime_extra2__Normal_Videos796_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "moving camera views"
+  },
+  "ucf_crime_extra2__Normal_Videos797_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     93.6
+    ]
+   ],
+   "note": "street with parked cars"
+  },
+  "ucf_crime_extra2__Normal_Videos800_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "indoor mall"
+  },
+  "ucf_crime_extra2__Normal_Videos802_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "edited travel montage"
+  },
+  "ucf_crime_extra2__Normal_Videos804_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "travel montage"
+  },
+  "ucf_crime_extra2__Normal_Videos806_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "travel montage"
+  },
+  "ucf_crime_extra2__Normal_Videos807_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "travel montage"
+  },
+  "ucf_crime_extra2__Normal_Videos809_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "travel montage"
+  },
+  "ucf_crime_extra2__Normal_Videos810_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "travel montage"
+  },
+  "ucf_crime_extra2__Normal_Videos811_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "travel montage"
+  },
+  "ucf_crime_extra2__Normal_Videos814_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "travel montage"
+  },
+  "ucf_crime_extra2__Normal_Videos815_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "travel montage"
+  },
+  "ucf_crime_extra2__Normal_Videos816_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "travel montage"
+  },
+  "ucf_crime_extra2__Normal_Videos817_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "travel montage"
+  },
+  "ucf_crime_extra2__Normal_Videos821_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     86.2
+    ]
+   ],
+   "note": "night crossing with scooters and cars (hard negative)"
+  },
+  "ucf_crime_extra2__Normal_Videos822_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "indoor mall"
+  },
+  "ucf_crime_extra2__Normal_Videos823_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "indoor demo"
+  },
+  "ucf_crime_extra2__Normal_Videos829_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "product title cards"
+  },
+  "ucf_crime_extra2__Normal_Videos830_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "product title cards"
+  },
+  "ucf_crime_extra2__Normal_Videos838_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     17.5,
+     122.8
+    ]
+   ],
+   "note": "covered walkway by car park; black start excluded"
+  },
+  "ucf_crime_extra2__Normal_Videos840_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "indoor mall"
+  },
+  "ucf_crime_extra2__Normal_Videos842_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "indoor crowd"
+  },
+  "ucf_crime_extra2__Normal_Videos843_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     14.8
+    ]
+   ],
+   "note": "elevated pedestrian street (crowd hard negative)"
+  },
+  "ucf_crime_extra2__Normal_Videos844_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     22.5
+    ]
+   ],
+   "note": "pedestrian street with vehicles (crowd hard negative)"
+  },
+  "ucf_crime_extra2__Normal_Videos845_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     18.63
+    ]
+   ],
+   "note": "street behind sign"
+  },
+  "ucf_crime_extra2__Normal_Videos846_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "indoor lobby"
+  },
+  "ucf_crime_extra2__Normal_Videos854_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "indoor shop"
+  },
+  "ucf_crime_extra2__Normal_Videos855_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "indoor shop"
+  },
+  "ucf_crime_extra2__Normal_Videos858_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     40.63
+    ]
+   ],
+   "note": "snowy car park with delivery truck"
+  },
+  "ucf_crime_extra2__Normal_Videos916_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     8.53
+    ]
+   ],
+   "note": "shop frontage, static"
+  },
+  "ucf_crime_extra2__Normal_Videos917_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     32.83
+    ]
+   ],
+   "note": "junction with bus"
+  },
+  "ucf_crime_extra2__Normal_Videos922_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "exposure changes / washed out"
+  },
+  "ucf_crime_extra2__Normal_Videos948_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "indoor shop"
+  },
+  "ucf_crime_extra2__Normal_Videos_006_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     15.0
+    ]
+   ],
+   "note": "roadside with parked cars"
+  },
+  "ucf_crime_extra2__Normal_Videos_033_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     56.0
+    ]
+   ],
+   "note": "street with parked cars"
+  },
+  "ucf_crime_extra2__Normal_Videos_034_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     43.93
+    ]
+   ],
+   "note": "street by shops"
+  },
+  "ucf_crime_extra2__Normal_Videos_050_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     139.93
+    ]
+   ],
+   "note": "multi-lane road; same footage as Normal_Videos624"
+  },
+  "ucf_crime_extra2__Normal_Videos_051_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     78.6
+    ]
+   ],
+   "note": "street with parked cars"
+  },
+  "ucf_crime_extra2__Normal_Videos_168_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     58.0
+    ]
+   ],
+   "note": "narrow street with trucks"
+  },
+  "ucf_crime_extra2__Normal_Videos_189_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     24.57
+    ]
+   ],
+   "note": "night street with taxis"
+  },
+  "ucf_crime_extra2__Normal_Videos_210_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     180.27
+    ]
+   ],
+   "note": "busy street with motorbikes and pedestrians (hard negative)"
+  },
+  "ucf_crime_extra2__Normal_Videos_478_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     21.4,
+     150.07
+    ]
+   ],
+   "note": "night wet street; black start excluded"
+  },
+  "ucf_crime_extra2__Normal_Videos_576_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     375.83
+    ]
+   ],
+   "note": "street with jeepney and cyclists"
+  },
+  "ucf_crime_extra2__Normal_Videos_606_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     41.1
+    ]
+   ],
+   "note": "plaza by street"
+  },
+  "ucf_crime_extra2__Normal_Videos_634_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     448.63
+    ]
+   ],
+   "note": "elevated street; same camera as Normal_Videos447/448"
+  },
+  "ucf_crime_extra2__Normal_Videos_656_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     60.5
+    ]
+   ],
+   "note": "street with parked cars"
+  },
+  "ucf_crime_extra2__Normal_Videos_686_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     80.33
+    ]
+   ],
+   "note": "storefront; same footage as Normal_Videos793"
+  },
+  "ucf_crime_extra2__Normal_Videos_696_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     120.83
+    ]
+   ],
+   "note": "rainy street with scooters"
+  },
+  "ucf_crime_extra2__Normal_Videos_780_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     67.37
+    ]
+   ],
+   "note": "pedestrian plaza by road"
+  },
+  "ucf_crime_extra2__Normal_Videos_781_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     132.5
+    ]
+   ],
+   "note": "sidewalk with people near traffic cones"
+  },
+  "ucf_crime_extra2__Normal_Videos_798_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     200.03
+    ]
+   ],
+   "note": "same camera as Normal_Videos787"
+  },
+  "ucf_crime_extra2__Normal_Videos_831_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     14.93
+    ]
+   ],
+   "note": "gate onto street with van"
+  },
+  "ucf_crime_extra2__Normal_Videos_872_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     2.5,
+     17.67
+    ]
+   ],
+   "note": "elevated busy street; grey start excluded"
+  },
+  "ucf_crime_extra2__Normal_Videos_875_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "multi-view edit"
+  },
+  "ucf_crime_extra2__Normal_Videos_877_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     334.17
+    ]
+   ],
+   "note": "same camera as Normal_Videos797"
+  },
+  "ucf_crime_extra2__Normal_Videos_883_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     10.87
+    ]
+   ],
+   "note": "driveway with family walking"
+  },
+  "ucf_crime_extra2__Normal_Videos_887_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "night IR views edited"
+  },
+  "ucf_crime_extra2__Normal_Videos_895_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     101.0
+    ]
+   ],
+   "note": "front lawn by street"
+  },
+  "ucf_crime_extra2__Normal_Videos_896_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     76.77
+    ]
+   ],
+   "note": "street with parked cars"
+  },
+  "ucf_crime_extra2__Normal_Videos_900_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     48.5
+    ]
+   ],
+   "note": "rainy car park; red watermark text"
+  },
+  "ucf_crime_extra2__Normal_Videos_901_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "foggy/blurred lens"
+  },
+  "ucf_crime_extra2__Normal_Videos_903_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     26.33
+    ]
+   ],
+   "note": "junction; same camera as Normal_Videos_905"
+  },
+  "ucf_crime_extra2__Normal_Videos_905_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     39.87
+    ]
+   ],
+   "note": "same junction camera as Normal_Videos_903"
+  },
+  "ucf_crime_extra2__Normal_Videos_906_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     22.53
+    ]
+   ],
+   "note": "junction with bus"
+  },
+  "ucf_crime_extra2__Normal_Videos_907_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     19.93
+    ]
+   ],
+   "note": "junction with trucks; same camera as Normal_Videos_915"
+  },
+  "ucf_crime_extra2__Normal_Videos_908_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     29.63
+    ]
+   ],
+   "note": "wide junction"
+  },
+  "ucf_crime_extra2__Normal_Videos_910_x264": {
+   "verdict": "exclude",
+   "acc": [],
+   "clr": [],
+   "note": "multi-camera edit"
+  },
+  "ucf_crime_extra2__Normal_Videos_911_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     25.87
+    ]
+   ],
+   "note": "street corner; same camera as Normal_Videos_912"
+  },
+  "ucf_crime_extra2__Normal_Videos_912_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     24.87
+    ]
+   ],
+   "note": "same camera as Normal_Videos_911"
+  },
+  "ucf_crime_extra2__Normal_Videos_915_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     41.5
+    ]
+   ],
+   "note": "same camera as Normal_Videos_907"
+  },
+  "ucf_crime_extra2__Normal_Videos_936_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     38.33
+    ]
+   ],
+   "note": "outdoor walkway with many pedestrians (crowd hard negative)"
+  },
+  "ucf_crime_extra2__Normal_Videos_941_x264": {
+   "verdict": "normal",
+   "acc": [],
+   "clr": [
+    [
+     0.0,
+     67.33
+    ]
+   ],
+   "note": "car park by street with dogs"
+  }
+ }
+}

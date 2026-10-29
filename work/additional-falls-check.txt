@@ -1,0 +1,57 @@
+Frozen fall check: urfd-fall-03 | current-3.2fps
+{"id": "urfd-fall-03", "rate": "current-3.2fps", "reference": true, "baseline": [], "experiment": []}
+Frozen fall check: urfd-fall-04 | current-3.2fps
+{"id": "urfd-fall-04", "rate": "current-3.2fps", "reference": true, "baseline": [], "experiment": [{"kind": "fall", "track_id": "1:1", "start": 1.201, "end": 1.501, "reason": "Offline experiment: recent hip drop >= 0.35 torso lengths and horizontal torso in two usable observations. Unvalidated sensitivity."}]}
+Frozen fall check: urfd-adl-10 | current-3.2fps
+{"id": "urfd-adl-10", "rate": "current-3.2fps", "reference": false, "baseline": [], "experiment": []}
+Frozen fall check: urfd-adl-11 | current-3.2fps
+{"id": "urfd-adl-11", "rate": "current-3.2fps", "reference": false, "baseline": [], "experiment": []}
+Frozen fall check: urfd-fall-03 | script-default-stride3
+{"id": "urfd-fall-03", "rate": "script-default-stride3", "reference": true, "baseline": [], "experiment": []}
+Frozen fall check: urfd-fall-04 | script-default-stride3
+{"id": "urfd-fall-04", "rate": "script-default-stride3", "reference": true, "baseline": [], "experiment": [{"kind": "fall", "track_id": "1:1", "start": 1.201, "end": 1.301, "reason": "Offline experiment: recent hip drop >= 0.35 torso lengths and horizontal torso in two usable observations. Unvalidated sensitivity."}]}
+Frozen fall check: urfd-adl-10 | script-default-stride3
+{"id": "urfd-adl-10", "rate": "script-default-stride3", "reference": false, "baseline": [], "experiment": []}
+Frozen fall check: urfd-adl-11 | script-default-stride3
+{"id": "urfd-adl-11", "rate": "script-default-stride3", "reference": false, "baseline": [], "experiment": []}
+{
+  "summary": {
+    "current-3.2fps": {
+      "baseline": {
+        "fall_sequences": 2,
+        "daily_activity_sequences": 2,
+        "falls_with_candidate": 0,
+        "falls_without_candidate": 2,
+        "daily_activity_warnings": 0,
+        "samples_without_usable_pose": 14
+      },
+      "torso_experiment": {
+        "fall_sequences": 2,
+        "daily_activity_sequences": 2,
+        "falls_with_candidate": 1,
+        "falls_without_candidate": 1,
+        "daily_activity_warnings": 0,
+        "samples_without_usable_pose": 14
+      }
+    },
+    "script-default-stride3": {
+      "baseline": {
+        "fall_sequences": 2,
+        "daily_activity_sequences": 2,
+        "falls_with_candidate": 0,
+        "falls_without_candidate": 2,
+        "daily_activity_warnings": 0,
+        "samples_without_usable_pose": 23
+      },
+      "torso_experiment": {
+        "fall_sequences": 2,
+        "daily_activity_sequences": 2,
+        "falls_with_candidate": 1,
+        "falls_without_candidate": 1,
+        "daily_activity_warnings": 0,
+        "samples_without_usable_pose": 23
+      }
+    }
+  },
+  "report": "C:\\Users\\Shree Gowri\\Documents\\Codex\\2026-10-01\\hospital-surveillance-prototype-solo-project-target\\outputs\\road-surveillance\\storage\\teammate_evaluation\\additional-falls.json"
+}

@@ -1,0 +1,11 @@
+Downloaded and sampled Fighting036_x264: 30.1 MiB
+Downloaded and sampled Fighting020_x264: 17.6 MiB
+Downloaded and sampled Fighting017_x264: 18.1 MiB
+Downloaded and sampled Fighting039_x264: 56.9 MiB
+Downloaded and sampled Normal_Videos572_x264: 25.2 MiB
+Downloaded and sampled Normal_Videos575_x264: 26.9 MiB
+Downloaded and sampled Normal_Videos580_x264: 25.2 MiB
+Downloaded and sampled Fighting048_x264: 49.7 MiB
+Downloaded and sampled Normal_Videos581_x264: 22.4 MiB
+Downloaded and sampled Normal_Videos582_x264: 30.5 MiB
+Proposals only. Review contact sheets before constructing labelled training manifest.

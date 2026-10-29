@@ -1,0 +1,1368 @@
+{
+  "schema_version": 1,
+  "classes": [
+    "fight"
+  ],
+  "status": "FROZEN street-only road fight test. Never train, tune or select on it.",
+  "frozen_at_utc": "2026-10-19T06:48:26.251364+00:00",
+  "seed": 154,
+  "windows": [
+    {
+      "id": "ucf-Assault004-002610",
+      "path": "data/training/videos/ucf_candidates/ucf-Assault004-002610.mp4",
+      "source_sha256": "3953e04eb2b74a57e2e9f7774dfbe82a4066bc9495ac0347f1b4c21429a3803a",
+      "source_group": "UCF-Assault004",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: The big man kept slashing at his head and body.",
+      "scene": "street",
+      "source_video": "Assault004_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Assault/Assault004_x264.mp4",
+        "video_sha256": "0854476a29e84c824f4971f7df881bb9abc117df83b08063e9e3eb495aa9942a",
+        "start_seconds": 26.1,
+        "end_seconds": 28.1,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Assault004-002900",
+      "path": "data/training/videos/ucf_candidates/ucf-Assault004-002900.mp4",
+      "source_sha256": "f6b8129ac45f422a76d861a5da9614628556170967a689aeddffc5c2cb5803fc",
+      "source_group": "UCF-Assault004",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: 2 or 3 men also got out of the car behind, stopped another man who was running away, and also slashed him with a machete.",
+      "scene": "street",
+      "source_video": "Assault004_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Assault/Assault004_x264.mp4",
+        "video_sha256": "0854476a29e84c824f4971f7df881bb9abc117df83b08063e9e3eb495aa9942a",
+        "start_seconds": 29.0,
+        "end_seconds": 31.0,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Assault004-003100",
+      "path": "data/training/videos/ucf_candidates/ucf-Assault004-003100.mp4",
+      "source_sha256": "85b6e921e3ca773874228872e5b3405bb8b190efe1ee2b50703b04335f67ff80",
+      "source_group": "UCF-Assault004",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: 2 or 3 men also got out of the car behind, stopped another man who was running away, and also slashed him with a machete.",
+      "scene": "street",
+      "source_video": "Assault004_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Assault/Assault004_x264.mp4",
+        "video_sha256": "0854476a29e84c824f4971f7df881bb9abc117df83b08063e9e3eb495aa9942a",
+        "start_seconds": 31.0,
+        "end_seconds": 33.0,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Assault004-003300",
+      "path": "data/training/videos/ucf_candidates/ucf-Assault004-003300.mp4",
+      "source_sha256": "00d117d93ac87a90f845709ac47e788f4a2dbf8b9fae47e1c0e00a0b7ed6c0aa",
+      "source_group": "UCF-Assault004",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: 2 or 3 men also got out of the car behind, stopped another man who was running away, and also slashed him with a machete.",
+      "scene": "street",
+      "source_video": "Assault004_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Assault/Assault004_x264.mp4",
+        "video_sha256": "0854476a29e84c824f4971f7df881bb9abc117df83b08063e9e3eb495aa9942a",
+        "start_seconds": 33.0,
+        "end_seconds": 35.0,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Assault004-003570",
+      "path": "data/training/videos/ucf_candidates/ucf-Assault004-003570.mp4",
+      "source_sha256": "2d321caca0b6607df9443c3c308758ab120e7e5bee88754a6cbf4da9beed2db2",
+      "source_group": "UCF-Assault004",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: Several big men slashed at the two men lying on the ground with their knives.",
+      "scene": "street",
+      "source_video": "Assault004_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Assault/Assault004_x264.mp4",
+        "video_sha256": "0854476a29e84c824f4971f7df881bb9abc117df83b08063e9e3eb495aa9942a",
+        "start_seconds": 35.7,
+        "end_seconds": 37.7,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Assault004-003770",
+      "path": "data/training/videos/ucf_candidates/ucf-Assault004-003770.mp4",
+      "source_sha256": "c78fbe3a8941a5612ab06487455070c47bdddb9c8edcfa293fa1c0adc7087034",
+      "source_group": "UCF-Assault004",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: Several big men slashed at the two men lying on the ground with their knives.",
+      "scene": "street",
+      "source_video": "Assault004_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Assault/Assault004_x264.mp4",
+        "video_sha256": "0854476a29e84c824f4971f7df881bb9abc117df83b08063e9e3eb495aa9942a",
+        "start_seconds": 37.7,
+        "end_seconds": 39.7,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Assault004-003970",
+      "path": "data/training/videos/ucf_candidates/ucf-Assault004-003970.mp4",
+      "source_sha256": "5439b3e9415d76d5bed1323d87bcbc0e5709749d1a7d2a0d569d69f4ae268042",
+      "source_group": "UCF-Assault004",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: Several big men slashed at the two men lying on the ground with their knives.",
+      "scene": "street",
+      "source_video": "Assault004_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Assault/Assault004_x264.mp4",
+        "video_sha256": "0854476a29e84c824f4971f7df881bb9abc117df83b08063e9e3eb495aa9942a",
+        "start_seconds": 39.7,
+        "end_seconds": 41.7,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Assault005-001630",
+      "path": "data/training/videos/ucf_candidates/ucf-Assault005-001630.mp4",
+      "source_sha256": "86fefd3ce3d1d83e3cc9304d6413fdde4ab45cbf90ea7dbf69b0a8f4f990864d",
+      "source_group": "UCF-Assault005",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: A group of people came out, crowded together, struggled and walked out",
+      "scene": "street",
+      "source_video": "Assault005_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra/raw/videos/Assault/Assault005_x264.mp4",
+        "video_sha256": "484b264ada6619c8344095c76adf86fd6500086f3dc6b98b3aea95188291aabe",
+        "start_seconds": 16.3,
+        "end_seconds": 18.3,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Assault005-001970",
+      "path": "data/training/videos/ucf_candidates/ucf-Assault005-001970.mp4",
+      "source_sha256": "707328550c5ce7100eaf86c6f646bdb0e10bc4e79fddd57c317f8c2758748338",
+      "source_group": "UCF-Assault005",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: The person who was beaten was pushed to the ground and surrounded and beaten by five assailants. The person who was beaten also continued to resist and fight back.",
+      "scene": "street",
+      "source_video": "Assault005_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra/raw/videos/Assault/Assault005_x264.mp4",
+        "video_sha256": "484b264ada6619c8344095c76adf86fd6500086f3dc6b98b3aea95188291aabe",
+        "start_seconds": 19.7,
+        "end_seconds": 21.7,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Assault005-002170",
+      "path": "data/training/videos/ucf_candidates/ucf-Assault005-002170.mp4",
+      "source_sha256": "b887c106b93f1f5218a7853203e1456fd69d2480bf81ed15ed3f7eaa191ce596",
+      "source_group": "UCF-Assault005",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: The person who was beaten was pushed to the ground and surrounded and beaten by five assailants. The person who was beaten also continued to resist and fight back.",
+      "scene": "street",
+      "source_video": "Assault005_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra/raw/videos/Assault/Assault005_x264.mp4",
+        "video_sha256": "484b264ada6619c8344095c76adf86fd6500086f3dc6b98b3aea95188291aabe",
+        "start_seconds": 21.7,
+        "end_seconds": 23.7,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Assault005-002590",
+      "path": "data/training/videos/ucf_candidates/ucf-Assault005-002590.mp4",
+      "source_sha256": "8567ef51416b6c9155bc679fc576ccc2131ca82c62349870a3776d3a22dc3386",
+      "source_group": "UCF-Assault005",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: The two violent men suddenly turned around and escaped over the wall. The remaining three violent men continued to struggle for a few seconds, then stopped and fled the scene.",
+      "scene": "street",
+      "source_video": "Assault005_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra/raw/videos/Assault/Assault005_x264.mp4",
+        "video_sha256": "484b264ada6619c8344095c76adf86fd6500086f3dc6b98b3aea95188291aabe",
+        "start_seconds": 25.9,
+        "end_seconds": 27.9,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Assault005-002790",
+      "path": "data/training/videos/ucf_candidates/ucf-Assault005-002790.mp4",
+      "source_sha256": "45d4949a30d1caccab8cde913af925c71f0ab3b01c351c2caa0764dc920c61ef",
+      "source_group": "UCF-Assault005",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: The two violent men suddenly turned around and escaped over the wall. The remaining three violent men continued to struggle for a few seconds, then stopped and fled the scene.",
+      "scene": "street",
+      "source_video": "Assault005_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra/raw/videos/Assault/Assault005_x264.mp4",
+        "video_sha256": "484b264ada6619c8344095c76adf86fd6500086f3dc6b98b3aea95188291aabe",
+        "start_seconds": 27.9,
+        "end_seconds": 29.9,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Assault005-002990",
+      "path": "data/training/videos/ucf_candidates/ucf-Assault005-002990.mp4",
+      "source_sha256": "dc5f98fef3880be89a13562f0ccaa9032fef3d2ad671f7f8b67201b244fd3c94",
+      "source_group": "UCF-Assault005",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: The two violent men suddenly turned around and escaped over the wall. The remaining three violent men continued to struggle for a few seconds, then stopped and fled the scene.",
+      "scene": "street",
+      "source_video": "Assault005_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra/raw/videos/Assault/Assault005_x264.mp4",
+        "video_sha256": "484b264ada6619c8344095c76adf86fd6500086f3dc6b98b3aea95188291aabe",
+        "start_seconds": 29.9,
+        "end_seconds": 31.9,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Assault018-000050",
+      "path": "data/training/videos/ucf_candidates/ucf-Assault018-000050.mp4",
+      "source_sha256": "90fc472230b32ed48ccd415f08ea39221244e8977023c4bef63fbd8510e8b969",
+      "source_group": "UCF-Assault018",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: Two men appeared. The man walking behind punched the man in front and knocked him to the ground, then turned and left.",
+      "scene": "street",
+      "source_video": "Assault018_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra/raw/videos/Assault/Assault018_x264.mp4",
+        "video_sha256": "356a959dd9be5eca3b737e21209a73cc0a202e10fa02f22e0a7e142cf9e7013a",
+        "start_seconds": 0.5,
+        "end_seconds": 2.5,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Assault036-000430",
+      "path": "data/training/videos/ucf_candidates/ucf-Assault036-000430.mp4",
+      "source_sha256": "b7d455f5dcde115d64a21dd711b90837d5dcc20308aa86c4feca28a666e45fde",
+      "source_group": "UCF-Assault036",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: The beaten man tried to break free and escape, but was chased by another man and continued to be beaten.",
+      "scene": "street",
+      "source_video": "Assault036_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Assault/Assault036_x264.mp4",
+        "video_sha256": "535eb161800a873bcf685a64c015d193f100f8e93b6726f246e98c15f8b26754",
+        "start_seconds": 4.3,
+        "end_seconds": 6.3,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Assault036-000630",
+      "path": "data/training/videos/ucf_candidates/ucf-Assault036-000630.mp4",
+      "source_sha256": "4527167e79c24fad65fb55525497178df42826c3d39915ec7cb807132913737a",
+      "source_group": "UCF-Assault036",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: The beaten man tried to break free and escape, but was chased by another man and continued to be beaten.",
+      "scene": "street",
+      "source_video": "Assault036_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Assault/Assault036_x264.mp4",
+        "video_sha256": "535eb161800a873bcf685a64c015d193f100f8e93b6726f246e98c15f8b26754",
+        "start_seconds": 6.3,
+        "end_seconds": 8.3,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Assault036-000830",
+      "path": "data/training/videos/ucf_candidates/ucf-Assault036-000830.mp4",
+      "source_sha256": "d7bc700b97089b75cbe2d9ffe32f7a6dcbadcc9dd68e97b332b0d82466676e8d",
+      "source_group": "UCF-Assault036",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: The beaten man tried to break free and escape, but was chased by another man and continued to be beaten.",
+      "scene": "street",
+      "source_video": "Assault036_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Assault/Assault036_x264.mp4",
+        "video_sha256": "535eb161800a873bcf685a64c015d193f100f8e93b6726f246e98c15f8b26754",
+        "start_seconds": 8.3,
+        "end_seconds": 10.3,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Assault044-000140",
+      "path": "data/training/videos/ucf_candidates/ucf-Assault044-000140.mp4",
+      "source_sha256": "d1cfecf6cd38fcd267b4e8ae21bb0c178c0ef20c46058dbcc16f47a4b7c75b7a",
+      "source_group": "UCF-Assault044",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: In an open space in front of a glass door, a large group of people beat one person. The scene was very chaotic.",
+      "scene": "street",
+      "source_video": "Assault044_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra/raw/videos/Assault/Assault044_x264.mp4",
+        "video_sha256": "8aa4bb5287a63c35e304efb63ecf096123a4855691af9cb85b6fcccde41d63f5",
+        "start_seconds": 1.4,
+        "end_seconds": 3.4,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Assault044-000340",
+      "path": "data/training/videos/ucf_candidates/ucf-Assault044-000340.mp4",
+      "source_sha256": "d3a84b810816b45790f43298cf5e8632e6f471d2d901a8468a6c7339a2d3ab84",
+      "source_group": "UCF-Assault044",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: In an open space in front of a glass door, a large group of people beat one person. The scene was very chaotic.",
+      "scene": "street",
+      "source_video": "Assault044_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra/raw/videos/Assault/Assault044_x264.mp4",
+        "video_sha256": "8aa4bb5287a63c35e304efb63ecf096123a4855691af9cb85b6fcccde41d63f5",
+        "start_seconds": 3.4,
+        "end_seconds": 5.4,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Assault044-000540",
+      "path": "data/training/videos/ucf_candidates/ucf-Assault044-000540.mp4",
+      "source_sha256": "ee9714e82e235046da7da049e8b5fb84be481f975a7cb4888afb705519d25695",
+      "source_group": "UCF-Assault044",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: In an open space in front of a glass door, a large group of people beat one person. The scene was very chaotic.",
+      "scene": "street",
+      "source_video": "Assault044_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra/raw/videos/Assault/Assault044_x264.mp4",
+        "video_sha256": "8aa4bb5287a63c35e304efb63ecf096123a4855691af9cb85b6fcccde41d63f5",
+        "start_seconds": 5.4,
+        "end_seconds": 7.4,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Fighting022-010440",
+      "path": "data/training/videos/ucf_candidates/ucf-Fighting022-010440.mp4",
+      "source_sha256": "000f332ae67d8df783a0aa14cbbb1e55747f1f635a708e9440c284391d925e5e",
+      "source_group": "UCF-Fighting022",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: Several men in black stepped forward and kicked the three people who fell to the ground.",
+      "scene": "street",
+      "source_video": "Fighting022_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra/raw/videos/Fighting/Fighting022_x264.mp4",
+        "video_sha256": "cc6d19723bcb981e4ef0abd1219559f8f42f8fc57da8319eae32b9463edd9996",
+        "start_seconds": 104.4,
+        "end_seconds": 106.4,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Fighting022-010640",
+      "path": "data/training/videos/ucf_candidates/ucf-Fighting022-010640.mp4",
+      "source_sha256": "bfc6b1d2db36ed9d0257a74ef6ec7ff82731094c293268c90d6cf8d6a90bccc7",
+      "source_group": "UCF-Fighting022",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: Several men in black stepped forward and kicked the three people who fell to the ground.",
+      "scene": "street",
+      "source_video": "Fighting022_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra/raw/videos/Fighting/Fighting022_x264.mp4",
+        "video_sha256": "cc6d19723bcb981e4ef0abd1219559f8f42f8fc57da8319eae32b9463edd9996",
+        "start_seconds": 106.4,
+        "end_seconds": 108.4,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Fighting022-010840",
+      "path": "data/training/videos/ucf_candidates/ucf-Fighting022-010840.mp4",
+      "source_sha256": "52ad1b2ed00ad6da65ec830985ed9ed771365a9ff91205ea9b78fb341c64fb5f",
+      "source_group": "UCF-Fighting022",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": true
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: Several men in black stepped forward and kicked the three people who fell to the ground.",
+      "scene": "street",
+      "source_video": "Fighting022_x264",
+      "origin": {
+        "video": "data/external/ucf_crime_extra/raw/videos/Fighting/Fighting022_x264.mp4",
+        "video_sha256": "cc6d19723bcb981e4ef0abd1219559f8f42f8fc57da8319eae32b9463edd9996",
+        "start_seconds": 108.4,
+        "end_seconds": 110.4,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos005-000653",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos005-000653.mp4",
+      "source_sha256": "9f7616ab3bde24a6be27278c1cd02b6dff90c163c7791e55aea0e7c42a1342f0",
+      "source_group": "UCF-Normal_Videos005",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: In front of a store with a blue background and white sign on the right, a truck with a red front and black compartment drove out of the store in reverse, and then drove onto the road.",
+      "scene": "street",
+      "source_video": "Normal_Videos005_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos005_x264.mp4",
+        "video_sha256": "ca1dd72551eeefb4c1fcbeb1d791a8b68cef817c97e78733d15d663a3775618b",
+        "start_seconds": 6.53,
+        "end_seconds": 8.53,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos005-000670",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos005-000670.mp4",
+      "source_sha256": "704b3e19cb7fb5212f13f92869d6e7e71ecd4a13ecc1b647b33d342420a4eec2",
+      "source_group": "UCF-Normal_Videos005",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: On the right side of the road, a short-haired woman wearing a green top and black shorts rides a blue bicycle and passes by the street corner. The woman is riding in the opposite direction to the direction of the vehicle.",
+      "scene": "street",
+      "source_video": "Normal_Videos005_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos005_x264.mp4",
+        "video_sha256": "ca1dd72551eeefb4c1fcbeb1d791a8b68cef817c97e78733d15d663a3775618b",
+        "start_seconds": 6.7,
+        "end_seconds": 8.7,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos013-000910",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos013-000910.mp4",
+      "source_sha256": "fe5f6d02f89ed583053cee97ca8b3e4b94ca0ae665a155a1600ef8f196986efd",
+      "source_group": "UCF-Normal_Videos013",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: A long-haired woman with a bag on her left arm came from the sidewalk in the distance",
+      "scene": "street",
+      "source_video": "Normal_Videos013_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos013_x264.mp4",
+        "video_sha256": "92fbcd9a78be634450b109f10be42cc3b4e3a1d43e8971ed24f5b39fa62062af",
+        "start_seconds": 9.1,
+        "end_seconds": 11.1,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos013-001337",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos013-001337.mp4",
+      "source_sha256": "3c564e6234f865e8cb93409f7ab008e51eeeb7dfbbc56f33e24ccaeaebde38d9",
+      "source_group": "UCF-Normal_Videos013",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: The white bus stopped near the intersection, and then several cars came and stopped next to and behind the bus. There were many vehicles on the road next to the bus. Driving normally",
+      "scene": "street",
+      "source_video": "Normal_Videos013_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos013_x264.mp4",
+        "video_sha256": "92fbcd9a78be634450b109f10be42cc3b4e3a1d43e8971ed24f5b39fa62062af",
+        "start_seconds": 13.37,
+        "end_seconds": 15.37,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos013-001850",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos013-001850.mp4",
+      "source_sha256": "a1039fb13d89d3d6b3e2297b323aa54bfefca4fac01e41cce4932b51701fc119",
+      "source_group": "UCF-Normal_Videos013",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: A long-haired woman with a bag on her left arm came from the sidewalk in the distance",
+      "scene": "street",
+      "source_video": "Normal_Videos013_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos013_x264.mp4",
+        "video_sha256": "92fbcd9a78be634450b109f10be42cc3b4e3a1d43e8971ed24f5b39fa62062af",
+        "start_seconds": 18.5,
+        "end_seconds": 20.5,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos013-003679",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos013-003679.mp4",
+      "source_sha256": "fe7aaa3704e837755ba0e84358f86987594fc04ec6d0800a3220505425d7b7f6",
+      "source_group": "UCF-Normal_Videos013",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: Passenger buses, cars and electric vehicles parked on the road began to drive away in sequence",
+      "scene": "street",
+      "source_video": "Normal_Videos013_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos013_x264.mp4",
+        "video_sha256": "92fbcd9a78be634450b109f10be42cc3b4e3a1d43e8971ed24f5b39fa62062af",
+        "start_seconds": 36.8,
+        "end_seconds": 38.8,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos036-000000",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos036-000000.mp4",
+      "source_sha256": "f03aa7defedfacebd6fc74afda70a0f047fab30618df771500316baf66987318",
+      "source_group": "UCF-Normal_Videos036",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: On a road, there are two white cars parked on the right side of the road. A white pickup truck and a white car are parked in front of the house on the right side. They are parked on the left side of the road. There is a black car, and there are a white car and a black car parked in front of the house on the left.",
+      "scene": "street",
+      "source_video": "Normal_Videos036_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos036_x264.mp4",
+        "video_sha256": "1f9ef4556d3a3e46737a76d5225a4c2811d00784629c0a82788866ab8db02cb1",
+        "start_seconds": 0.0,
+        "end_seconds": 2.0,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos036-001310",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos036-001310.mp4",
+      "source_sha256": "e6db29d77d5b4a162387c48ad52b2f880bb9603608a252ab0e76b3da41cbf900",
+      "source_group": "UCF-Normal_Videos036",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: A black car drove past from left to right on the road",
+      "scene": "street",
+      "source_video": "Normal_Videos036_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos036_x264.mp4",
+        "video_sha256": "1f9ef4556d3a3e46737a76d5225a4c2811d00784629c0a82788866ab8db02cb1",
+        "start_seconds": 13.1,
+        "end_seconds": 15.1,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos036-001830",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos036-001830.mp4",
+      "source_sha256": "14badde5b73bed8c616a6e1317a1abccf022f3d1df60c208cd4a120b95b8b6ee",
+      "source_group": "UCF-Normal_Videos036",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: A man in a black coat walked to the right side of the road, took a few steps forward, turned around and stood there for a moment, and then the man walked back",
+      "scene": "street",
+      "source_video": "Normal_Videos036_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos036_x264.mp4",
+        "video_sha256": "1f9ef4556d3a3e46737a76d5225a4c2811d00784629c0a82788866ab8db02cb1",
+        "start_seconds": 18.3,
+        "end_seconds": 20.3,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos036-002963",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos036-002963.mp4",
+      "source_sha256": "5a267eeec444c56487b5c2a91945aeac85f6ad08e811aea2766cd2ec072f5aed",
+      "source_group": "UCF-Normal_Videos036",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: A white car drove past from right to left on the road, and there was another white car driving behind it.",
+      "scene": "street",
+      "source_video": "Normal_Videos036_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos036_x264.mp4",
+        "video_sha256": "1f9ef4556d3a3e46737a76d5225a4c2811d00784629c0a82788866ab8db02cb1",
+        "start_seconds": 29.63,
+        "end_seconds": 31.63,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos075-002193",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos075-002193.mp4",
+      "source_sha256": "9fb31c68634edbbb8400c95601cb086e505a67a2f042263dc90cd1b4c818332c",
+      "source_group": "UCF-Normal_Videos075",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: On the side of a street, a man wearing white short-sleeved red shorts and a woman wearing a yellow top and black pants walked over. During this period, the man turned back and danced his arms from time to time.",
+      "scene": "street",
+      "source_video": "Normal_Videos075_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos075_x264.mp4",
+        "video_sha256": "de31115b423b21e61a6f4872d770fa4ef75f7cc343161ead2762a574cc049ef9",
+        "start_seconds": 21.93,
+        "end_seconds": 23.93,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos075-003097",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos075-003097.mp4",
+      "source_sha256": "7893807c81ff834adea18ff5c72e356c1e69bdc2167ca41e7294d20fe7889834",
+      "source_group": "UCF-Normal_Videos075",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: On the side of a street, four men in black work clothes staggered towards them and walked to a pile of white goods.",
+      "scene": "street",
+      "source_video": "Normal_Videos075_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos075_x264.mp4",
+        "video_sha256": "de31115b423b21e61a6f4872d770fa4ef75f7cc343161ead2762a574cc049ef9",
+        "start_seconds": 30.97,
+        "end_seconds": 32.97,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos075-009530",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos075-009530.mp4",
+      "source_sha256": "82140f148d993e4f9f6fe5844112bb512bcd7ab2c177f0a5c25d3c393fe871fb",
+      "source_group": "UCF-Normal_Videos075",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: A tall man wearing a black top and black pants came over with his left hand in his pocket",
+      "scene": "street",
+      "source_video": "Normal_Videos075_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos075_x264.mp4",
+        "video_sha256": "de31115b423b21e61a6f4872d770fa4ef75f7cc343161ead2762a574cc049ef9",
+        "start_seconds": 95.3,
+        "end_seconds": 97.3,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos075-009730",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos075-009730.mp4",
+      "source_sha256": "a2bceeb40a78fdd17bb53361430eb4428ba63762d8872ce144cafde817f6f113",
+      "source_group": "UCF-Normal_Videos075",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: A tall man wearing a black top and black pants came over with his left hand in his pocket",
+      "scene": "street",
+      "source_video": "Normal_Videos075_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos075_x264.mp4",
+        "video_sha256": "de31115b423b21e61a6f4872d770fa4ef75f7cc343161ead2762a574cc049ef9",
+        "start_seconds": 97.3,
+        "end_seconds": 99.3,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos076-001327",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos076-001327.mp4",
+      "source_sha256": "2453d8583638d73fa3f6346c3feea56c273cee2f713e6df4138cb59df1fa11e0",
+      "source_group": "UCF-Normal_Videos075",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: Besides a busy street, three men came over, one wearing a white coat and black pants, one wearing a gray top and denim jacket with his right hand pocket, and a thin man wearing a black top and black pants, And he would raise his arms from time to time",
+      "scene": "street",
+      "source_video": "Normal_Videos076_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos076_x264.mp4",
+        "video_sha256": "bc489bffd3954730dcfc10def3e1a5c042c7fb6707145ea2c66b4b5b3daea260",
+        "start_seconds": 13.27,
+        "end_seconds": 15.27,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos076-004560",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos076-004560.mp4",
+      "source_sha256": "35259b2f3e1d31db3b3cbc9dc6058ce3277d05c0c1d198adb75317d46982a394",
+      "source_group": "UCF-Normal_Videos075",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: Beside a busy street, two women came over carrying large bags.",
+      "scene": "street",
+      "source_video": "Normal_Videos076_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos076_x264.mp4",
+        "video_sha256": "bc489bffd3954730dcfc10def3e1a5c042c7fb6707145ea2c66b4b5b3daea260",
+        "start_seconds": 45.6,
+        "end_seconds": 47.6,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos076-004800",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos076-004800.mp4",
+      "source_sha256": "3e27993c4401245669a98878263c1d653eb2ed3553cfd362f79c5c5c31a83480",
+      "source_group": "UCF-Normal_Videos075",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: Beside a busy street, two women came over carrying large bags.",
+      "scene": "street",
+      "source_video": "Normal_Videos076_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos076_x264.mp4",
+        "video_sha256": "bc489bffd3954730dcfc10def3e1a5c042c7fb6707145ea2c66b4b5b3daea260",
+        "start_seconds": 48.0,
+        "end_seconds": 50.0,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos076-005640",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos076-005640.mp4",
+      "source_sha256": "30e7ecf1aa22156809cc594375087df1bf69db235f418f4849c2cdf8b8eef796",
+      "source_group": "UCF-Normal_Videos075",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: Besides a busy street, a man wearing a blue shirt and black pants walked over with his arms swinging.",
+      "scene": "street",
+      "source_video": "Normal_Videos076_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos076_x264.mp4",
+        "video_sha256": "bc489bffd3954730dcfc10def3e1a5c042c7fb6707145ea2c66b4b5b3daea260",
+        "start_seconds": 56.4,
+        "end_seconds": 58.4,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos077-002330",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos077-002330.mp4",
+      "source_sha256": "9af2d8fe07bc83cbdbf83b3cf4a773c689a6739df4a5771dc2bafd36df841b0f",
+      "source_group": "UCF-Normal_Videos075",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: On the side of a road, there are three fat bald heads in black clothes standing in front of the wall and talking about things",
+      "scene": "street",
+      "source_video": "Normal_Videos077_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos077_x264.mp4",
+        "video_sha256": "fc6dd0a7e14c1be177ffba90cfc54587632e72319820fdacabe9a8d06ae79dff",
+        "start_seconds": 23.3,
+        "end_seconds": 25.3,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos077-007130",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos077-007130.mp4",
+      "source_sha256": "b9a6943f72de2238d53b2f94987d85d226b782b7aa68ac6273c46d8ac6709352",
+      "source_group": "UCF-Normal_Videos075",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: On the side of the road, two people came over. One was a man wearing blue short-sleeved jeans and black sunglasses, and the other was wearing dark blue short-sleeved jeans and black sunglasses. woman, the woman is holding something in her hand",
+      "scene": "street",
+      "source_video": "Normal_Videos077_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos077_x264.mp4",
+        "video_sha256": "fc6dd0a7e14c1be177ffba90cfc54587632e72319820fdacabe9a8d06ae79dff",
+        "start_seconds": 71.3,
+        "end_seconds": 73.3,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos077-007633",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos077-007633.mp4",
+      "source_sha256": "4f61487b2aed1eee13b0cb21c77808b0e0dfece7d4f38e8cdecef7e796de328c",
+      "source_group": "UCF-Normal_Videos075",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: On the side of the road, two people came over. One was a man wearing blue short-sleeved jeans and black sunglasses, and the other was wearing dark blue short-sleeved jeans and black sunglasses. woman, the woman is holding something in her hand",
+      "scene": "street",
+      "source_video": "Normal_Videos077_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos077_x264.mp4",
+        "video_sha256": "fc6dd0a7e14c1be177ffba90cfc54587632e72319820fdacabe9a8d06ae79dff",
+        "start_seconds": 76.33,
+        "end_seconds": 78.33,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos077-008030",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos077-008030.mp4",
+      "source_sha256": "4c62f79fe39ab7f84f2d2fd83f9a6d744d60a63e11b5edb9f576927c859ef3c0",
+      "source_group": "UCF-Normal_Videos075",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: On the side of a road, a middle-aged man passed in front of the camera and walked into the house on the right",
+      "scene": "street",
+      "source_video": "Normal_Videos077_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos077_x264.mp4",
+        "video_sha256": "fc6dd0a7e14c1be177ffba90cfc54587632e72319820fdacabe9a8d06ae79dff",
+        "start_seconds": 80.3,
+        "end_seconds": 82.3,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos082-000290",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos082-000290.mp4",
+      "source_sha256": "3703f129f2f022348ca018e65c21b25baa692c92fcb626689b84ffc9c98cd23d",
+      "source_group": "UCF-Normal_Videos082",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: On the side of the road, a white car speeded past on the road.",
+      "scene": "street",
+      "source_video": "Normal_Videos082_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos082_x264.mp4",
+        "video_sha256": "5f3fd03613f01a78655cff3fb0855488fb1a5c726cbb9e7591858076a4032ef2",
+        "start_seconds": 2.9,
+        "end_seconds": 4.9,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos082-000560",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos082-000560.mp4",
+      "source_sha256": "c4fd1bed4624c94bdf743a4dc1a4bdbb0abd242d9a7033be83a18afba3317080",
+      "source_group": "UCF-Normal_Videos082",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: On the side of the road, a white car speeded past on the road.",
+      "scene": "street",
+      "source_video": "Normal_Videos082_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos082_x264.mp4",
+        "video_sha256": "5f3fd03613f01a78655cff3fb0855488fb1a5c726cbb9e7591858076a4032ef2",
+        "start_seconds": 5.6,
+        "end_seconds": 7.6,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos082-002120",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos082-002120.mp4",
+      "source_sha256": "c04a2981b69574fe1f23681cacf42a82c10f74b145424afade9386d2d00facc7",
+      "source_group": "UCF-Normal_Videos082",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: On the side of a road, a white truck speeded past on the road",
+      "scene": "street",
+      "source_video": "Normal_Videos082_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos082_x264.mp4",
+        "video_sha256": "5f3fd03613f01a78655cff3fb0855488fb1a5c726cbb9e7591858076a4032ef2",
+        "start_seconds": 21.2,
+        "end_seconds": 23.2,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos082-003130",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos082-003130.mp4",
+      "source_sha256": "328a4bf8e1bf7bd619e6c66c17942d5eff11b3c67e552c3bb5dad5c5c0995b9b",
+      "source_group": "UCF-Normal_Videos082",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: On the side of a road, a big red truck sped past on the opposite road.",
+      "scene": "street",
+      "source_video": "Normal_Videos082_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos082_x264.mp4",
+        "video_sha256": "5f3fd03613f01a78655cff3fb0855488fb1a5c726cbb9e7591858076a4032ef2",
+        "start_seconds": 31.3,
+        "end_seconds": 33.3,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos097-003950",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos097-003950.mp4",
+      "source_sha256": "37fad5ff4756533b635eac15e6237b473859437a77a2ccb50aa814e71a73e967",
+      "source_group": "UCF-Normal_Videos097",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: The man who leaned his upper body into the car exited and stood next to the car. He paused for a while and then walked to the wall.",
+      "scene": "street",
+      "source_video": "Normal_Videos097_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos097_x264.mp4",
+        "video_sha256": "759db15097606978abbb105e6c7d3b87906b8e802322819362e8066501d64149",
+        "start_seconds": 39.5,
+        "end_seconds": 41.5,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos097-004890",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos097-004890.mp4",
+      "source_sha256": "4bcb8f61b7b69150896c135c38a4a3228751596e414125304538848d03eaad36",
+      "source_group": "UCF-Normal_Videos097",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: The man in black wearing jeans looked down at his feet and walked away from the wall",
+      "scene": "street",
+      "source_video": "Normal_Videos097_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos097_x264.mp4",
+        "video_sha256": "759db15097606978abbb105e6c7d3b87906b8e802322819362e8066501d64149",
+        "start_seconds": 48.9,
+        "end_seconds": 50.9,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos097-013777",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos097-013777.mp4",
+      "source_sha256": "740e25dd127da2a47e75cb1c57a925b40dc0cd765ccd077a209dd16c9b2812eb",
+      "source_group": "UCF-Normal_Videos097",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: Two people in dark blue clothes passed by the low wall and looked back",
+      "scene": "street",
+      "source_video": "Normal_Videos097_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos097_x264.mp4",
+        "video_sha256": "759db15097606978abbb105e6c7d3b87906b8e802322819362e8066501d64149",
+        "start_seconds": 137.77,
+        "end_seconds": 139.77,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos097-015590",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos097-015590.mp4",
+      "source_sha256": "9984537e7a63928d975a5c23a69894b426cb0ae59e0a6668b4a4844947e141ae",
+      "source_group": "UCF-Normal_Videos097",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: A woman wearing a black windbreaker, red pants, and a pink headscarf walked across the wall from a man dressed all in black.",
+      "scene": "street",
+      "source_video": "Normal_Videos097_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos097_x264.mp4",
+        "video_sha256": "759db15097606978abbb105e6c7d3b87906b8e802322819362e8066501d64149",
+        "start_seconds": 155.9,
+        "end_seconds": 157.9,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos114-000000",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos114-000000.mp4",
+      "source_sha256": "bb0dc3e7ea6e4361581e8272f4ab803d114274e3bd65f1315bf218c30680d61e",
+      "source_group": "UCF-Normal_Videos114",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: A black car drove straight through the intersection",
+      "scene": "street",
+      "source_video": "Normal_Videos114_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos114_x264.mp4",
+        "video_sha256": "e20522c5d735c2e96f17e44e62087d8cefd4bd81641ad52f5bb3c5e9d037469a",
+        "start_seconds": 0.0,
+        "end_seconds": 2.0,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos114-001210",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos114-001210.mp4",
+      "source_sha256": "b57297389ac98f2813d05ef9cc4de32635aa5beaa1c3701dc8a60ace55972f9f",
+      "source_group": "UCF-Normal_Videos114",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: A man wearing a helmet and white short-sleeved black pants drove a yellow electric car through the intersection and turned right to leave",
+      "scene": "street",
+      "source_video": "Normal_Videos114_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos114_x264.mp4",
+        "video_sha256": "e20522c5d735c2e96f17e44e62087d8cefd4bd81641ad52f5bb3c5e9d037469a",
+        "start_seconds": 12.1,
+        "end_seconds": 14.1,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos114-003820",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos114-003820.mp4",
+      "source_sha256": "bdbfa03751208ad80b11f3f2aaa05da2d5c6f97fc032c97d54abdf09cf95e39c",
+      "source_group": "UCF-Normal_Videos114",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: A man wearing white long sleeves passed by, and then a white car drove from the left and turned right into the intersection",
+      "scene": "street",
+      "source_video": "Normal_Videos114_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos114_x264.mp4",
+        "video_sha256": "e20522c5d735c2e96f17e44e62087d8cefd4bd81641ad52f5bb3c5e9d037469a",
+        "start_seconds": 38.2,
+        "end_seconds": 40.2,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos118-000000",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos118-000000.mp4",
+      "source_sha256": "4a5b58ac6df00fe9c1ebf8180df1e350dede1746b03e994d455e0a800cf94a2b",
+      "source_group": "UCF-Normal_Videos118",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: A white car and many electric vehicles passed by",
+      "scene": "street",
+      "source_video": "Normal_Videos118_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos118_x264.mp4",
+        "video_sha256": "398247c515989a1fcffdcbc7ddef885e43dd7d3388754dcd4b9df08b1a3abd32",
+        "start_seconds": 0.0,
+        "end_seconds": 2.0,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos118-001540",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos118-001540.mp4",
+      "source_sha256": "1ede640ab5a3ac2745622d8ac890bba43a4626816bcbda02a9db4715f123a369",
+      "source_group": "UCF-Normal_Videos118",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: A red truck turned right into the street, followed by two electric vehicles",
+      "scene": "street",
+      "source_video": "Normal_Videos118_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos118_x264.mp4",
+        "video_sha256": "398247c515989a1fcffdcbc7ddef885e43dd7d3388754dcd4b9df08b1a3abd32",
+        "start_seconds": 15.4,
+        "end_seconds": 17.4,
+        "fps": 30.0
+      }
+    },
+    {
+      "id": "ucf-Normal_Videos118-002540",
+      "path": "data/training/videos/ucf_candidates/ucf-Normal_Videos118-002540.mp4",
+      "source_sha256": "8ea19ca0b4fe196c783310dfa90f866f7a3cb65fa81ec25dda2771eeeec88ca8",
+      "source_group": "UCF-Normal_Videos118",
+      "split": "test",
+      "start_seconds": 0.05,
+      "end_seconds": 1.85,
+      "labels": {
+        "fight": false
+      },
+      "reviewer": "Claude (AI) visual review of 4 frames per 2 s candidate, 19 Oct 2026",
+      "label_basis": "Visual review of 4 frames; UCA caption: There are many pedestrians walking next to it",
+      "scene": "street",
+      "source_video": "Normal_Videos118_x264",
+      "origin": {
+        "video": "data/external/ucf_crime/raw/videos/Training_Normal/Normal_Videos118_x264.mp4",
+        "video_sha256": "398247c515989a1fcffdcbc7ddef885e43dd7d3388754dcd4b9df08b1a3abd32",
+        "start_seconds": 25.4,
+        "end_seconds": 27.4,
+        "fps": 30.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "plan": [
+    "fall-03",
+    "fall-04",
+    "adl-10",
+    "adl-11"
+  ],
+  "rule_sha256": {
+    "shared/scene_rules.py": "321f701cb73f97b6b48d7a920b034e944333015bb8527e66b3598a3847d68425",
+    "shared/experimental_fall_rules.py": "21db0fa0f2218ea12a500483babbe0719e89e1dc05a3d02640837a4b52a16661"
+  },
+  "selection": "Next two camera-0 fall sequences; first two previously unused ADL sequences with publisher lying-posture references. Chosen before new inference.",
+  "source_page": "https://fenix.ur.edu.pl/~mkepski/ds/uf.html",
+  "maximum_download_bytes": 536870912,
+  "parameters": {
+    "minimum_torso_pixels": 12,
+    "drop_ratio": 0.35,
+    "upright_angle_below": 35,
+    "horizontal_angle_above": 60,
+    "confirmation_observations": 2,
+    "maximum_sample_gap": 0.7,
+    "anchor_maximum_age": 1.5,
+    "sampling": [
+      "current-3.2fps",
+      "script-default-stride3"
+    ]
+  },
+  "frozen_before_download_at_utc": "2026-10-14T07:24:38.060663+00:00"
+}

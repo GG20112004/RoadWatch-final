@@ -1,0 +1,66 @@
+[
+  {
+    "name": "videos/train/20230707_12_SN17_T1/overhead_view/20230707_12_SN17_T1_Camera1_0.mp4",
+    "bytes": 84501896,
+    "split": "train",
+    "source_group": "wts:20230707_12_SN17_T1",
+    "folder_hint_normal": false,
+    "label_status": "unknown"
+  },
+  {
+    "name": "videos/train/20230707_15_SY4_T1/overhead_view/20230707_15_SY4_T1_Camera1_0.mp4",
+    "bytes": 57342684,
+    "split": "train",
+    "source_group": "wts:20230707_15_SY4_T1",
+    "folder_hint_normal": false,
+    "label_status": "unknown"
+  },
+  {
+    "name": "videos/train/normal_trimmed/20231013_101813_normal_192.168.0.11_1_event_1/overhead_view/20231013_101813_normal_192.168.0.11_1_event_1.mp4",
+    "bytes": 70376904,
+    "split": "train",
+    "source_group": "wts:20231013_101813",
+    "folder_hint_normal": true,
+    "label_status": "unknown"
+  },
+  {
+    "name": "videos/train/normal_trimmed/20231013_101824_normal_192.168.0.11_1_event_2/overhead_view/20231013_101824_normal_192.168.0.11_1_event_2.mp4",
+    "bytes": 70173342,
+    "split": "train",
+    "source_group": "wts:20231013_101824",
+    "folder_hint_normal": true,
+    "label_status": "unknown"
+  },
+  {
+    "name": "videos/val/20230707_18_CY23_T1/overhead_view/20230707_18_CY23_T1_Camera1_0.mp4",
+    "bytes": 56315532,
+    "split": "val",
+    "source_group": "wts:20230707_18_CY23_T1",
+    "folder_hint_normal": false,
+    "label_status": "unknown"
+  },
+  {
+    "name": "videos/val/20230707_23_SN10_T1/overhead_view/20230707_23_SN10_T1_Camera3_0.mp4",
+    "bytes": 91129132,
+    "split": "val",
+    "source_group": "wts:20230707_23_SN10_T1",
+    "folder_hint_normal": false,
+    "label_status": "unknown"
+  },
+  {
+    "name": "videos/val/normal_trimmed/20231013_101845_normal_192.168.0.12_4_event_2/overhead_view/20231013_101845_normal_192.168.0.12_4_event_2.mp4",
+    "bytes": 67360019,
+    "split": "val",
+    "source_group": "wts:20231013_101845",
+    "folder_hint_normal": true,
+    "label_status": "unknown"
+  },
+  {
+    "name": "videos/val/normal_trimmed/20231013_104036_normal_192.168.0.11_1_event_0/overhead_view/20231013_104036_normal_192.168.0.11_1_event_0.mp4",
+    "bytes": 71928067,
+    "split": "val",
+    "source_group": "wts:20231013_104036",
+    "folder_hint_normal": true,
+    "label_status": "unknown"
+  }
+]

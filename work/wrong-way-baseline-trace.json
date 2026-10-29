@@ -1,0 +1,3524 @@
+{
+  "clip_id": "ota-wrong-way-01",
+  "config": {
+    "stalled_enabled": false,
+    "wrong_way_enabled": true,
+    "crowd_enabled": false,
+    "fixed_camera": true,
+    "lane": [
+      0.12,
+      0.39,
+      0.96,
+      0.66
+    ],
+    "crowd_zone": [
+      0.1,
+      0.1,
+      0.9,
+      0.95
+    ],
+    "direction": "Left",
+    "stalled_seconds": 10.0,
+    "stationary_tolerance": 0.012,
+    "wrong_way_distance": 0.06,
+    "crowd_count": 8,
+    "crowd_alert_index": 70.0
+  },
+  "source_sha256": "2aa58132c7ee6acfca4d13652e3faa0e4f102850264a3a78e56a086f3287e597",
+  "rows": [
+    {
+      "time": 0.0,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          198.2238311767578,
+          28.182819366455078,
+          208.2284393310547,
+          39.893985748291016,
+          0.13253560662269592,
+          2.0
+        ],
+        [
+          305.0108642578125,
+          72.72987365722656,
+          319.9342041015625,
+          177.70555114746094,
+          0.12022604793310165,
+          0.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 0.297,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          198.16690063476562,
+          28.394554138183594,
+          208.43148803710938,
+          40.175987243652344,
+          0.3032904863357544,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 0.597,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          197.3760986328125,
+          28.295143127441406,
+          208.389404296875,
+          40.574546813964844,
+          0.4223824739456177,
+          2.0
+        ],
+        [
+          228.62765502929688,
+          25.851932525634766,
+          239.10336303710938,
+          32.1788444519043,
+          0.1346523016691208,
+          2.0
+        ],
+        [
+          229.2838134765625,
+          26.189125061035156,
+          241.34622192382812,
+          32.726951599121094,
+          0.10399771481752396,
+          2.0
+        ],
+        [
+          112.1533203125,
+          59.5816650390625,
+          129.22402954101562,
+          71.25381469726562,
+          0.10394103825092316,
+          2.0
+        ]
+      ],
+      "objects": [
+        {
+          "box": [
+            0.6176832914352417,
+            0.15730570256710052,
+            0.6508544683456421,
+            0.22497130930423737
+          ],
+          "kind": "Tracked object",
+          "class_name": "car",
+          "score": 0.4223824739456177,
+          "track_id": "1:1",
+          "inside_lane": false
+        }
+      ],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 0.899,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          197.5119171142578,
+          27.482288360595703,
+          207.4392547607422,
+          35.35429763793945,
+          0.26528653502464294,
+          2.0
+        ],
+        [
+          196.15069580078125,
+          27.265884399414062,
+          207.75326538085938,
+          39.689178466796875,
+          0.21917785704135895,
+          2.0
+        ],
+        [
+          228.63394165039062,
+          25.824451446533203,
+          238.88717651367188,
+          31.84524917602539,
+          0.1233336478471756,
+          2.0
+        ],
+        [
+          112.34043884277344,
+          59.668792724609375,
+          130.4716796875,
+          70.59237670898438,
+          0.113895483314991,
+          2.0
+        ],
+        [
+          285.0660400390625,
+          112.13814544677734,
+          319.91796875,
+          177.37252807617188,
+          0.10268891602754593,
+          0.0
+        ]
+      ],
+      "objects": [
+        {
+          "box": [
+            0.6149906516075134,
+            0.15286143124103546,
+            0.6487144827842712,
+            0.22155846655368805
+          ],
+          "kind": "Tracked object",
+          "class_name": "car",
+          "score": 0.21917785704135895,
+          "track_id": "1:1",
+          "inside_lane": false
+        }
+      ],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 1.199,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 1.499,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          308.34844970703125,
+          71.50868225097656,
+          319.92669677734375,
+          177.41770935058594,
+          0.10639841109514236,
+          0.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 1.801,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          228.6525115966797,
+          25.84654998779297,
+          238.98731994628906,
+          31.57341766357422,
+          0.135407492518425,
+          2.0
+        ],
+        [
+          308.7513122558594,
+          71.71981811523438,
+          319.9350280761719,
+          177.61032104492188,
+          0.13036662340164185,
+          0.0
+        ],
+        [
+          228.64227294921875,
+          26.03731918334961,
+          242.47650146484375,
+          32.037357330322266,
+          0.11358673870563507,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 2.101,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          228.83465576171875,
+          25.795772552490234,
+          238.47235107421875,
+          31.252574920654297,
+          0.19706256687641144,
+          2.0
+        ],
+        [
+          191.18341064453125,
+          26.632415771484375,
+          203.9102783203125,
+          34.617706298828125,
+          0.1539965569972992,
+          2.0
+        ],
+        [
+          308.65789794921875,
+          71.828125,
+          319.9337158203125,
+          177.46890258789062,
+          0.1297328919172287,
+          0.0
+        ],
+        [
+          229.01519775390625,
+          26.09937286376953,
+          242.1837158203125,
+          32.07661437988281,
+          0.12701059877872467,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 2.401,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          228.41763305664062,
+          25.59695816040039,
+          239.55804443359375,
+          32.47354507446289,
+          0.13953562080860138,
+          2.0
+        ],
+        [
+          191.251220703125,
+          28.014957427978516,
+          202.98675537109375,
+          34.895694732666016,
+          0.13090960681438446,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 2.703,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          188.16259765625,
+          27.08154296875,
+          200.536376953125,
+          34.186805725097656,
+          0.29353973269462585,
+          2.0
+        ],
+        [
+          228.96200561523438,
+          25.612009048461914,
+          238.90472412109375,
+          31.74097442626953,
+          0.19500941038131714,
+          2.0
+        ],
+        [
+          184.75357055664062,
+          25.856779098510742,
+          200.38754272460938,
+          34.36494445800781,
+          0.19021083414554596,
+          2.0
+        ],
+        [
+          229.18624877929688,
+          25.97882843017578,
+          241.73626708984375,
+          32.272857666015625,
+          0.1184011772274971,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 3.002,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          183.11251831054688,
+          25.982376098632812,
+          198.35873413085938,
+          34.21595764160156,
+          0.48973944783210754,
+          2.0
+        ],
+        [
+          229.11053466796875,
+          25.65054702758789,
+          238.7491455078125,
+          31.435306549072266,
+          0.19769679009914398,
+          2.0
+        ],
+        [
+          229.83824157714844,
+          26.103553771972656,
+          242.68226623535156,
+          32.013824462890625,
+          0.15452457964420319,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 3.303,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          179.90286254882812,
+          26.20037078857422,
+          193.72552490234375,
+          32.84539794921875,
+          0.35803186893463135,
+          2.0
+        ],
+        [
+          229.08078002929688,
+          25.692913055419922,
+          238.85092163085938,
+          31.70560073852539,
+          0.24288368225097656,
+          2.0
+        ],
+        [
+          229.63479614257812,
+          26.119232177734375,
+          242.81301879882812,
+          32.160491943359375,
+          0.18316005170345306,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 3.602,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          229.4756317138672,
+          25.70532989501953,
+          238.8636932373047,
+          31.56261444091797,
+          0.256803035736084,
+          2.0
+        ],
+        [
+          178.60992431640625,
+          26.45897674560547,
+          190.596435546875,
+          32.770286560058594,
+          0.20757214725017548,
+          2.0
+        ],
+        [
+          229.4694366455078,
+          26.07122039794922,
+          241.5001678466797,
+          32.32982635498047,
+          0.18302154541015625,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 3.903,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          229.47802734375,
+          25.63909339904785,
+          239.0220947265625,
+          31.695945739746094,
+          0.2661823332309723,
+          2.0
+        ],
+        [
+          229.49209594726562,
+          26.029617309570312,
+          241.45529174804688,
+          32.43251037597656,
+          0.20007586479187012,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 4.205,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          229.13780212402344,
+          25.72165298461914,
+          239.3212432861328,
+          32.1783332824707,
+          0.24960672855377197,
+          2.0
+        ],
+        [
+          228.99330139160156,
+          26.102741241455078,
+          241.89015197753906,
+          33.31486892700195,
+          0.16630999743938446,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 4.505,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          229.0941162109375,
+          25.702251434326172,
+          238.771484375,
+          31.639537811279297,
+          0.21509061753749847,
+          2.0
+        ],
+        [
+          163.04568481445312,
+          24.820049285888672,
+          176.35629272460938,
+          31.774761199951172,
+          0.17338810861110687,
+          2.0
+        ],
+        [
+          229.212646484375,
+          26.073883056640625,
+          241.33074951171875,
+          32.511863708496094,
+          0.1528923362493515,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 4.805,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          159.397216796875,
+          25.53709602355957,
+          172.31552124023438,
+          31.966873168945312,
+          0.13971003890037537,
+          2.0
+        ],
+        [
+          305.663330078125,
+          70.43745422363281,
+          319.93536376953125,
+          178.1849822998047,
+          0.11389485746622086,
+          0.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 5.105,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          153.44117736816406,
+          24.835895538330078,
+          169.1695098876953,
+          31.413272857666016,
+          0.218546062707901,
+          2.0
+        ],
+        [
+          229.34149169921875,
+          26.020065307617188,
+          242.91583251953125,
+          32.725616455078125,
+          0.14650292694568634,
+          2.0
+        ],
+        [
+          298.3946533203125,
+          70.63847351074219,
+          319.9371337890625,
+          177.84815979003906,
+          0.11427273601293564,
+          0.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 5.408,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          147.82095336914062,
+          24.584468841552734,
+          164.80856323242188,
+          31.314311981201172,
+          0.22668899595737457,
+          2.0
+        ],
+        [
+          229.13107299804688,
+          25.732322692871094,
+          239.12319946289062,
+          32.20014190673828,
+          0.1541457623243332,
+          2.0
+        ],
+        [
+          229.29930114746094,
+          26.05010986328125,
+          242.4170379638672,
+          32.63409423828125,
+          0.14194940030574799,
+          2.0
+        ],
+        [
+          147.6547393798828,
+          24.20028305053711,
+          180.2765655517578,
+          31.97097396850586,
+          0.12343097478151321,
+          2.0
+        ],
+        [
+          300.4991149902344,
+          76.0928955078125,
+          319.9346008300781,
+          178.72027587890625,
+          0.1001618430018425,
+          0.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 5.707,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          144.7202606201172,
+          24.343957901000977,
+          161.14256286621094,
+          31.56493377685547,
+          0.4581933617591858,
+          2.0
+        ],
+        [
+          229.1417999267578,
+          25.734447479248047,
+          238.95689392089844,
+          32.04910659790039,
+          0.17038851976394653,
+          2.0
+        ],
+        [
+          229.01239013671875,
+          26.359703063964844,
+          241.8287353515625,
+          33.276100158691406,
+          0.11069346219301224,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 6.009,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          229.13047790527344,
+          25.71656036376953,
+          238.9591522216797,
+          31.84784698486328,
+          0.11903946101665497,
+          2.0
+        ],
+        [
+          141.7983856201172,
+          24.495107650756836,
+          156.30372619628906,
+          31.211509704589844,
+          0.1112329512834549,
+          2.0
+        ],
+        [
+          299.2742004394531,
+          70.70645141601562,
+          319.9481506347656,
+          177.8375244140625,
+          0.10482229292392731,
+          0.0
+        ],
+        [
+          229.427734375,
+          25.988601684570312,
+          242.24566650390625,
+          32.27003479003906,
+          0.10049077123403549,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 6.307,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          289.7633056640625,
+          71.29944610595703,
+          319.9532470703125,
+          177.69537353515625,
+          0.14413246512413025,
+          0.0
+        ],
+        [
+          137.40260314941406,
+          24.431507110595703,
+          152.77967834472656,
+          31.752269744873047,
+          0.11986026912927628,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 6.608,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          228.7379608154297,
+          25.660449981689453,
+          239.3854217529297,
+          32.07590866088867,
+          0.16308926045894623,
+          2.0
+        ],
+        [
+          285.1749267578125,
+          73.98649597167969,
+          319.7974853515625,
+          177.94068908691406,
+          0.14370396733283997,
+          0.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 6.908,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          228.88433837890625,
+          25.589553833007812,
+          239.49310302734375,
+          32.27519989013672,
+          0.24276532232761383,
+          2.0
+        ],
+        [
+          228.75047302246094,
+          26.036827087402344,
+          241.76051330566406,
+          33.21192169189453,
+          0.16252022981643677,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 7.21,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          229.2998046875,
+          25.758079528808594,
+          239.19598388671875,
+          32.46003723144531,
+          0.13902124762535095,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 7.509,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          229.24114990234375,
+          25.701873779296875,
+          238.9110107421875,
+          32.10246276855469,
+          0.14763467013835907,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 7.812,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          229.23342895507812,
+          25.71278190612793,
+          239.09829711914062,
+          32.064544677734375,
+          0.14254188537597656,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 8.115,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          229.32257080078125,
+          25.73897361755371,
+          238.95953369140625,
+          31.967613220214844,
+          0.11411014199256897,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 8.412,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          109.70150756835938,
+          26.388317108154297,
+          126.7344970703125,
+          33.4777717590332,
+          0.49428823590278625,
+          2.0
+        ],
+        [
+          229.1263885498047,
+          25.634952545166016,
+          239.5515899658203,
+          32.435245513916016,
+          0.13940581679344177,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 8.712,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          105.77206420898438,
+          27.16771697998047,
+          125.40573120117188,
+          34.051185607910156,
+          0.30639368295669556,
+          2.0
+        ],
+        [
+          229.01112365722656,
+          25.550811767578125,
+          239.4097442626953,
+          32.262359619140625,
+          0.20982901751995087,
+          2.0
+        ],
+        [
+          228.82455444335938,
+          25.770755767822266,
+          241.71035766601562,
+          33.305057525634766,
+          0.17709051072597504,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 9.013,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          228.97825622558594,
+          25.664011001586914,
+          239.65089416503906,
+          32.50141143798828,
+          0.2217646986246109,
+          2.0
+        ],
+        [
+          104.10082244873047,
+          27.33515167236328,
+          118.56017303466797,
+          34.022987365722656,
+          0.10989364981651306,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 9.313,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          229.16818237304688,
+          25.992473602294922,
+          242.949951171875,
+          32.35203170776367,
+          0.2529583275318146,
+          2.0
+        ],
+        [
+          100.72972106933594,
+          28.030364990234375,
+          115.62648010253906,
+          34.42314147949219,
+          0.2502199113368988,
+          2.0
+        ],
+        [
+          236.53512573242188,
+          25.345069885253906,
+          244.250244140625,
+          29.555015563964844,
+          0.10222288966178894,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 9.613,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          92.3714370727539,
+          29.118179321289062,
+          111.68970489501953,
+          36.23585510253906,
+          0.2545314133167267,
+          2.0
+        ],
+        [
+          92.31851196289062,
+          29.808265686035156,
+          104.14199829101562,
+          36.28343963623047,
+          0.20179739594459534,
+          2.0
+        ],
+        [
+          228.74343872070312,
+          25.615070343017578,
+          239.02365112304688,
+          31.904010772705078,
+          0.19818449020385742,
+          2.0
+        ],
+        [
+          95.68579864501953,
+          28.946617126464844,
+          111.34891510009766,
+          35.099510192871094,
+          0.14958347380161285,
+          2.0
+        ],
+        [
+          228.79733276367188,
+          26.246936798095703,
+          241.27438354492188,
+          33.17905044555664,
+          0.10075520724058151,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 9.915,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          88.3436050415039,
+          28.49072265625,
+          108.13834381103516,
+          37.157203674316406,
+          0.32804596424102783,
+          2.0
+        ],
+        [
+          92.8885498046875,
+          28.98965835571289,
+          108.33163452148438,
+          36.55660629272461,
+          0.20044609904289246,
+          2.0
+        ],
+        [
+          228.7749786376953,
+          25.57027816772461,
+          238.9972381591797,
+          32.0652961730957,
+          0.15011835098266602,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 10.215,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          90.85417938232422,
+          28.54119110107422,
+          103.4826889038086,
+          36.84831237792969,
+          0.2873418927192688,
+          2.0
+        ],
+        [
+          86.16101837158203,
+          28.584365844726562,
+          103.3177719116211,
+          37.9522705078125,
+          0.22257807850837708,
+          2.0
+        ],
+        [
+          228.9123992919922,
+          25.658340454101562,
+          239.12779235839844,
+          31.97248077392578,
+          0.13851970434188843,
+          2.0
+        ],
+        [
+          286.2446594238281,
+          73.49066162109375,
+          319.8124084472656,
+          177.54574584960938,
+          0.11731759458780289,
+          0.0
+        ],
+        [
+          229.14215087890625,
+          25.791269302368164,
+          242.24197387695312,
+          32.33159637451172,
+          0.10547523200511932,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 10.516,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          228.94862365722656,
+          25.613872528076172,
+          238.78321838378906,
+          31.655017852783203,
+          0.1391710340976715,
+          2.0
+        ],
+        [
+          229.3331298828125,
+          25.842065811157227,
+          243.09539794921875,
+          32.20061492919922,
+          0.10126736760139465,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 10.815,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          84.91188049316406,
+          30.4501953125,
+          95.85762023925781,
+          39.02876281738281,
+          0.19295914471149445,
+          2.0
+        ],
+        [
+          78.624267578125,
+          31.19342041015625,
+          94.73777770996094,
+          40.23539733886719,
+          0.18105949461460114,
+          2.0
+        ],
+        [
+          228.95724487304688,
+          25.64847755432129,
+          238.78848266601562,
+          31.73914337158203,
+          0.17706729471683502,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 11.117,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          228.84193420410156,
+          25.662059783935547,
+          239.0005645751953,
+          32.15804672241211,
+          0.21175380051136017,
+          2.0
+        ],
+        [
+          228.67007446289062,
+          26.071487426757812,
+          241.63104248046875,
+          33.14616394042969,
+          0.1504957377910614,
+          2.0
+        ],
+        [
+          307.35772705078125,
+          69.20915222167969,
+          319.92706298828125,
+          177.5309295654297,
+          0.12807591259479523,
+          0.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 11.417,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          228.94320678710938,
+          25.636611938476562,
+          239.19598388671875,
+          32.32820129394531,
+          0.19190926849842072,
+          2.0
+        ],
+        [
+          228.90667724609375,
+          26.148006439208984,
+          241.24639892578125,
+          33.164737701416016,
+          0.13675455749034882,
+          2.0
+        ],
+        [
+          306.75152587890625,
+          69.61988067626953,
+          319.93768310546875,
+          177.77703857421875,
+          0.11454334110021591,
+          0.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 11.722,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          228.85513305664062,
+          25.59109878540039,
+          239.16183471679688,
+          31.989795684814453,
+          0.22796191275119781,
+          2.0
+        ],
+        [
+          228.7857666015625,
+          26.117782592773438,
+          240.989013671875,
+          33.15580749511719,
+          0.13383856415748596,
+          2.0
+        ],
+        [
+          304.38568115234375,
+          69.5251693725586,
+          319.94183349609375,
+          178.05130004882812,
+          0.10903443396091461,
+          0.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 12.018,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          229.08958435058594,
+          25.669614791870117,
+          240.05259704589844,
+          32.256011962890625,
+          0.23261064291000366,
+          2.0
+        ],
+        [
+          228.81744384765625,
+          25.838024139404297,
+          242.8106689453125,
+          33.249576568603516,
+          0.22701112926006317,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 12.318,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          229.177978515625,
+          25.577241897583008,
+          240.13751220703125,
+          32.075286865234375,
+          0.2156137079000473,
+          2.0
+        ],
+        [
+          229.022705078125,
+          25.74329376220703,
+          242.96392822265625,
+          33.26062774658203,
+          0.20693457126617432,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 12.62,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          229.62457275390625,
+          25.722721099853516,
+          243.44815063476562,
+          32.04671096801758,
+          0.2336382120847702,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 12.919,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          229.74224853515625,
+          25.749353408813477,
+          243.36907958984375,
+          32.36267852783203,
+          0.21141508221626282,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 13.219,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          229.00595092773438,
+          25.710229873657227,
+          239.04083251953125,
+          31.817344665527344,
+          0.22565551102161407,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 13.522,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          228.73475646972656,
+          25.75891876220703,
+          239.4027862548828,
+          32.43315887451172,
+          0.2602161169052124,
+          2.0
+        ],
+        [
+          228.57827758789062,
+          26.075157165527344,
+          242.00814819335938,
+          33.33228302001953,
+          0.2048058956861496,
+          2.0
+        ],
+        [
+          285.21563720703125,
+          76.45843505859375,
+          319.8287353515625,
+          178.26824951171875,
+          0.16920612752437592,
+          0.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 13.821,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          228.75808715820312,
+          25.648412704467773,
+          239.42666625976562,
+          32.255226135253906,
+          0.19721515476703644,
+          2.0
+        ],
+        [
+          284.8948669433594,
+          77.02134704589844,
+          319.8160095214844,
+          178.1844940185547,
+          0.18681293725967407,
+          0.0
+        ],
+        [
+          228.59852600097656,
+          25.976802825927734,
+          242.1718292236328,
+          33.190120697021484,
+          0.14446233212947845,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 14.121,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          83.19918060302734,
+          46.04637908935547,
+          109.67388153076172,
+          60.218955993652344,
+          0.23567084968090057,
+          2.0
+        ],
+        [
+          228.8880615234375,
+          25.67137336730957,
+          239.22222900390625,
+          32.164886474609375,
+          0.20607557892799377,
+          2.0
+        ],
+        [
+          229.03604125976562,
+          25.980716705322266,
+          242.82223510742188,
+          32.39333724975586,
+          0.17531844973564148,
+          2.0
+        ],
+        [
+          298.58294677734375,
+          75.24115753173828,
+          319.94012451171875,
+          178.81427001953125,
+          0.1052793487906456,
+          0.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 14.423,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          88.86683654785156,
+          36.90626525878906,
+          118.03695678710938,
+          61.9290771484375,
+          0.48503750562667847,
+          2.0
+        ],
+        [
+          89.97109985351562,
+          47.09052276611328,
+          118.94918823242188,
+          62.100250244140625,
+          0.2266983538866043,
+          2.0
+        ],
+        [
+          229.77191162109375,
+          25.663066864013672,
+          243.7352294921875,
+          32.26791000366211,
+          0.1502259522676468,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 14.722,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          98.03781127929688,
+          49.03810119628906,
+          130.16873168945312,
+          62.9281005859375,
+          0.4318244457244873,
+          2.0
+        ],
+        [
+          98.12319946289062,
+          49.247772216796875,
+          120.60751342773438,
+          62.03265380859375,
+          0.21926337480545044,
+          2.0
+        ],
+        [
+          229.73855590820312,
+          25.694984436035156,
+          243.53488159179688,
+          32.13587951660156,
+          0.17646291851997375,
+          2.0
+        ],
+        [
+          229.46017456054688,
+          25.548782348632812,
+          239.93215942382812,
+          31.98028564453125,
+          0.15568993985652924,
+          2.0
+        ],
+        [
+          88.47177124023438,
+          37.538818359375,
+          131.10968017578125,
+          63.62425994873047,
+          0.10818379372358322,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 15.023,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          110.5123291015625,
+          49.24432373046875,
+          143.59613037109375,
+          64.41680908203125,
+          0.586194634437561,
+          2.0
+        ],
+        [
+          229.52267456054688,
+          25.653770446777344,
+          243.57354736328125,
+          32.158233642578125,
+          0.15438124537467957,
+          2.0
+        ],
+        [
+          294.7540588378906,
+          74.9717025756836,
+          319.9369812011719,
+          178.88345336914062,
+          0.10711974650621414,
+          0.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 15.325,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          121.55709838867188,
+          49.328155517578125,
+          157.87649536132812,
+          65.47640991210938,
+          0.7405153512954712,
+          2.0
+        ],
+        [
+          229.1734619140625,
+          25.678855895996094,
+          240.21868896484375,
+          32.13036346435547,
+          0.19781194627285004,
+          2.0
+        ],
+        [
+          228.9877471923828,
+          25.922517776489258,
+          242.9995880126953,
+          33.1392822265625,
+          0.15725480020046234,
+          2.0
+        ]
+      ],
+      "objects": [
+        {
+          "box": [
+            0.37433093786239624,
+            0.2739521563053131,
+            0.48307085037231445,
+            0.36258047819137573
+          ],
+          "kind": "Tracked object",
+          "class_name": "car",
+          "score": 0.7405153512954712,
+          "track_id": "1:19",
+          "inside_lane": false
+        }
+      ],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 15.625,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          139.4176483154297,
+          50.73106002807617,
+          176.1046905517578,
+          66.87806701660156,
+          0.8458530306816101,
+          2.0
+        ],
+        [
+          228.84243774414062,
+          25.46853256225586,
+          239.39328002929688,
+          31.363826751708984,
+          0.19635716080665588,
+          2.0
+        ],
+        [
+          111.85391235351562,
+          59.774322509765625,
+          129.0546875,
+          71.3529052734375,
+          0.19351786375045776,
+          2.0
+        ],
+        [
+          229.1783447265625,
+          25.523422241210938,
+          243.017333984375,
+          31.664794921875,
+          0.17396031320095062,
+          2.0
+        ],
+        [
+          302.9774169921875,
+          75.09861755371094,
+          319.936279296875,
+          178.73902893066406,
+          0.10361674427986145,
+          0.0
+        ]
+      ],
+      "objects": [
+        {
+          "box": [
+            0.4225444793701172,
+            0.27993273735046387,
+            0.5323758125305176,
+            0.3693779408931732
+          ],
+          "kind": "Tracked object",
+          "class_name": "car",
+          "score": 0.8458530306816101,
+          "track_id": "1:19",
+          "inside_lane": false
+        }
+      ],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 15.925,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          154.65353393554688,
+          52.074771881103516,
+          191.35855102539062,
+          67.51687622070312,
+          0.8283539414405823,
+          2.0
+        ],
+        [
+          229.00852966308594,
+          25.548728942871094,
+          239.6215057373047,
+          31.544754028320312,
+          0.21502959728240967,
+          2.0
+        ],
+        [
+          228.94766235351562,
+          25.643083572387695,
+          242.26846313476562,
+          33.22624206542969,
+          0.1411953568458557,
+          2.0
+        ],
+        [
+          306.65899658203125,
+          76.39271545410156,
+          319.93841552734375,
+          178.31861877441406,
+          0.10538917034864426,
+          0.0
+        ],
+        [
+          111.93597412109375,
+          59.61064147949219,
+          128.73370361328125,
+          71.19581604003906,
+          0.10530690103769302,
+          2.0
+        ]
+      ],
+      "objects": [
+        {
+          "box": [
+            0.47771725058555603,
+            0.28775754570961,
+            0.5844754576683044,
+            0.37447911500930786
+          ],
+          "kind": "Tracked object",
+          "class_name": "car",
+          "score": 0.8283539414405823,
+          "track_id": "1:19",
+          "inside_lane": false
+        }
+      ],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 16.228,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          172.03335571289062,
+          53.36927795410156,
+          207.63101196289062,
+          67.96159362792969,
+          0.6504102349281311,
+          2.0
+        ],
+        [
+          228.7573699951172,
+          25.66565704345703,
+          239.8793182373047,
+          31.888832092285156,
+          0.2259502410888672,
+          2.0
+        ],
+        [
+          228.56996154785156,
+          25.782564163208008,
+          242.6994171142578,
+          33.15980529785156,
+          0.185516819357872,
+          2.0
+        ]
+      ],
+      "objects": [
+        {
+          "box": [
+            0.5355406999588013,
+            0.2954994738101959,
+            0.637222170829773,
+            0.377746045589447
+          ],
+          "kind": "Tracked object",
+          "class_name": "car",
+          "score": 0.6504102349281311,
+          "track_id": "1:19",
+          "inside_lane": false
+        }
+      ],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 16.527,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          187.34414672851562,
+          53.248565673828125,
+          221.52761840820312,
+          68.77557373046875,
+          0.8528929352760315,
+          2.0
+        ],
+        [
+          228.94683837890625,
+          25.664104461669922,
+          241.52691650390625,
+          32.320316314697266,
+          0.2790431082248688,
+          2.0
+        ]
+      ],
+      "objects": [
+        {
+          "box": [
+            0.5833898782730103,
+            0.29716241359710693,
+            0.6881757974624634,
+            0.3819136619567871
+          ],
+          "kind": "Tracked object",
+          "class_name": "car",
+          "score": 0.8528929352760315,
+          "track_id": "1:19",
+          "inside_lane": false
+        }
+      ],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 16.83,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          207.39111328125,
+          54.218441009521484,
+          237.13470458984375,
+          68.62911987304688,
+          0.7414369583129883,
+          2.0
+        ],
+        [
+          228.99166870117188,
+          25.744001388549805,
+          239.43423461914062,
+          31.800460815429688,
+          0.2370358556509018,
+          2.0
+        ],
+        [
+          228.94454956054688,
+          26.023521423339844,
+          241.75765991210938,
+          33.10173797607422,
+          0.15730898082256317,
+          2.0
+        ],
+        [
+          189.0711212158203,
+          53.77571105957031,
+          238.0580596923828,
+          68.76158142089844,
+          0.13393186032772064,
+          2.0
+        ]
+      ],
+      "objects": [
+        {
+          "box": [
+            0.6397636532783508,
+            0.3013678789138794,
+            0.7398593425750732,
+            0.38258424401283264
+          ],
+          "kind": "Tracked object",
+          "class_name": "car",
+          "score": 0.7414369583129883,
+          "track_id": "1:19",
+          "inside_lane": false
+        }
+      ],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 17.128,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          220.4656982421875,
+          54.62841796875,
+          248.62945556640625,
+          68.946533203125,
+          0.714423418045044,
+          2.0
+        ],
+        [
+          229.2698516845703,
+          25.734542846679688,
+          239.16737365722656,
+          31.655807495117188,
+          0.2865065932273865,
+          2.0
+        ],
+        [
+          229.22811889648438,
+          26.114181518554688,
+          241.39981079101562,
+          33.09690856933594,
+          0.19521324336528778,
+          2.0
+        ]
+      ],
+      "objects": [
+        {
+          "box": [
+            0.6847493052482605,
+            0.3041801154613495,
+            0.7823070287704468,
+            0.3838142454624176
+          ],
+          "kind": "Tracked object",
+          "class_name": "car",
+          "score": 0.714423418045044,
+          "track_id": "1:19",
+          "inside_lane": false
+        }
+      ],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 17.429,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          237.73583984375,
+          55.67652893066406,
+          262.536376953125,
+          69.03167724609375,
+          0.7716274261474609,
+          2.0
+        ],
+        [
+          229.38540649414062,
+          25.784805297851562,
+          239.01223754882812,
+          31.578231811523438,
+          0.2591027617454529,
+          2.0
+        ],
+        [
+          229.65679931640625,
+          26.121139526367188,
+          241.899658203125,
+          31.79265594482422,
+          0.20259475708007812,
+          2.0
+        ]
+      ],
+      "objects": [
+        {
+          "box": [
+            0.7349239587783813,
+            0.30902522802352905,
+            0.8264333009719849,
+            0.38443517684936523
+          ],
+          "kind": "Tracked object",
+          "class_name": "car",
+          "score": 0.7716274261474609,
+          "track_id": "1:19",
+          "inside_lane": false
+        }
+      ],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 17.729,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          251.31045532226562,
+          56.73787307739258,
+          274.4344787597656,
+          69.72789001464844,
+          0.6971379518508911,
+          2.0
+        ],
+        [
+          229.3819580078125,
+          25.756023406982422,
+          239.01708984375,
+          31.47275161743164,
+          0.30691903829574585,
+          2.0
+        ],
+        [
+          229.56954956054688,
+          26.13103485107422,
+          241.89022827148438,
+          31.76476287841797,
+          0.226490780711174,
+          2.0
+        ],
+        [
+          242.61212158203125,
+          80.07066345214844,
+          254.23284912109375,
+          89.90058898925781,
+          0.10102515667676926,
+          2.0
+        ]
+      ],
+      "objects": [
+        {
+          "box": [
+            0.7792940139770508,
+            0.31465017795562744,
+            0.8662880063056946,
+            0.38721534609794617
+          ],
+          "kind": "Tracked object",
+          "class_name": "car",
+          "score": 0.6971379518508911,
+          "track_id": "1:19",
+          "inside_lane": false
+        }
+      ],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 18.028,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          261.89190673828125,
+          57.161312103271484,
+          284.402587890625,
+          70.23614501953125,
+          0.5539709329605103,
+          2.0
+        ],
+        [
+          229.40013122558594,
+          25.774850845336914,
+          239.97703552246094,
+          31.957496643066406,
+          0.20442920923233032,
+          2.0
+        ],
+        [
+          229.23922729492188,
+          26.01418685913086,
+          242.73580932617188,
+          33.16157913208008,
+          0.17217428982257843,
+          2.0
+        ]
+      ],
+      "objects": [
+        {
+          "box": [
+            0.8152145147323608,
+            0.3180438280105591,
+            0.9003146290779114,
+            0.3900429308414459
+          ],
+          "kind": "Tracked object",
+          "class_name": "car",
+          "score": 0.5539709329605103,
+          "track_id": "1:19",
+          "inside_lane": true,
+          "span": 0.0,
+          "observations": 1,
+          "reverse_distance": 0.0
+        }
+      ],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": null,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 18.33,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          274.2773742675781,
+          59.2144775390625,
+          293.8086853027344,
+          71.26052856445312,
+          0.6008838415145874,
+          2.0
+        ],
+        [
+          229.21249389648438,
+          25.65839385986328,
+          239.44454956054688,
+          31.801795959472656,
+          0.2229623943567276,
+          2.0
+        ],
+        [
+          229.376953125,
+          25.800634384155273,
+          243.396728515625,
+          32.065330505371094,
+          0.18709945678710938,
+          2.0
+        ]
+      ],
+      "objects": [
+        {
+          "box": [
+            0.852316677570343,
+            0.3269180953502655,
+            0.9312068223953247,
+            0.3948558270931244
+          ],
+          "kind": "Tracked object",
+          "class_name": "car",
+          "score": 0.6008838415145874,
+          "track_id": "1:19",
+          "inside_lane": true,
+          "span": 0.3019999999999996,
+          "observations": 2,
+          "reverse_distance": 0.02963110874378838
+        }
+      ],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": null,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 18.631,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          285.97576904296875,
+          60.51841735839844,
+          303.70330810546875,
+          71.60581970214844,
+          0.4219055473804474,
+          2.0
+        ],
+        [
+          229.3314666748047,
+          25.614212036132812,
+          239.1911163330078,
+          31.58763885498047,
+          0.1975809633731842,
+          2.0
+        ],
+        [
+          229.58309936523438,
+          25.72572898864746,
+          243.60458374023438,
+          31.82447052001953,
+          0.16032841801643372,
+          2.0
+        ]
+      ],
+      "objects": [
+        {
+          "box": [
+            0.8891800045967102,
+            0.3349319398403168,
+            0.9608508944511414,
+            0.3977854549884796
+          ],
+          "kind": "Tracked object",
+          "class_name": "car",
+          "score": 0.4219055473804474,
+          "track_id": "1:19",
+          "inside_lane": true,
+          "span": 0.6030000000000015,
+          "observations": 3,
+          "reverse_distance": 0.05861421978269388
+        }
+      ],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": null,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 18.93,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          229.35067749023438,
+          25.63998794555664,
+          239.24703979492188,
+          31.659008026123047,
+          0.2248247265815735,
+          2.0
+        ],
+        [
+          229.56686401367188,
+          25.792381286621094,
+          243.4366455078125,
+          31.945144653320312,
+          0.1886930763721466,
+          2.0
+        ],
+        [
+          293.73895263671875,
+          63.06391906738281,
+          309.47979736328125,
+          72.44694519042969,
+          0.11548300832509995,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 19.231,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          228.71249389648438,
+          25.783348083496094,
+          239.18832397460938,
+          31.52875518798828,
+          0.17866040766239166,
+          2.0
+        ],
+        [
+          308.00274658203125,
+          63.93365478515625,
+          319.10992431640625,
+          73.44003295898438,
+          0.13671809434890747,
+          2.0
+        ],
+        [
+          228.73727416992188,
+          26.09667205810547,
+          242.27761840820312,
+          32.13445281982422,
+          0.12925131618976593,
+          2.0
+        ],
+        [
+          305.0465087890625,
+          63.23291015625,
+          318.55389404296875,
+          73.55340576171875,
+          0.10051404684782028,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 19.531,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          228.67564392089844,
+          25.779273986816406,
+          238.91038513183594,
+          31.355255126953125,
+          0.17711704969406128,
+          2.0
+        ],
+        [
+          228.75567626953125,
+          25.9498348236084,
+          242.95416259765625,
+          31.55638885498047,
+          0.12353331595659256,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    },
+    {
+      "time": 19.833,
+      "source_size": [
+        320,
+        180
+      ],
+      "detections": [
+        [
+          228.6856689453125,
+          25.769691467285156,
+          239.078857421875,
+          31.368446350097656,
+          0.18635550141334534,
+          2.0
+        ]
+      ],
+      "objects": [],
+      "report": {
+        "stalled": {
+          "index": null,
+          "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+        },
+        "wrong_way": {
+          "index": 0.0,
+          "reason": "Opposite movement toward the rule distance; expected image direction Left. Needs four continuous observations spanning at least 1s; maximum over usable tracks."
+        },
+        "crowd": {
+          "index": null,
+          "status": "Disabled",
+          "reason": "Enable crowd monitoring for a configured area."
+        },
+        "policy": "traffic-rules-v1",
+        "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+      }
+    }
+  ],
+  "events": []
+}

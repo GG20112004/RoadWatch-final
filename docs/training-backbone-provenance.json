@@ -1,0 +1,10 @@
+{
+  "source_url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+  "backbone": "torchvision ResNet18 ImageNet1K V1",
+  "bytes": 46830571,
+  "sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "downloaded_on": "2026-10-08",
+  "purpose": "Frozen visual features for a separate offline CNN-LSTM pilot; not anomaly weights",
+  "local_path": "artifacts/models/training/resnet18-f37072fd.pth",
+  "preprocessing_note": "Full-frame letterbox replaces standard ImageNet center crop to retain road context; performance must be evaluated."
+}

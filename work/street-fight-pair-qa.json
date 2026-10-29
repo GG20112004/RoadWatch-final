@@ -1,0 +1,16 @@
+{
+  "street-fight-incident": {
+    "status": "Replay complete",
+    "saved_candidates": 0,
+    "confirmations": [],
+    "maximum_fight_score": 0.7813411122812128,
+    "report": "C:\\Users\\Shree Gowri\\Documents\\Codex\\2026-10-01\\hospital-surveillance-prototype-solo-project-target\\outputs\\road-surveillance\\storage\\integration\\street-pair-check\\20261015T174613081338Z\\report.json"
+  },
+  "street-fight-normal": {
+    "status": "Replay complete",
+    "saved_candidates": 0,
+    "confirmations": [],
+    "maximum_fight_score": 0.38622792305733256,
+    "report": "C:\\Users\\Shree Gowri\\Documents\\Codex\\2026-10-01\\hospital-surveillance-prototype-solo-project-target\\outputs\\road-surveillance\\storage\\integration\\street-pair-check\\20261015T174626033204Z\\report.json"
+  }
+}

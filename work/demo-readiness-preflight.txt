@@ -1,0 +1,63 @@
+{
+  "model_files": [
+    {
+      "name": "Accident detector",
+      "core": true,
+      "files_present": true,
+      "missing_files": [],
+      "meaning": "Nonempty local files only; loading, GPU use and fingerprint integrity are not tested here."
+    },
+    {
+      "name": "Fight detector",
+      "core": true,
+      "files_present": true,
+      "missing_files": [],
+      "meaning": "Nonempty local files only; loading, GPU use and fingerprint integrity are not tested here."
+    },
+    {
+      "name": "People and vehicles",
+      "core": true,
+      "files_present": true,
+      "missing_files": [],
+      "meaning": "Nonempty local files only; loading, GPU use and fingerprint integrity are not tested here."
+    },
+    {
+      "name": "Pose fall rule \u2014 optional",
+      "core": false,
+      "files_present": true,
+      "missing_files": [],
+      "meaning": "Nonempty local files only; loading, GPU use and fingerprint integrity are not tested here."
+    },
+    {
+      "name": "Teammate human branch \u2014 optional",
+      "core": false,
+      "files_present": true,
+      "missing_files": [],
+      "meaning": "Nonempty local files only; loading, GPU use and fingerprint integrity are not tested here."
+    }
+  ],
+  "core_groups_present": 3,
+  "core_groups_required": 3,
+  "cameras": [],
+  "configured_cameras": 0,
+  "fresh_cameras": 0,
+  "alarm": {
+    "reported": false,
+    "enabled": null,
+    "latched": null,
+    "label": "Not reported by browser"
+  },
+  "external_emergency_dispatch": "Local simulation only",
+  "accuracy_target_achieved": null,
+  "meaning": "Availability and current session state only; not an overall readiness percentage, live test or accuracy measurement.",
+  "test": "Local file preflight only; camera/browser session states are not inspected by this CLI",
+  "checked_at_utc": "2026-10-14T17:07:46.402805+00:00",
+  "models_loaded": false,
+  "camera_started": false,
+  "training_performed": false,
+  "checkpoint_modified": false,
+  "production_database_modified": false,
+  "external_alerts": "disabled",
+  "speakers_played": false
+}
+Saved file preflight: C:\Users\Shree Gowri\Documents\Codex\2026-10-01\hospital-surveillance-prototype-solo-project-target\outputs\road-surveillance\storage\demo-readiness\latest.json

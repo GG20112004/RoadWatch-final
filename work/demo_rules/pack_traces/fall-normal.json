@@ -1,0 +1,1575 @@
+{
+  "id": "street-fall-normal",
+  "kind": "fall",
+  "path": "data/road_demo/clips/fall/normal.mp4",
+  "sha256": "fb45cb7b714fb17d8a8da3b51d4275a9712f428699d178899a4189d6d2852681",
+  "status": "rule-based, demo-tuned, not measured",
+  "purpose": "tuning pair",
+  "model_settings": {
+    "path": "data/road_demo/clips/fall/normal.mp4",
+    "sha256": "fb45cb7b714fb17d8a8da3b51d4275a9712f428699d178899a4189d6d2852681",
+    "models": {
+      "objects": "31e20dde3def09e2cf938c7be6fe23d9150bbbe503982af13345706515f2ef95",
+      "pose": "c6fa93dd1ee4a2c18c900a45c1d864a1c6f7aba75d84f91648a30b7fb641d212"
+    },
+    "pose": true,
+    "imgsz": 1280,
+    "sample_fps": 5.0,
+    "max_seconds": null,
+    "roi": null,
+    "adapter_version": 2
+  },
+  "alarm_seconds": [],
+  "samples": [
+    {
+      "seconds": 0.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 0.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 0.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 0.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 0.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 1.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 1.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 1.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 1.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 1.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 2.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 2.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 2.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 2.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 2.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 3.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 3.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 3.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 3.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 3.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 4.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 4.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 4.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 4.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 4.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 5.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 5.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 5.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 5.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 5.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 1
+    },
+    {
+      "seconds": 6.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 1
+    },
+    {
+      "seconds": 6.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 1
+    },
+    {
+      "seconds": 6.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 1
+    },
+    {
+      "seconds": 6.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 1
+    },
+    {
+      "seconds": 6.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 1
+    },
+    {
+      "seconds": 7.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 1
+    },
+    {
+      "seconds": 7.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 1
+    },
+    {
+      "seconds": 7.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 1
+    },
+    {
+      "seconds": 7.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 1
+    },
+    {
+      "seconds": 7.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 1
+    },
+    {
+      "seconds": 8.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 1
+    },
+    {
+      "seconds": 8.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 1
+    },
+    {
+      "seconds": 8.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 1
+    },
+    {
+      "seconds": 8.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 1
+    },
+    {
+      "seconds": 8.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 1
+    },
+    {
+      "seconds": 9.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 1
+    },
+    {
+      "seconds": 9.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 2
+    },
+    {
+      "seconds": 9.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 2
+    },
+    {
+      "seconds": 9.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 3
+    },
+    {
+      "seconds": 9.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 3
+    },
+    {
+      "seconds": 10.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 3
+    },
+    {
+      "seconds": 10.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 3
+    },
+    {
+      "seconds": 10.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 3
+    },
+    {
+      "seconds": 10.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 3
+    },
+    {
+      "seconds": 10.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 3
+    },
+    {
+      "seconds": 11.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 3
+    },
+    {
+      "seconds": 11.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 3
+    },
+    {
+      "seconds": 11.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 3
+    },
+    {
+      "seconds": 11.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 3
+    },
+    {
+      "seconds": 11.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 3
+    },
+    {
+      "seconds": 12.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 3
+    },
+    {
+      "seconds": 12.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 3
+    },
+    {
+      "seconds": 12.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 3
+    },
+    {
+      "seconds": 12.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 3
+    },
+    {
+      "seconds": 12.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 3
+    },
+    {
+      "seconds": 13.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 3
+    },
+    {
+      "seconds": 13.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 3
+    },
+    {
+      "seconds": 13.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 3
+    },
+    {
+      "seconds": 13.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 3
+    },
+    {
+      "seconds": 13.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 3
+    },
+    {
+      "seconds": 14.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 4
+    },
+    {
+      "seconds": 14.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 5
+    },
+    {
+      "seconds": 14.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 6
+    },
+    {
+      "seconds": 14.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 14.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 15.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 15.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 15.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 15.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 15.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 16.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 16.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 16.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 16.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 16.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 17.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 17.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 17.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 17.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 17.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 18.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 8
+    },
+    {
+      "seconds": 18.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 8
+    },
+    {
+      "seconds": 18.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 8
+    },
+    {
+      "seconds": 18.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 8
+    },
+    {
+      "seconds": 18.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 19.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 8
+    },
+    {
+      "seconds": 19.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 8
+    },
+    {
+      "seconds": 19.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 8
+    },
+    {
+      "seconds": 19.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 19.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 20.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 20.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 20.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 20.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 20.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 21.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 21.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 8
+    },
+    {
+      "seconds": 21.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 21.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 21.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 8
+    },
+    {
+      "seconds": 22.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 8
+    },
+    {
+      "seconds": 22.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 22.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 22.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 22.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 23.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 23.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 23.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 8
+    },
+    {
+      "seconds": 23.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 8
+    },
+    {
+      "seconds": 23.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 24.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 24.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 6
+    },
+    {
+      "seconds": 24.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 24.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 7
+    },
+    {
+      "seconds": 24.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 6
+    },
+    {
+      "seconds": 25.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 6
+    },
+    {
+      "seconds": 25.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 6
+    },
+    {
+      "seconds": 25.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 6
+    },
+    {
+      "seconds": 25.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 6
+    },
+    {
+      "seconds": 25.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 6
+    },
+    {
+      "seconds": 26.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 6
+    },
+    {
+      "seconds": 26.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 6
+    },
+    {
+      "seconds": 26.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 6
+    },
+    {
+      "seconds": 26.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 6
+    },
+    {
+      "seconds": 26.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 6
+    },
+    {
+      "seconds": 27.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 4
+    },
+    {
+      "seconds": 27.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 4
+    },
+    {
+      "seconds": 27.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 5
+    },
+    {
+      "seconds": 27.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 5
+    },
+    {
+      "seconds": 27.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 5
+    },
+    {
+      "seconds": 28.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 5
+    },
+    {
+      "seconds": 28.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 5
+    },
+    {
+      "seconds": 28.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 5
+    },
+    {
+      "seconds": 28.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 5
+    },
+    {
+      "seconds": 28.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 5
+    },
+    {
+      "seconds": 29.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 5
+    },
+    {
+      "seconds": 29.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 5
+    },
+    {
+      "seconds": 29.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 5
+    },
+    {
+      "seconds": 29.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 5
+    },
+    {
+      "seconds": 29.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 5
+    },
+    {
+      "seconds": 30.0,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 3
+    },
+    {
+      "seconds": 30.2,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 1
+    },
+    {
+      "seconds": 30.4,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 30.6,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    },
+    {
+      "seconds": 30.8,
+      "kind": "fall",
+      "index": null,
+      "alarm": false,
+      "reason": "Reliable pose: recent upright posture, hip drop, horizontal torso and sustained horizontal pose. Missing poses reset horizontal dwell.",
+      "status": "rule-based, demo-tuned, not measured",
+      "tracks": [],
+      "usable_poses": 0
+    }
+  ]
+}

@@ -1,0 +1,1205 @@
+{
+ "reviewer": "Claude (visual review of 12-frame timed pages, 20 Oct 2026)",
+ "videos": {
+  "scvd_public_v3__n021_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop"
+  },
+  "scvd_public_v3__n022_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor escalator"
+  },
+  "scvd_public_v3__n142_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor office"
+  },
+  "scvd_public_v3__n186_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor entrance"
+  },
+  "scvd_public_v3__n190_converted": {
+   "scene": "unclear",
+   "kind": "skip",
+   "ranges": [],
+   "note": "overhead plaza crowd (indoor/outdoor unclear)"
+  },
+  "scvd_public_v3__n191_converted": {
+   "scene": "unclear",
+   "kind": "skip",
+   "ranges": [],
+   "note": "overhead plaza crowd (indoor/outdoor unclear)"
+  },
+  "scvd_public_v3__n192_converted": {
+   "scene": "street",
+   "kind": "calm",
+   "ranges": [
+    [
+     0.0,
+     4.2
+    ]
+   ],
+   "note": "road with van approaching, calm"
+  },
+  "scvd_public_v3__t_n016_converted": {
+   "scene": "street",
+   "kind": "calm",
+   "ranges": [
+    [
+     0.0,
+     2.53
+    ]
+   ],
+   "note": "car park, people loading car, calm"
+  },
+  "scvd_public_v3__t_n038_converted": {
+   "scene": "street",
+   "kind": "calm",
+   "ranges": [
+    [
+     0.0,
+     4.27
+    ]
+   ],
+   "note": "yard by buildings, empty"
+  },
+  "scvd_public_v3__t_v003_converted": {
+   "scene": "unclear",
+   "kind": "skip",
+   "ranges": [],
+   "note": "yard with gate, tiny figures; fight not clear"
+  },
+  "scvd_public_v3__t_v005_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor corridor scuffle"
+  },
+  "scvd_public_v3__t_v006_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor restaurant fight"
+  },
+  "scvd_public_v3__t_v007_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor cafe fight"
+  },
+  "scvd_public_v3__t_v010_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor fight"
+  },
+  "scvd_public_v3__t_v012_converted": {
+   "scene": "street",
+   "kind": "skip",
+   "ranges": [],
+   "note": "street brawl but news overlay/zoom; ambiguous framing"
+  },
+  "scvd_public_v3__v001_converted": {
+   "scene": "unclear",
+   "kind": "skip",
+   "ranges": [],
+   "note": "outdoor cafe terrace brawl (covered seating), crowded and ambiguous"
+  },
+  "scvd_public_v3__v002_converted": {
+   "scene": "unclear",
+   "kind": "skip",
+   "ranges": [],
+   "note": "same terrace brawl as v001"
+  },
+  "scvd_public_v3__v003_converted": {
+   "scene": "street",
+   "kind": "fight",
+   "ranges": [
+    [
+     0.0,
+     2.97
+    ]
+   ],
+   "note": "street: people fighting by parked car, one knocked down"
+  },
+  "scvd_public_v3__v004_converted": {
+   "scene": "street",
+   "kind": "fight",
+   "ranges": [
+    [
+     0.0,
+     3.87
+    ]
+   ],
+   "note": "outdoor yard/street: people fighting, one on ground being kicked"
+  },
+  "scvd_public_v3__v006_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor checkpoint brawl"
+  },
+  "scvd_public_v3__v007_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor bar"
+  },
+  "scvd_public_v3__v008_converted": {
+   "scene": "street",
+   "kind": "fight",
+   "ranges": [
+    [
+     1.9,
+     5.1
+    ]
+   ],
+   "note": "alley at night: group scuffle and punches"
+  },
+  "scvd_public_v3__v009_converted": {
+   "scene": "street",
+   "kind": "fight",
+   "ranges": [
+    [
+     0.0,
+     7.73
+    ]
+   ],
+   "note": "driveway by road: man attacked and knocked down"
+  },
+  "scvd_public_v3__v010_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor fight"
+  },
+  "scvd_public_v3__v011_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor restaurant"
+  },
+  "scvd_public_v3__v012_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop"
+  },
+  "scvd_public_v3__v013_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor stairwell"
+  },
+  "scvd_public_v3__v014_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor stairwell"
+  },
+  "scvd_public_v3__v015_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor club"
+  },
+  "scvd_public_v3__v016_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor bar"
+  },
+  "scvd_public_v3__v020_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor cafe"
+  },
+  "scvd_public_v3__v021_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor food court"
+  },
+  "scvd_public_v3__v022_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop"
+  },
+  "scvd_public_v3__v023_converted": {
+   "scene": "unclear",
+   "kind": "skip",
+   "ranges": [],
+   "note": "outdoor terrace at night, event unclear"
+  },
+  "scvd_public_v3__v024_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop"
+  },
+  "scvd_public_v3__v025_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor club"
+  },
+  "scvd_public_v3__v029_converted": {
+   "scene": "street",
+   "kind": "skip",
+   "ranges": [],
+   "note": "night street, website overlay; fight not clear at sheet size"
+  },
+  "scvd_public_v3__v030_converted": {
+   "scene": "street",
+   "kind": "fight",
+   "ranges": [
+    [
+     3.6,
+     7.97
+    ]
+   ],
+   "note": "street crowd around car, brawl develops"
+  },
+  "scvd_public_v3__v031_converted": {
+   "scene": "unclear",
+   "kind": "skip",
+   "ranges": [],
+   "note": "arcade/indoor-outdoor unclear; man knocked down"
+  },
+  "scvd_public_v3__v032_converted": {
+   "scene": "street",
+   "kind": "fight",
+   "ranges": [
+    [
+     2.3,
+     6.43
+    ]
+   ],
+   "note": "night street brawl, group fighting"
+  },
+  "scvd_public_v3__v033_converted": {
+   "scene": "unclear",
+   "kind": "skip",
+   "ranges": [],
+   "note": "entrance area, event unclear"
+  },
+  "scvd_public_v3__v034_converted": {
+   "scene": "unclear",
+   "kind": "skip",
+   "ranges": [],
+   "note": "crowded night venue, unclear"
+  },
+  "scvd_public_v3__v036_converted": {
+   "scene": "street",
+   "kind": "fight",
+   "ranges": [
+    [
+     2.0,
+     10.9
+    ]
+   ],
+   "note": "night sidewalk: man knocks another down and kicks"
+  },
+  "scvd_public_v3__v037_converted": {
+   "scene": "unclear",
+   "kind": "skip",
+   "ranges": [],
+   "note": "covered walkway, figures small"
+  },
+  "scvd_public_v3__v038_converted": {
+   "scene": "street",
+   "kind": "fight",
+   "ranges": [
+    [
+     1.9,
+     10.7
+    ]
+   ],
+   "note": "sidewalk: man attacked and knocked down"
+  },
+  "scvd_public_v3__v039_converted": {
+   "scene": "street",
+   "kind": "fight",
+   "ranges": [
+    [
+     7.0,
+     10.97
+    ]
+   ],
+   "note": "night sidewalk crowd: fight and man knocked down (date overlay small)"
+  },
+  "scvd_public_v3__v040_converted": {
+   "scene": "street",
+   "kind": "fight",
+   "ranges": [
+    [
+     0.0,
+     5.0
+    ]
+   ],
+   "note": "street: man thrown down, group fighting"
+  },
+  "scvd_public_v3__v041_converted": {
+   "scene": "street",
+   "kind": "fight",
+   "ranges": [
+    [
+     6.9,
+     10.8
+    ]
+   ],
+   "note": "night street: man punched and knocked down"
+  },
+  "scvd_public_v3__v042_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor reception"
+  },
+  "scvd_public_v3__v044_converted": {
+   "scene": "street",
+   "kind": "skip",
+   "ranges": [],
+   "note": "night IR street, figures small; fight unclear"
+  },
+  "scvd_public_v3__v046_converted": {
+   "scene": "street",
+   "kind": "skip",
+   "ranges": [],
+   "note": "night street with taxis, crowd; fight not clear"
+  },
+  "scvd_public_v3__v047_converted": {
+   "scene": "street",
+   "kind": "fight",
+   "ranges": [
+    [
+     3.9,
+     8.9
+    ]
+   ],
+   "note": "night street with taxis: brawl, person on ground"
+  },
+  "scvd_public_v3__v049_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor club"
+  },
+  "scvd_public_v3__v052_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor corridor"
+  },
+  "scvd_public_v3__v053_converted": {
+   "scene": "unclear",
+   "kind": "skip",
+   "ranges": [],
+   "note": "dark close-up, location unclear"
+  },
+  "scvd_public_v3__v054_converted": {
+   "scene": "street",
+   "kind": "fight",
+   "ranges": [
+    [
+     2.0,
+     10.93
+    ]
+   ],
+   "note": "night shopfront sidewalk: scuffle and punches"
+  },
+  "scvd_public_v3__v055_converted": {
+   "scene": "street",
+   "kind": "fight",
+   "ranges": [
+    [
+     2.9,
+     10.83
+    ]
+   ],
+   "note": "night street outside venue: fistfight"
+  },
+  "scvd_public_v3__v056_converted": {
+   "scene": "street",
+   "kind": "fight",
+   "ranges": [
+    [
+     0.0,
+     10.73
+    ]
+   ],
+   "note": "night sidewalk by building: two men grappling and punching"
+  },
+  "scvd_public_v3__v058_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor jail"
+  },
+  "scvd_public_v3__v061_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor jail"
+  },
+  "scvd_public_v3__v062_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor jail corridor"
+  },
+  "scvd_public_v3__v063_converted": {
+   "scene": "street",
+   "kind": "fight",
+   "ranges": [
+    [
+     1.4,
+     6.0
+    ]
+   ],
+   "note": "overhead pedestrian street: group scuffle"
+  },
+  "scvd_public_v3__v065_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "ATM lobby"
+  },
+  "scvd_public_v3__v066_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor"
+  },
+  "scvd_public_v3__v068_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor hall"
+  },
+  "scvd_public_v3__v070_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop"
+  },
+  "scvd_public_v3__v072_converted": {
+   "scene": "street",
+   "kind": "fight",
+   "ranges": [
+    [
+     2.4,
+     8.43
+    ]
+   ],
+   "note": "shopfront street: group attack and fighting"
+  },
+  "scvd_public_v3__v073_converted": {
+   "scene": "street",
+   "kind": "skip",
+   "ranges": [],
+   "note": "very close crowd by car, unclear framing"
+  },
+  "scvd_public_v3__v074_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop"
+  },
+  "scvd_public_v3__v076_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop"
+  },
+  "scvd_public_v3__v081_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor"
+  },
+  "scvd_public_v3__v082_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop"
+  },
+  "scvd_public_v3__v083_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor"
+  },
+  "scvd_public_v3__v084_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor club"
+  },
+  "scvd_public_v3__v085_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor hall"
+  },
+  "scvd_public_v3__v086_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor jail, news overlay"
+  },
+  "scvd_public_v3__v087_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor club"
+  },
+  "scvd_public_v3__v088_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor restaurant"
+  },
+  "scvd_public_v3__v089_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor"
+  },
+  "scvd_public_v3__v090_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor"
+  },
+  "scvd_public_v3__v091_converted": {
+   "scene": "street",
+   "kind": "fight",
+   "ranges": [
+    [
+     1.0,
+     10.77
+    ]
+   ],
+   "note": "car park at night: group fight between cars"
+  },
+  "scvd_public_v3__v092_converted": {
+   "scene": "street",
+   "kind": "skip",
+   "ranges": [],
+   "note": "night street with plants, figures small; unclear"
+  },
+  "scvd_public_v3__v094_converted": {
+   "scene": "unclear",
+   "kind": "skip",
+   "ranges": [],
+   "note": "arcade entrance, unclear"
+  },
+  "scvd_public_v3__v095_converted": {
+   "scene": "street",
+   "kind": "fight",
+   "ranges": [
+    [
+     2.8,
+     10.17
+    ]
+   ],
+   "note": "night pedestrian street/terrace: brawl, men knocked down"
+  },
+  "scvd_public_v3__v096_converted": {
+   "scene": "unclear",
+   "kind": "skip",
+   "ranges": [],
+   "note": "doorway, unclear"
+  },
+  "scvd_public_v3__v098_converted": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor stairwell"
+  },
+  "scvd_public_v3__v099_converted": {
+   "scene": "unclear",
+   "kind": "skip",
+   "ranges": [],
+   "note": "location unclear (close fight)"
+  },
+  "ucf_crime_extra3__Robbery001_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery002_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery006_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery007_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery008_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery009_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery010_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery011_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery012_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery013_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery014_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery016_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery017_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery018_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery019_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery020_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery021_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery023_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery025_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery026_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery027_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery028_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery030_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery031_x264": {
+   "scene": "street",
+   "kind": "skip",
+   "ranges": [],
+   "note": "outdoor path: bag snatch by motorcyclist (robbery, not a fight); ambiguous"
+  },
+  "ucf_crime_extra3__Robbery033_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery034_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery035_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery036_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery037_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery039_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery040_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery041_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery042_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery043_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery044_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery045_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery046_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery047_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery048_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery049_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery051_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery052_x264": {
+   "scene": "unclear",
+   "kind": "skip",
+   "ranges": [],
+   "note": "edited: outdoor car park then indoor shop"
+  },
+  "ucf_crime_extra3__Robbery053_x264": {
+   "scene": "street",
+   "kind": "skip",
+   "ranges": [],
+   "note": "night IR street: robbery/chase, ambiguous (not a clear fight)"
+  },
+  "ucf_crime_extra3__Robbery054_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery056_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery057_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery058_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery060_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery064_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery067_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery068_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery069_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery071_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery073_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery074_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery077_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery080_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery086_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery089_x264": {
+   "scene": "street",
+   "kind": "skip",
+   "ranges": [],
+   "note": "street-side bag snatch, woman pulled down; robbery, short and ambiguous as fight"
+  },
+  "ucf_crime_extra3__Robbery090_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery091_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery093_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery094_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery096_x264": {
+   "scene": "street",
+   "kind": "calm",
+   "ranges": [
+    [
+     0.0,
+     60.0
+    ]
+   ],
+   "note": "gated driveway by street, calm before car arrives"
+  },
+  "ucf_crime_extra3__Robbery097_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery098_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery100_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery103_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery104_x264": {
+   "scene": "unclear",
+   "kind": "skip",
+   "ranges": [],
+   "note": "night, too dark"
+  },
+  "ucf_crime_extra3__Robbery105_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery110_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery111_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery112_x264": {
+   "scene": "street",
+   "kind": "calm",
+   "ranges": [
+    [
+     0.0,
+     25.0
+    ]
+   ],
+   "note": "yard/car park by houses, calm (people walking)"
+  },
+  "ucf_crime_extra3__Robbery113_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery116_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop/office robbery"
+  },
+  "ucf_crime_extra3__Robbery118_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery125_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery126_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery127_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery128_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery130_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery131_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery132_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery133_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery134_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery135_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery136_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery142_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery144_x264": {
+   "scene": "street",
+   "kind": "skip",
+   "ranges": [],
+   "note": "street with women sitting, motorbike snatch at end; ambiguous"
+  },
+  "ucf_crime_extra3__Robbery145_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery146_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery149_x264": {
+   "scene": "indoor",
+   "kind": "skip",
+   "ranges": [],
+   "note": "indoor shop robbery"
+  },
+  "ucf_crime_extra3__Robbery150_x264": {
+   "scene": "unclear",
+   "kind": "skip",
+   "ranges": [],
+   "note": "night IR street, news logo; unclear"
+  }
+ }
+}

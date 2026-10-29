@@ -1,0 +1,145 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{font:14px system-ui,sans-serif;color:#16243a;margin:0;background:transparent}
+button{border:1px solid #bac6d9;border-radius:8px;padding:7px 12px;background:#fff;color:#16243a;cursor:pointer}
+button[aria-pressed=true]{background:#16243a;color:#fff;border-color:#16243a}
+button:focus-visible,input:focus-visible{outline:3px solid #14b8a6}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 8px}
+#silence{background:#b3121f;color:#fff;border-color:#b3121f}
+#banner{display:none;background:#c1121f;color:#fff;border-radius:10px;padding:14px 18px;margin:0 0 8px;font-weight:800;font-size:24px;line-height:1.25}
+#banner.show{display:block} #banner.sim,#banner.exp{background:#b35c00}
+#simLabel{display:none;border:2px dashed #b35c00;color:#7a3e00;background:#fff4e6;border-radius:8px;padding:8px 12px;margin:0 0 8px;font-weight:700} #banner small{display:block;font-size:13px;font-weight:400;color:#ffe3e5;margin-top:3px}
+video{width:100%;max-height:430px;background:#000;border-radius:8px;display:block}
+#chartBox{margin-top:8px} canvas{width:100%;height:230px;display:block;background:#fff;border:1px solid #dbe2ec;border-radius:8px}
+#legend{display:flex;flex-wrap:wrap;gap:4px 14px;margin:6px 2px 0;font-size:12.5px;color:#36465f}
+#legend i{display:inline-block;width:14px;height:3px;vertical-align:middle;margin-right:5px}
+small.note{display:block;color:#60718b;margin-top:4px}
+</style><script src="logic.js"></script></head><body>
+<div class="bar">
+  <span role="group" aria-label="Alarm sound"><button id="soundOn" aria-pressed="false">🔊 Sound on</button> <button id="soundOff" aria-pressed="true">🔇 Sound off</button></span>
+  <button id="test">Test sound</button>
+  <button id="simulate" hidden>Trigger simulated alarm</button>
+  <button id="silence" hidden>Silence alarm</button>
+  <label><input type="checkbox" id="showChart" checked> Show chart</label>
+  <span id="status" role="status" aria-live="polite">Sound off. Click Sound on before pressing play (browsers block audio until a click).</span>
+</div>
+<div id="simLabel">🧪 SIMULATED ALARM TEST — not a detection. No detector is running; this only demonstrates the banner, siren and Silence alarm.</div>
+<div id="banner" role="alert"></div>
+<video id="video" controls preload="metadata" playsinline></video>
+<div id="chartBox"><canvas id="chart" aria-label="Scores over the last 30 seconds of the video, with markers where alarms were detected"></canvas><div id="legend"></div>
+<small class="note" id="note"></small></div>
+<script>
+const L=window.DemoLogic,$=id=>document.getElementById(id);
+const video=$('video'),canvas=$('chart'),banner=$('banner');
+let args=null,audio=null,soundOn=false,fired=new Set(),prev=0,siren=null,frameHeight=0,latched=false,shown='',simActive=false;
+function send(type,data={}){window.parent.postMessage({isStreamlitMessage:true,type,...data},'*')}
+function fit(){const h=document.body.scrollHeight+4;if(Math.abs(h-frameHeight)>2){frameHeight=h;send('streamlit:setFrameHeight',{height:h})}}
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+async function unlock(){
+  if(!audio)audio=new (window.AudioContext||window.webkitAudioContext)();
+  await audio.resume();if(audio.state!=='running')throw Error('blocked');
+}
+function stopSiren(){if(!siren)return;for(const n of siren){try{n.stop&&n.stop()}catch(e){}n.disconnect()}siren=null}
+function playSiren(seconds){
+  // Two-tone siren (700/960 Hz). seconds=null latches it until Silence alarm or Sound off; never stacks.
+  if(!audio||audio.state!=='running')return false;
+  if(siren)return true;
+  const now=audio.currentTime,gain=audio.createGain(),osc=audio.createOscillator(),lfo=audio.createOscillator(),depth=audio.createGain();
+  osc.type='square';osc.frequency.setValueAtTime(830,now);gain.gain.setValueAtTime(.12,now);
+  lfo.type='square';lfo.frequency.setValueAtTime(1.25,now);depth.gain.setValueAtTime(130,now);
+  lfo.connect(depth);depth.connect(osc.frequency);osc.connect(gain);gain.connect(audio.destination);
+  osc.start(now);lfo.start(now);siren=[osc,lfo,depth,gain];
+  if(seconds){const mine=siren;setTimeout(()=>{if(siren===mine)stopSiren()},seconds*1000)}
+  return true;
+}
+function setLatched(on){latched=on;$('silence').hidden=!on;fit()}
+function setSound(on){
+  soundOn=on;$('soundOn').setAttribute('aria-pressed',String(on));$('soundOff').setAttribute('aria-pressed',String(!on));
+  if(!on){stopSiren();$('status').textContent='Sound off. The red banner still shows when an alarm is detected.'}
+}
+$('soundOn').onclick=async()=>{try{await unlock();setSound(true);if(latched)playSiren(null);$('status').textContent=latched?'Alarm sounding — click Silence alarm to stop.':'Sound on. The siren plays when an alarm is detected during playback.'}
+  catch(e){setSound(false);$('status').textContent='Browser blocked audio; allow sound for this page and click Sound on again.'}};
+$('soundOff').onclick=()=>setSound(false);
+$('test').onclick=async()=>{try{await unlock();playSiren(1.6);$('status').textContent='Test sound only, not an alert. '+(soundOn?'Sound is on.':'Automatic sound is still off.')}
+  catch(e){$('status').textContent='Browser blocked audio; check this page’s sound permission.'}};
+$('silence').onclick=()=>{setLatched(false);stopSiren();simActive=false;showBanner(video.currentTime||0);$('status').textContent='Alarm silenced.'};
+$('simulate').onclick=()=>{simActive=true;fire();showBanner(video.currentTime||0)};  // manual workflow test only
+$('showChart').onchange=()=>{$('chartBox').hidden=!$('showChart').checked;draw();fit()};
+function fire(){
+  // The siren latches like the live alarm, until Silence alarm. Recorded demo result, not live inference.
+  setLatched(true);
+  if(soundOn&&!playSiren(null))$('status').textContent='Alarm detected, but browser audio is paused. Click Sound on to resume.';
+  else if(soundOn)$('status').textContent='Alarm sounding — click Silence alarm to stop.';
+}
+function showBanner(cur){
+  // Big banner beside the video while an alarm is active; it clears HOLD seconds after the last detection.
+  if(args.simulated){  // never worded as a detection
+    const text=simActive?'sim':'';if(text===shown)return;shown=text;
+    banner.innerHTML=simActive?'🧪 SIMULATED ALARM TEST — not a detection<small>Workflow test only: no detector ran · click Silence alarm to stop</small>':'';
+    banner.classList.add('sim');banner.classList.toggle('show',simActive);fit();return;
+  }
+  banner.classList.remove('sim');banner.classList.toggle('exp',!!args.bannerPrefix);
+  const kinds=L.active(args.alarms,cur,L.HOLD),text=kinds.join('|');
+  if(text===shown)return;shown=text;
+  // Experimental clips (Demo mode only) supply their own wording instead of "ANOMALY DETECTED".
+  // bannerNote '' = no small line (weapon-or-toy entries); a missing bannerNote keeps the default note.
+  const prefix=args.bannerPrefix||'🚨 ANOMALY DETECTED: ',note=args.bannerNote??'Recorded demo detection, not live inference · needs review';
+  banner.innerHTML=kinds.map(k=>esc(prefix)+esc(k)).join('<br>')+(kinds.length&&note?'<small>'+esc(note)+'</small>':'');
+  banner.classList.toggle('show',kinds.length>0);fit();
+}
+function tick(){
+  if(!args)return;
+  const cur=video.currentTime||0;
+  for(const a of args.alarms){
+    const id=a.id||String(a.t);
+    if(L.rearm(cur,a.t))fired.delete(id);
+    else if(!fired.has(id)&&L.crossed(prev,cur,a.t)){fired.add(id);if(a.siren!==false)fire()}  // siren:false = banner only
+  }
+  prev=cur;showBanner(cur);draw();
+}
+function loop(){tick();if(!video.paused&&!video.ended)requestAnimationFrame(loop)}
+video.addEventListener('play',()=>requestAnimationFrame(loop));
+for(const ev of ['seeked','timeupdate','pause','loadedmetadata'])video.addEventListener(ev,tick);
+function draw(){
+  // Only scores up to the playhead and red markers for alarms already detected; nothing ahead of playback.
+  if(!args||$('chartBox').hidden)return;
+  const dpr=window.devicePixelRatio||1,w=canvas.clientWidth||600,h=canvas.clientHeight||230;
+  if(canvas.width!==Math.round(w*dpr)){canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr)}
+  const g=canvas.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,w,h);
+  const cur=video.currentTime||0,[lo,hi]=L.range(cur,args.duration),pad={l:34,r:10,t:10,b:22};
+  const X=t=>pad.l+(t-lo)/Math.max(hi-lo,1e-6)*(w-pad.l-pad.r),Y=v=>pad.t+(1-Math.min(Math.max(v,0),1.05)/1.05)*(h-pad.t-pad.b);
+  g.font='11px system-ui';g.fillStyle='#60718b';g.strokeStyle='#e7ecf3';g.lineWidth=1;
+  for(const v of [0,.25,.5,.75,1]){g.beginPath();g.moveTo(pad.l,Y(v));g.lineTo(w-pad.r,Y(v));g.stroke();g.fillText(v.toFixed(2),2,Y(v)+4)}
+  const step=hi-lo>15?5:2;
+  for(let t=Math.ceil(lo/step)*step;t<=hi;t+=step)g.fillText(t.toFixed(0)+' s',X(t)-8,h-6);
+  for(const s of args.series){
+    const pts=L.visible(s.points,cur,lo);g.strokeStyle=s.color;g.lineWidth=2;g.beginPath();let pen=false;
+    for(const [t,v] of pts){if(v===null){pen=false;continue}const x=X(Math.max(t,lo)),y=Y(v);pen?g.lineTo(x,y):g.moveTo(x,y);pen=true}
+    g.stroke();g.lineWidth=1;
+  }
+  for(const f of args.flags){if(f<lo||f>cur)continue;g.fillStyle='#495057';
+    g.beginPath();const x=X(f),y=pad.t+8;g.moveTo(x,y-6);g.lineTo(x+6,y);g.lineTo(x,y+6);g.lineTo(x-6,y);g.fill();
+    g.fillText(args.flagLabel||'flag (no alarm)',x+8,y+4)}
+  for(const a of args.alarms){if(a.marker===false||a.t<lo||a.t>cur)continue;const x=X(a.t);
+    g.strokeStyle='#c92a2a';g.lineWidth=2.5;g.beginPath();g.moveTo(x,pad.t);g.lineTo(x,h-pad.b);g.stroke();g.lineWidth=1;
+    g.fillStyle='#c92a2a';g.beginPath();g.moveTo(x-6,pad.t);g.lineTo(x+6,pad.t);g.lineTo(x,pad.t+9);g.fill();
+    g.font='bold 11px system-ui';g.fillText('ALARM '+a.t.toFixed(1)+' s',Math.min(x+8,w-80),pad.t+20);g.font='11px system-ui'}
+  g.strokeStyle='#16243a';g.beginPath();g.moveTo(X(cur),pad.t);g.lineTo(X(cur),h-pad.b);g.stroke();
+}
+function legend(){
+  const items=args.series.map(s=>`<span><i style="background:${s.color}"></i>${esc(s.label)}</span>`);
+  if(args.alarms.some(a=>a.marker!==false))items.push('<span><i style="background:#c92a2a"></i>alarm detected on playback</span>');
+  if(args.flags.length)items.push('<span>◆ '+esc(args.flagLabel||'experimental flag')+(args.alarms.length?' — demo-only siren':' — never alarms')+'</span>');
+  $('legend').innerHTML=items.join('');
+  $('simLabel').style.display=args.simulated?'block':'none';$('simulate').hidden=!args.simulated;$('chartBox').hidden=!!args.simulated||!$('showChart').checked;
+  $('note').textContent=args.simulated?'':(args.series.length?'Recorded demo values, revealed as the video plays; last 30 s shown. Scores and indices are not accuracy or incident probability. ':'No saved score trace for this clip. ')+(args.coverage?args.coverage:'');
+}
+window.addEventListener('message',event=>{
+  if(event.source!==window.parent||event.data?.type!=='streamlit:render')return;
+  const next=event.data.args.payload;
+  // New clip = new playback session: clear emitted IDs so earlier alarms never leak into the next clip.
+  if(!args||next.url!==args.url||!!next.simulated!==!!args.simulated){video.src=next.url;fired=new Set();prev=0;shown='';simActive=false;banner.classList.remove('show');setLatched(false);stopSiren()}
+  args=next;legend();showBanner(video.currentTime||0);draw();fit();
+});
+new ResizeObserver(()=>{draw();fit()}).observe(document.body);
+send('streamlit:componentReady',{apiVersion:1});
+</script></body></html>

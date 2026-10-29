@@ -1,0 +1,44 @@
+{
+  "completed_utc": "2026-10-22T10:01:52.501316+00:00",
+  "protected_checked": 220,
+  "protected_changed": [],
+  "original_rules_and_tests_changed": [],
+  "rule_tests_passed": true,
+  "rule_tests_count": 16,
+  "crowd_candidates_checked": 14,
+  "fresh_crowd_replay": {
+    "clips": [
+      {
+        "case": "crowd_risk-incident",
+        "alarm_seconds": [
+          11.6,
+          36.0
+        ],
+        "matches": true,
+        "sha256": "ec45bf49e37287072891134a95b88db7862d64886271371c5f5e45f830eaed52"
+      },
+      {
+        "case": "crowd_risk-normal",
+        "alarm_seconds": [],
+        "matches": true,
+        "sha256": "ab0d2fc03bce5e112abe9a173de7a2d70b39875c0af3eca49d6160c6e317e495"
+      }
+    ],
+    "all_match": true,
+    "rule_source_sha256": "8f11b9e37150df3ca48c873200efff24c3e82f2a8616d9a275632a19471eb4db",
+    "threshold_changes": false,
+    "frozen_test_scoring": false
+  },
+  "current_manifest_sha256": "709a1a2ac5342ae4bf74f7cc1cb35d927b6869f13a4a6c6d8828759dd0645574",
+  "pack_cases_verified": 8,
+  "dedup_reference_records": 22789,
+  "dedup_frozen_media_checked": 684,
+  "weapon_downloads": 1,
+  "weapon_accepted": 0,
+  "weapon_withheld": 1,
+  "weapon_search": "work/demo_rules/clip_refresh/WEAPON_STREET_SEARCH.md",
+  "model_or_threshold_changes": false,
+  "training": false,
+  "frozen_test_scoring": false,
+  "dashboard_shared_edits": false
+}

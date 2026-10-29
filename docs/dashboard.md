@@ -1,0 +1,29 @@
+# Local review dashboard
+
+October 14 demo preparation: Project progress now shows current local file availability, fresh camera count, browser-reported alarm state and evidence-write errors, together with capability/validation limits and a manual demonstration checklist. The header no longer claims a fixed number of passed runtime checks. All 213 Python tests and isolated full-dashboard/refresh checks pass. See [the native Windows demo guide](demo-runbook.md).
+
+October 14 update: Evaluation computes only its selected subtab, using the installed Streamlit 1.64.0 tab-state API. Selecting Teammate falls and fights loads its research diagnostics with full fingerprint checks. This avoids reading every research archive during unrelated camera/form changes. Enabled fall branches show a fresh person-box border hint when full-body visibility may be limited. See [floor controls and validation](floor-control-check.md); the full Python suite now passes 205 tests.
+
+From the project terminal run:
+
+```powershell
+.\scripts\run_dashboard.ps1
+```
+
+Leave that terminal running and open http://localhost:8501 in a browser. Stop with Ctrl+C. The server binds to 127.0.0.1 and Streamlit usage statistics are disabled. This local demo has no authentication and must not be exposed as a production service.
+
+The dashboard opens on the Cameras tab. The laptop camera is configured but inactive until Start camera is clicked. Add another camera supports additional webcam indexes and RTSP/HTTP(S) streams, with a maximum of four configured sources. Each camera has separate model scores, processing FPS, detection status, a recent score chart and a count of saved candidates for its current session. Measured accuracy stays Not evaluated; model scores are not accuracy. See camera-monitoring.md for sampling and connection limitations. Live groups now save private GIF evidence and refresh the shared queue; see live-incidents.md.
+
+The Incident queue tab reads the SQLite database, displays candidate records, their source-relative times and model scores, and shows blank-canvas GIF evidence. It compares the bytes displayed to the saved local evidence hash. Missing files and mismatches have separate messages. Local hash comparison is not blockchain verification. Hashing a file does not prove classification correctness. Model results shows the separate saved smoke tests, and Project progress distinguishes completed features from planned ones.
+
+Camera location controls save a landmark and optional coordinates locally while a source is stopped. New live incidents keep a snapshot of that configuration. Reviewed accident candidates unlock a local ambulance simulation form; Emergency simulation displays the queued, accepted and completed test timeline. Old replay records require a manually entered simulation landmark if their recorded location is unknown. None of these actions contacts a responder. See simulated-response.md for the exact workflow.
+
+Evidence ledger initializes a real local Ethereum test contract and checks the local node connection on explicit clicks. In Incident queue, Record evidence on local blockchain registers the file fingerprint and saves its transaction receipt separately from the incident. Verify against current local blockchain recalculates the file's hash and checks the running chain. Saved receipts and deployment addresses are not presented as current verification. A stopped/reset node shows an unconfirmed result. See blockchain.md for the two-terminal setup and restart limitations.
+
+Evaluation reviews whole-video accident and fight labels independently, plays an existing offline test input only on request and displays saved clip-level confusion metrics. Known labels require a reviewer and whole-video confirmation. Unknown labels, failed clips and insufficient temporal scores are excluded explicitly; accuracy, precision and F1 require scored positive and negative clips. Changes to labels, source bytes or model files hide old metrics until rerun. Starter public accident clips are development examples, with unknown training overlap. The first baseline found one of five accident positives; representative accuracy remains pending. See evaluation.md.
+
+Enter a local reviewer name and click Acknowledge review. The name is self-reported, not a verified staff identity. One acknowledgement is persisted per event in a separate table. Duplicates are ignored and original acknowledgement data is preserved. Refreshing, reimporting the same incidents, and restarting the application preserve it.
+
+The displayed delay is acknowledgement receipt minus database creation time. Replay records label this as time since import; live candidates label it as time since saving. It is not physical response time. Database creation time is stored separately from the source-video timeline or camera processing observations. Acknowledging does not confirm an accident or request an ambulance.
+
+Verified October 3, 2026: 42 Python tests and six Ethereum tests passed. Streamlit tests cover real form submissions, inactive camera configuration, empty-name rejection, live/replay labels, acknowledgement persistence, saved locations and simulation creation/acceptance/completion after restart. Ledger UI tests mock the RPC boundary and cover explicit initialization, recording and unavailable-node handling without retaining a stale verified message; Ethereum tests and the CLI demo use real transactions. Two paced offline video sources previously ran concurrently through both actual models and stopped cleanly. A further dual-model run saved one candidate from 28 offline samples into an isolated database with a matching evidence hash. The user reported laptop camera capture opening successfully; physical-camera candidate saving and multiple real streams still need checking. Dashboard testing uses temporary databases. Streamlit 1.64.0 was installed without replacing the model packages.

@@ -1,0 +1,23 @@
+{
+  "reviewer": "Codex assistant",
+  "reviewed_at_utc": "2026-10-14T10:48:16.234784+00:00",
+  "method": "Eight predetermined approximately evenly spaced original RGB frames inspected per sequence; not a full continuous-video review.",
+  "label_basis": "Formal references are publisher ADL categories; published depth lying references provide context. No labels changed to fit model outputs.",
+  "timing_scope": "No independently verified RGB event boundaries, intent, injury or medical cause added.",
+  "clips": [
+    {
+      "id": "urfd-adl-31",
+      "source_sha256": "a994f371e9ec2d36d9f05fc62d30043c76f2aa3130eb3225aea72ea9358cd647",
+      "contact_sheet": "work/adl-31-floor-research-review.jpg",
+      "contact_sheet_sha256": "5bb6d30273da949e0d1b30ca3185c18b491266550fff439742dacf9f06e9a2f8",
+      "observation": "Selected frames show standing, lowering to the floor, supported or lying floor-level movement, and later rising. The publisher ADL label is retained. No usable pose was recorded during sampled lying references."
+    },
+    {
+      "id": "urfd-adl-32",
+      "source_sha256": "f213868e51998bc3b494183865f91f5d7354b6ed3c65a1926fca649f1a201e4b",
+      "contact_sheet": "work/adl-32-floor-research-review.jpg",
+      "contact_sheet_sha256": "12bbc3ed5908b7cbc801e9f57511d670a74169b4fb392249b1eecd9b83f14a7b",
+      "observation": "Selected frames show standing, lowering to the floor, supported or lying floor-level movement, and later rising. The publisher ADL label is retained. Sampled lying-reference pose coverage is partial."
+    }
+  ]
+}

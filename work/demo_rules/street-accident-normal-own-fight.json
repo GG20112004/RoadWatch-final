@@ -1,0 +1,302 @@
+{
+  "id": "street-accident-normal",
+  "path": "data/road_demo/clips/accident/normal.mp4",
+  "sha256": "7ad23d654c03e3bf27a019f9e7c4f3c3012c073a2b619299bdb6a7e428e9bb28",
+  "source_group": "roboflow-supervision:vehicles.mp4",
+  "purpose": "predeclared extra development control, not tuned on",
+  "model": "gowri-fight-r2plus1d18:a0ab7579a54a9ec789d16c9513fdbf860495ca822c1a42903946b5fe9b20a240",
+  "threshold": 0.5,
+  "alarm_seconds": [],
+  "maximum_score": 8.17403124528937e-05,
+  "samples": [
+    {
+      "seconds": 2.0,
+      "score": 3.389929588593077e-06,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 2.5,
+      "score": 1.0253143045702018e-05,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 3.0,
+      "score": 3.2670886866981164e-06,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 3.5,
+      "score": 2.785741571642575e-06,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 4.0,
+      "score": 5.43145733900019e-06,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 4.5,
+      "score": 7.174161510192789e-06,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 5.0,
+      "score": 6.00046632825979e-06,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 5.5,
+      "score": 1.0096880032506306e-05,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 6.0,
+      "score": 1.6456644516438246e-05,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 6.5,
+      "score": 1.0956685400742572e-05,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 7.0,
+      "score": 1.7949507309822366e-05,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 7.5,
+      "score": 1.2250252439116593e-05,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 8.0,
+      "score": 9.31544946070062e-06,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 8.5,
+      "score": 1.1935193469980732e-05,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 9.0,
+      "score": 1.573934787302278e-05,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 9.5,
+      "score": 1.1171132427989505e-05,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 10.0,
+      "score": 1.695147147984244e-05,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 10.5,
+      "score": 1.2579119356814772e-05,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 11.0,
+      "score": 1.5899366189842112e-05,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 11.5,
+      "score": 2.2696343876305036e-05,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 12.0,
+      "score": 6.488526560133323e-05,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 12.5,
+      "score": 7.38457529223524e-05,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 13.0,
+      "score": 7.830941467545927e-05,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 13.5,
+      "score": 8.17403124528937e-05,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 14.0,
+      "score": 5.045243233325891e-05,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 14.5,
+      "score": 5.9096066252095625e-05,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 15.0,
+      "score": 4.253812221577391e-05,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 15.5,
+      "score": 4.4780168536817655e-05,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 16.0,
+      "score": 1.8280776203027926e-05,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 16.5,
+      "score": 1.2747173059324268e-05,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 17.0,
+      "score": 1.0254531844111625e-05,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 17.5,
+      "score": 6.039361778675811e-06,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 18.0,
+      "score": 3.1610557016392704e-06,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 18.5,
+      "score": 1.4157134273773408e-06,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 19.0,
+      "score": 2.271307948831236e-06,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    },
+    {
+      "seconds": 19.5,
+      "score": 2.743240884228726e-06,
+      "threshold": 0.5,
+      "alarm": false,
+      "kind": "fight",
+      "status": "trained video model, demo replay; not remeasured"
+    }
+  ],
+  "processing_seconds": 2.4839999999967404
+}

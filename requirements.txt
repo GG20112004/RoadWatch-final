@@ -1,0 +1,22 @@
+# Versions from the working development environment (Python 3.11.15, Windows, NVIDIA GPU).
+# Install the CUDA build of torch/torchvision that matches your GPU driver first (https://pytorch.org/get-started/locally/);
+# CPU-only works but live inference and the video models are much slower.
+torch==2.13.0
+torchvision==0.28.0
+streamlit==1.64.0
+altair==6.3.0
+pandas==3.0.6
+numpy==2.4.6
+opencv-python==5.0.0.93
+ultralytics==8.4.170
+onnxruntime==1.30.0
+Pillow==12.3.0
+requests==2.34.2
+pyotp
+qrcode[pil]
+psutil==7.2.2
+PyYAML==6.0.3
+matplotlib==3.11.2
+lap==0.5.13
+# Optional: offline DETR accident comparison only
+# transformers

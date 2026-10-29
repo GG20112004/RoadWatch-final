@@ -1,0 +1,19 @@
+{
+  "count": 1,
+  "files": [
+    {
+      "source_page": "https://commons.wikimedia.org/wiki/File:CCTV_footage_of_residents_at_a_local_eatery_in_Karachi%27s_Gulshan-e-Iqbal_being_robbed_in_plain_sight.webm",
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/CCTV_footage_of_residents_at_a_local_eatery_in_Karachi%27s_Gulshan-e-Iqbal_being_robbed_in_plain_sight.webm",
+      "downloaded_utc": "2026-10-22T09:53:41.997070+00:00",
+      "path": "work/demo_rules/clip_refresh/weapon_candidates/karachi_street_cctv.webm",
+      "bytes": 12336174,
+      "sha256": "3021be5d2d496827aedf641edf13d4be214d6d7d60ae8b99c946329bba25af9b",
+      "source_license_sha256": "dd5f52d38f6f66b4d2b6e2ba917605374cca93a0e1676e82a6d372580a7acfc6",
+      "license": "Wikimedia Commons declares public domain (automated CCTV/no original authorship); source Reddit repost, uploader CCTV. Not a CC grant by the camera owner. Jurisdiction/underlying provenance not independently certified.",
+      "disposition": "WITHHELD: outdoor restaurant seating view does not clearly establish a street/road; handgun identity/visibility not adequately verified. Commons PD assertion retained, underlying camera-owner provenance not independently certified. Not a DEMO_VIDEOS source.",
+      "dedup_report": "work/demo_rules/clip_refresh/dedup-report.json",
+      "frozen_test_match": false
+    }
+  ],
+  "accepted_count": 0
+}

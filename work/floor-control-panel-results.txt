@@ -1,0 +1,4 @@
+2026-10-14 13:58:36.198 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-10-14 13:58:48.574 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+Floor panel passed both rates/two previews, zero warnings with explicit missing coverage, and clipping-dependent diagnosis.
+Changed numeric cache hides stale floor results; no files modified.

@@ -1,0 +1,46 @@
+[
+  {
+    "folder": "accident-detection",
+    "repository": "https://github.com/Udith-creates/Intellignet-Traffic-Incident-Detection",
+    "commit": "aa767361a97ad29ee15457e4689588ae57699978",
+    "archive_url": "https://codeload.github.com/Udith-creates/Intellignet-Traffic-Incident-Detection/zip/aa767361a97ad29ee15457e4689588ae57699978",
+    "archive_sha256": "c32f8f23cbb6d5293b8b729270c633b62542e2ac6c16a9ca8a1af8a1c6ea1cd4",
+    "archive_bytes": 200832941,
+    "extracted_files": 64,
+    "git_lfs_pointers": [],
+    "github_detected_license": null,
+    "note": "Source snapshot without Git history. External model downloads and submodules are not included."
+  },
+  {
+    "folder": "fight-detection",
+    "repository": "https://github.com/NgMQuang/Lightweight-YOLO-based-real-time-violence-detection-on-CPU",
+    "commit": "430228c3507d3d5f3c63bfeaa3e10861e9663f37",
+    "archive_url": "https://codeload.github.com/NgMQuang/Lightweight-YOLO-based-real-time-violence-detection-on-CPU/zip/430228c3507d3d5f3c63bfeaa3e10861e9663f37",
+    "archive_sha256": "2982e0b84028c6627d6e0f2554011b7aea6c4f863aa2b5e95a669147b9f2edca",
+    "archive_bytes": 23724204,
+    "extracted_files": 33,
+    "git_lfs_pointers": [],
+    "github_detected_license": "MIT",
+    "note": "Source snapshot without Git history. External model downloads and submodules are not included."
+  },
+  {
+    "folder": "road-sms-alerts",
+    "repository": "https://github.com/rhalbhavi/Road-Incident-Detection-and-SMS-Alert-System",
+    "commit": "21eb95b982276ee8a278692937ad7c490a2d4c92",
+    "archive_url": "https://codeload.github.com/rhalbhavi/Road-Incident-Detection-and-SMS-Alert-System/zip/21eb95b982276ee8a278692937ad7c490a2d4c92",
+    "archive_sha256": "f4e676b12fd926b2c54fe1ca123fa066f0b72ae3dfaf5345f460c458e9ab4c9c",
+    "archive_bytes": 21425951,
+    "extracted_files": 17,
+    "git_lfs_pointers": [],
+    "github_detected_license": "MIT",
+    "note": "Source snapshot without Git history. External model downloads and submodules are not included."
+  },
+  {
+    "folder": "teammate-hads",
+    "repository": "https://github.com/Shreyas1105/Intelligent-HADS",
+    "commit": "bde1efafd70576d862cc5a7f80b549d35ea6d72b",
+    "archive_sha256": "9ac942efd223303b6ff70d9bff4e1f1b862f4cf646b18c655c9537f467d520ea",
+    "archive_bytes": 1657063,
+    "note": "Private source snapshot downloaded via user-authenticated GitHub; cached Python bytecode excluded. No upstream application executed."
+  }
+]

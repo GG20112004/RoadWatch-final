@@ -1,0 +1,28 @@
+test_demo_alarm_labels_are_explicit_without_changing_deduplication_ids (test_live_zone_check.LiveZoneCheckTests.test_demo_alarm_labels_are_explicit_without_changing_deduplication_ids) ... 2026-10-15 13:24:47.490 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_demo_requires_explicit_opt_in_and_does_not_load_models_on_enable (test_live_zone_check.LiveZoneCheckTests.test_demo_requires_explicit_opt_in_and_does_not_load_models_on_enable) ... 2026-10-15 13:24:47.494 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+Timeout (0:00:15)!
+Thread 0x00009028 (most recent call first):
+  File "C:\Users\Shree Gowri\Documents\Codex\2026-09-29\files-pasted-by-the-user-i\outputs\hospital-surveillance\.uv-python\cpython-3.11-windows-x86_64-none\Lib\socket.py", line 294 in accept
+  File "C:\Users\Shree Gowri\Documents\Codex\2026-09-29\files-pasted-by-the-user-i\outputs\hospital-surveillance\.uv-python\cpython-3.11-windows-x86_64-none\Lib\socket.py", line 625 in _fallback_socketpair
+  File "C:\Users\Shree Gowri\Documents\Codex\2026-09-29\files-pasted-by-the-user-i\outputs\hospital-surveillance\.uv-python\cpython-3.11-windows-x86_64-none\Lib\asyncio\proactor_events.py", line 784 in _make_self_pipe
+  File "C:\Users\Shree Gowri\Documents\Codex\2026-09-29\files-pasted-by-the-user-i\outputs\hospital-surveillance\.uv-python\cpython-3.11-windows-x86_64-none\Lib\asyncio\proactor_events.py", line 639 in __init__
+  File "C:\Users\Shree Gowri\Documents\Codex\2026-09-29\files-pasted-by-the-user-i\outputs\hospital-surveillance\.uv-python\cpython-3.11-windows-x86_64-none\Lib\asyncio\windows_events.py", line 315 in __init__
+  File "C:\Users\Shree Gowri\Documents\Codex\2026-09-29\files-pasted-by-the-user-i\outputs\hospital-surveillance\.uv-python\cpython-3.11-windows-x86_64-none\Lib\asyncio\events.py", line 699 in new_event_loop
+  File "C:\Users\Shree Gowri\Documents\Codex\2026-09-29\files-pasted-by-the-user-i\outputs\hospital-surveillance\.uv-python\cpython-3.11-windows-x86_64-none\Lib\asyncio\events.py", line 810 in new_event_loop
+  File "C:\Users\Shree Gowri\Documents\Codex\2026-09-29\files-pasted-by-the-user-i\outputs\hospital-surveillance\.venv\Lib\site-packages\streamlit\testing\v1\local_script_runner.py", line 62 in __init__
+  File "C:\Users\Shree Gowri\Documents\Codex\2026-09-29\files-pasted-by-the-user-i\outputs\hospital-surveillance\.venv\Lib\site-packages\streamlit\testing\v1\app_test.py", line 488 in _run
+  File "C:\Users\Shree Gowri\Documents\Codex\2026-09-29\files-pasted-by-the-user-i\outputs\hospital-surveillance\.venv\Lib\site-packages\streamlit\testing\v1\element_tree.py", line 2693 in run
+  File "C:\Users\Shree Gowri\Documents\Codex\2026-09-29\files-pasted-by-the-user-i\outputs\hospital-surveillance\.venv\Lib\site-packages\streamlit\testing\v1\app_test.py", line 568 in run
+  File "C:\Users\Shree Gowri\Documents\Codex\2026-10-01\hospital-surveillance-prototype-solo-project-target\outputs\road-surveillance\tests\test_live_zone_check.py", line 75 in test_demo_requires_explicit_opt_in_and_does_not_load_models_on_enable
+  File "C:\Users\Shree Gowri\Documents\Codex\2026-09-29\files-pasted-by-the-user-i\outputs\hospital-surveillance\.uv-python\cpython-3.11-windows-x86_64-none\Lib\unittest\case.py", line 579 in _callTestMethod
+  File "C:\Users\Shree Gowri\Documents\Codex\2026-09-29\files-pasted-by-the-user-i\outputs\hospital-surveillance\.uv-python\cpython-3.11-windows-x86_64-none\Lib\unittest\case.py", line 623 in run
+  File "C:\Users\Shree Gowri\Documents\Codex\2026-09-29\files-pasted-by-the-user-i\outputs\hospital-surveillance\.uv-python\cpython-3.11-windows-x86_64-none\Lib\unittest\case.py", line 678 in __call__
+  File "C:\Users\Shree Gowri\Documents\Codex\2026-09-29\files-pasted-by-the-user-i\outputs\hospital-surveillance\.uv-python\cpython-3.11-windows-x86_64-none\Lib\unittest\suite.py", line 122 in run
+  File "C:\Users\Shree Gowri\Documents\Codex\2026-09-29\files-pasted-by-the-user-i\outputs\hospital-surveillance\.uv-python\cpython-3.11-windows-x86_64-none\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Users\Shree Gowri\Documents\Codex\2026-09-29\files-pasted-by-the-user-i\outputs\hospital-surveillance\.uv-python\cpython-3.11-windows-x86_64-none\Lib\unittest\suite.py", line 122 in run
+  File "C:\Users\Shree Gowri\Documents\Codex\2026-09-29\files-pasted-by-the-user-i\outputs\hospital-surveillance\.uv-python\cpython-3.11-windows-x86_64-none\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Users\Shree Gowri\Documents\Codex\2026-09-29\files-pasted-by-the-user-i\outputs\hospital-surveillance\.uv-python\cpython-3.11-windows-x86_64-none\Lib\unittest\suite.py", line 122 in run
+  File "C:\Users\Shree Gowri\Documents\Codex\2026-09-29\files-pasted-by-the-user-i\outputs\hospital-surveillance\.uv-python\cpython-3.11-windows-x86_64-none\Lib\unittest\suite.py", line 84 in __call__
+  File "C:\Users\Shree Gowri\Documents\Codex\2026-09-29\files-pasted-by-the-user-i\outputs\hospital-surveillance\.uv-python\cpython-3.11-windows-x86_64-none\Lib\unittest\runner.py", line 217 in run
+  File "<string>", line 1 in <module>

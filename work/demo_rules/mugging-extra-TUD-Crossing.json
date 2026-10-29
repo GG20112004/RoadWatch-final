@@ -1,0 +1,852 @@
+{
+  "id": "extra-TUD-Crossing",
+  "kind": "mugging",
+  "path": "data/external/mot15_tud_pedestrians/raw/TUD-Crossing-raw.mp4",
+  "sha256": "dc66a3f140c3759499db246f76b64116ef823b0faf82735ffbf5ce13f4267196",
+  "status": "rule-based, demo-tuned, not measured",
+  "purpose": "predeclared extra development check; not tuned on",
+  "model_settings": {
+    "path": "data/external/mot15_tud_pedestrians/raw/TUD-Crossing-raw.mp4",
+    "sha256": "dc66a3f140c3759499db246f76b64116ef823b0faf82735ffbf5ce13f4267196",
+    "models": {
+      "objects": "31e20dde3def09e2cf938c7be6fe23d9150bbbe503982af13345706515f2ef95",
+      "pose": "c6fa93dd1ee4a2c18c900a45c1d864a1c6f7aba75d84f91648a30b7fb641d212"
+    },
+    "pose": false,
+    "imgsz": 640,
+    "sample_fps": 5.0,
+    "max_seconds": 12,
+    "adapter_version": 1
+  },
+  "alarm_seconds": [],
+  "samples": [
+    {
+      "seconds": 0.0,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 0.2,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 0.4,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 0.6,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 0.8,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 1.0,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 1.2,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 1.4,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 1.6,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 1.8,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 2.0,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 2.2,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 2.4,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 2.6,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 2.8,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 3.0,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 3.2,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 3.4,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 3.6,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 3.8,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 4.0,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 4.2,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 4.4,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 4.6,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 4.8,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 5.0,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 5.2,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 5.4,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 5.6,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 5.8,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 6.0,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 6.2,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none"
+      ]
+    },
+    {
+      "seconds": 6.4,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 6.6,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 6.8,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    {
+      "seconds": 7.0,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none"
+      ]
+    },
+    {
+      "seconds": 7.2,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none"
+      ]
+    },
+    {
+      "seconds": 7.4,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none"
+      ]
+    },
+    {
+      "seconds": 7.6,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none"
+      ]
+    },
+    {
+      "seconds": 7.8,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none"
+      ]
+    },
+    {
+      "seconds": 8.0,
+      "kind": "mugging",
+      "index": 0,
+      "alarm": false,
+      "reason": "WEAK: tracked pair approach, sustained close moving encounter, rapid separation. Does not establish theft/struggle/intent; ordinary interactions can trigger.",
+      "status": "rule-based, demo-tuned, not measured",
+      "pairs": [],
+      "stages": [
+        "none"
+      ]
+    }
+  ]
+}

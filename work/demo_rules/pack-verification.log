@@ -1,0 +1,14 @@
+{"id": "fight-incident", "sha256": "76dcf5fe0df936cc4d5fd971cdaef04a89299872d02d8e4ada6dec66b8bc0fda", "alarm_seconds": [12.5], "expected_alarm_seconds": [12.5], "matches": true}
+{"id": "fight-normal", "sha256": "e0f3398e7d8ad8067d6071c67a834d246e7da87ee10ebc43d624369d1d621aa8", "alarm_seconds": [], "expected_alarm_seconds": [], "matches": true}
+OBSERVATIONS incident.mp4 275 pose False imgsz 640
+{"id": "restricted_zone-incident", "sha256": "e2ab80c9933ebe059e0b4ffff80f87c4e42b78788daa16da88f6d156eea23d4a", "alarm_seconds": [29.8, 32.6, 34.8, 37.4, 38.4, 40.8, 49.8], "expected_alarm_seconds": [29.8, 32.6, 34.8, 37.4, 38.4, 40.8, 49.8], "matches": true}
+OBSERVATIONS normal.mp4 100 pose False imgsz 640
+{"id": "restricted_zone-normal", "sha256": "fbfc7f1d22ba01fd79ffa5b38f4bc357d658412771e92dafaf8d14c51b750b73", "alarm_seconds": [], "expected_alarm_seconds": [], "matches": true}
+OBSERVATIONS incident.mp4 155 pose True imgsz 1280
+{"id": "fall-incident", "sha256": "db2caf1e222ded17c1b80a69342125c01ffcfd96ead3f790dc8959af75399587", "alarm_seconds": [17.2], "expected_alarm_seconds": [17.2], "matches": true}
+OBSERVATIONS normal.mp4 155 pose True imgsz 1280
+{"id": "fall-normal", "sha256": "fb45cb7b714fb17d8a8da3b51d4275a9712f428699d178899a4189d6d2852681", "alarm_seconds": [], "expected_alarm_seconds": [], "matches": true}
+OBSERVATIONS incident.mp4 80 pose False imgsz 640
+{"id": "crowd_risk-incident", "sha256": "eb325551bc3dc40ec80b8925765a79712d3e3ee5e5285ce89dbc608089f494c2", "alarm_seconds": [4.2], "expected_alarm_seconds": [4.2], "matches": true}
+OBSERVATIONS normal.mp4 115 pose False imgsz 640
+{"id": "crowd_risk-normal", "sha256": "b62d9651a92151cdcbffd59e60409f007dabba923b6b0aa6f90ce898f35da5bd", "alarm_seconds": [], "expected_alarm_seconds": [], "matches": true}

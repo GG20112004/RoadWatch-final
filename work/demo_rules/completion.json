@@ -1,0 +1,44 @@
+{
+  "completed_utc": "2026-10-22T08:53:17.295572+00:00",
+  "backup": "C:\\Users\\Shree Gowri\\Documents\\Codex\\2026-10-01\\hospital-surveillance-prototype-solo-project-target\\outputs\\road-surveillance\\backups\\codex-demo-rules-20261022T044940Z",
+  "protected": {
+    "checked": 220,
+    "changed": [],
+    "missing": []
+  },
+  "existing_backed_up_sources_changed_excluding_allowed_readme": [],
+  "packaged_clips_verified": 8,
+  "all_packaged_alarm_times_match": true,
+  "software_tests": {
+    "count": 298,
+    "seconds": 24.638,
+    "passed": true,
+    "log": "work/demo_rules/full-suite.log"
+  },
+  "new_sources": {
+    "edge/rules_demo.py": "8f11b9e37150df3ca48c873200efff24c3e82f2a8616d9a275632a19471eb4db",
+    "edge/rules_extract.py": "cab5c3ed343dfd949b32bd6a1f560d77b63d868f1a26936d9736d073f2006fae",
+    "edge/rules_fight.py": "33156bb778693e7e3615912e87758c80f4af49e0224ddf69478c11a15558a70f",
+    "edge/rules_runner.py": "676cc020f7eea7e9043bc157d50a452bc2f6a566f2d2bf2fb1fb5cd97c2373b0",
+    "edge/rules_status.py": "5c7ee704cb2bc6afdd72ca89256879319d7c96a1496f36ed65b3e0a13e4b08df",
+    "tests/test_rules_demo.py": "eb7004e86bf09ae531c95b97b93b5f4e8eb1e95a2da134e67a1289ce0eda233b",
+    "tests/test_rules_fight.py": "e6acc79f0c0d9343b13b7ee4a0e50616b0790c5dae2b8143366223ccec14ad88",
+    "tests/test_rules_runner.py": "74e82c9d11c6e5205a9a893788ae0b05f8a4dde41591102635d77cd6c06e1a98"
+  },
+  "new_manifest_sha256": "f315af9758cf97bb00621f29a80cf6e35207c191d1ca69daaa31c8151607d870",
+  "qualifying_pairs": [
+    "fight",
+    "restricted_zone",
+    "fall",
+    "crowd_risk"
+  ],
+  "failed_pairs": [
+    "stopped_vehicle",
+    "mugging"
+  ],
+  "frozen_test_scoring": false,
+  "retraining": false,
+  "existing_model_or_threshold_edits": false,
+  "dashboard_or_shared_edits_by_codex": false,
+  "handover": "work/demo_rules/HANDOVER.md"
+}

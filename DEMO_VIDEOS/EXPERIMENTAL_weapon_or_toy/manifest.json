@@ -1,0 +1,24 @@
+{
+  "note": "Demo mode entry 'Possible weapon or toy'. The trace is the unchanged EXPERIMENTAL possible-weapon detector's actual output, recorded with work/weapon/demo_trace.py and found by the clip's SHA-256. No boxes, times or labels were added by hand.",
+  "file": "EXPERIMENTAL_weapon_or_toy/pexels_8747604_father_children_water_guns.mp4",
+  "sha256": "89fbc9f6f4d20ed69b2408854ce2dba2e9fc27cfadcf292c397992dbaee933c8",
+  "duration_seconds": 7.96,
+  "resolution": "3840x2160, 25 fps",
+  "source": {
+    "page": "https://www.pexels.com/video/father-walking-with-his-children-8747604/",
+    "uploader": "Pavel Danilyuk",
+    "publisher_description": "A dad and his kids enjoy a playful outdoor day with water guns.",
+    "license": "Pexels License (free reuse; not CC0)",
+    "license_url": "https://www.pexels.com/license/",
+    "license_constraint": "Identifiable people must not be portrayed negatively or offensively, and no endorsement may be implied. Present only as benign family play."
+  },
+  "recorded": {
+    "at": "2026-10-28",
+    "model": "possible-weapon-yolov8n:07945f8642432db2ac23e7655e745b63932a7292737e8dcec88f0c16542426bb",
+    "threshold": 0.3,
+    "trace": "work/weapon/demo_traces/89fbc9f6f4d20ed69b2408854ce2dba2e9fc27cfadcf292c397992dbaee933c8.json",
+    "command": "python work/weapon/demo_trace.py DEMO_VIDEOS/EXPERIMENTAL_weapon_or_toy/pexels_8747604_father_children_water_guns.mp4"
+  },
+  "visual_review": "Human review of the boxed copy (28 Oct 2026), not a system judgement: the single box (5.92 s) sits on the adult's hand. Neither object the two children hold was boxed in any sample.",
+  "siren": false
+}

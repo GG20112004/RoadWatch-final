@@ -1,0 +1,37 @@
+{
+  "reviewer": "Codex assistant",
+  "reviewed_at_utc": "2026-10-14T07:35:15.211013+00:00",
+  "method": "Eight predetermined approximately evenly spaced original RGB frames inspected per sequence; not a full continuous-video review.",
+  "label_basis": "Formal references are the publisher fall/ADL categories. The selected normal controls have published depth lying references; no labels were changed to fit model outputs.",
+  "timing_scope": "No exact independently verified RGB event boundaries added.",
+  "clips": [
+    {
+      "id": "urfd-fall-03",
+      "source_sha256": "aab255558971c870f3f7d9b0fd85c681100f1b90d94640535ea0919915b1ef3b",
+      "contact_sheet": "work/fall-03-additional-research-review.jpg",
+      "contact_sheet_sha256": "28ac431666725ac68867c1139e6194da77d32921c05673a76dd516f9372fa123",
+      "observation": "Selected frames show walking/turning and the person subsequently on the floor. The final pose rule misses this publisher fall sequence."
+    },
+    {
+      "id": "urfd-fall-04",
+      "source_sha256": "032be8d9424e99d58a16067d2e6363c2aa3904753b485aca3daecf7541d59e52",
+      "contact_sheet": "work/fall-04-additional-research-review.jpg",
+      "contact_sheet_sha256": "c906191de8f5bae2c6051a4b7a1310bdd02005e53f62070fd565b72cfe49d507",
+      "observation": "Selected frames show a seated person transitioning off the chair onto the floor."
+    },
+    {
+      "id": "urfd-adl-10",
+      "source_sha256": "1c757013a6d9295929b1364851b602b82f647d10a1acfc8803f2e4c5f189a870",
+      "contact_sheet": "work/adl-10-additional-research-review.jpg",
+      "contact_sheet_sha256": "81156f3617e8c47b739cb3f2dbca93ab67acf178b41b5cf6225156dbdd8e04a4",
+      "observation": "Selected frames show walking, approaching/sitting on a bed and reclining on it. The publisher labels this daily activity."
+    },
+    {
+      "id": "urfd-adl-11",
+      "source_sha256": "8a3cb77820da7f484818757f34c4059d81e03221fa0c2766fc8beed5d30a4c8d",
+      "contact_sheet": "work/adl-11-additional-research-review.jpg",
+      "contact_sheet_sha256": "0d6b0c82bd4a7c32afda494a905da6ba29c4575415ff017d53a0d3ab7421c119",
+      "observation": "Selected frames show walking, sitting on a bed and reclining on it. The publisher labels this daily activity."
+    }
+  ]
+}

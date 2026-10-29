@@ -1,0 +1,9 @@
+{
+  "saved_test_candidates": 2,
+  "acknowledged_test_events": 2,
+  "numeric_samples_replayed": 399,
+  "model_inference_performed": false,
+  "speakers_played": false,
+  "external_alerts": "disabled"
+}
+Saved fall workflow: C:\Users\Shree Gowri\Documents\Codex\2026-10-01\hospital-surveillance-prototype-solo-project-target\outputs\road-surveillance\storage\integration\fall-workflow\latest.json

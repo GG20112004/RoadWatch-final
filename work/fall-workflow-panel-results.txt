@@ -1,0 +1,10 @@
+2026-10-14 22:27:55.163 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-10-14 22:27:58.055 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-10-14 22:27:58.055 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-10-14 22:27:59.170 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-10-14 22:27:59.170 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-10-14 22:28:00.058 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-10-14 22:28:00.058 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-10-14 22:28:00.058 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+Lazy closed panel, actual eight-row/two-evidence results and changed-database hiding pass; no files modified.
+Actual selected teammate tab loads and verifies the new fall workflow.

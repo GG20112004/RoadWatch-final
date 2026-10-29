@@ -1,0 +1,9 @@
+# Files whose SHA-256 is pinned in DEMO_VIDEOS/RULES_DEMOS.json and the demo manifests must be checked out
+# byte-for-byte; Windows line-ending conversion (core.autocrlf) would otherwise change their hashes.
+edge/rules_*.py -text
+DEMO_VIDEOS/*.json -text
+work/demo_rules/**/*.json -text
+
+# Hash-pinned demo traces, receipts and inference records (29 Oct 2026): keep their exact bytes on checkout.
+work/weapon/**/*.json -text
+storage/**/*.json -text

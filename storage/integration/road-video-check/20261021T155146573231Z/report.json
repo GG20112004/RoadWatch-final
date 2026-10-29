@@ -1,0 +1,431 @@
+{
+  "status": "Replay complete",
+  "decoded_frames": 149,
+  "sampled_frames": 19,
+  "video_seconds": 5.76,
+  "duration_seconds": 5.96,
+  "record_error": null,
+  "source_name": "accident-gallery-05.mp4",
+  "source_sha256": "5bd9ce9b734dcc9b0eda0fb2f0dc98684748a3149907dd79c0ce2a3323ee31dc",
+  "source_fps": 25.0,
+  "expected_frames": 149,
+  "sample_times_seconds": [
+    0.0,
+    0.32,
+    0.64,
+    0.96,
+    1.28,
+    1.6,
+    1.92,
+    2.24,
+    2.56,
+    2.88,
+    3.2,
+    3.52,
+    3.84,
+    4.16,
+    4.48,
+    4.8,
+    5.12,
+    5.44,
+    5.76
+  ],
+  "clock": "Decoded frame index divided by FPS",
+  "realtime_pacing": false,
+  "source_segment_seconds": [
+    0.0,
+    5.96
+  ],
+  "source_video_retained_as_local_input": true,
+  "camera_opened": false,
+  "model_score_samples": [
+    {
+      "video_seconds": 0.0,
+      "accident": 0.0,
+      "fight": null,
+      "stalled": null,
+      "wrong_way": null,
+      "crowd": null,
+      "people": 0,
+      "usable_poses": 0,
+      "video_accident": null,
+      "possible_weapon": null
+    },
+    {
+      "video_seconds": 0.32,
+      "accident": 0.0,
+      "fight": null,
+      "stalled": null,
+      "wrong_way": null,
+      "crowd": null,
+      "people": 0,
+      "usable_poses": 0,
+      "video_accident": null,
+      "possible_weapon": null
+    },
+    {
+      "video_seconds": 0.64,
+      "accident": 0.5451064705848694,
+      "fight": null,
+      "stalled": null,
+      "wrong_way": null,
+      "crowd": null,
+      "people": 0,
+      "usable_poses": 0,
+      "video_accident": null,
+      "possible_weapon": null
+    },
+    {
+      "video_seconds": 0.96,
+      "accident": 0.6350560188293457,
+      "fight": null,
+      "stalled": null,
+      "wrong_way": null,
+      "crowd": null,
+      "people": 0,
+      "usable_poses": 0,
+      "video_accident": null,
+      "possible_weapon": null
+    },
+    {
+      "video_seconds": 1.28,
+      "accident": 0.6216779947280884,
+      "fight": null,
+      "stalled": null,
+      "wrong_way": null,
+      "crowd": 0.0,
+      "people": 0,
+      "usable_poses": 0,
+      "video_accident": null,
+      "possible_weapon": null
+    },
+    {
+      "video_seconds": 1.6,
+      "accident": 0.30002066493034363,
+      "fight": null,
+      "stalled": null,
+      "wrong_way": null,
+      "crowd": 0.0,
+      "people": 0,
+      "usable_poses": 0,
+      "video_accident": null,
+      "possible_weapon": null
+    },
+    {
+      "video_seconds": 1.92,
+      "accident": 0.0,
+      "fight": null,
+      "stalled": null,
+      "wrong_way": null,
+      "crowd": 0.0,
+      "people": 0,
+      "usable_poses": 0,
+      "video_accident": null,
+      "possible_weapon": null
+    },
+    {
+      "video_seconds": 2.24,
+      "accident": 0.0,
+      "fight": 0.1211285512605877,
+      "stalled": null,
+      "wrong_way": null,
+      "crowd": 0.0,
+      "people": 0,
+      "usable_poses": 0,
+      "video_accident": null,
+      "possible_weapon": null
+    },
+    {
+      "video_seconds": 2.56,
+      "accident": 0.0,
+      "fight": 0.13782644468296434,
+      "stalled": null,
+      "wrong_way": null,
+      "crowd": 0.0,
+      "people": 0,
+      "usable_poses": 0,
+      "video_accident": null,
+      "possible_weapon": null
+    },
+    {
+      "video_seconds": 2.88,
+      "accident": 0.0,
+      "fight": 0.16188508993320366,
+      "stalled": null,
+      "wrong_way": null,
+      "crowd": 0.0,
+      "people": 0,
+      "usable_poses": 0,
+      "video_accident": null,
+      "possible_weapon": null
+    },
+    {
+      "video_seconds": 3.2,
+      "accident": 0.40608128905296326,
+      "fight": 0.18272144774014476,
+      "stalled": null,
+      "wrong_way": null,
+      "crowd": 0.0,
+      "people": 0,
+      "usable_poses": 0,
+      "video_accident": null,
+      "possible_weapon": null
+    },
+    {
+      "video_seconds": 3.52,
+      "accident": 0.11198949068784714,
+      "fight": 0.20589458436319072,
+      "stalled": null,
+      "wrong_way": null,
+      "crowd": 0.0,
+      "people": 0,
+      "usable_poses": 0,
+      "video_accident": null,
+      "possible_weapon": null
+    },
+    {
+      "video_seconds": 3.84,
+      "accident": 0.2381044179201126,
+      "fight": 0.2226608302948796,
+      "stalled": null,
+      "wrong_way": null,
+      "crowd": 0.0,
+      "people": 0,
+      "usable_poses": 0,
+      "video_accident": null,
+      "possible_weapon": null
+    },
+    {
+      "video_seconds": 4.16,
+      "accident": 0.34886372089385986,
+      "fight": 0.2334036589033848,
+      "stalled": null,
+      "wrong_way": null,
+      "crowd": 0.0,
+      "people": 0,
+      "usable_poses": 0,
+      "video_accident": null,
+      "possible_weapon": null
+    },
+    {
+      "video_seconds": 4.48,
+      "accident": 0.5491021871566772,
+      "fight": 0.24432505844076585,
+      "stalled": null,
+      "wrong_way": null,
+      "crowd": 0.0,
+      "people": 0,
+      "usable_poses": 0,
+      "video_accident": null,
+      "possible_weapon": null
+    },
+    {
+      "video_seconds": 4.8,
+      "accident": 0.5671862959861755,
+      "fight": 0.23508463708305588,
+      "stalled": null,
+      "wrong_way": null,
+      "crowd": 0.0,
+      "people": 0,
+      "usable_poses": 0,
+      "video_accident": null,
+      "possible_weapon": null
+    },
+    {
+      "video_seconds": 5.12,
+      "accident": 0.5734372138977051,
+      "fight": 0.2114406517604131,
+      "stalled": null,
+      "wrong_way": null,
+      "crowd": 0.0,
+      "people": 0,
+      "usable_poses": 0,
+      "video_accident": null,
+      "possible_weapon": null
+    },
+    {
+      "video_seconds": 5.44,
+      "accident": 0.5776775479316711,
+      "fight": 0.1988572383052318,
+      "stalled": null,
+      "wrong_way": null,
+      "crowd": 0.0,
+      "people": 0,
+      "usable_poses": 0,
+      "video_accident": null,
+      "possible_weapon": null
+    },
+    {
+      "video_seconds": 5.76,
+      "accident": 0.5629197359085083,
+      "fight": 0.19066606360226554,
+      "stalled": null,
+      "wrong_way": null,
+      "crowd": 0.0,
+      "people": 0,
+      "usable_poses": 0,
+      "video_accident": null,
+      "possible_weapon": null
+    }
+  ],
+  "confirmations": [
+    {
+      "id": "b1deafc164f74748a5ef95a6e5e9f6bc:1",
+      "camera": "VIDEO-ANOMALY-CHECK",
+      "category": "Suspected accident",
+      "clock": 1.28
+    }
+  ],
+  "policy": "live-two-consecutive-v1",
+  "thresholds": {
+    "accident": {
+      "value": 0.6,
+      "strict": false
+    },
+    "fight": {
+      "value": 0.8,
+      "strict": true
+    }
+  },
+  "minimum_consecutive_samples": 2,
+  "artificial_zone_enabled": false,
+  "scores_are_accuracy_or_probabilities": false,
+  "profile": {
+    "traffic": {
+      "stalled_enabled": false,
+      "wrong_way_enabled": false,
+      "crowd_enabled": true,
+      "fixed_camera": true,
+      "lane": [
+        0.1,
+        0.1,
+        0.9,
+        0.95
+      ],
+      "crowd_zone": [
+        0.1,
+        0.1,
+        0.9,
+        0.95
+      ],
+      "direction": "Down",
+      "stalled_seconds": 10.0,
+      "stationary_tolerance": 0.012,
+      "wrong_way_distance": 0.06,
+      "crowd_count": 8,
+      "crowd_alert_index": 70.0
+    },
+    "fall_enabled": true,
+    "zone": null,
+    "teammate_enabled": false,
+    "video_accident_enabled": false,
+    "weapon_enabled": false,
+    "basis": "Full image crowd monitoring and experimental pose falls. Direction, moving lane and genuine restriction are unknown.",
+    "source_clock": null,
+    "detection_source": {
+      "path": "data/evaluation/accident-gallery-05.mp4",
+      "sha256": "5bd9ce9b734dcc9b0eda0fb2f0dc98684748a3149907dd79c0ce2a3323ee31dc",
+      "interval": [
+        0.0,
+        5.96
+      ]
+    },
+    "detection_input": {
+      "file": "data/evaluation/accident-gallery-05.mp4",
+      "sha256": "5bd9ce9b734dcc9b0eda0fb2f0dc98684748a3149907dd79c0ce2a3323ee31dc",
+      "segment_seconds": [
+        0.0,
+        5.96
+      ],
+      "basis": "Original source over the viewing excerpt interval"
+    }
+  },
+  "coverage": {
+    "accident": "Scoring",
+    "fight": "Scoring",
+    "fall": "Insufficient reliable poses in current sample",
+    "stopped_vehicle": "Not assessed \u2014 moving lane not configured",
+    "wrong_way": "Not assessed \u2014 expected lane direction not configured",
+    "crowd_risk": "Below prototype alert index; index is not stampede probability",
+    "restricted_zone": "Not assessed \u2014 no genuine restriction configured",
+    "mugging": "Not assessed \u2014 no validated mugging classifier",
+    "video_accident": "Not run (offline option off)",
+    "possible_weapon": "Not run (experimental option off)"
+  },
+  "rule_report": {
+    "stalled": {
+      "index": null,
+      "reason": "Stationary timer progress in the configured lane; not breakdown probability."
+    },
+    "wrong_way": {
+      "index": null,
+      "reason": "Opposite movement from the last expected-direction maximum; expected image direction Down. Needs four continuous in-lane observations spanning at least 1s; missing observations reset progress. Maximum over usable tracks."
+    },
+    "crowd": {
+      "index": 0.0,
+      "status": "Below prototype alert index",
+      "count": 0,
+      "motion_coverage": 1.0,
+      "reason": "0 tracked people; count load 0%, motion disagreement 0%, 5s count growth 0%, motion coverage 100%. Index = 45 \u00d7 count load + 40 \u00d7 motion disagreement + 15 \u00d7 growth. Not people/m\u00b2 or stampede probability."
+    },
+    "policy": "traffic-rules-v2",
+    "score_meaning": "Prototype indices from 0 to 100; not calibrated probabilities or measured accuracy."
+  },
+  "rule_candidate_count": 0,
+  "pose_usable_samples": 0,
+  "verdict": "Possible anomaly detected \u2014 needs review",
+  "detection_input": {
+    "file": "data/evaluation/accident-gallery-05.mp4",
+    "sha256": "5bd9ce9b734dcc9b0eda0fb2f0dc98684748a3149907dd79c0ce2a3323ee31dc",
+    "segment_seconds": [
+      0.0,
+      5.96
+    ],
+    "basis": "Original source over the viewing excerpt interval"
+  },
+  "video_accident": {
+    "enabled": false,
+    "model": null,
+    "threshold": null,
+    "peak": null,
+    "candidates": [],
+    "status": "Offline candidate, threshold 0.70 chosen on validation (frozen tests: street F1 .813, n=134; traffic cameras F1 .797, n=187); not approved for live alerts"
+  },
+  "possible_weapon": {
+    "enabled": false,
+    "label": "possible weapon",
+    "model": null,
+    "threshold": null,
+    "peak": null,
+    "candidates": [],
+    "status": "EXPERIMENTAL: trained on staged university CCTV, validated on one held-out camera, no frozen test; never alarms"
+  },
+  "mugging_classifier_available": false,
+  "universal_normal_or_safety_claim": false,
+  "test": "Actual road-video model and scene-rule replay; not an accuracy benchmark",
+  "saved_at_utc": "2026-10-21T15:51:52.642730+00:00",
+  "model_versions": {
+    "accident": "accident.pt:2c75218e3acc597b93310a13af94b3472eb43e8bee852d81f3eefcbc9612f456",
+    "fight": "detector:46deb81202325dd2094fea7a0b3fdfc6e23eaa27d90ab347d837c8d162b5f096;classifier:933c7163415cc8cf5fe763009f90b2e8aa1d42b010cec469918441f1e949143b",
+    "objects": "yolov8n:31e20dde3def09e2cf938c7be6fe23d9150bbbe503982af13345706515f2ef95",
+    "pose": "yolov8n-pose:c6fa93dd1ee4a2c18c900a45c1d864a1c6f7aba75d84f91648a30b7fb641d212"
+  },
+  "saved_candidate_count": 1,
+  "verified_evidence_count": 1,
+  "acknowledged_count": 0,
+  "artifact_sha256": {
+    "storage/evidence/live/d74e4199c9430826095f2690dc9b7d893149707ed7056ff923a81c46b9b5bf57.gif": "4ac00fa661f178da3d653ea351edd183851d5a0299093ee40e8f25c6cae1e88d",
+    "storage/incidents.sqlite3": "235b1ab4c6817e19de6ff0d606719ef159c4bcd98dcdbd953802844ebf36719f"
+  },
+  "sound_heard_self_report": false,
+  "manual_silence_worked_self_report": false,
+  "browser_alarm_state": {
+    "headless": true,
+    "browser_alarm": "not run"
+  },
+  "production_database_modified": false,
+  "external_alerts": "disabled",
+  "models_trained_or_replaced": false,
+  "source_frames_saved_as_evidence": false,
+  "limitation": "Candidates remain unconfirmed. A quiet result may be a missed incident; one selected development example does not measure general accuracy."
+}

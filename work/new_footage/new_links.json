@@ -1,0 +1,3855 @@
+{
+ "accident_benchmark_extra__0J5lP1YbTHc_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/0J5lP1YbTHc_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__0Kh7K1ftejg_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/0Kh7K1ftejg_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__0jlyeLcFLVc_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/0jlyeLcFLVc_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__0puo8kJOlmU_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/0puo8kJOlmU_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__0sxbjc7SAZA_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/0sxbjc7SAZA_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__0vD3cfW9BtI_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/0vD3cfW9BtI_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__1AfecaLCueU_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/1AfecaLCueU_00.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "tad-train-normal-20230818_acci-bg_7",
+    "share": 0.375
+   },
+   {
+    "existing": "ref-accident_benchmark-0BHjx8wX7pc_00",
+    "share": 0.375
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__1BIZOZtxRpY_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/1BIZOZtxRpY_00.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "tad-train-normal-20230818_acci-bg_119",
+    "share": 0.938
+   }
+  ],
+  "existing_tad_groups": [
+   "tad-tad-train-normal-20230818_acci-bg_1"
+  ],
+  "frozen_test_links": [
+   "accident-test:tad-tad-train-normal-20230818_acci-bg_1"
+  ]
+ },
+ "accident_benchmark_extra__1BsCOLh_qEs_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/1BsCOLh_qEs_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__1D0KxP4drTU_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/1D0KxP4drTU_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__1DTzvlqxm5c_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/1DTzvlqxm5c_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__1Utldy8lKBo_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/1Utldy8lKBo_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__1VI1lKlJQd0_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/1VI1lKlJQd0_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__1_iNUkyy46E_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/1_iNUkyy46E_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__1koo-2ZTC9U_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/1koo-2ZTC9U_00.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "ref-accident_benchmark-4VVOcbvXgdE_00",
+    "share": 0.688
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__1lD9kE-VJ7I_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/1lD9kE-VJ7I_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__1ot_Dyi6XyI_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/1ot_Dyi6XyI_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__1ww7Jv5v3QA_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/1ww7Jv5v3QA_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__1ySfr7IZBs8_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/1ySfr7IZBs8_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__1yedrznGA8g_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/1yedrznGA8g_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__20zWZEGQ7GY_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/20zWZEGQ7GY_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__24IyPsinbH8_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/24IyPsinbH8_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__24R72DZBQ5k_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/24R72DZBQ5k_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__29O6I-sITyw_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/29O6I-sITyw_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__2BBwMYE-FC4_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/2BBwMYE-FC4_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__2CilSgyYnK0_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/2CilSgyYnK0_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__2IY6PpDm85k_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/2IY6PpDm85k_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__2PtXKoTbv0c_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/2PtXKoTbv0c_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__2QZf8MiIRK0_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/2QZf8MiIRK0_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__2U2gPpmCg_o_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/2U2gPpmCg_o_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__2UWHJTklurQ_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/2UWHJTklurQ_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__2W7S_-7F6S8_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/2W7S_-7F6S8_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__2aYst3H2hjo_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/2aYst3H2hjo_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__2dgMA7afLFc_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/2dgMA7afLFc_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__2vEysG50vYY_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/2vEysG50vYY_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__2wWw4MidlLY_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/2wWw4MidlLY_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__2xFyklpa54I_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/2xFyklpa54I_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__2xyiKlvOZUQ_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/2xyiKlvOZUQ_00.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:accident_benchmark_extra__6yQNWmpmUPk_00",
+    "share": 0.688
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__34Q7DXby2s4_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/34Q7DXby2s4_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__3AvjUT91bJA_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/3AvjUT91bJA_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__3Gc1wi2Qp4g_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/3Gc1wi2Qp4g_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__3N9sKQIYMy4_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/3N9sKQIYMy4_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__3Si9WUEcmK8_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/3Si9WUEcmK8_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__3gFe7GtkEPk_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/3gFe7GtkEPk_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__3gY2nZW6ZCM_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/3gY2nZW6ZCM_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__3oxYxwfTwro_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/3oxYxwfTwro_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__3rBm5RyfhOw_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/3rBm5RyfhOw_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__3yNBYymxHys_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/3yNBYymxHys_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__42g5gRbzYhY_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/42g5gRbzYhY_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__47M8fAuFNOs_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/47M8fAuFNOs_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__4AWUHOvuV9I_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/4AWUHOvuV9I_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__4Bde0lYQ4mg_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/4Bde0lYQ4mg_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__4C5ZiBP7R04_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/4C5ZiBP7R04_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__4EJgJ6IcI9E_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/4EJgJ6IcI9E_00.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "ref-consumed-accident-gallery-04",
+    "share": 0.5
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__4IUmjPBj5ik_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/4IUmjPBj5ik_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__4XYVvTuLGCg_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/4XYVvTuLGCg_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__4ZGq9c3FKlE_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/4ZGq9c3FKlE_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__4geYk_miUzo_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/4geYk_miUzo_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__4jVVNw9AF2s_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/4jVVNw9AF2s_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__4qfPNqggweo_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/4qfPNqggweo_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__4tOmPxnuANw_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/4tOmPxnuANw_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__5-sIe-O1b8I_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/5-sIe-O1b8I_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__50uYv-SxT-o_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/50uYv-SxT-o_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__5CNGhR8vBBk_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/5CNGhR8vBBk_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__5GV2ouD2_hA_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/5GV2ouD2_hA_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__5UK0XveIgBA_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/5UK0XveIgBA_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__5ayuUyxh1aQ_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/5ayuUyxh1aQ_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__5kZFvkKPHsc_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/5kZFvkKPHsc_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__5lfIORCL5FA_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/5lfIORCL5FA_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__5uh8-3q51uI_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/5uh8-3q51uI_00.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "tad-train-accident-video172",
+    "share": 0.625
+   },
+   {
+    "existing": "ref-accident_benchmark-0PrAtifCwjg_00",
+    "share": 0.875
+   },
+   {
+    "existing": "new:accident_benchmark_extra__6yQNWmpmUPk_00",
+    "share": 0.938
+   }
+  ],
+  "existing_tad_groups": [
+   "tad-tad-train-accident-video172"
+  ],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__62-L7OtC4tg_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/62-L7OtC4tg_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__63jg9PMxHZM_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/63jg9PMxHZM_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__64ZEWTQY7SY_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/64ZEWTQY7SY_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__69UT4E3LoAc_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/69UT4E3LoAc_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__6AzIoSDn5Qs_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/6AzIoSDn5Qs_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__6EW9PrDqKA8_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/6EW9PrDqKA8_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__6J-qSLHzj_k_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/6J-qSLHzj_k_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__6Oro7le8ZLQ_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/6Oro7le8ZLQ_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__6T58bsyZz40_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/6T58bsyZz40_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__6fIB4cD0IrE_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/6fIB4cD0IrE_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__6nlROBgKAnA_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/6nlROBgKAnA_00.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "tad-train-normal-20220518_acci-bg30",
+    "share": 0.562
+   },
+   {
+    "existing": "new:accident_benchmark_extra__CzOWGXrwbp4_00",
+    "share": 0.875
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos554_x264",
+    "share": 0.688
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__6oAeUvxmeME_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/6oAeUvxmeME_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__6oymx7wBmjw_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/6oymx7wBmjw_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__6rWXOsN-MDM_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/6rWXOsN-MDM_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__6s2KTCCo1Hw_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/6s2KTCCo1Hw_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__6sgXO96LXOE_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/6sgXO96LXOE_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__6wS8Dv8-S8s_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/6wS8Dv8-S8s_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__6yQNWmpmUPk_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/6yQNWmpmUPk_00.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "tad-train-accident-video183",
+    "share": 0.5
+   },
+   {
+    "existing": "tad-train-normal-20220620_acci-bg7",
+    "share": 0.438
+   },
+   {
+    "existing": "tad-train-normal-20220620_acci-bg39",
+    "share": 0.688
+   },
+   {
+    "existing": "ref-consumed-accident-gallery-04",
+    "share": 0.75
+   },
+   {
+    "existing": "new:accident_benchmark_extra__2xyiKlvOZUQ_00",
+    "share": 0.688
+   },
+   {
+    "existing": "new:accident_benchmark_extra__5uh8-3q51uI_00",
+    "share": 0.938
+   },
+   {
+    "existing": "new:accident_benchmark_extra__7NMgRqMghNs_00",
+    "share": 0.438
+   },
+   {
+    "existing": "new:accident_benchmark_extra__CLxtkUlDwYs_00",
+    "share": 0.875
+   },
+   {
+    "existing": "new:tu_dat_public__v23",
+    "share": 0.867
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos515_x264",
+    "share": 0.688
+   }
+  ],
+  "existing_tad_groups": [
+   "tad-ref-accident_benchmark-04O2SOGSG_U_00"
+  ],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__70935VkkZSM_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/70935VkkZSM_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__75qRY47mjfQ_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/75qRY47mjfQ_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__7AFnEpBVrr4_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/7AFnEpBVrr4_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__7CO_LqgfiFg_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/7CO_LqgfiFg_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__7DhAOb5V7_Y_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/7DhAOb5V7_Y_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__7DnAOa6rGgg_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/7DnAOa6rGgg_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__7NMgRqMghNs_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/7NMgRqMghNs_00.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:accident_benchmark_extra__6yQNWmpmUPk_00",
+    "share": 0.438
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__7O4STdn35L0_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/7O4STdn35L0_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__7O6n0GkXt_g_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/7O6n0GkXt_g_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__7ORiNi_LtxY_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/7ORiNi_LtxY_00.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "tad-train-accident-video188",
+    "share": 0.5
+   }
+  ],
+  "existing_tad_groups": [
+   "tad-tad-train-accident-video188"
+  ],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__7jr-TzLKTrU_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/7jr-TzLKTrU_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__7sPi12elNPc_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/7sPi12elNPc_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__7v3_mO6HyPk_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/7v3_mO6HyPk_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__8G56ILxFFNM_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/8G56ILxFFNM_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__8XV9oXxTZlI_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/8XV9oXxTZlI_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__8ZzJdjQi-aM_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/8ZzJdjQi-aM_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__8eSV1Aza1uE_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/8eSV1Aza1uE_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__8j-qfY6_Bxg_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/8j-qfY6_Bxg_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__94fta3ZwkM0_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/94fta3ZwkM0_00.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "ref-ucf_roadaccidents-RoadAccidents018_x264",
+    "share": 0.625
+   },
+   {
+    "existing": "ucf-RoadAccidents018",
+    "share": 0.625
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__95Tx-2p0O_E_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/95Tx-2p0O_E_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__9AO9fQexSIo_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/9AO9fQexSIo_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__9AnFK85qRjM_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/9AnFK85qRjM_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__9BbYjDDO59w_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/9BbYjDDO59w_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__9PeFHB3oBKg_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/9PeFHB3oBKg_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__9XfMq4ikGTU_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/9XfMq4ikGTU_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__9eOu-gdsJD4_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/9eOu-gdsJD4_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__9jbzA3-ub9c_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/9jbzA3-ub9c_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__ACcnz_yNp6Q_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/ACcnz_yNp6Q_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__AOlLjNQ2vu4_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/AOlLjNQ2vu4_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__Ah1BmOi3V4Q_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/Ah1BmOi3V4Q_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__AjhYRdkLdRc_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/AjhYRdkLdRc_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__ApyekBAgfg8_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/ApyekBAgfg8_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__Aq_-v8khHjQ_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/Aq_-v8khHjQ_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__As0H5IK0CBI_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/As0H5IK0CBI_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__At-4-Y2g7Y8_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/At-4-Y2g7Y8_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__Au7DlgzqzEo_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/Au7DlgzqzEo_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__BEBYF3xd0Lk_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/BEBYF3xd0Lk_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__BEZNd0pYy-4_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/BEZNd0pYy-4_00.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "tad-train-normal-20220620_acci-bg7",
+    "share": 0.438
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__BFN3VYJ9ARs_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/BFN3VYJ9ARs_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__BGXx55xRiic_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/BGXx55xRiic_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__BJ2kS9k9sZI_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/BJ2kS9k9sZI_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__BLq2n48HYZc_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/BLq2n48HYZc_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__BcZnPHU8nvY_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/BcZnPHU8nvY_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__BdL1TIuXeuY_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/BdL1TIuXeuY_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__BiAj8Q5I710_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/BiAj8Q5I710_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__BwSlVnQTtNo_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/BwSlVnQTtNo_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__C0faYXs1tA4_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/C0faYXs1tA4_00.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "tad-train-accident-video105",
+    "share": 0.5
+   }
+  ],
+  "existing_tad_groups": [
+   "tad-ref-accident_benchmark-04O2SOGSG_U_00"
+  ],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__CJYMnDmGxio_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/CJYMnDmGxio_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__CLxtkUlDwYs_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/CLxtkUlDwYs_00.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "tad-train-accident-video69",
+    "share": 0.625
+   },
+   {
+    "existing": "tad-train-normal-20220620_acci-bg7",
+    "share": 0.562
+   },
+   {
+    "existing": "tad-train-normal-20220620_acci-bg39",
+    "share": 0.875
+   },
+   {
+    "existing": "tad-train-accident-video154",
+    "share": 0.625
+   },
+   {
+    "existing": "ref-consumed-accident-gallery-04",
+    "share": 1.0
+   },
+   {
+    "existing": "ref-ucf_roadaccidents-RoadAccidents018_x264",
+    "share": 0.375
+   },
+   {
+    "existing": "ref-ucf_roadaccidents-RoadAccidents025_x264",
+    "share": 1.0
+   },
+   {
+    "existing": "ref-accident_benchmark-04O2SOGSG_U_00",
+    "share": 0.5
+   },
+   {
+    "existing": "ref-accident_benchmark-4VVOcbvXgdE_00",
+    "share": 0.875
+   },
+   {
+    "existing": "ucf-RoadAccidents018",
+    "share": 0.375
+   },
+   {
+    "existing": "ucf-RoadAccidents025",
+    "share": 1.0
+   },
+   {
+    "existing": "new:accident_benchmark_extra__6yQNWmpmUPk_00",
+    "share": 0.875
+   },
+   {
+    "existing": "new:accident_benchmark_extra__CzOWGXrwbp4_00",
+    "share": 0.625
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos545_x264",
+    "share": 0.375
+   }
+  ],
+  "existing_tad_groups": [
+   "tad-ref-accident_benchmark-04O2SOGSG_U_00"
+  ],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__CQaoY2QypM8_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/CQaoY2QypM8_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__CRu-S6GbqF0_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/CRu-S6GbqF0_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__CU0w8gexxew_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/CU0w8gexxew_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__Cfot7TRlxAQ_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/Cfot7TRlxAQ_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__Chf8yRqccCM_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/Chf8yRqccCM_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__Cu3dl1ABN2k_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/Cu3dl1ABN2k_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__Cu647jk6n_s_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/Cu647jk6n_s_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__CzOWGXrwbp4_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/CzOWGXrwbp4_00.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "tad-train-accident-video195",
+    "share": 0.688
+   },
+   {
+    "existing": "tad-train-accident-video29",
+    "share": 0.5
+   },
+   {
+    "existing": "tad-train-normal-20220620_acci-bg7",
+    "share": 0.812
+   },
+   {
+    "existing": "tad-train-normal-20220620_acci-bg39",
+    "share": 0.625
+   },
+   {
+    "existing": "tad-train-normal-20220620_acci-bg16",
+    "share": 0.688
+   },
+   {
+    "existing": "tad-train-accident-video154",
+    "share": 0.938
+   },
+   {
+    "existing": "ref-consumed-accident-gallery-04",
+    "share": 0.75
+   },
+   {
+    "existing": "ref-ucf_roadaccidents-RoadAccidents025_x264",
+    "share": 0.625
+   },
+   {
+    "existing": "ucf-RoadAccidents025",
+    "share": 0.625
+   },
+   {
+    "existing": "ucf-Assault044",
+    "share": 0.75
+   },
+   {
+    "existing": "new:accident_benchmark_extra__6nlROBgKAnA_00",
+    "share": 0.875
+   },
+   {
+    "existing": "new:accident_benchmark_extra__CLxtkUlDwYs_00",
+    "share": 0.625
+   },
+   {
+    "existing": "new:accident_benchmark_extra__DU2mJPGb3ys_00",
+    "share": 1.0
+   }
+  ],
+  "existing_tad_groups": [
+   "tad-ref-accident_benchmark-04O2SOGSG_U_00",
+   "tad-tad-train-accident-video29"
+  ],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__Czp_f_DrRB8_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/Czp_f_DrRB8_00.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "ref-accident_benchmark-4VVOcbvXgdE_00",
+    "share": 0.5
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__D7D-zT4wxC4_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/D7D-zT4wxC4_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__DU2mJPGb3ys_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/DU2mJPGb3ys_00.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "tad-train-accident-video195",
+    "share": 0.938
+   },
+   {
+    "existing": "tad-train-normal-20220620_acci-bg7",
+    "share": 1.0
+   },
+   {
+    "existing": "tad-train-normal-20220620_acci-bg39",
+    "share": 0.938
+   },
+   {
+    "existing": "tad-train-accident-video147",
+    "share": 0.625
+   },
+   {
+    "existing": "tad-train-accident-video154",
+    "share": 0.938
+   },
+   {
+    "existing": "ref-consumed-accident-gallery-04",
+    "share": 0.5
+   },
+   {
+    "existing": "ref-ucf_roadaccidents-RoadAccidents025_x264",
+    "share": 0.688
+   },
+   {
+    "existing": "ucf-RoadAccidents025",
+    "share": 0.688
+   },
+   {
+    "existing": "ucf-Assault044",
+    "share": 0.938
+   },
+   {
+    "existing": "new:accident_benchmark_extra__CzOWGXrwbp4_00",
+    "share": 1.0
+   }
+  ],
+  "existing_tad_groups": [
+   "tad-ref-accident_benchmark-04O2SOGSG_U_00"
+  ],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__EOylWdC12mY_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/EOylWdC12mY_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__F8PPMv46IQk_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/F8PPMv46IQk_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__FAEmPbAt0Wk_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/FAEmPbAt0Wk_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__FJcKTvBI75U_01": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/FJcKTvBI75U_01.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__FV6XO5Yg9VU_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/FV6XO5Yg9VU_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__FVZu22TdJwc_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/FVZu22TdJwc_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__F_UEUU6h33s_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/F_UEUU6h33s_00.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "tad-train-accident-video105",
+    "share": 0.812
+   },
+   {
+    "existing": "tad-train-accident-video202",
+    "share": 0.438
+   },
+   {
+    "existing": "tad-train-normal-20220620_acci-bg39",
+    "share": 0.938
+   },
+   {
+    "existing": "tad-train-normal-20230818_acci-bg_7",
+    "share": 0.562
+   },
+   {
+    "existing": "ucf-Assault004",
+    "share": 0.375
+   }
+  ],
+  "existing_tad_groups": [
+   "tad-ref-accident_benchmark-04O2SOGSG_U_00",
+   "tad-ref-accident_benchmark-6EqMA8no42o_00"
+  ],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__FbMyX_ZWAm8_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/FbMyX_ZWAm8_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__FnahNGsmeSQ_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/FnahNGsmeSQ_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__GD6usZ7O7UU_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/GD6usZ7O7UU_00.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "tad-train-accident-videox3_3",
+    "share": 0.438
+   }
+  ],
+  "existing_tad_groups": [
+   "tad-ref-accident_benchmark-04O2SOGSG_U_00"
+  ],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__Ga3FbFSHZdA_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/Ga3FbFSHZdA_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__HYr1QeHHFkI_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/HYr1QeHHFkI_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__Hg0kgEuDppk_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/Hg0kgEuDppk_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__Hjax6nMPd6Q_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/Hjax6nMPd6Q_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__IF-F7mUXhas_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/IF-F7mUXhas_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__J4EFIegLA-I_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/J4EFIegLA-I_00.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "tad-train-normal-20220620_acci-bg13",
+    "share": 0.438
+   }
+  ],
+  "existing_tad_groups": [
+   "tad-tad-train-accident-video204"
+  ],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__J4QZ5vJy-3E_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/J4QZ5vJy-3E_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__JEclWwaL-Ps_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/JEclWwaL-Ps_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__JTIfOGQql0A_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/JTIfOGQql0A_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__KJdY94Xu5x0_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/KJdY94Xu5x0_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__KUBbn-T3XYI_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/KUBbn-T3XYI_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__KZ8uvPQdYdk_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/KZ8uvPQdYdk_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__LQ3ERldwsJQ_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/LQ3ERldwsJQ_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__Mem77KKhF8c_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/Mem77KKhF8c_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__NdXcu0X1nH8_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/NdXcu0X1nH8_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__O0v2MBUkTGk_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/O0v2MBUkTGk_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__Q5YnuRI6QSM_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/Q5YnuRI6QSM_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__QiPUrCmw4xk_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/QiPUrCmw4xk_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__RJWAkvcho-k_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/RJWAkvcho-k_00.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "tad-train-accident-video163",
+    "share": 0.5
+   },
+   {
+    "existing": "ref-accident_benchmark-0HjhBBGQT-0_00",
+    "share": 0.625
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__RcjhhMTuVSs_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/RcjhhMTuVSs_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__RpeH9OruLwI_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/RpeH9OruLwI_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__SBTD7z4A1y8_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/SBTD7z4A1y8_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__TilBcBFe1gc_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/TilBcBFe1gc_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__UjEFjnXKXXc_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/UjEFjnXKXXc_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__UntkxMpwFSY_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/UntkxMpwFSY_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__W0KJ7kxqtQo_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/W0KJ7kxqtQo_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__YDret7_VHUQ_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/YDret7_VHUQ_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__YiQToVQInNw_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/YiQToVQInNw_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "accident_benchmark_extra__YlhV3d6sFhY_00": {
+  "path": "data/external/accident_benchmark_extra/raw/real_videos/YlhV3d6sFhY_00.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "tu_dat_public__v12": {
+  "path": "data/external/tu_dat_public/raw/v12.mov",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "tu_dat_public__v18": {
+  "path": "data/external/tu_dat_public/raw/v18.mov",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "tu_dat_public__v19": {
+  "path": "data/external/tu_dat_public/raw/v19.mov",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "tu_dat_public__v2": {
+  "path": "data/external/tu_dat_public/raw/v2.mov",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "tu_dat_public__v22": {
+  "path": "data/external/tu_dat_public/raw/v22.mov",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "tu_dat_public__v23": {
+  "path": "data/external/tu_dat_public/raw/v23.mov",
+  "readable": true,
+  "links": [
+   {
+    "existing": "tad-train-accident-video154",
+    "share": 0.467
+   },
+   {
+    "existing": "new:accident_benchmark_extra__6yQNWmpmUPk_00",
+    "share": 0.867
+   }
+  ],
+  "existing_tad_groups": [
+   "tad-ref-accident_benchmark-04O2SOGSG_U_00"
+  ],
+  "frozen_test_links": []
+ },
+ "tu_dat_public__v24": {
+  "path": "data/external/tu_dat_public/raw/v24.mov",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "tu_dat_public__v27": {
+  "path": "data/external/tu_dat_public/raw/v27.mov",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "tu_dat_public__v28": {
+  "path": "data/external/tu_dat_public/raw/v28.mov",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "tu_dat_public__v29": {
+  "path": "data/external/tu_dat_public/raw/v29.mov",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "tu_dat_public__v31": {
+  "path": "data/external/tu_dat_public/raw/v31.mov",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "tu_dat_public__v32": {
+  "path": "data/external/tu_dat_public/raw/v32.mov",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "tu_dat_public__v33": {
+  "path": "data/external/tu_dat_public/raw/v33.mov",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "tu_dat_public__v34": {
+  "path": "data/external/tu_dat_public/raw/v34.mov",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "tu_dat_public__v36": {
+  "path": "data/external/tu_dat_public/raw/v36.mov",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "tu_dat_public__v37": {
+  "path": "data/external/tu_dat_public/raw/v37.mov",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "tu_dat_public__v38": {
+  "path": "data/external/tu_dat_public/raw/v38.mov",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "tu_dat_public__v39": {
+  "path": "data/external/tu_dat_public/raw/v39.mov",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "tu_dat_public__v40": {
+  "path": "data/external/tu_dat_public/raw/v40.mov",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "tu_dat_public__v44": {
+  "path": "data/external/tu_dat_public/raw/v44.mov",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "tu_dat_public__v45": {
+  "path": "data/external/tu_dat_public/raw/v45.mov",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "tu_dat_public__v46": {
+  "path": "data/external/tu_dat_public/raw/v46.mov",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "tu_dat_public__v47": {
+  "path": "data/external/tu_dat_public/raw/v47.mov",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "tu_dat_public__v8": {
+  "path": "data/external/tu_dat_public/raw/v8.mov",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "tu_dat_public__v9": {
+  "path": "data/external/tu_dat_public/raw/v9.mov",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_006_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_006_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_033_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_033_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_034_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_034_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_050_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_050_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos_831_x264",
+    "share": 0.562
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos624_x264",
+    "share": 1.0
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_051_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_051_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_168_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_168_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_189_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_189_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_210_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_210_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_478_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_478_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_576_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_576_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_606_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_606_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_634_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_634_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos447_x264",
+    "share": 1.0
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_656_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_656_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_686_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_686_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos793_x264",
+    "share": 1.0
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_696_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_696_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_780_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_780_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_781_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_781_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_798_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_798_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_831_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_831_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "ucf-Assault051",
+    "share": 0.5
+   },
+   {
+    "existing": "ucf-Assault052",
+    "share": 0.438
+   },
+   {
+    "existing": "ucf-Normal_Videos077",
+    "share": 0.375
+   },
+   {
+    "existing": "ucf-Normal_Videos125",
+    "share": 0.5
+   },
+   {
+    "existing": "ucf-Assault030",
+    "share": 0.5
+   },
+   {
+    "existing": "ucf-Fighting043",
+    "share": 0.5
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos_050_x264",
+    "share": 0.562
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos214_x264",
+    "share": 0.5
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos624_x264",
+    "share": 0.562
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_872_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_872_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos589_x264",
+    "share": 1.0
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_875_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_875_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "ucf-Fighting014",
+    "share": 0.938
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos732_x264",
+    "share": 0.375
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_877_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_877_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos131_x264",
+    "share": 0.375
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_883_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_883_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_887_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_887_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_895_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_895_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_896_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_896_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_900_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_900_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_901_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_901_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "ucf-Assault051",
+    "share": 0.375
+   },
+   {
+    "existing": "ucf-Robbery107",
+    "share": 0.5
+   },
+   {
+    "existing": "ucf-Assault034",
+    "share": 0.375
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_903_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_903_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos_905_x264",
+    "share": 1.0
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_905_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_905_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos_903_x264",
+    "share": 1.0
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_906_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_906_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos_908_x264",
+    "share": 0.938
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_907_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_907_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos_915_x264",
+    "share": 1.0
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos917_x264",
+    "share": 1.0
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_908_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_908_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos_906_x264",
+    "share": 0.938
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos386_x264",
+    "share": 0.562
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_910_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_910_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_911_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_911_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos_912_x264",
+    "share": 1.0
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos821_x264",
+    "share": 0.875
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_912_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_912_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "ucf-Assault037",
+    "share": 0.75
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos_911_x264",
+    "share": 1.0
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_915_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_915_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos_907_x264",
+    "share": 1.0
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos917_x264",
+    "share": 1.0
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_936_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_936_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos_941_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Testing_Normal/Normal_Videos_941_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos045_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos045_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos131_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos131_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "ucf-Normal_Videos055",
+    "share": 0.625
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos_877_x264",
+    "share": 0.375
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos132_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos132_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos170_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos170_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos183_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos183_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos184_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos184_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos721_x264",
+    "share": 1.0
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos187_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos187_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos188_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos188_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos590_x264",
+    "share": 1.0
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos200_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos200_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "ucf-Fighting004",
+    "share": 0.625
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos214_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos214_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "ucf-Assault051",
+    "share": 0.688
+   },
+   {
+    "existing": "ucf-Assault052",
+    "share": 0.75
+   },
+   {
+    "existing": "ucf-Normal_Videos079",
+    "share": 0.625
+   },
+   {
+    "existing": "ucf-Normal_Videos125",
+    "share": 0.75
+   },
+   {
+    "existing": "ucf-Assault001",
+    "share": 0.562
+   },
+   {
+    "existing": "ucf-Assault041",
+    "share": 0.562
+   },
+   {
+    "existing": "ucf-Assault049",
+    "share": 0.375
+   },
+   {
+    "existing": "ucf-Fighting004",
+    "share": 0.562
+   },
+   {
+    "existing": "ucf-Fighting014",
+    "share": 1.0
+   },
+   {
+    "existing": "ucf-Fighting026",
+    "share": 0.5
+   },
+   {
+    "existing": "ucf-Fighting043",
+    "share": 0.438
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos_831_x264",
+    "share": 0.5
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos216_x264",
+    "share": 0.5
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos434_x264",
+    "share": 0.938
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos640_x264",
+    "share": 0.938
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos823_x264",
+    "share": 0.5
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos216_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos216_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "ucf-Burglary047",
+    "share": 0.438
+   },
+   {
+    "existing": "ucf-Burglary063",
+    "share": 0.438
+   },
+   {
+    "existing": "ucf-Normal_Videos079",
+    "share": 0.438
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos214_x264",
+    "share": 0.5
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos602_x264",
+    "share": 0.5
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos640_x264",
+    "share": 0.938
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos257_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos257_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos348_x264",
+    "share": 1.0
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos264_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos264_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos279_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos279_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos284_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos284_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos285_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos285_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos301_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos301_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos302_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos302_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos311_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos311_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos324_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos324_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "ucf-Assault051",
+    "share": 0.625
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos732_x264",
+    "share": 0.5
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos338_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos338_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos339_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos339_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos348_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos348_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos257_x264",
+    "share": 1.0
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos351_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos351_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos355_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos355_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos373_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos373_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos377_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos377_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos380_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos380_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos386_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos386_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos_908_x264",
+    "share": 0.562
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos421_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos421_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos434_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos434_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "ucf-Assault051",
+    "share": 0.625
+   },
+   {
+    "existing": "ucf-Assault052",
+    "share": 0.375
+   },
+   {
+    "existing": "ucf-Normal_Videos125",
+    "share": 0.625
+   },
+   {
+    "existing": "ucf-Assault018",
+    "share": 0.75
+   },
+   {
+    "existing": "ucf-Assault041",
+    "share": 0.688
+   },
+   {
+    "existing": "ucf-Fighting014",
+    "share": 0.562
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos214_x264",
+    "share": 0.938
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos640_x264",
+    "share": 0.562
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos444_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos444_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos447_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos447_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos_634_x264",
+    "share": 1.0
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos448_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos448_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos463_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos463_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos464_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos464_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos467_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos467_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos469_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos469_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos474_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos474_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos786_x264",
+    "share": 1.0
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos475_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos475_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos477_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos477_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos481_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos481_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos482_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos482_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos483_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos483_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos485_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos485_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos486_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos486_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos487_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos487_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos488_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos488_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos489_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos489_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos490_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos490_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos491_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos491_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos499_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos499_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos514_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos514_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos515_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos515_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "ref-consumed-accident-gallery-04",
+    "share": 0.75
+   },
+   {
+    "existing": "new:accident_benchmark_extra__6yQNWmpmUPk_00",
+    "share": 0.688
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos516_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos516_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "tad-train-accident-video147",
+    "share": 0.562
+   }
+  ],
+  "existing_tad_groups": [
+   "tad-ref-accident_benchmark-04O2SOGSG_U_00"
+  ],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos517_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos517_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos518_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos518_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "tad-train-accident-video178",
+    "share": 0.938
+   },
+   {
+    "existing": "tad-train-normal-20230818_acci-bg_91",
+    "share": 0.375
+   }
+  ],
+  "existing_tad_groups": [
+   "tad-tad-train-accident-video178"
+  ],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos519_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos519_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos524_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos524_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos528_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos528_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos535_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos535_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos536_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos536_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos537_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos537_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos539_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos539_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos542_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos542_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos545_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos545_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "ref-consumed-accident-gallery-04",
+    "share": 0.625
+   },
+   {
+    "existing": "new:accident_benchmark_extra__CLxtkUlDwYs_00",
+    "share": 0.375
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos546_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos546_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos549_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos549_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos553_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos553_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos554_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos554_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "ref-accident_benchmark--PpBteU0p3Q_00",
+    "share": 0.5
+   },
+   {
+    "existing": "new:accident_benchmark_extra__6nlROBgKAnA_00",
+    "share": 0.688
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos557_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos557_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos568_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos568_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos577_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos577_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos578_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos578_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos583_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos583_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos588_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos588_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos589_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos589_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "ucf-Normal_Videos116",
+    "share": 0.938
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos_872_x264",
+    "share": 1.0
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos590_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos590_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos188_x264",
+    "share": 1.0
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos591_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos591_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "ucf-Assault018",
+    "share": 0.875
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos592_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos592_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos594_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos594_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos601_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos601_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos602_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos602_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos216_x264",
+    "share": 0.5
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos604_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos604_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos608_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos608_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos609_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos609_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos610_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos610_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos614_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos614_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos615_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos615_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos617_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos617_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos618_x264",
+    "share": 0.688
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos618_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos618_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "ucf-Assault051",
+    "share": 0.562
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos617_x264",
+    "share": 0.688
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos623_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos623_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos640_x264",
+    "share": 0.438
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos624_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos624_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos_050_x264",
+    "share": 1.0
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos_831_x264",
+    "share": 0.562
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos629_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos629_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos640_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos640_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "ucf-Assault051",
+    "share": 0.625
+   },
+   {
+    "existing": "ucf-Normal_Videos076",
+    "share": 0.562
+   },
+   {
+    "existing": "ucf-Normal_Videos077",
+    "share": 0.438
+   },
+   {
+    "existing": "ucf-Normal_Videos079",
+    "share": 0.625
+   },
+   {
+    "existing": "ucf-Normal_Videos125",
+    "share": 0.875
+   },
+   {
+    "existing": "ucf-Assault001",
+    "share": 0.562
+   },
+   {
+    "existing": "ucf-Assault030",
+    "share": 0.438
+   },
+   {
+    "existing": "ucf-Assault041",
+    "share": 0.75
+   },
+   {
+    "existing": "ucf-Fighting004",
+    "share": 0.75
+   },
+   {
+    "existing": "ucf-Fighting014",
+    "share": 0.812
+   },
+   {
+    "existing": "ucf-Fighting026",
+    "share": 0.438
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos214_x264",
+    "share": 0.938
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos216_x264",
+    "share": 0.938
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos434_x264",
+    "share": 0.562
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos623_x264",
+    "share": 0.438
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos719_x264",
+    "share": 0.625
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos823_x264",
+    "share": 0.562
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos844_x264",
+    "share": 0.375
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos644_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos644_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos645_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos645_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos667_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos667_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos668_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos668_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos673_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos673_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "ucf-Assault051",
+    "share": 0.562
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos732_x264",
+    "share": 0.5
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos691_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos691_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos692_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos692_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos697_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos697_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos698_x264",
+    "share": 0.875
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos698_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos698_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos697_x264",
+    "share": 0.875
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos700_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos700_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos712_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos712_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos719_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos719_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "ucf-Normal_Videos076",
+    "share": 0.438
+   },
+   {
+    "existing": "ucf-Normal_Videos125",
+    "share": 0.375
+   },
+   {
+    "existing": "ucf-Assault001",
+    "share": 0.438
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos640_x264",
+    "share": 0.625
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos721_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos721_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos184_x264",
+    "share": 1.0
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos723_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos723_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos727_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos727_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos728_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos728_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos732_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos732_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos_875_x264",
+    "share": 0.375
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos324_x264",
+    "share": 0.5
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos673_x264",
+    "share": 0.5
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos741_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos741_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos752_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos752_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos763_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos763_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos766_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos766_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos767_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos767_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos768_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos768_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos779_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos779_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos786_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos786_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos474_x264",
+    "share": 1.0
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos787_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos787_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos788_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos788_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos789_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos789_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos790_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos790_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos791_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos791_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos792_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos792_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos793_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos793_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos_686_x264",
+    "share": 1.0
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos794_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos794_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos796_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos796_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos797_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos797_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos800_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos800_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos802_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos802_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos804_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos804_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos806_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos806_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos807_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos807_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos809_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos809_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos810_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos810_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos811_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos811_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos814_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos814_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos815_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos815_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos816_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos816_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos817_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos817_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos821_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos821_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "ucf-Assault051",
+    "share": 0.375
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos_911_x264",
+    "share": 0.875
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos822_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos822_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos823_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos823_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "ucf-Fighting014",
+    "share": 1.0
+   },
+   {
+    "existing": "ucf-Fighting023",
+    "share": 0.375
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos214_x264",
+    "share": 0.5
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos640_x264",
+    "share": 0.562
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos829_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos829_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos830_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos830_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos838_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos838_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos840_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos840_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos842_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos842_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos843_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos843_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos844_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos844_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "ucf-Assault034",
+    "share": 0.625
+   },
+   {
+    "existing": "ucf-Fighting014",
+    "share": 0.562
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos640_x264",
+    "share": 0.375
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos845_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos845_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos846_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos846_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos854_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos854_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos855_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos855_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos858_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos858_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos916_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos916_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos917_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos917_x264.mp4",
+  "readable": true,
+  "links": [
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos_907_x264",
+    "share": 1.0
+   },
+   {
+    "existing": "new:ucf_crime_extra2__Normal_Videos_915_x264",
+    "share": 1.0
+   }
+  ],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos922_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos922_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ },
+ "ucf_crime_extra2__Normal_Videos948_x264": {
+  "path": "data/external/ucf_crime_extra2/raw/videos/Training_Normal/Normal_Videos948_x264.mp4",
+  "readable": true,
+  "links": [],
+  "existing_tad_groups": [],
+  "frozen_test_links": []
+ }
+}

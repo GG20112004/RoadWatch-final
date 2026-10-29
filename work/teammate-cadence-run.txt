@@ -1,0 +1,28 @@
+Comparing walking-review / current-3.2fps
+{"id": "walking-review", "variant": "current-3.2fps", "sampling_fps": 3.125, "scored_person_windows": 0, "maximum_reliable_pose_run": 8, "candidate_counts": {"fight": 0, "fall": 0}, "maximum_class_scores": {"normal": null, "fighting": null, "fall": null}}
+Comparing walking-review / script-default-stride3
+{"id": "walking-review", "variant": "script-default-stride3", "sampling_fps": 8.333333333333334, "scored_person_windows": 0, "maximum_reliable_pose_run": 23, "candidate_counts": {"fight": 0, "fall": 0}, "maximum_class_scores": {"normal": null, "fighting": null, "fall": null}}
+Comparing traffic-review-01 / current-3.2fps
+{"id": "traffic-review-01", "variant": "current-3.2fps", "sampling_fps": 3.125, "scored_person_windows": 0, "maximum_reliable_pose_run": 0, "candidate_counts": {"fight": 0, "fall": 0}, "maximum_class_scores": {"normal": null, "fighting": null, "fall": null}}
+Comparing traffic-review-01 / script-default-stride3
+{"id": "traffic-review-01", "variant": "script-default-stride3", "sampling_fps": 8.333333333333334, "scored_person_windows": 0, "maximum_reliable_pose_run": 0, "candidate_counts": {"fight": 0, "fall": 0}, "maximum_class_scores": {"normal": null, "fighting": null, "fall": null}}
+Comparing traffic-review-02 / current-3.2fps
+{"id": "traffic-review-02", "variant": "current-3.2fps", "sampling_fps": 3.33000333000333, "scored_person_windows": 0, "maximum_reliable_pose_run": 0, "candidate_counts": {"fight": 0, "fall": 0}, "maximum_class_scores": {"normal": null, "fighting": null, "fall": null}}
+Comparing traffic-review-02 / script-default-stride3
+  script-default-stride3: 300 samples, video 29.9s
+{"id": "traffic-review-02", "variant": "script-default-stride3", "sampling_fps": 9.99000999000999, "scored_person_windows": 0, "maximum_reliable_pose_run": 0, "candidate_counts": {"fight": 0, "fall": 0}, "maximum_class_scores": {"normal": null, "fighting": null, "fall": null}}
+Comparing fight-demo-review / current-3.2fps
+  current-3.2fps: 300 samples, video 89.7s
+  current-3.2fps: 600 samples, video 179.7s
+{"id": "fight-demo-review", "variant": "current-3.2fps", "sampling_fps": 3.3333333333333335, "scored_person_windows": 2, "maximum_reliable_pose_run": 30, "candidate_counts": {"fight": 0, "fall": 0}, "maximum_class_scores": {"normal": 0.35999956727027893, "fighting": 0.459610253572464, "fall": 0.18060176074504852}}
+Comparing fight-demo-review / script-default-stride3
+  script-default-stride3: 300 samples, video 29.9s
+  script-default-stride3: 600 samples, video 59.9s
+  script-default-stride3: 900 samples, video 89.9s
+  script-default-stride3: 1200 samples, video 119.9s
+  script-default-stride3: 1500 samples, video 149.9s
+  script-default-stride3: 1800 samples, video 179.9s
+  script-default-stride3: 2100 samples, video 209.9s
+  script-default-stride3: 2400 samples, video 239.9s
+{"id": "fight-demo-review", "variant": "script-default-stride3", "sampling_fps": 10.0, "scored_person_windows": 249, "maximum_reliable_pose_run": 30, "candidate_counts": {"fight": 0, "fall": 0}, "maximum_class_scores": {"normal": 0.40900251269340515, "fighting": 0.4635263979434967, "fall": 0.20179970562458038}}
+Saved offline comparison: C:\Users\Shree Gowri\Documents\Codex\2026-10-01\hospital-surveillance-prototype-solo-project-target\outputs\road-surveillance\storage\teammate_evaluation\cadence-comparison.json

@@ -1,0 +1,35 @@
+{
+  "repository": "https://github.com/Udith-creates/Intellignet-Traffic-Incident-Detection",
+  "commit": "aa767361a97ad29ee15457e4689588ae57699978",
+  "files": [
+    {
+      "source_path": "best.pt",
+      "url": "https://raw.githubusercontent.com/Udith-creates/Intellignet-Traffic-Incident-Detection/aa767361a97ad29ee15457e4689588ae57699978/best.pt",
+      "local_path": "artifacts\\models\\accident.pt",
+      "bytes": 22508024,
+      "sha256": "2c75218e3acc597b93310a13af94b3472eb43e8bee852d81f3eefcbc9612f456"
+    },
+    {
+      "source_path": "README.md",
+      "url": "https://raw.githubusercontent.com/Udith-creates/Intellignet-Traffic-Incident-Detection/aa767361a97ad29ee15457e4689588ae57699978/README.md",
+      "local_path": "docs\\upstream-readme.md",
+      "bytes": 7092,
+      "sha256": "5610cbce25f99883eab6d84f138b7f157857cc5733065229ad3088924d55000a"
+    },
+    {
+      "source_path": "Model Results and Details/data.yaml",
+      "url": "https://raw.githubusercontent.com/Udith-creates/Intellignet-Traffic-Incident-Detection/aa767361a97ad29ee15457e4689588ae57699978/Model%20Results%20and%20Details/data.yaml",
+      "local_path": "docs\\upstream-data.yaml",
+      "bytes": 339,
+      "sha256": "9acdfee832144228809c4db794c7126771167ea8d49a0abd0264e45c1fffb514"
+    },
+    {
+      "source_path": "Testing Videos/rear_collision_10.mp4",
+      "url": "https://raw.githubusercontent.com/Udith-creates/Intellignet-Traffic-Incident-Detection/aa767361a97ad29ee15457e4689588ae57699978/Testing%20Videos/rear_collision_10.mp4",
+      "local_path": "data\\source\\accident_sample.mp4",
+      "bytes": 4789723,
+      "sha256": "efde4701c9f88944514ad3631c48e411a534e27038a4e33149d8fe94a13fd494"
+    }
+  ],
+  "reuse_status": "README states educational/commercial use; no standalone license identified yet. Check model and dataset terms before redistribution."
+}

@@ -1,0 +1,115 @@
+Frozen fall check: urfd-adl-31 | current-3.2fps
+{"id": "urfd-adl-31", "rate": "current-3.2fps", "reference": false, "baseline": [], "experiment": []}
+Frozen fall check: urfd-adl-32 | current-3.2fps
+{"id": "urfd-adl-32", "rate": "current-3.2fps", "reference": false, "baseline": [], "experiment": []}
+Frozen fall check: urfd-adl-31 | script-default-stride3
+{"id": "urfd-adl-31", "rate": "script-default-stride3", "reference": false, "baseline": [], "experiment": []}
+Frozen fall check: urfd-adl-32 | script-default-stride3
+{"id": "urfd-adl-32", "rate": "script-default-stride3", "reference": false, "baseline": [], "experiment": []}
+{
+  "summary": {
+    "current-3.2fps": {
+      "baseline": {
+        "fall_sequences": 0,
+        "daily_activity_sequences": 2,
+        "falls_with_candidate": 0,
+        "falls_without_candidate": 0,
+        "daily_activity_warnings": 0,
+        "samples_without_usable_pose": 26
+      },
+      "torso_experiment": {
+        "fall_sequences": 0,
+        "daily_activity_sequences": 2,
+        "falls_with_candidate": 0,
+        "falls_without_candidate": 0,
+        "daily_activity_warnings": 0,
+        "samples_without_usable_pose": 26
+      }
+    },
+    "script-default-stride3": {
+      "baseline": {
+        "fall_sequences": 0,
+        "daily_activity_sequences": 2,
+        "falls_with_candidate": 0,
+        "falls_without_candidate": 0,
+        "daily_activity_warnings": 0,
+        "samples_without_usable_pose": 78
+      },
+      "torso_experiment": {
+        "fall_sequences": 0,
+        "daily_activity_sequences": 2,
+        "falls_with_candidate": 0,
+        "falls_without_candidate": 0,
+        "daily_activity_warnings": 0,
+        "samples_without_usable_pose": 78
+      }
+    }
+  },
+  "report": "C:\\Users\\Shree Gowri\\Documents\\Codex\\2026-10-01\\hospital-surveillance-prototype-solo-project-target\\outputs\\road-surveillance\\storage\\teammate_evaluation\\floor-controls.json"
+}
+{
+  "missed_fall_diagnostic": {
+    "id": "urfd-fall-03",
+    "source_sha256": "aab255558971c870f3f7d9b0fd85c681100f1b90d94640535ea0919915b1ef3b",
+    "earlier_report_sha256": "49a2452c50062a583ff11ef2dbacfb5ac980a1a54843fab86a1c708a30f90fd5",
+    "events": {
+      "box_loose": [
+        {
+          "kind": "fall",
+          "track_id": "1:1",
+          "start": 6.459,
+          "end": 6.561,
+          "anchor_clipped": true,
+          "anchor_seconds": 5.133,
+          "height_ratio": 0.3343208432197571,
+          "box_pixel_aspect": 1.1855237432354668,
+          "policy": "offline-box-collapse-loose-v1"
+        }
+      ],
+      "box_border_guard": []
+    },
+    "scope": "Consumed development case; loose box anchors may be clipped and cannot establish a reliable fall."
+  },
+  "floor_events": [
+    {
+      "id": "urfd-adl-31",
+      "rate": "current-3.2fps",
+      "events": {
+        "baseline": [],
+        "torso_experiment": [],
+        "box_loose": [],
+        "box_border_guard": []
+      }
+    },
+    {
+      "id": "urfd-adl-32",
+      "rate": "current-3.2fps",
+      "events": {
+        "baseline": [],
+        "torso_experiment": [],
+        "box_loose": [],
+        "box_border_guard": []
+      }
+    },
+    {
+      "id": "urfd-adl-31",
+      "rate": "script-default-stride3",
+      "events": {
+        "baseline": [],
+        "torso_experiment": [],
+        "box_loose": [],
+        "box_border_guard": []
+      }
+    },
+    {
+      "id": "urfd-adl-32",
+      "rate": "script-default-stride3",
+      "events": {
+        "baseline": [],
+        "torso_experiment": [],
+        "box_loose": [],
+        "box_border_guard": []
+      }
+    }
+  ]
+}

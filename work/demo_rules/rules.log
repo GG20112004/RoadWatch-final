@@ -1,0 +1,37 @@
+OBSERVATIONS incident.mp4 275 pose False imgsz 640
+STEP 2 restricted_zone street-restricted_zone-incident alarms [29.8, 32.6, 34.8, 37.4, 38.4, 40.8, 49.8]
+OBSERVATIONS normal.mp4 100 pose False imgsz 640
+STEP 2 restricted_zone street-restricted_zone-normal alarms []
+OBSERVATIONS normal.mp4 110 pose False imgsz 640
+STEP 2 restricted_zone street-mugging-normal alarms []
+OBSERVATIONS TUD-Crossing-raw.mp4 41 pose False imgsz 640
+STEP 2 restricted_zone extra-TUD-Crossing alarms [1.0, 1.2, 1.8, 3.0, 4.4]
+OBSERVATIONS incident.mp4 225 pose False imgsz 1280
+STEP 3 stopped_vehicle street-stopped_vehicle-incident alarms []
+OBSERVATIONS normal.mp4 125 pose False imgsz 1280
+STEP 3 stopped_vehicle street-stopped_vehicle-normal alarms []
+OBSERVATIONS normal.mp4 100 pose False imgsz 1280
+STEP 3 stopped_vehicle street-accident-normal alarms []
+OBSERVATIONS normal.mp4 100 pose False imgsz 1280
+STEP 3 stopped_vehicle street-wrong_way-normal alarms []
+OBSERVATIONS incident.mp4 155 pose True imgsz 1280
+STEP 4 fall street-fall-incident alarms []
+OBSERVATIONS normal.mp4 155 pose True imgsz 1280
+STEP 4 fall street-fall-normal alarms []
+OBSERVATIONS normal.mp4 125 pose True imgsz 1280
+STEP 4 fall street-fight-normal alarms []
+OBSERVATIONS TUD-Crossing-raw.mp4 41 pose True imgsz 1280
+STEP 4 fall extra-TUD-Crossing alarms []
+OBSERVATIONS incident.mp4 80 pose False imgsz 640
+STEP 5 crowd_risk street-crowd_risk-incident alarms []
+OBSERVATIONS normal.mp4 115 pose False imgsz 640
+STEP 5 crowd_risk street-crowd_risk-normal alarms []
+OBSERVATIONS normal.mp4 125 pose False imgsz 640
+STEP 5 crowd_risk street-fight-normal alarms []
+OBSERVATIONS MOT17-08-DPM-raw.mp4 60 pose False imgsz 640
+STEP 5 crowd_risk extra-MOT17-08 alarms []
+OBSERVATIONS incident.mp4 110 pose False imgsz 640
+STEP 6 mugging street-mugging-incident alarms []
+STEP 6 mugging street-mugging-normal alarms []
+STEP 6 mugging street-fight-normal alarms []
+STEP 6 mugging extra-TUD-Crossing alarms []

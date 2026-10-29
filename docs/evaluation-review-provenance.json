@@ -1,0 +1,40 @@
+{
+  "retrieved_at_utc": "2026-10-05T17:08:28.479558+00:00",
+  "catalog_url": "https://github.com/roboflow/supervision/blob/09e0b532bbcb0fa94b025e80572250fe2684dcb2/src/supervision/assets/list.py",
+  "catalog_commit": "09e0b532bbcb0fa94b025e80572250fe2684dcb2",
+  "clips": [
+    {
+      "id": "traffic-review-01",
+      "path": "data/evaluation/traffic-review-01.mp4",
+      "source_group": "roboflow-supervision:vehicles.mp4",
+      "source_sha256": "ac81100d9310bd4e9c02bc0b13b6492781d009742ced347766b2601be3c44ad4",
+      "category": "Vehicle traffic \u2014 review labels",
+      "source_url": "https://media.roboflow.com/supervision/video-examples/vehicles.mp4",
+      "bytes": 35345757,
+      "publisher_md5": "8155ff4e4de08cfa25f39de96483f918"
+    },
+    {
+      "id": "traffic-review-02",
+      "path": "data/evaluation/traffic-review-02.mp4",
+      "source_group": "roboflow-supervision:vehicles-2.mp4",
+      "source_sha256": "f1fb78b80c67f9185c91f7ce280e42e2c923810646172b7cf2fe90ea998e0062",
+      "category": "Vehicle traffic \u2014 review labels",
+      "source_url": "https://media.roboflow.com/supervision/video-examples/vehicles-2.mp4",
+      "bytes": 29782444,
+      "publisher_md5": "830af6fba21ffbf14867a7fea595937b"
+    },
+    {
+      "id": "fight-demo-review",
+      "path": "data/evaluation/fight-demo-review.mp4",
+      "source_group": "NgMQuang-upstream-demo:430228c3507d3d5f3c63bfeaa3e10861e9663f37",
+      "source_sha256": "72afc8b28699d13604d85c79588cd28d570d25e5feb4df32bb817d4a949b6042",
+      "category": "Upstream fight model demo \u2014 review labels",
+      "source_url": "https://github.com/NgMQuang/Lightweight-YOLO-based-real-time-violence-detection-on-CPU/blob/430228c3507d3d5f3c63bfeaa3e10861e9663f37/ViolenceDetector/demo.mp4",
+      "bytes": 13653852
+    }
+  ],
+  "verification": "Traffic bytes match the pinned publisher catalog MD5 and expected sizes; local SHA-256 recorded. The existing fight demo matches its pinned SHA-256.",
+  "labels": "All three start unknown; manual whole-video review required independently for accident and fight.",
+  "license_scope": "Roboflow code is MIT; no separate sample-video license established. Fight repository code is MIT; embedded footage rights are not established by the code license. Retain attribution; local review only, no redistribution.",
+  "limitations": "Development review examples, not independent held-out data. Pretraining overlap unknown. Two traffic scenes cannot establish deployment false-alert rates. The upstream demo may contain multiple scenes."
+}

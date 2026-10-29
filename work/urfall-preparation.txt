@@ -1,0 +1,63 @@
+Cached fall-01-cam0-rgb.zip: 57.7 MB
+Cached fall-01-data.csv: 0.0 MB
+Cached fall-02-cam0-rgb.zip: 41.1 MB
+Cached fall-02-data.csv: 0.0 MB
+Cached adl-01-cam0-rgb.zip: 69.1 MB
+Cached adl-01-data.csv: 0.0 MB
+Cached adl-02-cam0-rgb.zip: 83.5 MB
+Cached adl-02-data.csv: 0.0 MB
+Cached urfall-cam0-falls.csv: 0.2 MB
+Cached urfall-cam0-adls.csv: 0.7 MB
+{
+  "downloaded_bytes": 252335843,
+  "clips": [
+    {
+      "id": "urfd-fall-01",
+      "frame_count": 160,
+      "size_hw": [
+        480,
+        640
+      ],
+      "labels": {
+        "fall": true,
+        "fight": null
+      }
+    },
+    {
+      "id": "urfd-fall-02",
+      "frame_count": 110,
+      "size_hw": [
+        480,
+        640
+      ],
+      "labels": {
+        "fall": true,
+        "fight": null
+      }
+    },
+    {
+      "id": "urfd-adl-01",
+      "frame_count": 150,
+      "size_hw": [
+        480,
+        640
+      ],
+      "labels": {
+        "fall": false,
+        "fight": null
+      }
+    },
+    {
+      "id": "urfd-adl-02",
+      "frame_count": 180,
+      "size_hw": [
+        480,
+        640
+      ],
+      "labels": {
+        "fall": false,
+        "fight": null
+      }
+    }
+  ]
+}

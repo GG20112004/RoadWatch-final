@@ -1,0 +1,12 @@
+fight-street {'fps': 30.0, 'frames': 3851.0, 'seconds': 128.36666666666667}
+mugging-street {'fps': 30.0, 'frames': 5400.0, 'seconds': 180.0}
+fenced-boundary {'fps': 30.0, 'frames': 4513.0, 'seconds': 150.43333333333334}
+existing-fight {'fps': 30.0, 'frames': 7874.0, 'seconds': 262.46666666666664}
+('https://web.njit.edu/~cliu/NJDOT/stopped-veh/CCTV_17-2014-9-10-5-30.mp4', '39889546', 'bytes')
+('https://web.njit.edu/~cliu/NJDOT/stopped-veh/CCTV_7-2014-9-11-7-0.mp4', '51902555', 'bytes')
+('https://web.njit.edu/~cliu/NJDOT/stopped-veh/CCTV_1-2014-10-12-11-1.mp4', '17343001', 'bytes')
+('https://web.njit.edu/~cliu/NJDOT/stopped-veh/CCTV_1-2014-9-10-10-30.mp4', '16795660', 'bytes')
+('https://web.njit.edu/~cliu/NJDOT/stopped-veh/CCTV_1-2014-9-20-12-30.mp4', '28616369', 'bytes')
+('https://web.njit.edu/~cliu/NJDOT/stopped-veh/CCTV_1-2014-9-4-11-0.mp4', '17134730', 'bytes')
+('https://web.njit.edu/~cliu/NJDOT/stopped-veh/CCTV_8-2014-10-1-15-31.mp4', '36243110', 'bytes')
+('https://web.njit.edu/~cliu/NJDOT/stopped-veh/CCTV_2-2015-2-12-13-30.mp4', '42194952', 'bytes')
