@@ -32,18 +32,18 @@ OUT_CLIPS = ROOT / 'data/training/videos/ucf_windows'
 REVIEW = ROOT / 'work/ucf_fight/review'
 SEED = 154
 CLIP_SECONDS = 2.0
-WINDOW = (0.05, 1.85)          # same 1.8 s length as the SCFD manifest
+WINDOW = (0.05, 1.85)
 MAX_WIDTH = 640
 MAX_POS_PER_SEGMENT = 6
 MAX_NEG_PER_VIDEO = 6
-NEG_GAP = 10.0                 # seconds away from any violent/chase caption
+NEG_GAP = 10.0
 
 VIOLENT = re.compile(r'\b(fight|fought|fighting|hit|hits|hitting|beat|beats|beating|beaten|punch\w*|kick\w*|'
                      r'slash\w*|stab\w*|attack\w*|assault\w*|brawl\w*|scuffle\w*|wrestl\w*|struggl\w*|'
                      r'knock\w* (?:him|her|the \w+) (?:down|to)|threw (?:him|her) to the ground)\b', re.I)
 UNSAFE_NEG = re.compile(r'\b(ran|run|running|chas\w*|fled|flee\w*|grab\w*|robb\w*|snatch\w*|push\w*|pull\w*|'
                         r'argu\w*|quarrel\w*|knife|gun|machete|stick|blood|fell|fall\w*|lying)\b', re.I)
-POSITIVE_CATS = {'Assault', 'Fighting'}           # violent captions here = person-on-person
+POSITIVE_CATS = {'Assault', 'Fighting'}
 NEGATIVE_CATS = {'Training_Normal', 'RoadAccidents', 'Assault', 'Fighting'}
 
 
@@ -60,7 +60,7 @@ def plan_windows(item, category):
     duration = float(ann['duration'])
     plan = []
     if category in POSITIVE_CATS and not any(VIOLENT.search(s) for _, s in segs):
-        return []  # labelled Assault/Fighting but no captioned violence: calm windows untrustworthy
+        return []
     if category in POSITIVE_CATS:
         for (a, b), sentence in segs:
             if not VIOLENT.search(sentence) or b - a < CLIP_SECONDS:
@@ -111,7 +111,7 @@ def cut(source, plan, prefix):
     for i, (start, label, caption) in enumerate(plan):
         clip = frames.get(i, [])
         if len(clip) < int(CLIP_SECONDS * fps) - 1:
-            continue  # window ran past the decodable end
+            continue
         identifier = f'{prefix}-{int(start*100):06d}'
         path = OUT_CLIPS / f'{identifier}.mp4'
         if not path.exists():
@@ -146,7 +146,6 @@ def main():
     receipt = {Path(f['path']).name: f for f in json.loads((UCF / 'receipt.json').read_text(encoding='utf-8'))['files']}
     excluded = set(selection.get('consumed_ids_excluded', []))
 
-    # Source-grouped split, decided BEFORE any model sees UCF: test is frozen first.
     rng = random.Random(SEED)
     items = sorted(selection['items'], key=lambda it: it['source_id'])
     by_cat = defaultdict(list)

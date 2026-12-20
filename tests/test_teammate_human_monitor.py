@@ -16,7 +16,6 @@ from shared.scene_events import SceneEventRecorder
 
 
 def person(key='1:1', box=None, label='person'):
-    # Match the actual SceneTracker schema, including the preview's box kind.
     return {'track_id': key, 'box': box or [.2, .1, .6, .9], 'kind': 'Tracked object', 'class_name': label, 'score': .9}
 
 

@@ -84,7 +84,7 @@ def freeze_protocol():
 
 
 def prepare():
-    protocol = freeze_protocol()  # freeze models/thresholds before test labels/images
+    protocol = freeze_protocol()
     receipt_path = DATA / 'source-receipts.json'
     receipts = json.loads(receipt_path.read_text(encoding='utf-8')) if receipt_path.exists() else {}
     sequences, jobs = {}, []

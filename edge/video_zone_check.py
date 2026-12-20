@@ -76,8 +76,6 @@ class VideoZoneWorker:
         self.sample_times=[]
         self.source_fps=None
         self.expected_frames=None
-        # Optional (start, end) seconds of the input to analyse; timestamps then start at 0 so they
-        # line up with a viewing excerpt cut from that interval.
         self.segment=None
         self.thread=threading.Thread(target=self.run,daemon=True,name='guided-video')
 
@@ -158,8 +156,6 @@ class VideoZoneWorker:
                 objects,alerts=self.process_sample(frame,window,rules,gate,timestamp,observed)
                 preview=encode_preview(frame,objects,self.show_camera)
                 del frame
-                # Retain this run's alerts through EOF. A fast replay must not lose
-                # its confirmation before the browser's next fragment update.
                 self.sample_times.append(timestamp)
                 now=time.monotonic()
                 with self.lock:self.latest.update(status='Processing video',preview=preview,updated_at=now,

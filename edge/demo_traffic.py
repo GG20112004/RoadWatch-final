@@ -80,7 +80,7 @@ def run_check(root):
                     peak_indices[kind] = max(peak_indices.get(kind, 0.), index)
             for candidate in found:
                 event = recorder.save(candidate, observed, (1920, 1080))
-                recorder.save(candidate, observed, (1920, 1080))  # Same observation must not duplicate.
+                recorder.save(candidate, observed, (1920, 1080))
                 saved.append(event)
                 try:
                     create_simulated_request(database, event['event_id'], 'Generated test reviewer', request_type='police')
@@ -105,7 +105,6 @@ def run_check(root):
                           'peak_prototype_indices': peak_indices, 'overlapping_observations': overlapping_samples,
                           'passed': True})
 
-    # Interleave two independent cameras with the same local track ID.
     camera_a = TrafficRules({'fixed_camera': True, 'stalled_enabled': True, 'stalled_seconds': 5.})
     camera_b = TrafficRules({'fixed_camera': True, 'stalled_enabled': True, 'stalled_seconds': 5.})
     counts = [0, 0]

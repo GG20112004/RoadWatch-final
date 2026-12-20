@@ -28,7 +28,6 @@ class ModelStatusTests(unittest.TestCase):
             self.assertEqual(rows[0]['test']['n'],19);self.assertEqual(rows[0]['validation']['tp'],5)
             self.assertEqual(rows[0]['status'],'Meets 90% target')
             self.assertEqual(headline(rows)['Fight']['key'],'k')
-            # a better test score on a non-current model must not change the headline (no test-based selection)
             better={**rows[0],'key':'other','current':False,'test':{**t,'f1':.99}}
             self.assertEqual(headline([better,rows[0]])['Fight']['key'],'k')
 

@@ -24,9 +24,8 @@ import numpy as np
 from shared.incidents import sha256_file
 from shared.training_data import ROOT
 
-DEFAULT_RUN = ROOT / 'artifacts/models/training/video_runs/20261020T143059165725Z'  # + second-pass street crashes, street test held out
+DEFAULT_RUN = ROOT / 'artifacts/models/training/video_runs/20261020T143059165725Z'
 CONTEXT = 4.0
-# training clips: 32 frames uniformly over [0.05, 3.85] s, eval keeps every 2nd -> 16 positions
 POSITIONS = np.linspace(.05, CONTEXT - .15, 32, endpoint=False)[::2] - CONTEXT
 RESIZE, CROP = (128, 171), 112
 MEAN = np.array([0.43216, 0.394666, 0.37645], dtype=np.float32)
@@ -66,7 +65,7 @@ class VideoAccidentScorer:
         self.model = model.to(self.device).eval()
         self.threshold = float(checkpoint.get('candidate_threshold', .5))
         selection = run / 'threshold-selection.json'
-        if selection.is_file():  # threshold chosen on validation (edge.val_threshold); never below 0.5
+        if selection.is_file():
             chosen = json.loads(selection.read_text(encoding='utf-8'))
             if chosen.get('checkpoint_sha256') == report['checkpoint_sha256'] and chosen['selected_threshold'] >= .5:
                 self.threshold = float(chosen['selected_threshold'])
@@ -80,17 +79,16 @@ class VideoAccidentScorer:
     def update(self, frame, timestamp):
         """Add one sampled BGR frame; return P(accident) for the 4 s ending now."""
         if self.times and timestamp <= self.times[-1]:
-            self.reset()  # replay restarted or clock went backwards
+            self.reset()
         rgb = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
         self.frames.append(cv2.resize(rgb, (RESIZE[1], RESIZE[0]), interpolation=cv2.INTER_LINEAR))
         self.times.append(timestamp)
-        # drop frames no position can select: the next frame already covers the earliest position
         while len(self.times) > 1 and self.times[1] <= timestamp + POSITIONS[0]:
             self.times.popleft(); self.frames.popleft()
         picks = select_frames(list(self.times), timestamp)
         top, left = (RESIZE[0] - CROP) // 2, (RESIZE[1] - CROP) // 2
         clip = np.stack([self.frames[i][top:top + CROP, left:left + CROP] for i in picks]).astype(np.float32) / 255.
-        clip = (clip - MEAN) / STD                                  # T,H,W,C
+        clip = (clip - MEAN) / STD
         tensor = self.torch.from_numpy(clip).permute(3, 0, 1, 2).unsqueeze(0).to(self.device)
         with self.torch.inference_mode():
             return float(self.torch.sigmoid(self.model(tensor).float())[0, 0])

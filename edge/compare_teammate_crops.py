@@ -57,7 +57,6 @@ def crop_matches(frame, objects, extractor):
             reasons['accepted_target_before_duplicate_guard'] += 1
         else:
             reasons['target_without_accepted_pose'] += 1
-        # Numeric output only; neither original images nor crop pixels are saved.
         cache.append({'target_track_id': key, 'crop_rectangle': rectangle, 'projected_result': projected})
     matched, duplicate_ids = reject_duplicate_crop_poses(matched)
     reasons['near_identical_pose_ids_rejected'] = len(duplicate_ids)
@@ -169,7 +168,6 @@ def replay_interval(plan, clip, detector, extractor, classifier, device):
 
 
 def compare():
-    # Bound this offline process's tiny CPU pose-classifier workload; worker threads are isolated.
     torch.set_num_threads(2)
     manifest = load_manifest()
     initial_manifest = manifest_hash(manifest)

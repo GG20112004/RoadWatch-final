@@ -21,8 +21,7 @@ TITLE = 'Possible weapon or toy (experimental) · family walk outdoors, actual d
 MANIFEST = 'DEMO_VIDEOS/EXPERIMENTAL_weapon_or_toy/manifest.json'
 CAPTION = 'Possible weapon or toy: cannot tell, human review needed'
 BANNER_PREFIX = '⚠️ EXPERIMENTAL — '
-BANNER_NOTE = ''  # 29 Oct 2026: no small line under the banner title (display tidy-up); the siren stays off
-# Team-staged clips (29 Oct 2026): one Demo mode entry per record in this manifest; same checks, payload and no siren.
+BANNER_NOTE = ''
 STAGED_MANIFEST = 'DEMO_VIDEOS/EXPERIMENTAL_weapon_or_toy/staged_manifest.json'
 STAGED_KEY_PREFIX = 'WEAPON_OR_TOY_STAGED_'
 
@@ -65,7 +64,6 @@ def toy_record(root=ROOT, manifest=None):
 def toy_payload(trace, url=''):
     samples = trace['samples']
     duration = trace['decoded_frames'] / trace['fps'] if trace.get('fps') else (samples[-1]['seconds'] if samples else 0.)
-    # Banner only: no siren, no latch, no red marker. One entry per candidate of the existing rule.
     alarms = [{'id': f"weapon-or-toy:{c['clock']:.3f}", 't': c['clock'], 'label': CAPTION, 'type': CAPTION,
                'siren': False, 'marker': False} for c in trace['candidates']]
     return {'url': url, 'duration': duration, 'alarms': alarms, 'flags': [], 'coverage': '',
@@ -107,7 +105,7 @@ def render_toy_demo(manifest=None):
                    'detection. The system does not understand context and cannot tell a weapon from a toy.')
         st.markdown(f'**{CAPTION}**')
         st.write(observed(trace))
-        if 'id' in manifest:  # staged entry
+        if 'id' in manifest:
             st.write(observed_detail(trace))
         if manifest.get('visual_review'):
             st.caption(manifest['visual_review'])
@@ -122,7 +120,7 @@ def render_toy_demo(manifest=None):
             st.info('The boxed viewing copy is not on this computer yet. It is drawn from the recorded trace only '
                     '(no detector runs).')
             if st.button('Prepare boxed playback', key='prepare_toy_preview' + ('_' + manifest['id'] if 'id' in manifest else '')):
-                from work.weapon.demo_trace import draw  # draws the recorded boxes; never re-detects
+                from work.weapon.demo_trace import draw
                 with st.spinner('Drawing the recorded boxes into a local viewing copy…'):
                     draw(source, trace, ROOT / manifest['recorded']['trace'])
                 st.rerun()

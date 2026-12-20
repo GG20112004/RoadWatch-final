@@ -24,9 +24,9 @@ class WeaponClipTraceTests(unittest.TestCase):
         step = 1 / self.trace['sample_rate_per_second']
         first_box, first_confirmed = self.trace['first_box_seconds'], self.trace['first_confirmed_seconds']
         self.assertEqual(payload['alarms'][0]['t'], first_confirmed)
-        self.assertLessEqual(payload['alarms'][0]['t'] - first_box, step + 1e-9)  # within one sample of the first box
-        self.assertGreaterEqual(payload['alarms'][0]['t'], first_box)               # never before a box exists
-        self.assertEqual(payload['flags'], [])  # old fixed flag times are not used
+        self.assertLessEqual(payload['alarms'][0]['t'] - first_box, step + 1e-9)
+        self.assertGreaterEqual(payload['alarms'][0]['t'], first_box)
+        self.assertEqual(payload['flags'], [])
         self.assertIn('EXPERIMENTAL', payload['bannerPrefix'] + payload['alarms'][0]['type'])
 
     def test_candidates_follow_existing_rule(self):
@@ -42,7 +42,7 @@ class WeaponClipTraceTests(unittest.TestCase):
     def test_other_clips_and_pure_payload_unchanged(self):
         for clip in self.others:
             self.assertIsNone(weapon_trace(clip))
-        self.assertEqual(demo_payload(self.experimental[0], [])['alarms'], [])  # builder unchanged
+        self.assertEqual(demo_payload(self.experimental[0], [])['alarms'], [])
 
     def test_changed_trace_is_refused(self):
         clip = self.experimental[0]

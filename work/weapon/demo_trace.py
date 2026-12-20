@@ -31,7 +31,6 @@ def record(source):
         if index % step == 0:
             t = round(index / fps, 3)
             score, boxes = detector.update(frame, t)
-            # detector.run_length >= 2 means this sample's boxes satisfy the existing two-in-a-row rule
             samples.append({'seconds': t, 'score': round(score, 4), 'confirmed': detector.run_length >= 2,
                             'boxes': [{**b, 'box': [round(v, 4) for v in b['box']]} for b in boxes]})
         index += 1

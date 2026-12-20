@@ -8,7 +8,6 @@ from edge.rules_demo import DemoRules,LABEL
 
 def main():
     out=ROOT/'work/demo_rules';library={c['id']:c for c in json.loads((ROOT/'data/road_demo/manifest.json').read_text())['clips']}
-    # Fixed before observing results: normal pedestrian recordings and traffic controls.
     extra=json.loads((ROOT/'work/tad_review/street_negatives_timelines/index.json').read_text())['videos']
     tud=next(c for c in extra if 'TUD-Crossing' in c['path'])
     mot=next(c for c in extra if 'MOT17-08' in c['path'])

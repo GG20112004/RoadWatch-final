@@ -45,7 +45,6 @@ class RoadVideoCheckTests(unittest.TestCase):
         self.assertTrue(profile['traffic']['wrong_way_enabled'])
         self.assertEqual(times[0],0.)
         worker=SimpleNamespace(profile=profile)
-        # Every third 30fps viewing frame is one original frame; ends land on the sidecar span.
         for index in (0,30,len(times)-1):
             self.assertAlmostEqual(RoadVideoWorker.source_timestamp(worker,index*3,30.),times[index],places=6)
         self.assertAlmostEqual(RoadVideoWorker.source_timestamp(worker,(len(times)-1)*3+30,30.),times[-1],places=6)
@@ -53,7 +52,6 @@ class RoadVideoCheckTests(unittest.TestCase):
         self.assertTrue(times[31]<between<times[32])
 
     def test_results_panel_renders_before_first_sample(self):
-        # Regression: an empty score list used to raise KeyError in the rule-index chart.
         app=AppTest.from_string('''
 from pathlib import Path
 from types import SimpleNamespace

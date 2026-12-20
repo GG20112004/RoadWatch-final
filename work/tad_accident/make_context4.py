@@ -60,9 +60,9 @@ def cut(source, rows):
         clip = frames[i]
         if len(clip) < (e - max(a, 0)) - 1:
             raise SystemExit(f'{i}: source ended early')
-        clip = [clip[0]] * max(0, total - len(clip)) + clip  # front-pad when < 2 s of history
+        clip = [clip[0]] * max(0, total - len(clip)) + clip
         h, w = clip[0].shape[:2]
-        for attempt in range(3):  # the mp4v encoder occasionally throws "Invalid pts"; retry clean
+        for attempt in range(3):
             try:
                 writer = cv2.VideoWriter(str(OUT / f'{i}.mp4'), cv2.VideoWriter_fourcc(*'mp4v'), fps, (w, h))
                 for f in clip:

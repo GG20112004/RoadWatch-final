@@ -49,7 +49,6 @@ def playback_seconds(clip, detection_seconds):
     clock = clip.get('capture_clock')
     if not clock:
         return detection_seconds
-    # nearest frame: stored alarm times are rounded to 0.01 s
     index = min(range(len(clock)), key=lambda i: abs(clock[i] - detection_seconds))
     return index * clip['duration_seconds'] / len(clock)
 

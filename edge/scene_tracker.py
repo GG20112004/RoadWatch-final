@@ -37,8 +37,6 @@ class SceneTracker:
         objects = []
         numeric = boxes.cpu().numpy()
         for label, tracker in self.trackers.items():
-            # Separate trackers prevent a person ID becoming a vehicle ID when
-            # their boxes overlap. Each camera owns its own counter and states.
             for row in tracker.update(numeric[numeric.cls == label]):
                 x1, y1, x2, y2, track_id, confidence, _, _ = row
                 objects.append({'box':np.clip([x1/width,y1/height,x2/width,y2/height],0,1).tolist(),

@@ -79,8 +79,6 @@ def render_live_zone_check():
 
 @st.fragment(run_every=1)
 def live_zone_results(check):
-    # A fragment updates the result area, while input buttons belong to the
-    # parent. Refresh once at EOF/failure so those controls become usable again.
     if not check.running() and st.session_state.get('zone_check_parent_running',False):
         st.session_state['zone_check_parent_running']=False
         st.rerun(scope='app')

@@ -70,8 +70,6 @@ def load_candidate():
     config = DetrConfig.from_pretrained(str(DIRECTORY), local_files_only=True)
     if config.id2label != {0: 'accident', 1: 'accident', 2: 'vehicle'}:
         raise RuntimeError('Unexpected candidate label mapping.')
-    # All trained backbone tensors are in the verified checkpoint. Avoid a second
-    # download of generic ImageNet weights before loading those trained tensors.
     config.use_pretrained_backbone = False
     model, loading = DetrForObjectDetection.from_pretrained(str(DIRECTORY), config=config,
         local_files_only=True, use_safetensors=True, output_loading_info=True)

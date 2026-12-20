@@ -21,7 +21,7 @@ class WeaponCrowdEscalationTests(unittest.TestCase):
         alarm = gate.update(5.5, True, 90, 70)
         self.assertTrue(alarm['alarm'])
         self.assertTrue(alarm['alarm_active'])
-        self.assertFalse(gate.update(6.0, True, 90, 70)['alarm'])  # one alarm per episode
+        self.assertFalse(gate.update(6.0, True, 90, 70)['alarm'])
 
     def test_crowd_below_threshold_resets_five_second_timer(self):
         gate = WeaponCrowdEscalation()

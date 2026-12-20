@@ -36,23 +36,17 @@ def road_profile(clip,root=ROOT):
         if match.get('source_clock_path'):
             clock=root/match['source_clock_path']
             if sha256_file(clock)!=match['source_clock_sha256']:raise ValueError('Original capture clock changed.')
-            # The viewing MP4 was re-encoded at 30fps. Map its elapsed frame
-            # time back to the original camera timestamps before motion rules.
             import cv2
             capture=cv2.VideoCapture(str(root/source));original_fps=capture.get(cv2.CAP_PROP_FPS);capture.release()
             times=json.loads(clock.read_text())['source_timestamps_ms']
             config['source_clock']={'timestamps':[(t-times[0])/1000 for t in times],
                                     'fps':original_fps,'sha256':match['source_clock_sha256']}
     elif source.endswith('njit-stopped-road.mp4'):
-        # Far carriageway strip; excludes near moving lane and roadside land.
         config['traffic']=validate_traffic_config({'fixed_camera':True,'crowd_enabled':True,
             'stalled_enabled':True,'lane':[.03,.23,.68,.72]})
         config['basis']='AI-assisted highway carriageway region; 10s stationary rule. Publisher overlays retained; not breakdown proof.'
     interval=clip.get('source_interval_seconds')
     if source and clip.get('source_sha256') and interval and (root/source).is_file():
-        # Library clips are re-encoded viewing excerpts. Re-encoding degraded tracking enough
-        # to lose the OTA wrong-way confirmation, so detection reads the original source over
-        # the excerpt's interval; the viewing copy is still what the dashboard plays.
         config['detection_source']={'path':source,'sha256':clip['source_sha256'],
                                     'interval':[float(interval[0]),float(interval[1])]}
     return config
@@ -88,9 +82,7 @@ class RoadVideoWorker(AnomalyVideoWorker):
         self.profile=profile;self.rule_recorder=rule_recorder
         self.latest.update(rule_report={},scene_context={},coverage={},rule_candidates=0)
         self.pose_samples=0
-        # Optional offline 4 s video accident candidate (edge.video_accident); never alarms.
         self.video_accident=None;self.video_candidates=[];self.video_run=0;self.video_peak=None
-        # Optional EXPERIMENTAL possible-weapon detector (edge.weapon_detector); never alarms.
         self.weapon=None
 
     def configure_window(self,window):
@@ -122,10 +114,10 @@ class RoadVideoWorker(AnomalyVideoWorker):
         if video is not None:
             self.video_peak=video if self.video_peak is None else max(self.video_peak,video)
             self.video_run=self.video_run+1 if video>=self.video_accident.threshold else 0
-            if self.video_run==2:  # same two-consecutive-sample rule as accident.pt; one per episode
+            if self.video_run==2:
                 self.video_candidates.append({'clock':round(timestamp,3),'score':round(video,4)})
         weapon,weapon_boxes=self.weapon.update(frame,timestamp) if self.weapon else (None,[])
-        boxes=list(boxes)+weapon_boxes  # drawn and saved as 'possible weapon'; not passed to the alarm gate
+        boxes=list(boxes)+weapon_boxes
         usable=sum(bool(o.get('keypoints')) and len(o['keypoints'])==17 and
                    sum(p[2]>=.3 for p in o['keypoints'][5:])>=8 and
                    all(o['keypoints'][i][2]>=.3 for i in (5,6,11,12)) for o in objects if o['class_name']=='person')
@@ -185,7 +177,7 @@ class RoadVideoCheck(AnomalyVideoCheck):
                     video_accident_factory=None,weapon_factory=None):
         if self.running():raise ValueError('Stop the current road video first.')
         if any(w.thread.is_alive() for w in getattr(main_hub,'workers',{}).values()):raise ValueError('Stop cameras before replay.')
-        path,digest=validate_input(path)  # the viewing copy must still be an allowed project clip
+        path,digest=validate_input(path)
         viewing_digest=digest
         profile=profile or {'traffic':validate_traffic_config({'fixed_camera':True,'crowd_enabled':True}),
                            'fall_enabled':True,'zone':None,'teammate_enabled':False,'source_clock':None,
@@ -217,7 +209,7 @@ class RoadVideoCheck(AnomalyVideoCheck):
                     from edge.weapon_detector import PossibleWeaponDetector as weapon_factory
                 self.weapon=weapon_factory()
             self.weapon.reset();worker.weapon=self.weapon
-        worker.display_digest=viewing_digest  # the dashboard matches results to the clip it shows
+        worker.display_digest=viewing_digest
         self.workers={CAMERA:worker};self.start_count+=1;worker.start()
 
     def save_report(self,*args,**kwargs):

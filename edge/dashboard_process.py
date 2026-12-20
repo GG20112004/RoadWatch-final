@@ -48,8 +48,6 @@ def inspect_port(port, restart=False):
     if not processes:
         return {'occupied':True,'roadwatch':False,'restarted':False}
     if restart:
-        # Recheck identity and start time immediately before termination. Never
-        # stop a process simply because it is Python or holds the chosen port.
         for process, started in processes:
             if process.create_time() != started or not is_roadwatch(process):
                 raise RuntimeError('Dashboard process changed; restart cancelled.')

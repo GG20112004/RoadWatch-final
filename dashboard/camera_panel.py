@@ -158,7 +158,6 @@ def render_cameras():
                     try:
                         rectangle = [horizontal[0],vertical[0],horizontal[1],vertical[1]]
                         draft_zone = {'rectangle':rectangle,'classes':classes} if enabled else None
-                        # Render first to validate coordinates without altering saved settings.
                         preview_areas(worker.traffic_rules.config,draft_zone)
                         if preview_scene:
                             st.session_state[f'zone_draft_{name}'] = draft_zone
@@ -179,7 +178,6 @@ def render_cameras():
 
 @st.fragment(run_every=1)
 def live_panels(hub):
-    # Refresh controls when an asynchronous disconnect or idle timeout stops a worker.
     current_states = {name: worker.thread.is_alive() for name, worker in hub.workers.items()}
     if current_states != st.session_state.get('camera_thread_states', current_states):
         st.rerun()
@@ -194,7 +192,6 @@ def live_panels(hub):
             st.write(f'**{name} — {snapshot["status"]}**')
             preview, analysis = st.columns([1.15, 1.6], gap='large')
             with preview:
-                # Big banner beside the view while an alarm is active; clears 5 s after the last detection.
                 render_anomaly_banner(snapshot.get('alerts'), time.monotonic())
                 weapon_state = snapshot.get('weapon_crowd')
                 if weapon_state and weapon_state.get('weapon_seen') or weapon_state and weapon_state.get('weapon_active'):

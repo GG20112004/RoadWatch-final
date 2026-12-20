@@ -29,8 +29,8 @@ REVIEW = ROOT / 'work/ucf_fight/review2'
 SEED = 154
 CLIP = 2.0
 MAX_WIDTH = 640
-POS_STEP = 2.0          # candidate every 2 s ...
-POS_SPAN = 6.0          # ... over the first 6 s of each violent caption
+POS_STEP = 2.0
+POS_SPAN = 6.0
 MAX_POS_PER_VIDEO = 10
 MAX_NEG_PER_VIDEO = 4
 NEG_GAP = 10.0
@@ -80,7 +80,6 @@ def plan(item, category):
     if len(fights) > MAX_POS_PER_VIDEO:
         keep = set(np.linspace(0, len(fights) - 1, MAX_POS_PER_VIDEO).astype(int))
         out = [r for r in out if r[1] != 'fight_candidate'] + [f for k, f in enumerate(fights) if k in keep]
-    # de-duplicate identical starts (overlapping captions)
     seen, unique = set(), []
     for row in sorted(out):
         if (row[0], row[1]) not in seen:

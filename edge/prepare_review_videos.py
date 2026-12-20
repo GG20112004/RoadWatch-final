@@ -61,7 +61,7 @@ def add_review_record(manifest, record):
     if existing:
         if any(existing.get(key) != record[key] for key in ('path', 'source_group', 'source_sha256')):
             raise RuntimeError('Existing review record has a different source; refusing to replace it.')
-        return  # Preserve the reviewer labels and chosen split on repeated preparation.
+        return
     manifest['clips'].append({**record, 'split': 'development',
         'labels': {'accident': None, 'fight': None}, 'label_basis': '', 'training_overlap': 'unknown'})
 

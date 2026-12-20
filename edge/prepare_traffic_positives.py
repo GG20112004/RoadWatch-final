@@ -53,7 +53,6 @@ class BoundedSource:
         headers = {'User-Agent': 'RoadWatch-research-pilot/1.0'}
         if start is not None:
             headers['Range'] = f'bytes={start}-{end}'
-            # Distinct resolver URLs prevent intermediary caches mixing byte ranges.
             url += f'?rw_start={start}&rw_end={end}'
         request = urllib.request.Request(url, headers=headers)
         with urllib.request.urlopen(request, timeout=25) as response:
@@ -166,7 +165,7 @@ def read_interval(source, shards, start_ms, end_ms):
         while position+512 <= shard['size']:
             entries = block_at(source, shard, position)
             if not entries or entries[0]['offset'] != position:
-                break  # TAR end padding: continue with the next shard.
+                break
             entry = entries[0]
             timestamp = entry['timestamp_ms']
             if timestamp > end_ms:
@@ -282,8 +281,6 @@ def prepare():
 def draft_example_config(example):
     """Scene-specific draft areas for these examples, never live camera settings."""
     from shared.traffic_rules import validate_traffic_config
-    # Category 23 describes the wrong side of a road, not necessarily reversed
-    # circulation. Counterclockwise circulation crosses these lower arcs rightward.
     return validate_traffic_config({'fixed_camera': True,
         'stalled_enabled': example['label'] == 25, 'wrong_way_enabled': example['label'] in (22,23),
         'lane': [.74, .27, .89, .45] if example['label'] == 25 else

@@ -91,7 +91,7 @@ def cut(source, rows, folder):
             continue
         cap2 = cv2.VideoCapture(str(folder / f'{i}.mp4'))
         n = cap2.get(cv2.CAP_PROP_FRAME_COUNT); cap2.release()
-        if n < (e - a) - 1:  # truncated write (seen once before) -> drop
+        if n < (e - a) - 1:
             (folder / f'{i}.mp4').unlink(missing_ok=True); continue
         done[i] = folder / f'{i}.mp4'
     return done
@@ -112,7 +112,6 @@ def main():
     test_videos = {'tad:' + w['source_video'] for w in acc_test} | {'tadgrp:' + w['source_group'] for w in acc_test}
     fight_test_ids = {'ucf-' + w['source_video'].replace('_x264', '') for w in fight_test}
     fight_test_ids |= {'ucf-' + g.replace('UCF-', '') for g in {w['source_group'] for w in fight_test}}
-    # seafront aliases share one fight-test group
     fight_test_ids |= {'ucf-Normal_Videos075', 'ucf-Normal_Videos076', 'ucf-Normal_Videos077'}
     tad_split = {w['source_video']: w['split'] for w in acc4['windows']}
     tad_group = {w['source_video']: w['source_group'] for w in acc4['windows']}
@@ -170,7 +169,7 @@ def main():
             if v in dropped:
                 continue
             r, src = review[v], ROOT / index[v]['path']
-            plans = []  # (start, accident_label, fight_label)
+            plans = []
             if r['verdict'] == 'accident':
                 plans += [(s, True, False) for s in starts(r['acc'], 4, 2.0)]
                 plans += [(s, False, False) for s in starts(r['clr'], 2, 2.0)]
@@ -195,7 +194,6 @@ def main():
                                        'source_sha256': sha256(two[i]), 'start_seconds': .05, 'end_seconds': 1.85,
                                        'labels': {'fight': False}, 'label_basis': basis + ' | not a fight'})
 
-    # reviewed UCF windows as accident negatives (4 s context recut from the original), fight split kept
     cand = {c['id']: c for c in json.loads((ROOT / 'work/ucf_fight/candidates.json').read_text(encoding='utf-8'))['candidates']}
     ucf_rows = 0
     by_source = defaultdict(list)

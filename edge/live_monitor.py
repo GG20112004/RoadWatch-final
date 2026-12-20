@@ -129,7 +129,6 @@ class LiveModels:
                 if confidence >= 0.6:
                     boxes.append({'box': xy, 'kind': 'Accident region', 'score': confidence})
             del result
-            # Avoid leaving caller frames in the shared predictor after this call.
             self.accident.predictor.results = None
             self.accident.predictor.batch = None
             self.accident.predictor.dataset = None
@@ -190,7 +189,6 @@ class LiveModels:
                         window.human_candidates, window.human_report = self.teammate.infer(
                             frame, objects, timestamp-window.session_started, window.human_window)
                     except Exception:
-                        # A failed optional branch must not imply normal activity or stop other detectors.
                         window.human_window = None
                         window.human_candidates = []
                         window.human_failed = True
@@ -275,7 +273,6 @@ class CameraWorker:
 
     @staticmethod
     def open_capture(source):
-        # Logging controls vary between OpenCV versions; camera opening must not depend on them.
         set_log_level = getattr(cv2, 'setLogLevel', None)
         if callable(set_log_level):
             set_log_level(0)
@@ -346,8 +343,6 @@ class CameraWorker:
                         now, bool(weapon_boxes),
                         crowd['index'] if crowd.get('status') == 'Elevated — needs review' else None,
                         self.traffic_rules.config['crowd_alert_index'])
-                    # In the opt-in combined mode, crowd-only candidates stay visible and saved,
-                    # but do not sound the weapon escalation alarm without a repeated weapon signal.
                     candidates_for_alarm = [item for item in candidates if item.get('kind') != 'crowd']
                 else:
                     candidates_for_alarm = candidates
@@ -383,7 +378,6 @@ class CameraWorker:
                                    'scene_context':context, 'scene_candidates':candidates, 'traffic_report':traffic_report, 'alerts':alerts,
                                    'human_report': self.window.human_report, 'weapon_crowd': weapon_crowd}
         except Exception as error:
-            # Do not expose stream URLs, credentials, or low-level backend error text.
             message = str(error) if isinstance(error, RuntimeError) and str(error).startswith(('Cannot open camera.', 'Camera disconnected')) else 'Inference or camera read failed. Stop and reconnect the camera.'
             with self.lock:
                 self.latest.update(status=message, preview=None, accident_score=None, fight_score=None,scene_context=None,

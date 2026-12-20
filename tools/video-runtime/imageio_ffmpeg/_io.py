@@ -11,27 +11,20 @@ from ._utils import _popen_kwargs, get_ffmpeg_exe, logger
 ISWIN = sys.platform.startswith("win")
 
 h264_encoder_preference = defaultdict(lambda: -1)
-# The libx264 was the default encoder for a longe time with imageio
 h264_encoder_preference["libx264"] = 100
 
-# Encoder with the nvidia graphics card dedicated hardware
 h264_encoder_preference["h264_nvenc"] = 90
-# Deprecated names for the same encoder
 h264_encoder_preference["nvenc_h264"] = 90
 h264_encoder_preference["nvenc"] = 90
 
-# vaapi provides hardware encoding with intel integrated graphics chipsets
 h264_encoder_preference["h264_vaapi"] = 80
 
-# openh264 is cisco's open source encoder
 h264_encoder_preference["libopenh264"] = 70
 
 h264_encoder_preference["libx264rgb"] = 50
 
 
 def ffmpeg_test_encoder(encoder):
-    # Use the null streams to validate if we can encode anything
-    # https://trac.ffmpeg.org/wiki/Null
     cmd = [
         get_ffmpeg_exe(),
         "-hide_banner",
@@ -63,59 +56,23 @@ def get_compiled_h264_encoders():
         stderr=subprocess.PIPE,
     )
     stdout = p.stdout.decode().replace("\r", "")
-    # 2022/04/08: hmaarrfk
-    # I couldn't find a good way to get the list of available encoders from
-    # the ffmpeg command
-    # The ffmpeg command return a table that looks like
-    # Notice the leading space at the very beginning
-    # On ubuntu with libffmpeg-nvenc-dev we get
-    # $ ffmpeg -hide_banner -encoders | grep -i h.264
-    #
-    # Encoders:
-    #  V..... = Video
-    #  A..... = Audio
-    #  S..... = Subtitle
-    #  .F.... = Frame-level multithreading
-    #  ..S... = Slice-level multithreading
-    #  ...X.. = Codec is experimental
-    #  ....B. = Supports draw_horiz_band
-    #  .....D = Supports direct rendering method 1
-    #  ------
-    #  V..... libx264              libx264 H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10 (codec h264)
-    #  V..... libx264rgb           libx264 H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10 RGB (codec h264)
-    #  V....D h264_nvenc           NVIDIA NVENC H.264 encoder (codec h264)
-    #  V..... h264_omx             OpenMAX IL H.264 video encoder (codec h264)
-    #  V..... h264_qsv             H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10 (Intel Quick Sync Video acceleration) (codec h264)
-    #  V..... h264_v4l2m2m         V4L2 mem2mem H.264 encoder wrapper (codec h264)
-    #  V....D h264_vaapi           H.264/AVC (VAAPI) (codec h264)
-    #  V..... nvenc                NVIDIA NVENC H.264 encoder (codec h264)
-    #  V..... nvenc_h264           NVIDIA NVENC H.264 encoder (codec h264)
-    #
-    # However, just because ffmpeg was compiled with the options enabled
-    # it doesn't mean that it will be successful
     header_footer = stdout.split("------")
     footer = header_footer[1].strip("\n")
     encoders = []
     for line in footer.split("\n"):
-        # Strip to remove any leading spaces
         line = line.strip()
         encoder = line.split(" ")[1]
 
         if encoder in h264_encoder_preference:
-            # These encoders are known to support H.264
-            # We forcibly include them in case their description changes to
-            # not include the string "H.264"
             encoders.append(encoder)
         elif (line[0] == "V") and ("H.264" in line):
             encoders.append(encoder)
 
     encoders.sort(reverse=True, key=lambda x: h264_encoder_preference[x])
     if "h264_nvenc" in encoders:
-        # Remove deprecated names for the same encoder
         for encoder in ["nvenc", "nvenc_h264"]:
             if encoder in encoders:
                 encoders.remove(encoder)
-    # Return an immutable tuple to avoid users corrupting the lru_cache
     return tuple(encoders)
 
 
@@ -140,7 +97,6 @@ def count_frames_and_secs(path):
     the frames with older versions of ffmpeg (2.x). Therefore I cannot say
     with 100% certainty that the returned values are always exact.
     """
-    # https://stackoverflow.com/questions/2017843/fetch-frame-count-with-ffmpeg
 
     if isinstance(path, pathlib.PurePath):
         path = str(path)
@@ -167,8 +123,6 @@ def count_frames_and_secs(path):
             "FFMPEG call failed with {}:\n{}".format(err.returncode, out)
         )
 
-    # Note that other than with the subprocess calls below, ffmpeg wont hang here.
-    # Worst case Python will stop/crash and ffmpeg will continue running until done.
 
     nframes = nsecs = None
     for line in reversed(out.splitlines()):
@@ -238,13 +192,11 @@ def read_frames(
             and cannot be set in bytes as integer. For this reason the bpp argument is deprecated.
     """
 
-    # ----- Input args
 
     if isinstance(path, pathlib.PurePath):
         path = str(path)
     if not isinstance(path, str):
         raise TypeError("Video path must be a string or pathlib.Path.")
-    # Note: Dont check whether it exists. The source could be e.g. a camera.
 
     pix_fmt = pix_fmt or "rgb24"
     bpp = bpp or 3
@@ -257,7 +209,6 @@ def read_frames(
     assert isinstance(input_params, list), "input_params must be a list"
     assert isinstance(output_params, list), "output_params must be a list"
 
-    # ----- Prepare
 
     pre_output_params = ["-pix_fmt", pix_fmt, "-vcodec", "rawvideo", "-f", "image2pipe"]
 
@@ -275,22 +226,14 @@ def read_frames(
 
     log_catcher = LogCatcher(process.stderr)
 
-    # Init policy by which to terminate ffmpeg. May be set to "kill" later.
-    stop_policy = "timeout"  # not wait; ffmpeg should be able to quit quickly
+    stop_policy = "timeout"
 
-    # Enter try block directly after opening the process.
-    # We terminate ffmpeg in the finally clause.
-    # Generators are automatically closed when they get deleted,
-    # so the finally block is guaranteed to run.
     try:
-        # ----- Load meta data
 
-        # Wait for the log catcher to get the meta information
         etime = time.time() + 10.0
         while log_catcher.is_alive() and not log_catcher.header and time.time() < etime:
             time.sleep(0.01)
 
-        # Check whether we have the information
         if not log_catcher.header:
             err2 = log_catcher.get_text(0.2)
             fmt = "Could not load meta information\n=== stderr ===\n{}"
@@ -301,7 +244,6 @@ def read_frames(
         meta = parse_ffmpeg_header(log_catcher.header)
         yield meta
 
-        # ----- Read frames
 
         width, height = meta["size"]
         framesize_bits = width * height * bits_per_pixel
@@ -334,45 +276,26 @@ def read_frames(
                 raise RuntimeError(fmt.format(framenr, err1, err2))
 
     except GeneratorExit:
-        # Note that GeneratorExit does not inherit from Exception but BaseException
         pass
 
     except Exception:
-        # Normal exceptions fall through
         raise
 
     except BaseException:
-        # Detect KeyboardInterrupt / SystemExit: don't wait for ffmpeg to quit
         stop_policy = "kill"
         raise
 
     finally:
-        # Stop the LogCatcher thread, which reads from stderr.
         log_catcher.stop_me()
 
-        # Make sure that ffmpeg is terminated.
         if process.poll() is None:
-            # Ask ffmpeg to quit
             try:
-                # I read somewhere that modern ffmpeg on Linux prefers a
-                # "ctrl-c", but tests so far suggests sending q is more robust.
-                # > p.send_signal(signal.SIGINT)
-                # Sending q via communicate works, but can hang (see #17)
-                # > p.communicate(b"q")
-                # So let's do similar to what communicate does, but without
-                # reading stdout (which may block). It looks like only closing
-                # stdout is enough (tried Windows+Linux), but let's play safe.
-                # Found that writing to stdin can cause "Invalid argument" on
-                # Windows # and "Broken Pipe" on Unix.
-                # p.stdin.write(b"q")  # commented out in v0.4.1
                 process.stdout.close()
                 process.stdin.close()
-                # p.stderr.close() -> not here, the log_catcher closes it
             except Exception as err:  # pragma: no cover
                 logger.warning("Error while attempting stop ffmpeg (r): " + str(err))
 
             if stop_policy == "timeout":
-                # Wait until timeout, produce a warning and kill if it still exists
                 try:
                     etime = time.time() + 1.5
                     while time.time() < etime and process.poll() is None:
@@ -382,8 +305,7 @@ def read_frames(
                         logger.warning("We had to kill ffmpeg to stop it.")
                         process.kill()
 
-            else:  # stop_policy == "kill"
-                # Just kill it
+            else:
                 process.kill()
 
 
@@ -447,24 +369,16 @@ def write_frames(
             Default None, but some formats must have certain codecs specified.
     """
 
-    # ----- Input args
 
     if isinstance(path, pathlib.PurePath):
         path = str(path)
     if not isinstance(path, str):
         raise TypeError("Video path must be a string or pathlib.Path.")
 
-    # The pix_fmt_out yuv420p is the best for the outpur to work in
-    # QuickTime and most other players. These players only support
-    # the YUV planar color space with 4:2:0 chroma subsampling for
-    # H.264 video. Otherwise, depending on the source, ffmpeg may
-    # output to a pixel format that may be incompatible with these
-    # players. See https://trac.ffmpeg.org/wiki/Encode/H.264#Encodingfordumbplayers
 
     pix_fmt_in = pix_fmt_in or "rgb24"
     pix_fmt_out = pix_fmt_out or "yuv420p"
     fps = fps or 16
-    # bitrate, codec, macro_block_size can all be None or ...
     macro_block_size = macro_block_size or 16
     ffmpeg_log_level = ffmpeg_log_level or "warning"
     input_params = input_params or []
@@ -478,9 +392,6 @@ def write_frames(
             size[1], int
         ), "size must be ints"
         sizestr = "{:d}x{:d}".format(*size)
-    # elif isinstance(size, str):
-    #     assert "x" in size, "size as string must have format NxM"
-    #     sizestr = size
     else:
         assert False, "size must be str or tuple"
     assert isinstance(pix_fmt_in, str), "pix_fmt_in must be str"
@@ -495,14 +406,9 @@ def write_frames(
     assert isinstance(input_params, list), "input_params must be a list"
     assert isinstance(output_params, list), "output_params must be a list"
 
-    # ----- Prepare
 
-    # Get parameters
     if not codec:
         if path.lower().endswith(".wmv"):
-            # This is a safer default codec on windows to get videos that
-            # will play in powerpoint and other apps. H264 is not always
-            # available on windows.
             codec = "msmpeg4"
         else:
             codec = get_first_available_h264_encoder()
@@ -514,7 +420,6 @@ def write_frames(
             output_params += ["-acodec", audio_codec]
         output_params += ["-map", "0:v:0", "-map", "1:a:0"]
 
-    # Get command
     cmd = [
         get_ffmpeg_exe(),
         "-y",
@@ -529,26 +434,17 @@ def write_frames(
     cmd += ["-i", "-"] + audio_params
     cmd += ["-vcodec", codec, "-pix_fmt", pix_fmt_out]
 
-    # Add fixed bitrate or variable bitrate compression flags
     if bitrate is not None:
         cmd += ["-b:v", str(bitrate)]
-    elif quality is not None:  # If None, then we don't add anything
+    elif quality is not None:
         quality = 1 - quality / 10.0
         if codec == "libx264":
-            # crf ranges 0 to 51, 51 being worst.
             quality = int(quality * 51)
-            cmd += ["-crf", str(quality)]  # for h264
-        else:  # Many codecs accept q:v
-            # q:v range can vary, 1-31, 31 being worst
-            # But q:v does not always have the same range.
-            # May need a way to find range for any codec.
+            cmd += ["-crf", str(quality)]
+        else:
             quality = int(quality * 30) + 1
-            cmd += ["-qscale:v", str(quality)]  # for others
+            cmd += ["-qscale:v", str(quality)]
 
-    # Note, for most codecs, the image dimensions must be divisible by
-    # 16 the default for the macro_block_size is 16. Check if image is
-    # divisible, if not have ffmpeg upsize to nearest size and warn
-    # user they should correct input image if this is not desired.
     if macro_block_size > 1:
         if size[0] % macro_block_size > 0 or size[1] % macro_block_size > 0:
             out_w = size[0]
@@ -569,9 +465,6 @@ def write_frames(
                 )
             )
 
-    # Rather than redirect stderr to a pipe, just set minimal
-    # output from ffmpeg by default. That way if there are warnings
-    # the user will see them.
     cmd += ["-v", ffmpeg_log_level]
     cmd += output_params
     cmd.append(path)
@@ -581,7 +474,6 @@ def write_frames(
     ):
         logger.info("RUNNING FFMPEG COMMAND: " + cmd_str)
 
-    # Launch process
     p = subprocess.Popen(
         cmd,
         stdin=subprocess.PIPE,
@@ -590,43 +482,21 @@ def write_frames(
         **_popen_kwargs(prevent_sigint=True)
     )
 
-    # Note that directing stderr to a pipe on windows will cause ffmpeg
-    # to hang if the buffer is not periodically cleared using
-    # StreamCatcher or other means.
-    # Setting bufsize to 0 or a small value does not seem to have much effect
-    # (tried on Windows and Linux). I suspect that ffmpeg buffers
-    # multiple frames (before encoding in a batch).
 
-    # Init policy by which to terminate ffmpeg. May be set to "kill" later.
     stop_policy = "timeout"
     if not ffmpeg_timeout:
         stop_policy = "wait"
 
-    # ----- Write frames
 
-    # Enter try block directly after opening the process.
-    # We terminate ffmpeg in the finally clause.
-    # Generators are automatically closed when they get deleted,
-    # so the finally block is guaranteed to run.
     try:
-        # Just keep going until the generator.close() is called (raises GeneratorExit).
-        # This could also happen when the generator is deleted somehow.
         nframes = 0
         while True:
-            # Get frame
             bb = yield
 
-            # framesize = size[0] * size[1] * depth * bpp
-            # assert isinstance(bb, bytes), "Frame must be send as bytes"
-            # assert len(bb) == framesize, "Frame must have width*height*depth*bpp bytes"
-            # Actually, we accept anything that can be written to file.
-            # This e.g. allows writing numpy arrays without having to make a copy ...
 
-            # Write
             try:
                 p.stdin.write(bb)
             except Exception as err:
-                # Show the command and stderr from pipe
                 msg = (
                     "{0:}\n\nFFMPEG COMMAND:\n{1:}\n\nFFMPEG STDERR "
                     "OUTPUT:\n".format(err, cmd_str)
@@ -636,31 +506,24 @@ def write_frames(
             nframes += 1
 
     except GeneratorExit:
-        # Note that GeneratorExit does not inherit from Exception but BaseException
-        # Detect premature closing
         if nframes == 0:
             logger.warning("No frames have been written; the written video is invalid.")
 
     except Exception:
-        # Normal exceptions fall through
         raise
 
     except BaseException:
-        # Detect KeyboardInterrupt / SystemExit: don't wait for ffmpeg to quit
         stop_policy = "kill"
         raise
 
     finally:
-        # Make sure that ffmpeg is terminated.
         if p.poll() is None:
-            # Tell ffmpeg that we're done
             try:
                 p.stdin.close()
             except Exception as err:  # pragma: no cover
                 logger.warning("Error while attempting stop ffmpeg (w): " + str(err))
 
             if stop_policy == "timeout":
-                # Wait until timeout, produce a warning and kill if it still exists
                 try:
                     etime = time.time() + ffmpeg_timeout
                     while (time.time() < etime) and p.poll() is None:
@@ -675,18 +538,15 @@ def write_frames(
                         p.kill()
 
             elif stop_policy == "wait":
-                # Wait forever, kill if it if we're interrupted
                 try:
                     while p.poll() is None:
                         time.sleep(0.01)
-                finally:  # the above can raise e.g. by ctrl-c or systemexit
+                finally:
                     if p.poll() is None:  # pragma: no cover
                         p.kill()
 
-            else:  #  stop_policy == "kill":
-                # Just kill it
+            else:
                 p.kill()
-        # Just to be safe, wrap in try/except
         try:
             p.stdout.close()
         except Exception:

@@ -80,7 +80,6 @@ class DemoRules:
             dt=seconds-state['seen'];velocity=((point[0]-state['point'][0])/dt,(point[1]-state['point'][1])/dt) if dt>0 else None
             state.update(seen=seconds,point=point,velocity=velocity)
             self.tracks[key]=state;valid.append((obj,state))
-        # Missing tracks lose all temporal qualification; no ID stitching.
         self.tracks={k:v for k,v in self.tracks.items() if k in seen}
         people=[(o,s) for o,s in valid if o['class_name']=='person'];vehicles=[(o,s) for o,s in valid if o['class_name'] in VEHICLES]
         rows=[]
@@ -95,7 +94,6 @@ class DemoRules:
                 else:s.update(zone_start=None,zone_sent=False)
             rows.append(self.row('restricted_zone',index,bool(alarms),'Person footpoint inside the virtual demo polygon for 1 s. Restriction/permission is not inferred.',tracks=alarms))
         if 'stopped_vehicle' in self.enabled:
-            # Require surrounding motion, reducing (not eliminating) queues/parking false alarms.
             for o,s in vehicles:
                 if s['velocity'] and math.hypot(*s['velocity'])>.012:self.moving.append((seconds,o['track_id']))
             while self.moving and seconds-self.moving[0][0]>3:self.moving.popleft()

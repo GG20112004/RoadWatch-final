@@ -17,7 +17,6 @@ def read(p):return json.loads(p.read_text())
 
 def main():
     frozen=read(OUT/'frozen-reference-manifests.json');paths=set(frozen['media'])
-    # Read additional frozen plans/manifests, retaining byte digests.
     def walk(v):
         if isinstance(v,dict):
             for x in v.values():walk(x)
@@ -29,7 +28,6 @@ def main():
             frozen['manifests'][p.relative_to(ROOT).as_posix()]=sha(p);walk(read(p))
     queries=[ROOT/'data/external/mot20_street_pedestrians/raw/MOT20-04-raw.mp4',ROOT/'data/external/mot17_street_pedestrians/raw/MOT17-04-DPM-raw.mp4']
     queries.extend((OUT/'weapon_candidates').glob('*.webm'))
-    # Prior 21 Oct reference cache includes held media and consumed-source references.
     references=read(ROOT/'work/tad_review/source_research/weapon_metadata/reference-fingerprints.json')
     bypath={r['path']:r for r in references};frozen_refs=[]
     for path in sorted(paths):
@@ -37,7 +35,6 @@ def main():
         if row is None or row['sha256']!=digest:row=fingerprint(path,digest,count=32)
         frozen_refs.append({**row,'frozen':True});bypath[path]={**row,'frozen':True}
     references=list(bypath.values())
-    # Also cover previous weapon acquisitions (outside that cache by design).
     for directory in (ROOT/'data/external').glob('weapon_*'):
         p=directory/'media-fingerprints.json'
         if p.is_file():references.extend(read(p))

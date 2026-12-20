@@ -26,11 +26,10 @@ class WeaponRecordTests(unittest.TestCase):
         self.assertEqual(inf['threshold'], 0.30)
         run = sorted((ROOT / 'artifacts/models/weapon').glob('*/report.json'))[-1].parent
         report = json.loads((run / 'report.json').read_text(encoding='utf-8'))
-        self.assertTrue(inf['model'].endswith(report['checkpoint_sha256']))  # current weights
+        self.assertTrue(inf['model'].endswith(report['checkpoint_sha256']))
         self.assertEqual(inf['source_sha256'], '3021be5d2d496827aedf641edf13d4be214d6d7d60ae8b99c946329bba25af9b')
 
     def test_candidates_follow_existing_rule(self):
-        # A candidate exactly when a box run reaches length 2 (one per episode).
         run, expected = 0, []
         for s in self.inference['samples']:
             run = run + 1 if s['boxes'] else 0
@@ -40,7 +39,6 @@ class WeaponRecordTests(unittest.TestCase):
         self.assertTrue(all(b['score'] >= 0.30 for s in self.inference['samples'] for b in s['boxes']))
 
     def test_demo_only_siren_on_each_recorded_flag(self):
-        # Approved by Gowri on 23 Oct for this Demo mode entry only.
         payload = weapon_payload(self.inference, 'u')
         flags = [c['clock'] for c in self.inference['candidates']]
         self.assertEqual(payload['flags'], flags)
@@ -92,7 +90,7 @@ class DemoModeEntriesTests(unittest.TestCase):
 from dashboard.demo_panel import render_demo_mode
 render_demo_mode()
 ''', default_timeout=60).run()
-        options = app.selectbox(key='demo_pack_clip').options  # displayed titles
+        options = app.selectbox(key='demo_pack_clip').options
         self.assertIn(TITLES[WEAPON_KEY], options); self.assertIn(TITLES[SIMULATED_KEY], options)
         app.selectbox(key='demo_pack_clip').set_value(SIMULATED_KEY).run()
         self.assertFalse(app.exception)

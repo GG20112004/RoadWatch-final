@@ -22,7 +22,6 @@ def main():
         raise ValueError('CNN forward computation failed.')
     del backbone
     model = TemporalHead(1).to(device)
-    # Artificial separable features only verify optimizer/gradients, not anomaly recognition.
     x = torch.randn(8, 16, 512, device=device) * .05
     labels = torch.tensor([[0.]] * 4 + [[1.]] * 4, device=device)
     x[4:] += .5

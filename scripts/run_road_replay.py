@@ -55,7 +55,7 @@ def main(selected, video_accident=False):
                        peak_video_accident=report['video_accident']['peak'],
                        video_accident_candidates=report['video_accident']['candidates'],
                        samples=len(rows), coverage=report['coverage'], seconds=round(time.time() - started, 1))
-        except Exception as error:  # report the failure for this clip and continue with the rest
+        except Exception as error:
             row.update(status='FAILED', error=f'{type(error).__name__}: {error}', seconds=round(time.time() - started, 1))
         results.append(row)
         print(f"[{n}/{len(ids)}] {cid}: {row['status']} — {row.get('verdict', row.get('error'))} "

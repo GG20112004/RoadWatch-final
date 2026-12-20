@@ -60,7 +60,6 @@ def main():
         clips.append(dict(rel=rel, name=name, folder=folder, number=number, fps=fps, frames=int(frames),
                           duration=frames / fps, size=(width, height), sha256=entry['sha256']))
 
-    # Byte-identical duplicates (possibly under both labels) are removed entirely.
     seen = defaultdict(list)
     for clip in clips:
         seen[clip['sha256']].append(clip)
@@ -72,9 +71,6 @@ def main():
     if not clips:
         raise SystemExit('No verified, unique SCFD clips available.')
 
-    # Presumed original-source groups: consecutive numbers with identical fps and
-    # resolution are treated as cut from one recording. Conservative heuristic;
-    # the publisher does not release source-video IDs.
     groups = defaultdict(list)
     for folder in ('fight', 'noFight'):
         previous, index = None, 0
@@ -86,9 +82,6 @@ def main():
             groups[folder].append(clip['group'])
             previous = (key, clip['number'])
 
-    # Fixed window length (trainer requires equal durations) with 16 distinct frames.
-    # Longest candidate window that still keeps at least 90% of clips; a few very
-    # short clips must not shrink every window (0.9 s in the first run).
     window = None
     for candidate in (2.0, 1.8, 1.6, 1.4, 1.2, 1.0):
         kept = sum(c['duration'] - 0.05 >= candidate and candidate * c['fps'] >= FRAMES for c in clips)

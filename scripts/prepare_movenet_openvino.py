@@ -26,8 +26,6 @@ values = np.random.default_rng(42).integers(0, 256, (1, 256, 256, 3), dtype=np.i
 expected = next(iter(original(input=tf.constant(values)).values())).numpy()
 actual = next(iter(compiled([values]).values()))
 np.testing.assert_allclose(actual, expected, atol=0.003, rtol=0)
-# Native path canonicalization cannot traverse the sandbox's absolute ancestors.
-# The verified project directory itself is writable; serialize relative to it.
 os.chdir(folder)
 ov.save_model(converted, 'movenet.xml', compress_to_fp16=False)
 record = {'openvino': ov.__version__, 'source_files': source['files'],

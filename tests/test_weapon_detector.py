@@ -53,7 +53,6 @@ class PossibleWeaponTests(unittest.TestCase):
             self.assertAlmostEqual(boxes[0]['box'][0], .1, places=4); self.assertAlmostEqual(score, .8, places=4)
             for t in (.3, .6, .9, 1.2):
                 detector.update(frame, t)
-            # two consecutive boxed samples start one candidate per episode
             self.assertEqual([c['clock'] for c in detector.candidates], [.3])
 
     def test_refuses_mismatched_weights(self):

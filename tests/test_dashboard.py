@@ -6,7 +6,7 @@ import unittest
 from unittest.mock import patch
 
 from streamlit.testing.v1 import AppTest
-from auth_test_support import signed_in_app  # dashboard login gate (25 Oct 2026)
+from auth_test_support import signed_in_app
 from shared.incidents import persist_events
 from shared.review import list_incidents
 from shared.live_incidents import LiveIncidentRecorder
@@ -284,7 +284,6 @@ class DashboardTests(unittest.TestCase):
                 metric = lambda run, label: next(m.value for m in run.metric if m.label == label)
                 self.assertEqual(metric(app, 'Awaiting acknowledgement'), '1')
                 self.assertTrue(any('1 alert awaiting review' in e.value for e in app.error))
-                # Empty names are rejected by the actual form.
                 next(button for button in app.button if button.label == 'Acknowledge review').click().run()
                 self.assertFalse(app.exception)
                 self.assertTrue(app.error)

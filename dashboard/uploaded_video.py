@@ -131,7 +131,6 @@ class UploadedDetectors:
                 self.pending.append(row)
 
     def camera_motion(self, frame, seconds):
-        # Same global-motion measure as the demo extractor: median Farneback flow, image widths per second.
         gray = cv2.resize(cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY), (160, 90))
         motion = 0.
         if self.last_gray is not None and seconds > self.last_time:
@@ -158,7 +157,6 @@ class UploadedDetectors:
             self.history.append(sample)
 
     def alarm(self, kind, timestamp, seconds):
-        # The recorded alarm flag (not index == 100) is the event. Feeds the worker's alert list -> siren, banner, chart.
         if self.worker is None:
             return
         gate = self.worker.alert_gate
@@ -186,12 +184,12 @@ class UploadedModels:
 
 class UploadedVideoWorker(CameraWorker):
     def __init__(self, name, upload, models, show_camera=True, detectors=None, **kwargs):
-        super().__init__(name, 0, models, show_camera, **kwargs)  # 0 only satisfies the camera check; replaced below
+        super().__init__(name, 0, models, show_camera, **kwargs)
         self.source = self.upload = upload
         self.detectors = detectors or UploadedDetectors()
         self.capture_factory = lambda source: PacedVideoCapture(source.path, self.detectors)
         if 'fall' in upload.extras:
-            self.window.fall_enabled = True  # pose keypoints for the fall rule; the existing fall rule stays as configured
+            self.window.fall_enabled = True
 
     def snapshot(self):
         snapshot = super().snapshot()
@@ -200,7 +198,7 @@ class UploadedVideoWorker(CameraWorker):
         snapshot['video_seconds'] = self.detectors.position
         snapshot['video_finished'] = self.detectors.finished
         if self.detectors.finished and snapshot['status'].startswith('Camera disconnected'):
-            snapshot['status'] = 'Video finished'  # end of file, not a camera fault
+            snapshot['status'] = 'Video finished'
         return snapshot
 
 

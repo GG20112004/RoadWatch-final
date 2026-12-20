@@ -47,7 +47,6 @@ def prepare():
             if count < 2 or fps <= 0 or output.stat().st_size > 100*1024**2:
                 raise ValueError(f'Invalid output: {output}')
             labels = {kind: role == 'incident'}
-            # These are target-specific negatives, not all-anomaly normal labels.
             case = dict(id=f'street-{kind}-{role}', anomaly=kind, title=title, role=role,
                         path=relative, sha256=digest(output), labels=labels,
                         reference_status=status if role == 'incident' else 'target-specific normal comparison',
@@ -78,7 +77,6 @@ def prepare():
          'Staged research recordings, not spontaneous accident footage. Both recordings form one scenario group.',
          'staged positive',events=[15,21])
     for case in cases[-2:]:case['source_group']='zenodo:18375218:scenario-3'
-    # OTA is intentionally kept outside the old accident/fight manifest.
     ota=ROOT/'data/evaluation/ota-roundabout-wrong-way-01.mp4'
     cap=cv2.VideoCapture(str(ota)); duration=cap.get(7)/cap.get(5);cap.release()
     old['ota-road']={'path':str(ota.relative_to(ROOT)), 'source_group':'starwit/overhead-traffic-anomalies:category22',

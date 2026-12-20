@@ -11,7 +11,6 @@ from dashboard.anomaly_banner import anomaly_type
 
 demo_player_component = components.declare_component('roadwatch_demo_player', path=Path(__file__).parent/'demo_player_component')
 
-# Unchanged alarm settings, shown as dashed lines. Rule indices are drawn divided by 100 so a rule fires at 1.0.
 SERIES = [('accident', 'Accident score', '#d9480f', .60, 1., '0.60 twice in a row'),
           ('fight', 'Fight score', '#7048e8', .80, 1., 'above 0.80'),
           ('possible_weapon', 'Possible weapon (experimental, never alarms)', '#868e96', .30, 1., '0.30, flag only'),
@@ -154,7 +153,7 @@ def render_demo_player(clip, rows, preview):
     with st.spinner('Preparing browser playback…'):
         preview = browser_copy(clip, preview)
     url = media_url(preview)
-    if not url:  # e.g. script tests without a server: plain player
+    if not url:
         st.video(str(preview), autoplay=False)
         return
     demo_player_component(payload=demo_payload(clip, rows, url), key='demo_player', default=None)

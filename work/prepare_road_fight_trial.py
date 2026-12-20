@@ -44,7 +44,6 @@ def download(item):
         receipt.write_text(json.dumps(dict(url=url,bytes=size,sha256=hashlib.sha256(path.read_bytes()).hexdigest(),revision=info['sha']),indent=2))
     saved=json.loads(receipt.read_text());actual=hashlib.sha256(path.read_bytes()).hexdigest()
     if actual!=saved['sha256']:raise ValueError('Cached source changed')
-    # Every proposed six-second window is shown at four temporal positions.
     sheet=Image.new('RGB',(1280,440),'white');draw=ImageDraw.Draw(sheet);cap=cv2.VideoCapture(str(path))
     for row,start in enumerate(starts):
         for col,delta in enumerate((0,1.9,3.8,5.8)):

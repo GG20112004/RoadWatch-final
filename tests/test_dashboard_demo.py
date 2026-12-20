@@ -25,7 +25,6 @@ class DemoCatalogTests(unittest.TestCase):
         accident = clips['accident/accident_INCIDENT_t-bone.mp4']
         self.assertIn('1.3 s on the video', expected_alarm_label(accident))
         wrong = clips['wrong_way/wrong_way_INCIDENT_roundabout.mp4']
-        # capture clock 15.73 s is frame 135 of the 10 fps file -> 13.5 s on the player
         self.assertAlmostEqual(playback_seconds(wrong, 15.73), 13.5, places=6)
         self.assertIn('13.5 s on the video', expected_alarm_label(wrong))
         self.assertIn('camera clock 15.73', expected_alarm_label(wrong))
@@ -108,7 +107,7 @@ st.session_state['detectors_loaded'] = any(m in sys.modules and m not in before 
 ''', default_timeout=60).run()
         self.assertFalse(app.exception)
         self.assertFalse(app.session_state['detectors_loaded'])
-        self.assertFalse(any('on the video' in i.value for i in app.info))  # no expected-alarm text
+        self.assertFalse(any('on the video' in i.value for i in app.info))
         app.selectbox(key='demo_pack_clip').set_value('wrong_way/wrong_way_INCIDENT_roundabout.mp4').run()
         self.assertFalse(app.exception)
         self.assertFalse(any('on the video' in i.value for i in app.info))

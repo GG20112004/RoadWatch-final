@@ -21,9 +21,9 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / 'work/tad_accident/inventory.json'
 FRAMES = 16
-DUP_BITS = 8        # Hamming distance for "same frame"
-DUP_SHARE = .35     # share of frames of the shorter video that must match
-SCENE_CORR = .93    # background-signature correlation for "same camera view"
+DUP_BITS = 8
+DUP_SHARE = .35
+SCENE_CORR = .93
 
 
 def sha256(path):
@@ -100,7 +100,6 @@ def main():
         if n % 50 == 0:
             print(f'probed {n}/{len(items)}', flush=True)
     good = [i for i in items if not i.get('unreadable')]
-    # exact duplicates
     by_hash = {}
     for i in good:
         by_hash.setdefault(i['sha256'], []).append(i['id'])
@@ -108,7 +107,6 @@ def main():
     for ids in by_hash.values():
         for other in ids[1:]:
             links.append((ids[0], other, 'identical bytes', 1.0))
-    # footage duplicates via frame hashes
     H = [np.array([int(h, 16) for h in i['hashes']], dtype=np.uint64) for i in good]
     def popcount(x):
         x = x.copy(); c = np.zeros(x.shape, dtype=np.uint8)

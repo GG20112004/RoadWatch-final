@@ -20,8 +20,6 @@ from shared.incidents import sha256_file
 DATA = ROOT / 'data/detrac'
 DATASET = 'bratjay/ua-detrac-orig'
 VERSION = 2
-# All four are original UA-DETRAC training sequences. Validation below is a
-# separate-recording development subset; the official 40-sequence test stays unused.
 SEQUENCES = {'MVI_20011': 'train', 'MVI_20012': 'train', 'MVI_20032': 'val', 'MVI_20033': 'val'}
 EXPANDED_SEQUENCES = {
     'MVI_20011': 'train', 'MVI_20012': 'train', 'MVI_20034': 'train', 'MVI_20035': 'train',
@@ -36,8 +34,6 @@ def write_json(path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
     temporary = path.with_suffix(path.suffix + '.part')
     temporary.write_text(json.dumps(value, indent=2), encoding='utf-8')
-    # Windows scanners can briefly hold the destination open. Keep the old
-    # complete JSON until atomic replacement succeeds; never truncate it.
     for attempt in range(6):
         try:
             temporary.replace(path)
@@ -105,7 +101,6 @@ def prepare(frames_per_sequence=40, expanded=False):
             name = f'DETRAC-Images/DETRAC-Images/{sequence}/img{frame:05d}.jpg'
             path = DATA / f'raw/images/{sequence}/img{frame:05d}.jpg'
             jobs.append((sequence, frame, name, path))
-    # No more than four concurrent public, single-file requests; no account token is used.
     with ThreadPoolExecutor(max_workers=4) as pool:
         futures = {pool.submit(download, name, path, 2_000_000, receipts.get(name)): name
                    for _, _, name, path in jobs}
@@ -147,7 +142,6 @@ def prepare(frames_per_sequence=40, expanded=False):
                      'prepared_image': converted.relative_to(ROOT).as_posix(),
                      'prepared_sha256': sha256_file(converted),
                      'label': label.relative_to(ROOT).as_posix(), 'label_sha256': sha256_file(label)})
-    # File lists prevent stale images from an earlier, differently sized pilot being included.
     for split in ('train', 'val'):
         (destination / f'yolo/{split}.txt').write_text(''.join(
             './images/' + split + '/' + Path(row['prepared_image']).name + '\n'

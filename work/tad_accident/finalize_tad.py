@@ -89,7 +89,7 @@ def cut(source, rows):
     for i, (a, e) in want.items():
         clip = frames.get(i, [])
         if len(clip) < e - a - 1:
-            continue  # source ended early; window dropped
+            continue
         h, w = clip[0].shape[:2]
         writer = cv2.VideoWriter(str(OUT / f'{i}.mp4'), cv2.VideoWriter_fourcc(*'mp4v'), fps, (w, h))
         for f in clip:
@@ -107,7 +107,6 @@ def main():
     review = json.loads((WORK / 'review_verdicts.json').read_text(encoding='utf-8'))
     verdicts = review['videos']
 
-    # union-find over inventory groups + reviewer aliases
     parent = {}
     def find(x):
         parent.setdefault(x, x)
@@ -127,7 +126,7 @@ def main():
     group_of = {vid: 'tad-' + min(members[find(vid)]) for vid in inventory}
     tainted = {group_of[v] for v, i in inventory.items() if i['kind'] != 'tad'}
 
-    planned = []  # (video, start, label)
+    planned = []
     for vid, v in sorted(verdicts.items()):
         if v['verdict'] == 'exclude' or (v['verdict'] == 'normal' and v['confidence'] == 'low'):
             continue

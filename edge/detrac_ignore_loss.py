@@ -43,8 +43,6 @@ class IgnoreBCE(nn.Module):
         if self.mask is None or self.mask.shape != logits.shape[:2]:
             raise ValueError('Missing or misaligned ignore-region classification mask.')
         loss = nn.functional.binary_cross_entropy_with_logits(logits, targets, reduction='none')
-        # A positive target remains supervised even if its anchor centre is outside
-        # its GT rectangle and inside an ignored area.
         weights = self.mask.unsqueeze(-1) | (targets > 0)
         return loss * weights
 
@@ -70,8 +68,6 @@ class IgnoreRegionLoss(v8DetectionLoss):
             transform = batch['ratio_pad'][index]
             ignored = mapped_regions(row['ignored_regions'], transform)
             targets = mapped_regions([t['box'] for t in row['targets']], transform)
-            # Check that the actual training label transform agrees with our XML
-            # transform. A changed augmentation pipeline must fail closed.
             indices = batch['batch_idx'].view(-1) == index
             boxes = batch['bboxes'][indices].to(points.device)
             if len(boxes) != len(targets):

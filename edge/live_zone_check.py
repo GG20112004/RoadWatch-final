@@ -57,8 +57,6 @@ class LiveZoneCheck:
                                    mode='live camera' if capture_factory is None else 'generated numeric replay')
         worker=CameraWorker(CAMERA,0,ZoneOnlyModels(self.models),show_camera=show_camera,
                            scene_config=config,scene_recorder=recorder,capture_factory=capture_factory)
-        # The rule remains configured above; do not draw a real-restriction
-        # label onto an arbitrary demonstration area in the preview.
         worker.scene_config={**config,'zone':None}
         self.workers={CAMERA:worker}
         self.start_count+=1

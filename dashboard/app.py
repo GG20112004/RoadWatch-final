@@ -5,10 +5,6 @@ import sys
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 
-# This entry point executes command_center with runpy. An older long-running
-# Streamlit process can therefore retain imported replay modules after browser
-# refresh. Refresh this explicit dependency chain once for the replay API update;
-# never reload the core live models or alarm component on normal UI reruns.
 from edge import video_zone_check
 if getattr(video_zone_check,'REPLAY_API_VERSION',None)!=5:
     for module_name in ('shared.street_video_library','edge.live_zone_check','edge.video_zone_check','edge.anomaly_video_check',

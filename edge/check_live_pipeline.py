@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def main():
     candidate_counts = {}
     verified_hashes, palette_verified = 0, True
-    reference = datetime(2000, 1, 1, tzinfo=timezone.utc)  # Explicitly synthetic test clock.
+    reference = datetime(2000, 1, 1, tzinfo=timezone.utc)
     with tempfile.TemporaryDirectory(prefix='road-pipeline-check-') as directory:
         test_root = Path(directory)
         database = test_root/'storage/incidents.sqlite3'

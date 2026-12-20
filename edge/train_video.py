@@ -26,9 +26,9 @@ from shared.training_data import ROOT, load_ready, digest_manifest
 
 RUNS = ROOT / 'artifacts/models/training/video_runs'
 WEIGHT_CACHE = ROOT / 'artifacts/models/training/torch_hub'
-CACHED_FRAMES = 32   # frames decoded per window, spanning it uniformly
-CLIP_FRAMES = 16     # frames the model sees
-RESIZE = (128, 171)  # (height, width) from the official weights' transforms
+CACHED_FRAMES = 32
+CLIP_FRAMES = 16
+RESIZE = (128, 171)
 CROP = 112
 MEAN = torch.tensor([0.43216, 0.394666, 0.37645]).view(3, 1, 1, 1)
 STD = torch.tensor([0.22803, 0.22145, 0.216989]).view(3, 1, 1, 1)
@@ -57,7 +57,7 @@ def decode_window(row):
                 last, cursor = frame, cursor + 1
             rgb = cv2.cvtColor(last, cv2.COLOR_BGR2RGB)
             frames.append(cv2.resize(rgb, (RESIZE[1], RESIZE[0]), interpolation=cv2.INTER_LINEAR))
-        return torch.from_numpy(np.stack(frames)).permute(3, 0, 1, 2).contiguous()  # C,T,H,W uint8
+        return torch.from_numpy(np.stack(frames)).permute(3, 0, 1, 2).contiguous()
     finally:
         cap.release()
 
@@ -81,8 +81,6 @@ class WindowDataset(torch.utils.data.Dataset):
     def __getitem__(self, index):
         frames, labels, mask = self.items[index]
         if self.train:
-            # Temporal jitter: either the whole window at stride 2, or a random
-            # contiguous half of it at stride 1.
             stride = 2 if self.rng.random() < .5 else 1
             offset = self.rng.randrange(0, CACHED_FRAMES - CLIP_FRAMES * stride + 1)
             idx = list(range(offset, offset + CLIP_FRAMES * stride, stride))
@@ -105,8 +103,6 @@ def make_model(outputs, device, frozen=('stem', 'layer1', 'layer2')):
     weights = R2Plus1D_18_Weights.KINETICS400_V1
     weight_file = Path(torch.hub.get_dir()) / 'checkpoints' / Path(weights.url).name
     if not weight_file.is_file():
-        # torch.hub has no network timeout and can hang forever on a stalled
-        # connection; download explicitly with a timeout, retries and hash check.
         import socket, time
         socket.setdefaulttimeout(60)
         weight_file.parent.mkdir(parents=True, exist_ok=True)
@@ -123,7 +119,6 @@ def make_model(outputs, device, frozen=('stem', 'layer1', 'layer2')):
         socket.setdefaulttimeout(None)
     model = r2plus1d_18(weights=weights)
     model.fc = nn.Sequential(nn.Dropout(.5), nn.Linear(model.fc.in_features, outputs))
-    # Freeze early stages: little data, keep general motion filters.
     for name, parameter in model.named_parameters():
         parameter.requires_grad = not name.startswith(tuple(frozen))
     return model.to(device), {'url': weights.url,

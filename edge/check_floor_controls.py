@@ -32,7 +32,6 @@ def main():
         raw=next(c for c in numeric['clips'] if c['id']==row['id'] and c['policy']==row['policy'])
         h,w=clip['size_hw']
         row['events'].update(box_replay(raw,(w,h)))
-    # Diagnose the consumed missed-fall example without relabelling it or modifying its cache.
     earlier_path=ROOT/'storage/teammate_evaluation/additional-falls.json'
     earlier=json.loads(earlier_path.read_text(encoding='utf-8'))
     old_manifest_path=ROOT/earlier['manifest_path']
@@ -55,7 +54,6 @@ def main():
         old_manifest_path.relative_to(ROOT).as_posix():sha256_file(old_manifest_path),
         earlier_cache.relative_to(ROOT).as_posix():sha256_file(earlier_cache),missed_clip['path']:missed['source_sha256']}
     write_json(OUTPUT,result)
-    # Save the final enriched report alongside this run's numeric cache.
     write_json((ROOT/result['numeric_cache_path']).parent/'report.json',result)
     print(json.dumps({'missed_fall_diagnostic':result['missed_fall_diagnostic'],
         'floor_events':[{'id':r['id'],'rate':r['policy'],'events':r['events']} for r in result['clips']]},indent=2),flush=True)

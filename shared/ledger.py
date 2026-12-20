@@ -30,7 +30,6 @@ def call_node(action, **parameters):
     try:
         process = subprocess.run([node,str(CLIENT)], input=json.dumps({'action':action,**parameters}),
             cwd=ROOT/'blockchain', text=True, encoding='utf-8', capture_output=True, timeout=30)
-        # A provider may emit a diagnostic before the final protocol line.
         output = json.loads(process.stdout.strip().splitlines()[-1])
     except subprocess.TimeoutExpired:
         raise LedgerError('Local blockchain operation timed out; its result is unconfirmed.') from None

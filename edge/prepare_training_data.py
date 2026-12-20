@@ -25,7 +25,6 @@ def prepare(videos_root=None):
         if not target.is_relative_to(target_root):
             raise ValueError('Pilot target path escapes the training-video directory.')
         if videos_root:
-            # Directory containing videos/train and videos/val after official extraction.
             source = (videos_root / entry['name']).resolve()
             if not source.is_relative_to(videos_root) or not source.is_file():
                 raise ValueError(f'Missing selected source: {source}')

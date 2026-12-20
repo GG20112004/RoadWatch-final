@@ -28,7 +28,7 @@ def main():
     for name in ('new_accident_timelines', 'extra2_timelines'):
         for v in json.loads((ROOT / f'work/tad_review/{name}/index.json').read_text(encoding='utf-8'))['videos']:
             if v.get('publisher_category_for_retrieval') == 'Abuse':
-                continue  # not reviewed this round (mostly indoor)
+                continue
             if sha256(ROOT / v['path']) != v['sha256']:
                 raise SystemExit(f'hash mismatch {v["path"]}')
             new.append({'id': v['video_id'], 'path': v['path']})
@@ -75,7 +75,6 @@ def main():
                            'frozen_test_links': sorted(set(test))}
         if n % 50 == 0:
             print(f'{n}/{len(new)}', flush=True)
-    # links among new videos themselves
     for i in range(len(new)):
         for j in range(i + 1, len(new)):
             if newh[i] is None or newh[j] is None: continue

@@ -14,12 +14,8 @@ SESSION_KEY = 'roadwatch_auth'
 LAST_SECTION = 'roadwatch_last_section'
 JUST_LOGGED_OUT = 'roadwatch_just_logged_out'
 LAST_ACTIVITY = 'roadwatch_last_activity_utc'
-# Two-step sign-in (28 Oct 2026): the code box appears only after a correct password, and only for a user with MFA.
-# Holds the username and the time step 1 passed; never the password. Expires after PENDING_MFA_SECONDS.
 PENDING_MFA = 'roadwatch_pending_mfa'
 PENDING_MFA_SECONDS = 120
-# After Log out, reload the browser page once so nothing from the dashboard layout (tab headers, hidden media
-# elements kept alive by auto-refreshing panels) stays in the same tab; a fresh load shows only the sign-in form.
 RELOAD_SCRIPT = '<script>window.parent.location.reload();</script>'
 
 
@@ -48,8 +44,6 @@ def render_login_gate():
             user = None
             st.error('Session expired, please sign in again')
         else:
-            # This is the top-level app rerun. The one-second live chart is a Streamlit fragment
-            # and reruns only its own body, so it does not keep the authenticated session alive.
             st.session_state[LAST_ACTIVITY] = now
             return user
     if st.session_state.pop(JUST_LOGGED_OUT, False):

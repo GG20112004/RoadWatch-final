@@ -25,8 +25,6 @@ class SceneEventRecorder:
         identity = {'policy': policy, 'session': self.session, 'camera': self.camera,
             'kind':candidate['kind'], 'track':candidate['track_id'], 'start':candidate['start']}
         identifier = hashlib.sha256(json.dumps(identity, sort_keys=True).encode()).hexdigest()
-        # No source image is accepted. This is a single numeric observation at
-        # confirmation, not a recording of the start frame or a pre/post clip.
         sample = {'time_seconds':candidate['end'], 'source_size':source_size,
             'boxes':[{'box':obj['box'], 'kind':'Tracked object'} for obj in candidate.get('objects', [candidate['object']])]}
         content = render_evidence([sample])

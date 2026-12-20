@@ -65,7 +65,6 @@ def evaluate(manifest_path, output, candidate=None, calibrate=False):
                         'class_name': model.names[int(box[5])]} for box in result.boxes.data.cpu().numpy()]
         inference_seconds += perf_counter() - before
         scored = score_frame(row['targets'], predictions, row['ignored_regions'])
-        # Numeric results only; no source-frame previews, incidents or camera capture.
         scored.pop('pairs')
         rows.append({'sequence': row['sequence'], 'frame': row['frame'], 'split': row['split'], **scored})
         for threshold, measurements in threshold_rows.items():

@@ -47,7 +47,6 @@ def infer(request):
     if len(pixels) != width * height * 3:
         raise ValueError('Invalid RGB payload')
     image = np.frombuffer(pixels, dtype=np.uint8).reshape(height, width, 3)
-    # Exact preprocessing from the teammate's training extractor.
     tensor = tf.convert_to_tensor(image, dtype=tf.int32)
     tensor = tf.image.resize_with_pad(tensor, 256, 256)
     tensor = tf.cast(tensor, tf.int32)[tf.newaxis, ...]

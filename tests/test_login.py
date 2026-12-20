@@ -49,7 +49,7 @@ class AuthCoreTests(unittest.TestCase):
         self.assertEqual(self.login('friend', VIEWER_PW)[0], 'viewer')
         role, message = self.login('gowri', 'wrong password')
         self.assertIsNone(role); self.assertEqual(message, 'Wrong username or password.')
-        self.assertIsNone(self.login('nobody', ADMIN_PW)[0])  # same message for unknown users
+        self.assertIsNone(self.login('nobody', ADMIN_PW)[0])
         events = [(r['Username'], r['Event'], r['Success']) for r in auth.records(path=self.log)][::-1]
         self.assertEqual(events, [('gowri', 'login', True), ('friend', 'login', True), ('gowri', 'failed_login', False),
                                   ('nobody', 'failed_login', False)])
@@ -63,9 +63,9 @@ class AuthCoreTests(unittest.TestCase):
             self.assertIn('Wrong', self.login('gowri', 'nope', t0 + timedelta(seconds=i))[1])
         role, message = self.login('gowri', 'nope', t0 + timedelta(seconds=4))
         self.assertIsNone(role); self.assertIn('locked for 30 s', message)
-        role, message = self.login('gowri', ADMIN_PW, t0 + timedelta(seconds=10))  # right password, still locked
+        role, message = self.login('gowri', ADMIN_PW, t0 + timedelta(seconds=10))
         self.assertIsNone(role); self.assertIn('Try again', message)
-        self.assertEqual(self.login('friend', VIEWER_PW, t0 + timedelta(seconds=10))[0], 'viewer')  # other users unaffected
+        self.assertEqual(self.login('friend', VIEWER_PW, t0 + timedelta(seconds=10))[0], 'viewer')
         self.assertEqual(self.login('gowri', ADMIN_PW, t0 + timedelta(seconds=35))[0], 'admin')
         events = [r['Event'] for r in auth.records('gowri', path=self.log)]
         self.assertEqual(events.count('lockout'), 1)
@@ -75,15 +75,15 @@ class AuthCoreTests(unittest.TestCase):
         for i in range(5):
             self.login('gowri', 'nope', t0 + timedelta(seconds=i))
         for i in range(6):
-            self.login('gowri', 'nope', t0 + timedelta(seconds=10 + i))  # all while locked
-        self.assertIn('Wrong', self.login('gowri', 'nope', t0 + timedelta(seconds=40))[1])  # count restarted
+            self.login('gowri', 'nope', t0 + timedelta(seconds=10 + i))
+        self.assertIn('Wrong', self.login('gowri', 'nope', t0 + timedelta(seconds=40))[1])
 
     def test_log_is_append_only_and_never_holds_passwords_or_hashes(self):
         t0 = auth.utc_now()
-        self.login('gowri', ADMIN_PW, t0); self.login('gowri', VIEWER_PW, t0)       # success + wrong password
+        self.login('gowri', ADMIN_PW, t0); self.login('gowri', VIEWER_PW, t0)
         for i in range(5):
-            self.login('friend', ADMIN_PW, t0 + timedelta(seconds=i))             # wrong passwords -> lockout
-        self.login('friend', VIEWER_PW, t0 + timedelta(seconds=6))                # correct password while locked
+            self.login('friend', ADMIN_PW, t0 + timedelta(seconds=i))
+        self.login('friend', VIEWER_PW, t0 + timedelta(seconds=6))
         auth.record('logout', 'gowri', True, path=self.log)
         blob = self.log.read_bytes().decode('latin-1')
         for name in ('gowri', 'friend'):
@@ -140,7 +140,7 @@ class LoginGateAppTests(unittest.TestCase):
         auth.set_user('gowri', ADMIN_PW, 'admin', totp_secret=secret)
         app = self.app()
         app.text_input[0].set_value('gowri'); app.text_input[1].set_value(ADMIN_PW); app.button[0].click().run()
-        self.assertEqual(len(app.tabs), 0)  # right password alone does not open the dashboard
+        self.assertEqual(len(app.tabs), 0)
         self.assertEqual([t.label for t in app.text_input], ['Authenticator code'])
         app.text_input[0].set_value('000000'); next(b for b in app.button if b.label == 'Verify code').click().run()
         self.assertEqual(len(app.tabs), 0)
@@ -174,7 +174,7 @@ class LoginGateAppTests(unittest.TestCase):
         auth.set_user('gowri', ADMIN_PW, 'admin', totp_secret=pyotp.random_base32())
         auth.set_user('friend', VIEWER_PW, 'viewer')
         app = self.app()
-        self.assertEqual(len(app.tabs), 0)  # nothing behind the gate before login
+        self.assertEqual(len(app.tabs), 0)
         self.sign_in(app, 'gowri', 'bad password')
         self.assertTrue(any('Wrong username or password' in e.value for e in app.error))
         self.assertEqual(len(app.tabs), 0)
@@ -197,10 +197,9 @@ class LoginGateAppTests(unittest.TestCase):
         next(b for b in app.sidebar.button if b.label == 'Log out').click().run()
         self.assertEqual(len(app.tabs), 0)
         self.assertEqual(auth.records('gowri')[0]['Event'], 'logout')
-        # One full page reload is requested so nothing from the dashboard stays in the same browser tab.
         reloads = [e for e in app.get('iframe') if 'location.reload' in str(e.proto)]
         self.assertEqual(len(reloads), 1)
-        app.run()  # a later rerun on the sign-in page does not reload again
+        app.run()
         self.assertEqual([e for e in app.get('iframe') if 'location.reload' in str(e.proto)], [])
 
     def test_render_access_log_refuses_viewers(self):

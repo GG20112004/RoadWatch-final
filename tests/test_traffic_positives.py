@@ -38,8 +38,6 @@ def clock_for(root, clip, times):
 
 class TrafficPositiveTests(unittest.TestCase):
     def test_roundabout_direction_does_not_turn_normal_circulation_into_success(self):
-        # Numeric bottom points from the pinned OTA clip, using our existing
-        # YOLO/ByteTrack output. No pixels, publisher boxes or labels are fed in.
         trajectory = [(15.325, .4287, .3626), (15.625, .4775, .3694),
             (15.925, .5311, .3745), (16.228, .5864, .3777),
             (16.527, .6358, .3819), (16.830, .6898, .3826),
@@ -81,7 +79,6 @@ class TrafficPositiveTests(unittest.TestCase):
             model = Mock(); model.predict.return_value = [Mock(boxes=boxes)]
             with patch('edge.evaluate_traffic.ROOT', root), patch('edge.evaluate_traffic.cv2.VideoCapture', return_value=cap):
                 result = evaluate_clip(clip, model, 'cpu', root/'check')
-            # Preview FPS would suggest 6s and falsely confirm a 5s stationary timer.
             self.assertEqual(result['last_sample_seconds'], 3.)
             self.assertEqual(result['candidate_counts']['stalled'], 0)
             self.assertIsNone(result['predictions']['stalled'])

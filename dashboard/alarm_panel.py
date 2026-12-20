@@ -18,5 +18,4 @@ def fresh_alerts(hub, now=None):
 
 
 def render_alarm(hub):
-    # Stable key keeps the iframe and AudioContext alive across fragment updates.
     alarm_component(alerts=fresh_alerts(hub), key='live_alarm', default=None)

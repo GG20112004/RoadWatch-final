@@ -21,7 +21,6 @@ class WeaponOrToyDemoTests(unittest.TestCase):
         self.assertAlmostEqual(trace['threshold'], 0.30)
         self.assertTrue(trace['model'].endswith('07945f8642432db2ac23e7655e745b63932a7292737e8dcec88f0c16542426bb'))
         self.assertEqual(trace['decoded_frames'], 199)
-        # Every box carries the detector's own label and score; none was added by hand.
         for s in trace['samples']:
             for b in s['boxes']:
                 self.assertEqual(b['kind'], 'possible weapon'); self.assertGreaterEqual(b['score'], 0.30)
@@ -33,16 +32,15 @@ class WeaponOrToyDemoTests(unittest.TestCase):
         self.assertEqual(len(payload['alarms']), 2)
         self.assertTrue(all(a['siren'] is False and a['marker'] is False for a in payload['alarms']))
         self.assertTrue(all(a['type'] == 'Possible weapon or toy: cannot tell, human review needed' for a in payload['alarms']))
-        self.assertEqual(payload['flags'], []); self.assertTrue(payload['bannerPrefix'])  # orange experimental banner
+        self.assertEqual(payload['flags'], []); self.assertTrue(payload['bannerPrefix'])
         html = (ROOT / 'dashboard/demo_player_component/index.html').read_text(encoding='utf-8')
         self.assertIn('if(a.siren!==false)fire()', html)
 
     def test_banner_has_no_small_note_line(self):
-        # 29 Oct 2026 display tidy-up: the small line under the banner title is gone; '' is not replaced by the default.
         payload = toy.toy_payload({'samples': [], 'decoded_frames': 1, 'fps': 25., 'threshold': .3, 'candidates': []})
         self.assertEqual(payload['bannerNote'], '')
         html = (ROOT / 'dashboard/demo_player_component/index.html').read_text(encoding='utf-8')
-        self.assertIn("note=args.bannerNote??'Recorded demo detection", html)  # missing note: default kept for other clips
+        self.assertIn("note=args.bannerNote??'Recorded demo detection", html)
         self.assertIn("(kinds.length&&note?'<small>'", html)
         self.assertNotIn('No siren · recorded detector box', (ROOT / 'dashboard/weapon_or_toy_demo.py').read_text(encoding='utf-8'))
 
@@ -79,7 +77,6 @@ render_demo_mode()
         self.assertFalse(app.exception)
         options = list(app.selectbox[0].options)
         self.assertIn(toy.TITLE, options)
-        # after the street CCTV entry, followed by the staged A/B/C entries (29 Oct), the simulated test last
         self.assertEqual(options.index(toy.TITLE), len(options) - 2 - len(toy.staged_entries()))
         self.assertTrue(any('cannot tell a weapon from a toy' in w.value for w in app.warning))
         self.assertTrue(any(toy.CAPTION in m.value for m in app.markdown))
@@ -102,14 +99,13 @@ class StagedWeaponOrToyDemoTests(unittest.TestCase):
     def test_copies_are_byte_identical_and_traces_are_real_detector_output(self):
         for e in toy.staged_entries():
             manifest, trace, source, _ = toy.toy_record(manifest=e)
-            self.assertEqual(sha256_file(source), e['original_sha256'])  # no filter, crop, resize or timestamp
+            self.assertEqual(sha256_file(source), e['original_sha256'])
             self.assertEqual(trace['source_sha256'], e['sha256'])
             self.assertAlmostEqual(trace['threshold'], 0.30)
             self.assertTrue(trace['model'].endswith('07945f8642432db2ac23e7655e745b63932a7292737e8dcec88f0c16542426bb'))
             for s in trace['samples']:
                 for b in s['boxes']:
                     self.assertEqual(b['kind'], 'possible weapon'); self.assertGreaterEqual(b['score'], 0.30)
-            # every candidate is one the existing two-in-a-row rule produced on a confirmed sample
             confirmed = {s['seconds'] for s in trace['samples'] if s['confirmed']}
             self.assertTrue(all(c['clock'] in confirmed for c in trace['candidates']))
 

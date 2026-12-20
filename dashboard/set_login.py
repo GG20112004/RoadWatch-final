@@ -52,7 +52,7 @@ def main():
         print(f'{error} Nothing was changed.')
         return 1
     finally:
-        password = None  # drop the reference; it is never printed or written in plain text
+        password = None
     print(f'Saved user "{username}" with role "{role}". Restart or refresh the dashboard to sign in.')
     if args.mfa:
         print('The enrollment code was consumed; wait for the next authenticator code before signing in.')

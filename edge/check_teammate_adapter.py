@@ -20,8 +20,6 @@ def main():
     results = []
     for device in ['cpu'] + (['cuda:0'] if torch.cuda.is_available() else []):
         model = TeammatePoseModel(device=device)
-        # Default CUDA/CuDNN float32 kernels can use reduced-precision products.
-        # Keep a bounded GPU tolerance explicit; CPU comparison is stricter.
         tolerance = 1e-6 if device == 'cpu' else 5e-5
         for case in cases:
             values = np.asarray(case['values'], dtype=np.float32).reshape(case['shape'])

@@ -56,7 +56,6 @@ def render_summary(incidents, show_details=True, hub=None):
         with model_col:
             st.write('**Model status**')
             st.caption('Live alarms: third-party accident and fight models, not measured on a frozen test.')
-            # Plain wrapped text, not st.metric: metric values are truncated in narrow windows.
             for anomaly, row in sorted(best.items()):
                 m = row['test']
                 st.markdown(f"{ICON[row['status']]} **{anomaly} candidate: F1 {_pct(m['f1'])}** — {row['status']} "

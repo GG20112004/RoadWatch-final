@@ -46,8 +46,6 @@ def features(clip,row):
                 background=flow[mask==0]
                 if len(background)>=gray.size*.2:
                     drift=np.median(background,axis=0)
-                    # Large background displacement or a shot transition is
-                    # unavailable data, never a crowd-motion reassurance.
                     if np.linalg.norm(drift)<=1 and np.mean(cv2.absdiff(previous,gray))<=30:
                         magnitude=np.linalg.norm(flow-drift,axis=2)
                         speeds=[float(np.quantile(magnitude[y1:y2,x1:x2],.9))*fps/(y2-y1)
@@ -70,7 +68,6 @@ def compare():
     if not report_is_current(report,manifest):raise ValueError('Refresh the numeric-track report first.')
     clips=[c for c in manifest['clips'] if c['config']['crowd_enabled']]
     traces={c['id']:features(c,next(r for r in report['clips'] if r['id']==c['id'])) for c in clips}
-    # Calibrate scene-specific motion from normal controls, never escape frames.
     thresholds={}
     for clip in clips:
         if clip['labels']['crowd'] is not False:continue

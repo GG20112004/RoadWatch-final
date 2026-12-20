@@ -12,7 +12,6 @@ ROOT = Path(__file__).resolve().parents[1]
 TARGET, FLOOR = .90, .80
 RUNS = ROOT / 'artifacts/models/training/video_runs'
 
-# Each entry: what the model does, where its evidence lives, and whether it can raise alarms.
 MODELS = [
     {'key': 'accident-live', 'anomaly': 'Accident', 'name': 'accident.pt (YOLO, third-party)', 'role': 'Live alarms',
      'run': None, 'test': None,
@@ -29,7 +28,7 @@ MODELS = [
      'run': '20261019T064927035614Z', 'test': 'test-road-fight-test.json', 'test_label': 'Street fight test (UCF-Crime)',
      'note': 'SCFD + reviewed UCF street fights.'},
 ]
-EXTRA = ROOT / 'storage/model_status_extra.json'   # later candidates appended by the training log step
+EXTRA = ROOT / 'storage/model_status_extra.json'
 
 LIMITS = [
     'Scores come from small frozen tests (tens to a few hundred 2–4 s clips); one clip moves a percentage by about 0.5–2 points.',
@@ -67,8 +66,8 @@ def models(root=ROOT):
     out = []
     for entry in entries:
         row = dict(entry)
-        test_name = row.pop('test', None)  # entry field = test file name; row['test'] = its metrics
-        extra_tests = row.pop('more_tests', [])  # further frozen tests: [{'file': ..., 'label': ...}]
+        test_name = row.pop('test', None)
+        extra_tests = row.pop('more_tests', [])
         report = _load(Path(root) / RUNS.relative_to(ROOT) / entry['run'] / 'report.json') if entry.get('run') else None
         test = _load(Path(root) / RUNS.relative_to(ROOT) / entry['run'] / test_name) if test_name else None
         if report:
@@ -88,7 +87,6 @@ def models(root=ROOT):
             if other:
                 row['tests'].append({'label': more['label'], 'metrics': other['metrics'], 'groups': other.get('source_groups')})
         if row['tests']:
-            # the headline shows the weakest frozen test, and the status follows the worst test
             weakest = min(row['tests'], key=lambda t: t['metrics']['f1'] or 0)
             row['test'], row['test_groups'], row['test_label'] = weakest['metrics'], weakest['groups'], weakest['label']
         order = ['Not measured', 'Below 80% floor', 'Below 90% target', 'Meets 90% target']
@@ -105,7 +103,7 @@ def headline(rows):
     for row in rows:
         if 'test' in row and row.get('current'):
             best[row['anomaly']] = row
-    for row in rows:  # anomalies with no flagged candidate: latest non-superseded scored model
+    for row in rows:
         if 'test' in row and row['role'] != 'Superseded' and row['anomaly'] not in best:
             best[row['anomaly']] = row
     return best
@@ -129,7 +127,7 @@ def test_reuse_counts(root=ROOT):
 
 
 WEAPON_RUNS = ROOT / 'artifacts/models/weapon'
-VIDEO_NOTES = {}  # filled from <run>/video-review.json (Claude's visual notes on the three example videos)
+VIDEO_NOTES = {}
 
 
 def weapon_status(root=ROOT):

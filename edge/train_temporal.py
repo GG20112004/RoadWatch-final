@@ -64,7 +64,6 @@ def sample_window(row, count=DEFAULT_FRAMES):
         indices = np.floor(np.linspace(start, end, count, endpoint=False) * fps).astype(int)
         if len(set(indices)) != count:
             raise ValueError(f'{row["id"]}: window is too short for {count} distinct frames.')
-        # Sequential decoding avoids silently inaccurate codec keyframe seeking.
         result, cursor = [], 0
         for target in indices:
             while cursor <= target:
@@ -81,7 +80,6 @@ def sample_window(row, count=DEFAULT_FRAMES):
 def encode_window(backbone, row, device, frames):
     images = sample_window(row, frames)
     with torch.inference_mode():
-        # Four images at a time bound GPU memory use on the laptop.
         result = torch.cat([backbone(batch.to(device)).cpu() for batch in images.split(4)]).numpy()
     if result.shape != (frames, 512) or not np.isfinite(result).all():
         raise ValueError('Non-finite or malformed CNN embeddings.')
@@ -155,7 +153,6 @@ def validation_metrics(model, dataset, classes, device):
 def train(args):
     manifest = load_ready(args.manifest, ROOT)
     classes = manifest['classes']
-    # Bound this to a pilot; larger datasets should use a streaming feature loader.
     rows = [r for r in manifest['windows'] if r['split'] in {'train', 'val'}]
     durations = [r['end_seconds'] - r['start_seconds'] for r in rows]
     if max(durations) - min(durations) > .001:

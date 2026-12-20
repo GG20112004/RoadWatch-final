@@ -33,7 +33,7 @@ def tamper_copies(evidence_file, database, output_directory):
     database_before = digest(database)
     shutil.copy2(evidence_file, evidence_copy)
     with evidence_copy.open('ab') as stream:
-        stream.write(b'\x00')  # one appended byte, in the copy only
+        stream.write(b'\x00')
 
     database_copy.unlink(missing_ok=True)
     source_uri = database.as_uri() + '?mode=ro'

@@ -47,7 +47,6 @@ def alert_series(event, root=ROOT, workers=()):
             rows = numeric_series(worker.snapshot().get('history', []), 'elapsed_seconds', kind + '_score')
             if rows:
                 return rows, 'Retained samples from this camera session; bounded history may omit older samples.'
-    # Legacy imported alerts have an original saved smoke report, not per-alert traces.
     path = safe_local_file(event.get('source', ''), root)
     report = read_json(Path(root) / f'storage/evidence/{kind}_smoke.json')
     if not path or not isinstance(report, dict) or not event.get('source_sha256'):

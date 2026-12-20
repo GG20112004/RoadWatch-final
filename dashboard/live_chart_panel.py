@@ -7,14 +7,12 @@ import pandas as pd
 import streamlit as st
 
 WINDOW = 30
-# Rule indices (0–100) are drawn divided by 100 so every line shares the 0–1 axis.
 SERIES = [('accident_score', 'Accident score', '#d9480f', 1.),
           ('fight_score', 'Fight score', '#7048e8', 1.),
           ('possible_weapon_score', 'Possible weapon score (experimental)', '#862e9c', 1.),
           ('wrong_way_index', 'Wrong-way index ÷ 100', '#1971c2', .01),
           ('stalled_index', 'Stationary timer ÷ 100', '#2b8a3e', .01),
           ('crowd_index', 'Crowd index ÷ 100', '#0c8599', .01),
-          # Uploaded-video extras (demo detectors from Codex's handover).
           ('own_fight_score', 'Own fight model score', '#9c36b5', 1.),
           ('restricted_zone_rule_index', 'Zone rule index ÷ 100', '#e8590c', .01),
           ('fall_rule_index', 'Fall rule index ÷ 100', '#c2255c', .01),

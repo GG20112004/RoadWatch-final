@@ -47,7 +47,6 @@ class WeaponCrowdEscalation:
             raise ValueError('crowd_index must be finite or None.')
 
         if self.last_timestamp is not None and timestamp - self.last_timestamp > self.max_sample_gap:
-            # A long sampling gap means we cannot claim the condition persisted.
             self.weapon_run = 0
             self.crowd_since = None
         self.last_timestamp = float(timestamp)

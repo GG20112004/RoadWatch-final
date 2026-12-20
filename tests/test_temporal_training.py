@@ -65,7 +65,6 @@ class TemporalTrainingTests(unittest.TestCase):
                 self.assertEqual(decode.call_count, 8)
                 self.assertFalse(any(call.args[0]['split'] == 'test' for call in decode.call_args_list))
                 first = manifest['windows'][0]
-                # Reuse valid cache, but reject a malformed cache rather than silently using it.
                 with patch.object(trainer, 'encode_window', side_effect=AssertionError('Cache should prevent decoding')):
                     cached = trainer.features_for(None, first, torch.device('cpu'), 16)
                 self.assertEqual(tuple(cached.shape), (16, 512))

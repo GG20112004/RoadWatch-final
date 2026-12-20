@@ -59,7 +59,6 @@ def main():
     if args.zoom:
         item, centre = items[args.zoom[0]], float(args.zoom[1])
         end = item['frames'] / item['fps'] - 1 / item['fps']
-        # 4 x 3 large tiles, 0.5 s apart, centred on T
         times = [round(t, 2) for t in np.arange(max(0, centre - 3), min(end, centre + 2.5) + 1e-6, .5)][:12]
         sheet(grab(ROOT / item['path'], times), f"{item['id']} zoom {centre:.2f}s",
               WORK / f"review/zoom/{item['id']}_{centre:.2f}.jpg", cols=4, rows=3, tw=480, th=270)
@@ -70,7 +69,6 @@ def main():
         step = max(1.0, end / (COLS * ROWS - 1))
         times = [round(t, 2) for t in np.arange(0, end + 1e-6, step)][:COLS * ROWS]
         frames = grab(ROOT / item['path'], times)
-        # 64x36 grey median of the sheet frames: same-camera signature for scene grouping
         small = [cv2.resize(cv2.cvtColor(f, cv2.COLOR_BGR2GRAY), (64, 36), interpolation=cv2.INTER_AREA)
                  for _, f in frames if f is not None]
         signatures[item['id']] = np.median(np.stack(small), axis=0).round(1).flatten().tolist()

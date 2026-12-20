@@ -19,11 +19,11 @@ from shared.rbac import ROLES, can
 
 ROOT = Path(__file__).resolve().parents[1]
 ITERATIONS = 310_000
-LOCK_AFTER = 5          # wrong attempts in a row
+LOCK_AFTER = 5
 LOCK_SECONDS = 30
 EVENTS = ('login', 'failed_login', 'logout', 'lockout', 'view', 'denied')
-MFA_REQUIRED_ROLES = frozenset({'admin', 'operator'})  # enforced only when ROAD_REQUIRE_MFA is on (see mfa_enforced)
-MFA_NEEDED = 'mfa_needed'  # password_step result: right password and the user has MFA, so ask for the code next
+MFA_REQUIRED_ROLES = frozenset({'admin', 'operator'})
+MFA_NEEDED = 'mfa_needed'
 SECTIONS = ('Live monitor', 'Alerts and evidence', 'Demo mode')
 CHAIN_GENESIS = '0' * 64
 _MFA_STATE_LOCK = threading.RLock()
@@ -62,7 +62,6 @@ def has_mfa(users, username):
     return bool(((users or {}).get(username) or {}).get('totp_secret'))
 
 
-# ---------------------------------------------------------------- users
 
 def hash_password(password, salt=None, iterations=ITERATIONS):
     salt = bytes.fromhex(salt) if salt else secrets.token_bytes(16)
@@ -102,7 +101,6 @@ def set_user(username, password, role, path=None, totp_secret=None, last_totp_co
                    'updated_utc': utc_now().isoformat(timespec='seconds')}
     secret = totp_secret if totp_secret is not None else prior.get('totp_secret')
     if secret:
-        # Constructing a TOTP validates that the supplied base32 secret is usable.
         _pyotp().TOTP(secret)
         user_record['totp_secret'] = secret
         if last_totp_counter is not None:
@@ -169,7 +167,6 @@ def totp_counter_for_code(secret, code, now=None, valid_window=1):
         if not totp.verify(code, for_time=now, valid_window=valid_window):
             return None
         current = totp.timecode(now)
-        # Prefer the current step if a rare six-digit collision occurs across adjacent steps.
         offsets = [0] + [offset for offset in range(-valid_window, valid_window + 1) if offset]
         for offset in offsets:
             if hmac.compare_digest(totp.at(now, counter_offset=offset), code):
@@ -198,13 +195,11 @@ def verify(users, username, password):
     return None
 
 
-# ---------------------------------------------------------------- access record
 
 def connect(path=None):
     path = Path(path) if path else log_path()
     path.parent.mkdir(parents=True, exist_ok=True)
     db = sqlite3.connect(path, timeout=30)
-    # Serialize first-time setup too, so simultaneous Streamlit sessions cannot race ALTER TABLE.
     db.execute('BEGIN IMMEDIATE')
     db.execute('''CREATE TABLE IF NOT EXISTS access_log (
         id INTEGER PRIMARY KEY AUTOINCREMENT, utc TEXT NOT NULL, username TEXT NOT NULL,
@@ -333,10 +328,10 @@ def locked_seconds(username, now=None, path=None):
 def failures_in_a_row(username, path=None):
     count = 0
     for _, event, success, detail in _events(username, path):
-        if event == 'failed_login' and not success and detail != 'locked':  # attempts during a lockout don't count
+        if event == 'failed_login' and not success and detail != 'locked':
             count += 1
         elif event in ('login', 'lockout'):
-            count = 0  # a success or a completed lockout starts a new count
+            count = 0
     return count
 
 
@@ -359,7 +354,7 @@ def password_step(username, password, users=None, now=None, path=None, users_pat
     if left:
         record('failed_login', username, False, detail='locked', now=now, path=path)
         return None, f'Too many wrong attempts. Try again in {left} s.'
-    role = verify(users, username, password)  # hashed once in every case (no timing hint about MFA users)
+    role = verify(users, username, password)
     if role and has_mfa(users, username):
         return MFA_NEEDED, 'Password accepted. Enter the code from your authenticator app.'
     return _finish_login(username, role, users, now, path, None, users_path)

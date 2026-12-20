@@ -39,8 +39,8 @@ class BannerTests(unittest.TestCase):
                   {'clock': 104., 'category': 'Suspected fight'}]
         self.assertEqual(active_anomalies(alerts, 99.), [])
         self.assertEqual(active_anomalies(alerts, 104.5), ['Fight', 'Accident'])
-        self.assertEqual(active_anomalies(alerts, 107.5), ['Fight', 'Accident'])  # 103 extends the accident alarm
-        self.assertEqual(active_anomalies(alerts, 109.5), [])                      # 5 s after the last detection
+        self.assertEqual(active_anomalies(alerts, 107.5), ['Fight', 'Accident'])
+        self.assertEqual(active_anomalies(alerts, 109.5), [])
 
     def test_banner_renders_and_clears(self):
         app = AppTest.from_string('''
@@ -77,8 +77,8 @@ class UploadTests(unittest.TestCase):
                                         sleep=lambda s: (slept.append(s), now.__setitem__(0, now[0] + s)))
             self.assertTrue(capture.isOpened())
             self.assertTrue(capture.read()[0]); self.assertEqual(detectors.position, 0.)
-            self.assertTrue(capture.read()[0]); self.assertAlmostEqual(slept[-1], .1)  # waits for frame 1 like a camera
-            now[0] = 1.05  # inference was slow: frames 2..9 are decoded and fed, frame 10 is returned
+            self.assertTrue(capture.read()[0]); self.assertAlmostEqual(slept[-1], .1)
+            now[0] = 1.05
             self.assertTrue(capture.read()[0]); self.assertAlmostEqual(detectors.position, 1.0)
             self.assertEqual(len(fed), 11)
             now[0] = 100.
@@ -127,14 +127,13 @@ class UploadTests(unittest.TestCase):
                 add_uploaded(hub, 'Video: street', Path(directory) / 'v.mp4', 'street.mp4', ('fall', 'restricted_zone'))
                 worker = hub.workers['Video: street']
                 self.assertIsInstance(worker, UploadedVideoWorker); self.assertIsNone(worker.models)
-                self.assertTrue(worker.window.fall_enabled)  # pose keypoints for the fall rule
+                self.assertTrue(worker.window.fall_enabled)
                 self.assertEqual(live_sources(hub)[1], {'name': 'Video: street', 'kind': 'uploaded video', 'running': False})
-                hub.add('USB', 1)  # an uploaded source never collides with webcam indexes
+                hub.add('USB', 1)
                 with self.assertRaisesRegex(ValueError, 'already exists'):
                     add_uploaded(hub, 'Video: street', Path(directory) / 'v.mp4', 'street.mp4')
                 with self.assertRaisesRegex(ValueError, 'Unknown'):
                     add_uploaded(hub, 'Other', Path(directory) / 'v.mp4', 'x.mp4', ('mugging',))
-                # Extra detector history merges into the snapshot, so banner and chart work unchanged.
                 worker.history.append({'clock': 50., 'elapsed_seconds': 1., 'accident_score': .1, 'fight_score': None,
                                        'stalled_index': 0., 'wrong_way_index': 0., 'crowd_index': 0.})
                 worker.detectors.history.append({'clock': 50., 'video_seconds': 1., 'own_fight_score': .7, 'fall_rule_index': 40.})
@@ -174,7 +173,7 @@ render_cameras()
         frames = []
         for path in (source, copy):
             capture = cv2.VideoCapture(str(path)); frames.append(int(capture.get(cv2.CAP_PROP_FRAME_COUNT))); capture.release()
-        self.assertEqual(frames[0], frames[1])  # same frames, so recorded alarm times still line up
+        self.assertEqual(frames[0], frames[1])
 
     def test_banner_timing_in_demo_player(self):
         node = shutil.which('node')

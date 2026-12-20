@@ -13,7 +13,7 @@ from shared.evaluation import ROOT, MANIFEST, REPORT, ClipDecision, load_manifes
 from shared.incidents import sha256_file
 from shared.live_incidents import POLICY, THRESHOLDS
 
-MAX_VIDEO_SECONDS = 300  # Allows the complete 262-second upstream demo, without cropping labels.
+MAX_VIDEO_SECONDS = 300
 
 
 def evaluate_clip(clip, models, root=ROOT):

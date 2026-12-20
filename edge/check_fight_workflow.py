@@ -115,7 +115,6 @@ def run_check():
                 raise RuntimeError('Optional teammate worker failed; no successful integration claim.')
             source_size = (image.shape[1], image.shape[0])
             regions = [box for box in boxes if box['kind'] == 'Fight-model region' or box.get('track_id')]
-            # Fight workflow only: the accident score is not routed into this check.
             recorder.record(time_seconds=timestamp, observed_at_utc=observed, accident_score=None,
                             fight_score=fight, boxes=regions, source_size=source_size)
             for candidate in window.human_candidates:

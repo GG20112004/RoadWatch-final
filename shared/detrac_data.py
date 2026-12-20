@@ -9,8 +9,8 @@ import xml.etree.ElementTree as ET
 import numpy as np
 
 VEHICLE_TYPES = {'car', 'bus', 'van', 'others', 'other'}
-MAX_XML_BYTES = 32_000_000  # Dense original-test sequences exceed the first pilot's 10 MB.
-COCO_VEHICLES = [2, 3, 5, 7]  # car, motorcycle, bus, truck; no people/bicycles
+MAX_XML_BYTES = 32_000_000
+COCO_VEHICLES = [2, 3, 5, 7]
 
 
 def xml_box(node):

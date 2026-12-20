@@ -90,18 +90,14 @@ class MFAAuthTests(unittest.TestCase):
     def test_mfa_user_still_needs_the_code_with_mfa_optional(self):
         users = auth.load_users(self.users_path)
         with patch.dict(os.environ, {'ROAD_REQUIRE_MFA': ''}):
-            # password alone (old one-step call) is refused
             self.assertIsNone(self.attempt(users, None)[0])
-            # step 1: right password -> ask for the code, nothing recorded for this step
             step, _ = auth.password_step('mfa-user', 'correct horse', users, now=self.now, path=self.log_path,
                                          users_path=self.users_path)
             self.assertEqual(step, auth.MFA_NEEDED)
             self.assertEqual(len(auth.records(path=self.log_path)), 1)
-            # wrong password never reaches the code step
             wrong, message = auth.password_step('mfa-user', 'wrong horse', users, now=self.now, path=self.log_path,
                                                 users_path=self.users_path)
             self.assertIsNone(wrong); self.assertEqual(message, 'Wrong username or password.')
-            # step 2: wrong code fails, right code signs in, replay is refused
             self.assertIsNone(auth.complete_mfa_login('mfa-user', '000000', users, now=self.now, path=self.log_path,
                                                       users_path=self.users_path)[0])
             code = self.code_at(self.now)

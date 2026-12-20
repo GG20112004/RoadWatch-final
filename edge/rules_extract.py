@@ -48,7 +48,6 @@ class DemoObservations:
                 detection=self.objects.predict(source,device=self.device,classes=list(CLASSES),conf=.1,max_det=100,imgsz=imgsz,
                     verbose=False,save=False,show=False,save_txt=False,save_crop=False)[0]
                 if roi:
-                    # Map original detections back into the full source; no scene pixels changed.
                     import torch
                     from ultralytics.engine.results import Boxes
                     data=detection.boxes.data.clone();data[:,[0,2]]+=round(roi[0]*w);data[:,[1,3]]+=round(roi[1]*h)

@@ -37,8 +37,6 @@ def freeze_plan():
 
 def main():
     frozen=freeze_plan()
-    # This is an isolated offline CLI process. Original modules/files and their
-    # default profile are unchanged; the dashboard never invokes this function.
     preparer.DIRECTORY=DIRECTORY
     preparer.MANIFEST=MANIFEST
     preparer.PLAN=PLAN

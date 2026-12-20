@@ -40,7 +40,6 @@ def download_source(path, opener=urllib.request.urlopen):
     path.parent.mkdir(parents=True,exist_ok=True)
     temporary=path.with_suffix('.part')
     request=urllib.request.Request(URL,headers={'User-Agent':'RoadWatch-research/1.0'})
-    # A current CA bundle supplies the university issuer; TLS remains verified.
     with opener(request,context=ssl.create_default_context(cafile=certifi.where()),timeout=30) as response:
         if int(response.headers.get('Content-Length','0'))!=SOURCE_BYTES:
             raise ValueError('Unexpected source size; bounded download refused.')

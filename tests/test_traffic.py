@@ -14,7 +14,7 @@ from shared.simulated_response import recommended_services, create_simulated_req
 from edge.live_monitor import CameraHub
 from dashboard.alarm_panel import fresh_alerts
 from streamlit.testing.v1 import AppTest
-from auth_test_support import signed_in_app  # dashboard login gate (25 Oct 2026)
+from auth_test_support import signed_in_app
 
 APP = Path(__file__).resolve().parents[1]/'dashboard/app.py'
 
@@ -90,7 +90,6 @@ class TrafficTests(unittest.TestCase):
         self.assertGreaterEqual(report['crowd']['index'],70)
         self.assertIn('Not people/m² or stampede probability',report['crowd']['reason'])
         self.assertEqual(orderly.update(6.6,crowd(6.6),(100,100))[1]['crowd']['index'],45)
-        # Tracking loss never becomes a reassuring 0%.
         _, report = conflict.update(6.6,[obj(key='new',label='person')],(100,100))
         self.assertIsNone(report['crowd']['index'])
         self.assertEqual(report['crowd']['status'],'Insufficient data')
@@ -142,7 +141,7 @@ class TrafficTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory, patch.dict(os.environ,{'ROAD_DEMO_DATABASE':str(Path(directory)/'db.sqlite3')}):
             hub=CameraHub();hub.add('A',0);hub.add('B',1)
             hub.set_scene_config('A',traffic=config(stalled_enabled=True))
-            hub.set_scene_config('A',fall_enabled=True)  # Saving old controls preserves new rules.
+            hub.set_scene_config('A',fall_enabled=True)
             new=CameraHub();new.add('A',0);new.add('B',1)
             self.assertTrue(new.workers['A'].traffic_rules.config['stalled_enabled'])
             self.assertFalse(new.workers['B'].traffic_rules.config['stalled_enabled'])
@@ -182,7 +181,7 @@ class TrafficTests(unittest.TestCase):
         self.assertEqual(len(gate.update(10.6,'A',.7,.9,[])),2)
         gate.update(11,'A',0,0,[])
         gate.update(12,'A',.7,.9,[])
-        self.assertEqual(len(gate.update(13,'A',.7,.9,[])),2)  # gap breaks run
+        self.assertEqual(len(gate.update(13,'A',.7,.9,[])),2)
         self.assertEqual(len(gate.update(13.3,'A',.7,.9,[])),4)
         worker=SimpleNamespace(snapshot=lambda:{'status':'Monitoring','updated_at':13.3,'alerts':list(gate.alerts)})
         hub=SimpleNamespace(workers={'A':worker})
@@ -230,7 +229,6 @@ class TrafficTests(unittest.TestCase):
             def read():
                 clock[0]+=.3
                 return (True,frame) if clock[0]<7 else (False,None)
-            # Capture is .3s but worker samples .3125s apart, hence .6s rule observations.
             capture.read.side_effect=read
             models=Mock();models.infer.return_value=(0.,0.,[obj()])
             recorder=SceneEventRecorder(root,db,'Test',{'objects':'test'})
@@ -244,7 +242,6 @@ class TrafficTests(unittest.TestCase):
             self.assertIsNone(snapshot['traffic_report'])
             self.assertEqual(snapshot['alerts'],[])
             self.assertTrue(any(row['stalled_index']==100 for row in snapshot['history']))
-            # Render the stopped camera: stale history may remain, current indices must be unavailable.
             hub=CameraHub();hub.workers['Test']=worker
             app=signed_in_app(str(APP),default_timeout=10)
             app.session_state['camera_hub']=hub

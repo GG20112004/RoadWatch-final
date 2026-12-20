@@ -67,7 +67,6 @@ def main():
             if relative_index % interval:
                 del frame
                 continue
-            # Match upstream code's actual BGR input, letterbox, 0..1 scaling and CHW layout.
             image, _, _, _ = letterbox_image(frame, (width, height))
             tensor = np.ascontiguousarray(image.transpose(2, 0, 1)[None], dtype=np.float32) / 255.0
             del frame, image

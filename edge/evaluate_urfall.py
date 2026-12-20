@@ -35,7 +35,6 @@ def replay(clip,models,policy):
         if len(entries) != clip['frame_count'] or len(times) != len(entries):
             raise ValueError('Prepared frame count changed.')
         for index,(number,entry) in enumerate(entries):
-            # Decode every input to avoid a quiet decision on incomplete data.
             image = decode_image(archive,entry)
             if index%stride:
                 continue
@@ -73,7 +72,6 @@ def replay(clip,models,policy):
 
 
 def summarize(rows):
-    # Unavailable predictions are never scored as correctly quiet negatives.
     return {'publisher_fall_sequences':sum(r['fall_reference'] for r in rows),
             'publisher_adl_sequences':sum(not r['fall_reference'] for r in rows),
             'fall_sequences_with_candidate':sum(r['fall_reference'] and r['fall_prediction'] is True for r in rows),

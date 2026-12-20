@@ -43,7 +43,6 @@ def main():
             if str(row['path']).endswith('.mp4'):candidates.append(row['path'])
     candidates.extend(['data/external/mot15_waiting_controls/raw/PETS09-S2L1-raw.mp4',
                        'data/external/uhd_static_traffic/raw/Sc4_Road traffic.mp4'])
-    # Whole existing sequences: no speed-up, camera crop, threshold changes or test scoring.
     model=DemoObservations();summaries=[]
     for path in candidates:
         p=ROOT/path

@@ -27,7 +27,6 @@ from edge.live_zone_check import CameraStartGuard,GuidedChecks
 
 st.set_page_config(page_title='RoadWatch | Cameras and alerts', page_icon='🚦', layout='wide')
 st.markdown('<style>' + (ROOT / 'dashboard/styles.css').read_text(encoding='utf-8') + '</style>', unsafe_allow_html=True)
-# Local demo access gate (25 Oct 2026): nothing below renders until a user has signed in.
 from dashboard.login_panel import current_user, record_section_view, render_access_log, render_login_gate, render_sidebar_user
 from shared.rbac import can
 user = render_login_gate()
@@ -251,6 +250,5 @@ with model_tab:
 with progress_tab:
     render_project_progress()
 with guided_tab:
-    # Mount on first visit, then keep the alarm iframe alive across tab changes.
     if (details_tab.open and guided_tab.open) or guided_checks.checks:
         render_guided_checks()

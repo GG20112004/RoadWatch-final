@@ -45,7 +45,6 @@ def preview_areas(traffic=None, zone=None):
         if enabled:
             draw.rectangle(coords, outline=color, width=thickness)
         else:
-            # Dashed boundaries show configured areas even with monitoring off.
             x1, y1, x2, y2 = coords
             for x in range(x1, x2, 15):
                 draw.line((x, y1, min(x + 8, x2), y1), fill=color, width=thickness)

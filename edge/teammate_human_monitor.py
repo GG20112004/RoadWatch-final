@@ -111,7 +111,6 @@ def match_movenet_people(result, objects):
         if not ranked or ranked[0][0] < .3 or len(ranked) > 1 and ranked[0][0] - ranked[1][0] < .1:
             continue
         proposed.append((ranked[0][1]['track_id'], pose))
-    # Two poses competing for one track are ambiguous; accept neither.
     counts = {key: sum(other == key for other, _ in proposed) for key, _ in proposed}
     return {key: pose for key, pose in proposed if counts[key] == 1}
 

@@ -82,7 +82,7 @@ def _verify_prefix(row_count):
     for row in rows:
         row_id, utc, username, event, success, section, detail, prev_hash, row_hash = row
         if prev_hash is None and row_hash is None:
-            continue  # pre-chain legacy row
+            continue
         expected = auth._row_digest(previous, row_id, utc, username, event, success, section, detail)
         if prev_hash != previous or row_hash != expected:
             return False, None

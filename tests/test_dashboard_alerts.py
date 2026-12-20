@@ -18,7 +18,7 @@ class DemoPlayerPayloadTests(unittest.TestCase):
     def test_alarm_times_are_on_the_player_clock(self):
         wrong = demo_payload(self.clips['wrong_way/wrong_way_INCIDENT_roundabout.mp4'], [], 'u')
         self.assertEqual(len(wrong['alarms']), 1)
-        self.assertAlmostEqual(wrong['alarms'][0]['t'], 13.5, places=2)  # not camera clock 15.73
+        self.assertAlmostEqual(wrong['alarms'][0]['t'], 13.5, places=2)
         self.assertIn('wrong way', wrong['alarms'][0]['label'])
         accident = demo_payload(self.clips['accident/accident_INCIDENT_t-bone.mp4'], [])
         self.assertAlmostEqual(accident['alarms'][0]['t'], 1.28, places=2)
@@ -36,17 +36,17 @@ class DemoPlayerPayloadTests(unittest.TestCase):
                 for t in range(3)]
         payload = demo_payload(clip, rows)
         series = {s['key']: s for s in payload['series']}
-        self.assertEqual(set(series), {'accident', 'fight', 'wrong_way'})  # all-zero / missing rules are left out
+        self.assertEqual(set(series), {'accident', 'fight', 'wrong_way'})
         self.assertEqual(series['accident']['threshold'], .60)
         self.assertEqual(series['fight']['threshold'], .80)
         self.assertEqual(series['wrong_way']['threshold'], 1.)
-        self.assertEqual(series['wrong_way']['points'][2], [2, 1.])  # index 100 drawn at 1.0
+        self.assertEqual(series['wrong_way']['points'][2], [2, 1.])
         self.assertIn('first 2 s', payload['coverage'])
 
     def test_wrong_way_gets_browser_playable_copy_with_same_frames(self):
         import cv2
         clip = self.clips['wrong_way/wrong_way_INCIDENT_roundabout.mp4']
-        self.assertEqual(browser_codec(clip['absolute_path']), 'fmp4')  # original: MPEG-4 Part 2, browsers refuse it
+        self.assertEqual(browser_codec(clip['absolute_path']), 'fmp4')
         copy = browser_copy(clip, clip['absolute_path'])
         self.assertNotEqual(Path(copy), clip['absolute_path'])
         self.assertIn(browser_codec(copy), ('h264', 'avc1'))
@@ -55,7 +55,7 @@ class DemoPlayerPayloadTests(unittest.TestCase):
             capture = cv2.VideoCapture(str(path))
             counts.append((int(capture.get(cv2.CAP_PROP_FRAME_COUNT)), round(capture.get(cv2.CAP_PROP_FPS), 2)))
             capture.release()
-        self.assertEqual(counts[0], counts[1])  # same frames and rate, so 13.5 s on the player still holds
+        self.assertEqual(counts[0], counts[1])
         accident = self.clips['accident/accident_INCIDENT_t-bone.mp4']
         self.assertEqual(browser_copy(accident, accident['absolute_path']), accident['absolute_path'])
 
@@ -75,7 +75,6 @@ class AlarmComponentTests(unittest.TestCase):
         for text in ('id="banner"', 'role="alert"', 'Sound on', 'Sound off', 'Test sound', 'Silence alarm',
                      'if(fresh.length)showBanner('):
             self.assertIn(text, html)
-        # The banner appears for every new alert, before (and independent of) the sound check.
         self.assertLess(html.index('if(fresh.length)showBanner('), html.index('if(fresh.length&&enabled)'))
 
 
@@ -94,7 +93,7 @@ class LiveChartTests(unittest.TestCase):
         self.assertAlmostEqual(scores[scores['Model'] == 'Wrong-way index ÷ 100']['Score'].max(), .4)
         self.assertEqual(alarms.to_dict('records'), [{'Seconds': -5., 'Alarm': 'Suspected accident'}])
         spec = live_chart(scores, alarms).to_dict()
-        self.assertEqual(len(spec['layer']), 4)  # score lines + alarm rule, point and label; no threshold lines
+        self.assertEqual(len(spec['layer']), 4)
         self.assertNotIn([6, 4], [layer['mark'].get('strokeDash') for layer in spec['layer']])
 
     def test_front_screen_toggle_without_camera(self):

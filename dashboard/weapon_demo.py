@@ -45,7 +45,6 @@ def weapon_payload(inference, url=''):
     samples = inference['samples']
     duration = samples[-1]['seconds'] + 0.1 if samples else 0.
     flags = [c['clock'] for c in inference['candidates']]
-    # Demo-only siren: one alarm per recorded flag (stable ids, no extra chart marker — the grey flag is the marker).
     alarms = [{'id': f'weapon-demo:{t:.3f}', 't': t, 'label': FLAG_LABEL, 'type': BANNER_TYPE, 'marker': False} for t in flags]
     return {'url': url, 'duration': duration, 'alarms': alarms, 'coverage': '', 'flagLabel': FLAG_LABEL, 'flags': flags,
             'bannerPrefix': BANNER_PREFIX, 'bannerNote': BANNER_NOTE,
@@ -89,7 +88,7 @@ def render_weapon_demo():
 def render_simulated_test():
     st.error('SIMULATED ALARM TEST — this is NOT a detection. No detector runs. It only shows the alarm workflow: '
              'banner, siren and Silence alarm.')
-    clip = ROOT / 'DEMO_VIDEOS/accident/accident_NORMAL_traffic.mp4'  # neutral, normal footage as a backdrop only
+    clip = ROOT / 'DEMO_VIDEOS/accident/accident_NORMAL_traffic.mp4'
     if not clip.is_file():
         st.warning('Backdrop clip missing (DEMO_VIDEOS). Unzip RoadWatch_DEMO_VIDEOS.zip.')
         return

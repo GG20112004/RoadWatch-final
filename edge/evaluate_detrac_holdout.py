@@ -105,8 +105,6 @@ def measure(name, specification, protocol, manifest):
         if row['tracking']:
             detections = numeric.clone()
             if candidate:
-                # Offline generic-vehicle association uses one internal slot.
-                # This does NOT relabel live detections as cars or replace people.
                 detections[:, 5] = 2
             objects = trackers[row['sequence']].update(
                 Boxes(detections, (row['height'], row['width'])),

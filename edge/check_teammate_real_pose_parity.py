@@ -25,7 +25,6 @@ CODE = ('edge/check_teammate_real_pose_parity.py', 'scripts/check_teammate_pose_
 
 
 def training_normalizer():
-    # Execute only the inspected pure NumPy function, never the training module/top-level setup.
     path = ROOT/'third_party/teammate-hads/src/training/train.py'
     tree = ast.parse(path.read_text(encoding='utf-8'))
     functions = [item for item in tree.body if isinstance(item, ast.FunctionDef) and item.name == 'normalize_pose_sequences']

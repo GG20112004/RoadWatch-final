@@ -66,7 +66,6 @@ class TrafficRules:
         width, height = source_size
         if width <= 0 or height <= 0:
             raise ValueError('Source dimensions must be positive.')
-        # Pixel displacement divided by image diagonal handles non-square images.
         diagonal = math.hypot(width, height)
         point = lambda obj: (foot(obj)[0]*width/diagonal, foot(obj)[1]*height/diagonal)
         if self.last_time is not None and timestamp-self.last_time > .7:
@@ -112,9 +111,6 @@ class TrafficRules:
                         f"Track stayed within {cfg['stationary_tolerance']:.3f} image diagonals for {timestamp-state['first']:.1f}s in the configured moving lane. A queue or parked vehicle can satisfy this rule."))
                     state['stalled_sent'] = True
             if cfg['wrong_way_enabled']:
-                # Keep the most recent expected-direction extremum throughout
-                # a continuous in-lane track. An eight-observation sliding
-                # anchor silently imposed a minimum speed and missed slow cars.
                 first, anchor = state['reverse_first'], state['reverse_anchor']
                 delta = (p[0]-anchor[0], p[1]-anchor[1])
                 expected = DIRECTIONS[cfg['direction']]

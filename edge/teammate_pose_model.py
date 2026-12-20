@@ -111,7 +111,6 @@ class TeammatePoseModel:
                 getattr(self.network.bn, destination).copy_(tensors[f'batch_normalization/{role}'])
             for module, name in [(self.network.lstm1, 'lstm'), (self.network.lstm2, 'lstm_1')]:
                 prefix = f'sequential/{name}/lstm_cell'
-                # Keras i/f/c/o gates match PyTorch i/f/g/o. PyTorch sums two biases.
                 module.weight_ih_l0.copy_(tensors[f'{prefix}/kernel'].T)
                 module.weight_hh_l0.copy_(tensors[f'{prefix}/recurrent_kernel'].T)
                 module.bias_ih_l0.copy_(tensors[f'{prefix}/bias'])

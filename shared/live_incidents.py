@@ -98,7 +98,6 @@ class LiveIncidentRecorder:
                 self._finish(kind, 'score unavailable' if score is None else 'below threshold')
                 continue
             self.groups[kind].append({**sample, 'score': score})
-            # Bound memory and evidence length even during an indefinitely high score.
             if len(self.groups[kind]) >= 32:
                 self._finish(kind, '32-sample limit')
 

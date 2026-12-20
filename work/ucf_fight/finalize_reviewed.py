@@ -47,8 +47,6 @@ def main():
     candidates = json.loads((WORK / 'candidates.json').read_text(encoding='utf-8'))['candidates']
     review = json.loads((WORK / 'review2_verdicts.json').read_text(encoding='utf-8'))
     verdicts, scenes = review['windows'], review['scenes']
-    # The same original recording can appear under two UCF categories (e.g. Assault008 ==
-    # Fighting044). Map every alias to one canonical group so it can never cross splits.
     alias = {}
     for names in review.get('same_recording', []):
         for name in names:
@@ -69,12 +67,11 @@ def main():
             label, reviewed = False, verdict == 'no_fight'
         usable.append({**c, 'label': label, 'reviewed': reviewed})
 
-    by_source = defaultdict(list)   # keyed by canonical recording group
+    by_source = defaultdict(list)
     group_scene = {}
     for row in usable:
         by_source[row['source_group']].append(row)
         sc = scenes.get(row['source_id'], 'unreviewed')
-        # a group is street only if every member video was judged street
         group_scene[row['source_group']] = sc if group_scene.get(row['source_group'], sc) == sc else 'mixed'
     street = sorted(g for g in by_source if group_scene.get(g) == 'street')
     with_fight = [s for s in street if any(r['label'] for r in by_source[s])]
@@ -83,7 +80,6 @@ def main():
     rng.shuffle(with_fight); rng.shuffle(only_calm)
     test_sources = set(with_fight[:round(len(with_fight) / 3)] + only_calm[:round(len(only_calm) / 4)])
     if TEST.exists() and not args.refreeze:
-        # A frozen test pins its source videos: they can never move into train/val.
         frozen = json.loads(TEST.read_text(encoding='utf-8'))['windows']
         test_sources = {w['source_group'] for w in frozen}
     rest = sorted(s for s in by_source if s not in test_sources)
@@ -95,7 +91,7 @@ def main():
         split = 'test' if source in test_sources else 'val' if source in val_sources else 'train'
         for r in rows:
             if split == 'test' and not r['reviewed']:
-                continue  # every test window must be explicitly reviewed
+                continue
             windows.append({
                 'id': r['id'], 'path': r['path'], 'source_sha256': r['clip_sha256'],
                 'source_group': r['source_group'], 'split': split,

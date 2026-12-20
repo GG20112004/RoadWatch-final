@@ -5,7 +5,7 @@ import unittest
 from unittest.mock import patch
 
 from streamlit.testing.v1 import AppTest
-from auth_test_support import signed_in_app  # dashboard login gate (25 Oct 2026)
+from auth_test_support import signed_in_app
 
 from edge.demo_traffic import run_check
 from shared.scene_config import get_scene_config
@@ -18,7 +18,6 @@ class AreaSetupTests(unittest.TestCase):
         from io import BytesIO
         from PIL import Image
         from dashboard.area_preview import preview_areas
-        # Off areas must still appear within the image grid, not only in the legend.
         with Image.open(BytesIO(preview_areas())) as image:
             colors = set(image.crop((58, 84, 667, 427)).get_flattened_data())
             self.assertIn((85, 170, 250), colors)

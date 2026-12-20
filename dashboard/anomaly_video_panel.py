@@ -102,7 +102,7 @@ def anomaly_results(check):
     b.metric('Accident model score','Unavailable' if snapshot['accident_score'] is None else f"{snapshot['accident_score']:.3f}")
     c.metric('Fight model score','Warming up / unavailable' if snapshot['fight_score'] is None else f"{snapshot['fight_score']:.3f}")
     if snapshot['duration_seconds']:st.progress(min(1.,snapshot['decoded_frames']/max(1,worker.expected_frames)),text='Video inference progress')
-    render_anomaly_banner(check.alarm_alerts(),snapshot['video_seconds'])  # video clock
+    render_anomaly_banner(check.alarm_alerts(),snapshot['video_seconds'])
     if snapshot['preview'] is not None:st.image(snapshot['preview'],caption='Current video sample and detected regions; no source pixels are written as evidence.')
     rows=worker.score_rows()
     if rows:

@@ -5,7 +5,6 @@ from shared.street_video_library import street_videos,ROOT
 
 
 def _select_for_detection(identifier):
-    # A callback runs before tabs/selectboxes are instantiated on the next run.
     st.session_state['anomaly_video_clip']=identifier
     st.session_state['anomaly_video_input']='Existing project video'
     st.session_state['guided_check_kind']='Actual anomaly video'

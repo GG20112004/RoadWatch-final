@@ -17,7 +17,6 @@ def wts_group(name):
     """Keep views and normal trims of one recording together, across cameras."""
     parts = name.replace('\\', '/').split('/')
     scenario = parts[3] if 'normal_trimmed' in parts else parts[2]
-    # Normal trim names include original date/time, then camera and event IDs.
     return 'wts:' + scenario.split('_normal_')[0] if '_normal_' in scenario else 'wts:' + scenario
 
 

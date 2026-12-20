@@ -7,9 +7,8 @@ from shared.demo_catalog import ROOT, demo_catalog, demo_preview
 from shared.dashboard_evidence import saved_demo_trace
 from dashboard.demo_player import render_demo_player, render_rule_player
 from dashboard.weapon_demo import SIMULATED_KEY, TITLES, WEAPON_KEY, render_simulated_test, render_weapon_demo
-from dashboard.weapon_or_toy_demo import TITLE as TOY_TITLE, TOY_KEY, render_toy_demo  # 28 Oct 2026: banner only, no siren
-from dashboard.weapon_or_toy_demo import staged_entries  # 29 Oct 2026: team-staged clips A/B/C, same no-siren entry
-# Codex's recorded-demo replay (22 Oct 2026): reads hash-verified saved traces only; no inference unless recompute=True.
+from dashboard.weapon_or_toy_demo import TITLE as TOY_TITLE, TOY_KEY, render_toy_demo
+from dashboard.weapon_or_toy_demo import staged_entries
 from edge.rules_runner import playback_alerts, run_case
 from edge.rules_status import demo_rule_status
 
@@ -45,8 +44,6 @@ def render_demo_mode():
     except (OSError, ValueError, KeyError) as error:
         staged = {}
         st.warning(f'Staged weapon-or-toy clips unavailable: {error}')
-    # Accident and wrong-way first, then the new pairs, the experimental weapon clip last.
-    # Street CCTV weapon output and the clearly labelled simulated alarm test come last (23 Oct 2026).
     order = [f for f, c in verified.items() if c['role'] != 'experimental'] + list(cases) + \
             [f for f, c in verified.items() if c['role'] == 'experimental'] + [WEAPON_KEY, TOY_KEY, *staged, SIMULATED_KEY]
     roles = {**{f: c['role'] for f, c in verified.items()}, **{f: c['role'] for f, c in cases.items()}}
@@ -74,7 +71,7 @@ def render_rule_case(case):
         capture = cv2.VideoCapture(result['playback_file'])
         duration = capture.get(cv2.CAP_PROP_FRAME_COUNT) / capture.get(cv2.CAP_PROP_FPS)
         capture.release()
-        alerts = playback_alerts(case['id'], duration + 1)  # every recorded alarm; the player fires each at its time
+        alerts = playback_alerts(case['id'], duration + 1)
     except (OSError, ValueError, KeyError, ZeroDivisionError) as error:
         st.error(f'This demo is unavailable (not quiet): {error}')
         return

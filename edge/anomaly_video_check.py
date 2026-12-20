@@ -26,8 +26,6 @@ class AnomalyVideoWorker(VideoZoneWorker):
         accident,fight,boxes=self.models.infer(frame,window,timestamp)
         self.scene_recorder.record(time_seconds=timestamp,observed_at_utc=observed,
             accident_score=accident,fight_score=fight,boxes=boxes,source_size=(frame.shape[1],frame.shape[0]))
-        # Deliberately no scene candidates: object/vehicle overlap and presence
-        # inside an arbitrary area can never trigger this anomaly replay.
         alerts=gate.update(timestamp,CAMERA,accident,fight,[])
         with self.lock:
             self.scores.append({'video_seconds':timestamp,'accident':accident,'fight':fight})

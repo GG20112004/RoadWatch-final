@@ -39,13 +39,13 @@ class SequenceScorer:
 
 class VideoAccidentTests(unittest.TestCase):
     def test_frames_are_causal_and_front_padded(self):
-        times=[round(.3*i,2) for i in range(5)]           # 0.0 .. 1.2 s of history only
+        times=[round(.3*i,2) for i in range(5)]
         picks=select_frames(times,1.2)
         self.assertEqual(len(picks),16)
         self.assertEqual(picks,sorted(picks))
-        self.assertEqual(picks[0],0)                         # missing history -> earliest frame
+        self.assertEqual(picks[0],0)
         for offset,k in zip(POSITIONS,picks):
-            self.assertLessEqual(times[k],max(1.2+offset,times[0]))  # never a future frame
+            self.assertLessEqual(times[k],max(1.2+offset,times[0]))
         self.assertTrue(-4<POSITIONS[0]<POSITIONS[-1]<0)
 
     def test_scorer_verifies_checkpoint_and_shapes_input(self):
@@ -57,10 +57,9 @@ class VideoAccidentTests(unittest.TestCase):
             self.assertAlmostEqual(score,float(torch.sigmoid(torch.tensor(2.))),places=5)
             self.assertEqual(model.shapes[-1],(1,3,16,112,112))
             for t in (.3,.6,5.,9.):scorer.update(frame,t)
-            # bounded history: only frames a position can still select are kept
             self.assertTrue(all(t>9.-4.5 for t in list(scorer.times)[1:]))
             self.assertEqual(len(scorer.times),2)
-            scorer.update(frame,1.)                              # clock went back -> reset
+            scorer.update(frame,1.)
             self.assertEqual(list(scorer.times),[1.])
         with tempfile.TemporaryDirectory() as directory:
             with self.assertRaisesRegex(ValueError,'differs'):VideoAccidentScorer(fake_run(Path(directory),tamper=True),model=ConstantModel(0.))
@@ -83,10 +82,9 @@ class VideoAccidentTests(unittest.TestCase):
             self.assertEqual(report['status'],'Replay complete')
             rows=worker.score_rows()
             self.assertTrue(all(r['video_accident'] is not None for r in rows))
-            # two consecutive >=0.5 samples start one candidate per episode (2 per 8-sample cycle)
             self.assertEqual(len(report['video_accident']['candidates']),2*(len(rows)//8)+(1 if len(rows)%8>=3 else 0)+(1 if len(rows)%8>=7 else 0))
             self.assertEqual(report['video_accident']['peak'],.9)
-            self.assertEqual(report['confirmations'],[])        # never routed to the alarm gate
+            self.assertEqual(report['confirmations'],[])
             self.assertEqual(check.alarm_alerts(),[])
             self.assertIn('not routed to alarms',report['coverage']['video_accident'])
 
@@ -100,7 +98,7 @@ class VideoAccidentTests(unittest.TestCase):
         self.assertTrue(0.<=score<=1.)
         self.assertGreaterEqual(scorer.threshold,.5)
         selection=DEFAULT_RUN/'threshold-selection.json'
-        if selection.is_file():  # threshold chosen on validation
+        if selection.is_file():
             self.assertEqual(scorer.threshold,json.loads(selection.read_text())['selected_threshold'])
 
 

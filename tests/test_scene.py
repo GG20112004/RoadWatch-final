@@ -66,7 +66,6 @@ class SceneTests(unittest.TestCase):
         missing = SceneRules(zone)
         missing.update(0,[person()],(100,100))
         missing.update(.3,[],(100,100))
-        # Missing the middle observation must not count as consecutive.
         self.assertEqual(missing.update(.6,[person()],(100,100)),[])
 
     def test_bottom_point_classes_and_invalid_zone(self):

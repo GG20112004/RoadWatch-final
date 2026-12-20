@@ -90,7 +90,6 @@ def image_entries(archive, sequence):
     for entry in archive.infolist():
         if entry.is_dir():
             continue
-        # No extraction: only exact expected basenames inside an optional source folder.
         name = entry.filename.rsplit('/', 1)[-1]
         match = PNG_NUMBER.fullmatch(name)
         if not match or not name.startswith(sequence+'-cam0-rgb-') or '..' in entry.filename.split('/'):
@@ -154,7 +153,6 @@ def prepare():
             if any(number not in clock for number,_ in entries):
                 raise ValueError('RGB frame has no published timestamp.')
             size = None
-            # Lossless original PNGs remain the inference input; no frame folders are extracted.
             for _,entry in entries:
                 image = decode_image(archive,entry)
                 if size is None:

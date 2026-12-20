@@ -21,14 +21,13 @@ class RulePayloadTests(unittest.TestCase):
         self.assertEqual(sorted(rule_cases()), sorted(NEW_FILES))
 
     def test_alarm_times_and_ids_on_player_clock(self):
-        # Codex refreshed the crowd pair on 22 Oct (MOT20-04), so its recorded times come from the manifest.
         expected = {'fight-incident': [12.5], 'fall-incident': [17.2],
                     'crowd_risk-incident': rule_cases()['RULES_crowd_risk/incident.mp4']['expected_alarm_seconds'],
                     'restricted_zone-incident': [29.8, 32.6, 34.8, 37.4, 38.4, 40.8, 49.8]}
         for case_id, times in expected.items():
             alarms = self.payload(case_id)['alarms']
             self.assertEqual([a['t'] for a in alarms], times)
-            self.assertEqual(len({a['id'] for a in alarms}), len(times))  # stable, distinct IDs for the latch
+            self.assertEqual(len({a['id'] for a in alarms}), len(times))
             self.assertTrue(all(a['id'].startswith('demo-rule:' + case_id) for a in alarms))
         for case_id in ('fight-normal', 'restricted_zone-normal', 'fall-normal', 'crowd_risk-normal'):
             self.assertEqual(self.payload(case_id)['alarms'], [])
@@ -38,7 +37,7 @@ class RulePayloadTests(unittest.TestCase):
         self.assertIn('fight model score', fight['label']); self.assertEqual(fight['threshold'], .50)
         fall = self.payload('fall-incident')['series'][0]
         self.assertIn('rule index', fall['label']); self.assertEqual(fall['threshold'], 1.)
-        self.assertIsNone(fall['points'][0][1])  # None gaps preserved, not drawn as zero
+        self.assertIsNone(fall['points'][0][1])
         self.assertTrue(all(v is None or 0 <= v <= 1.0000001 for _, v in fall['points']))
 
 
@@ -54,7 +53,6 @@ import streamlit as st
 st.session_state['models_loaded'] = sorted(m for m in watched if m in sys.modules and m not in before)
 ''', default_timeout=60).run()
         self.assertFalse(app.exception)
-        # The status table was removed from Demo mode on request (23 Oct 2026).
         self.assertFalse(any('What each anomaly' in m.value for m in app.markdown))
         for file in ('OWN_MODEL_fight/incident.mp4', 'RULES_restricted_zone/incident.mp4', 'RULES_fall/incident.mp4',
                      'RULES_crowd_risk/incident.mp4', 'RULES_fall/normal.mp4'):

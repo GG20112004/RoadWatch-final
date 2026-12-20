@@ -55,7 +55,7 @@ def prepare(ffmpeg=None):
                     print(clip['id']+': verified browser preview reused', flush=True)
                     continue
             except ValueError:
-                pass  # Rebuild only derived preview files; never the source.
+                pass
         preview.parent.mkdir(parents=True, exist_ok=True)
         temporary = preview.with_suffix('.building.mp4')
         subprocess.run([str(ffmpeg), '-nostdin', '-hide_banner', '-loglevel', 'error', '-y',

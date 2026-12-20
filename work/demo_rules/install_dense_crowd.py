@@ -40,7 +40,6 @@ def main():
                   additional_probes='work/demo_rules/clip_refresh/crowd-candidates.json')
     (ROOT/'DEMO_VIDEOS/RULES_DEMOS.json').write_text(json.dumps(data,indent=2))
     (ROOT/'work/demo_rules/final-status.json').write_text(json.dumps(data,indent=2))
-    # New copied-source identity forces a fresh observation extraction, not reuse of the original-path probe cache.
     for role in choices:
         case='crowd_risk-'+role;result=run_case(case,recompute=True)
         matches=result['alarm_seconds']==result['recorded_alarm_seconds']

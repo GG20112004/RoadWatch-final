@@ -78,7 +78,6 @@ def road_results(check,clip):
     alarm=alarm_component(alerts=check.alarm_alerts(),key='anomaly_video_alarm',default=None)
     st.caption('Click Sound on once (browsers block audio until a click). A confirmed candidate shows a red banner and latches the siren until Silence alarm or Sound off. Watching the MP4 player alone does not start detection.')
     worker=next(iter(check.workers.values()),None)
-    # Detection may read the original source; match on the viewing copy the user selected.
     matched=worker is not None and getattr(worker,'display_digest',worker.digest)==clip['sha256']
     rows=worker.score_rows() if matched else []
     snapshot=worker.snapshot() if matched else None
@@ -93,7 +92,6 @@ def road_results(check,clip):
     video,graph=st.columns([1.1,1],gap='medium')
     with video:
         st.write('**Selected video / detected people and vehicles**')
-        # Alerts in this check use the video clock, so the banner follows video time.
         if snapshot:render_anomaly_banner(check.alarm_alerts(),snapshot['video_seconds'])
         if snapshot and snapshot['preview'] is not None:st.image(snapshot['preview'])
         else:st.video(str(clip['absolute_path']))
@@ -111,7 +109,6 @@ def road_results(check,clip):
         st.caption('Actual model scores, 0–1; not accuracy. Two consecutive high samples: accident ≥0.60, fight >0.80. Missing values mean warm-up/unavailable, not zero risk.')
         if snapshot:
             st.write('**Crowd and vehicle rule indices (0–100)**')
-            # columns= keeps the frame valid before the first sample (rows==[]); was a KeyError
             indices=pd.DataFrame(rows,columns=['video_seconds','stalled','wrong_way','crowd']).set_index('video_seconds').rename(columns={'stalled':'Stationary timer','wrong_way':'Wrong-way movement','crowd':'Crowd index'})
             st.line_chart(indices,height=170)
             st.caption('Prototype indices, not stampede probability. Blank lines mean disabled or insufficient data.')
